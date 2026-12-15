@@ -42,6 +42,7 @@ public static class DependencyInjection
         services.AddScoped<IContentReportAdminService, ContentReportAdminService>();
         services.AddScoped<Features.Assessment.IAssessmentService, Features.Assessment.AssessmentService>();
         services.AddScoped<IQuestionAdminService, QuestionAdminService>();
+        services.AddScoped<ISeedImportService, SeedImportService>();
         services.AddScoped<IQuizAdminService, QuizAdminService>();
         services.AddScoped<IGradingService, GradingService>();
         services.AddScoped<Features.Ai.IAiContentService, Features.Ai.AiContentService>();

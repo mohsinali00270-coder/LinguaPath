@@ -1,0 +1,139 @@
+@model SeedPageViewModel
+@{
+    ViewData["Title"] = "Data seeding";
+    var canModerate = User.IsInRole(Roles.SuperAdmin) || User.IsInRole(Roles.Moderator);
+}
+<p class="small text-muted mb-3">
+    Every bulk uploader in one place. Use <b>seed packs</b> (JSON) to load whole courses at once: lectures, examples, vocabulary,
+    questions, monthly exams, placement questions, practice items and posts. Use the Excel importers below for question banks and abusive words.
+</p>
+
+@if (Model.Reports.Count > 0)
+{
+    <div class="card lp-card mb-4">
+        <div class="card-body">
+            <h2 class="h6 mb-3">Upload report @(Model.DryRun ? "(check only, nothing saved)" : "")</h2>
+            @foreach (var r in Model.Reports)
+            {
+                var ok = r.Errors.Count == 0;
+                <div class="border rounded p-3 mb-3">
+                    <div class="d-flex flex-wrap justify-content-between align-items-center gap-2 mb-2">
+                        <div><b>@r.FileName</b> @if (r.Language is not null) { <span class="text-muted small">· @r.Language</span> }</div>
+                        @if (!ok) { <span class="badge text-bg-danger">@r.Errors.Count error(s), not imported</span> }
+                        else if (r.Saved) { <span class="badge text-bg-success">Imported</span> }
+                        else { <span class="badge text-bg-info">Check passed</span> }
+                    </div>
+                    @if (r.Counts.Count > 0)
+                    {
+                        <table class="table table-sm small mb-2">
+                            <thead><tr><th>Item</th><th class="text-end">Added</th><th class="text-end">Updated</th><th class="text-end">Skipped (already there)</th></tr></thead>
+                            <tbody>
+                                @foreach (var (kind, c) in r.Counts)
+                                {
+                                    <tr><td>@kind</td><td class="text-end">@c.Created</td><td class="text-end">@c.Updated</td><td class="text-end">@c.Skipped</td></tr>
+                                }
+                            </tbody>
+                        </table>
+                    }
+                    @if (r.Errors.Count > 0)
+                    {
+                        <div class="alert alert-danger small mb-2"><b>Errors</b>
+                            <ul class="mb-0">@foreach (var e in r.Errors.Take(100)) { <li>@e</li> }</ul>
+                            @if (r.Errors.Count > 100) { <div>… and @(r.Errors.Count - 100) more.</div> }
+                        </div>
+                    }
+                    @if (r.Warnings.Count > 0)
+                    {
+                        <details class="small"><summary>@r.Warnings.Count warning(s)</summary>
+                            <ul class="mb-0">@foreach (var w in r.Warnings.Take(200)) { <li>@w</li> }</ul>
+                        </details>
+                    }
+                </div>
+            }
+        </div>
+    </div>
+}
+
+<div class="row g-4">
+    <div class="col-lg-7">
+        <div class="card lp-card h-100">
+            <div class="card-body">
+                <h2 class="h6">Seed packs (JSON)</h2>
+                <p class="small text-muted">
+                    Pick one or more <code>.json</code> files. They're applied in file-name order, each on its own: a file with errors is skipped
+                    and the others still go in. Uploading the same file twice is safe, because items are matched by title (questions by their text).
+                </p>
+                <form asp-action="Upload" method="post" enctype="multipart/form-data">
+                    <input type="file" name="files" accept=".json,application/json" multiple class="form-control mb-3" required />
+                    <div class="form-check">
+                        <input class="form-check-input" type="checkbox" name="dryRun" value="true" id="dryRun" checked="@Model.DryRun" />
+                        <label class="form-check-label" for="dryRun"><b>Check only</b>: validate and show what would change, without saving.</label>
+                    </div>
+                    <div class="form-check">
+                        <input class="form-check-input" type="checkbox" name="publish" value="true" id="publish" checked="@Model.Publish" />
+                        <label class="form-check-label" for="publish"><b>Publish</b> imported content straight away. When unticked, new items are added as Draft for the review queue.</label>
+                    </div>
+                    <div class="form-check mb-3">
+                        <input class="form-check-input" type="checkbox" name="updateExisting" value="true" id="updateExisting" checked="@Model.UpdateExisting" />
+                        <label class="form-check-label" for="updateExisting"><b>Overwrite existing</b> items with the file's version. When unticked, existing items are left alone and only missing ones are added.</label>
+                    </div>
+                    <div class="d-flex gap-2">
+                        <button class="btn btn-primary" type="submit">Upload</button>
+                        <a class="btn btn-outline-secondary" asp-action="Template">Download template</a>
+                    </div>
+                </form>
+            </div>
+        </div>
+    </div>
+
+    <div class="col-lg-5">
+        <div class="card lp-card mb-4">
+            <div class="card-body">
+                <h2 class="h6">Question bank (Excel)</h2>
+                <p class="small text-muted">Use the template from <a asp-controller="Questions" asp-action="Index">Question bank → Export to Excel</a>. New rows are added as Draft.</p>
+                <form asp-controller="Questions" asp-action="Import" method="post" enctype="multipart/form-data" class="d-grid gap-2">
+                    <select name="languageId" class="form-select" asp-items="ViewBag.Languages" required><option value="">Language…</option></select>
+                    <input type="file" name="file" accept=".xlsx" class="form-control" required />
+                    <button class="btn btn-outline-primary" type="submit">Import questions</button>
+                </form>
+            </div>
+        </div>
+        @if (canModerate)
+        {
+            <div class="card lp-card">
+                <div class="card-body">
+                    <h2 class="h6">Abusive words (Excel)</h2>
+                    <p class="small text-muted">Columns: <b>Term</b> | <b>Severity</b> (Mild, Abusive, Severe) | <b>Language</b> (ISO code or name; empty = all).</p>
+                    <form asp-controller="ModerationWords" asp-action="Import" method="post" enctype="multipart/form-data" class="d-grid gap-2">
+                        <input type="file" name="file" accept=".xlsx" class="form-control" required />
+                        <button class="btn btn-outline-primary" type="submit">Import words</button>
+                    </form>
+                    <a asp-controller="ModerationWords" asp-action="Export" class="btn btn-sm btn-link px-0 mt-1">Download current list (.xlsx)</a>
+                </div>
+            </div>
+        }
+    </div>
+</div>
+
+<div class="card lp-card mt-4">
+    <div class="card-body small">
+        <h2 class="h6">Seed pack format</h2>
+        <p>One JSON object. Only <code>format</code> and <code>language.isoCode</code> are required. Comments (<code>//</code>) and trailing commas are allowed. Unknown fields are refused, so a typo is caught instead of being ignored.</p>
+        <table class="table table-sm">
+            <thead><tr><th>Section</th><th>Matched by</th><th>Contains</th></tr></thead>
+            <tbody>
+                <tr><td><code>language</code></td><td>isoCode</td><td>name, nativeName, direction (Ltr/Rtl), ttsVoice, sttLocale, minLevel, maxLevel, status (Draft/ComingSoon/Published), sortOrder</td></tr>
+                <tr><td><code>courses[]</code></td><td>title</td><td>description, startLevel, endLevel, <code>modules[]</code>, <code>exams[]</code></td></tr>
+                <tr><td><code>modules[]</code></td><td>title (in the course)</td><td>objective, level, monthNo, <code>lectures[]</code>, questions[]</td></tr>
+                <tr><td><code>lectures[]</code></td><td>title (in the module)</td><td>topic, objectives, level, minutes, isCore, bodyHtml, examples[{text, translation, note}], vocabulary[{word, meaning, pronunciation, partOfSpeech}], links[{title, url, type}], questions[]</td></tr>
+                <tr><td><code>questions[]</code></td><td>type + stem + prompt (in the lecture)</td><td>ref, type, skill, level, difficulty 1-5, points 1-20, stem, prompt, mediaUrl, explanation and the answers as <code>options[{text, correct, match}]</code>, <code>answers[]</code> (all correct) or <code>pairs{left: right}</code></td></tr>
+                <tr><td><code>exams[]</code></td><td>title (in the course)</td><td>monthNo, timeLimitMinutes, passMark, instructions, sections[{title, skill, questionType, count}]; a section listing <code>questions: ["ref", …]</code> is Fixed</td></tr>
+                <tr><td><code>placementQuestions[]</code></td><td>type + stem + prompt</td><td>Same as questions; <b>level is required</b>. Writing and Speak are not used by the placement test.</td></tr>
+                <tr><td><code>practice[]</code></td><td>type + title</td><td>type (Read/Write/Speak/Listen), level, title, topic, text, translation, questions[{question, options[], correct (0-based), explanation}] for Read</td></tr>
+                <tr><td><code>posts[]</code></td><td>title</td><td>type (Tip/Article/Video/CulturalNote/WordOfTheDay), body, url, imageUrl, level, tags, pinned</td></tr>
+            </tbody>
+        </table>
+        <p class="mb-1"><b>Question types:</b> MultipleChoice, TrueFalse, FillBlank (stem has <code>___</code>), MatchPairs, ReorderWords, Translate (needs prompt), ListenChoose (needs prompt), Speak (needs prompt), Writing.</p>
+        <p class="mb-0"><b>Levels:</b> A1, A2, B1, B2, C1, C2. <b>Skills:</b> Grammar, Vocabulary, Reading, Listening, Writing, Speaking.</p>
+    </div>
+</div>

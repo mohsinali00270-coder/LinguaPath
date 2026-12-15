@@ -1,0 +1,267 @@
+{
+  "format": "linguapath-seed",
+  "version": 1,
+  "description": "French Essentials (A1 → A2), month 3: Talking about the past; Plans and opinions; Month 3 exam.",
+
+  "language": { "isoCode": "fr", "name": "French", "nativeName": "Français", "ttsVoice": "fr-FR-DeniseNeural", "sttLocale": "fr-FR", "minLevel": "A1", "maxLevel": "C1" },
+
+  "courses": [
+    {
+      "title": "French Essentials (A1 → A2)",
+      "description": "Everyday French for beginners: greetings, people, daily routines, getting around town, talking about the past and making plans.",
+      "startLevel": "A1",
+      "endLevel": "A2",
+      "sortOrder": 1,
+      "modules": [
+        {
+          "title": "Talking about the past",
+          "objective": "Talk about what you did with the passé composé (avoir and être), describe your weekend and use object pronouns.",
+          "level": "A2",
+          "monthNo": 3,
+          "lectures": [
+            {
+              "title": "Passé composé with avoir",
+              "topic": "Grammar",
+              "objectives": "Form the passé composé with avoir + past participle.",
+              "minutes": 25,
+              "bodyHtml": "<h2>The everyday past tense</h2><p><strong>avoir</strong> (present) + <strong>past participle</strong>: <em>J'<strong>ai mangé</strong> une pizza.</em> = I ate / I have eaten a pizza.</p><h3>Regular participles</h3><table><tbody><tr><td>-er → <strong>-é</strong></td><td>parler → parlé, manger → mangé</td></tr><tr><td>-ir → <strong>-i</strong></td><td>finir → fini, choisir → choisi</td></tr><tr><td>-re → <strong>-u</strong></td><td>attendre → attendu, vendre → vendu</td></tr></tbody></table><h3>Common irregulars</h3><p>avoir → <strong>eu</strong> · être → <strong>été</strong> · faire → <strong>fait</strong> · prendre → <strong>pris</strong> · voir → <strong>vu</strong> · boire → <strong>bu</strong> · lire → <strong>lu</strong> · écrire → <strong>écrit</strong></p><h3>Negative</h3><p><em>ne … pas</em> goes around <em>avoir</em>: <em>Je <strong>n'</strong>ai <strong>pas</strong> fini.</em></p><p>Time words: <strong>hier</strong> (yesterday), <strong>la semaine dernière</strong> (last week), <strong>l'année dernière</strong>, <strong>il y a deux jours</strong> (two days ago).</p>",
+              "examples": [
+                { "text": "Hier, j'ai regardé un film.", "translation": "Yesterday I watched a film." },
+                { "text": "Tu as fini tes devoirs ?", "translation": "Have you finished your homework?" },
+                { "text": "Nous n'avons pas vu Paul.", "translation": "We didn't see Paul." }
+              ],
+              "vocabulary": [
+                { "word": "hier", "meaning": "yesterday", "pronunciation": "YAIR", "partOfSpeech": "adverb" },
+                { "word": "dernier / dernière", "meaning": "last", "pronunciation": "dair-NYAY / dair-NYAIR", "partOfSpeech": "adjective" },
+                { "word": "il y a (+ time)", "meaning": "… ago", "pronunciation": "eel-ya", "partOfSpeech": "phrase" },
+                { "word": "finir", "meaning": "to finish", "pronunciation": "fee-NEER", "partOfSpeech": "verb" }
+              ],
+              "questions": [
+                { "type": "MultipleChoice", "skill": "Grammar", "stem": "J'ai ___ un café.", "options": [ { "text": "bu", "correct": true }, { "text": "boivé" }, { "text": "boire" } ] },
+                { "type": "FillBlank", "skill": "Grammar", "stem": "Nous avons ___ la télé. (regarder)", "answers": [ "regardé" ] },
+                { "type": "MultipleChoice", "skill": "Grammar", "stem": "Elle a ___ une lettre.", "options": [ { "text": "écrit", "correct": true }, { "text": "écrivé" }, { "text": "écrite" } ] },
+                { "type": "ReorderWords", "skill": "Grammar", "stem": "Put the words in order: \"I didn't finish.\"", "answers": [ "Je n'ai pas fini" ] },
+                { "type": "ListenChoose", "skill": "Listening", "stem": "Listen. What did they do yesterday?", "prompt": "Hier soir, nous avons mangé au restaurant avec des amis.", "options": [ { "text": "ate at a restaurant with friends", "correct": true }, { "text": "watched a film" }, { "text": "stayed at home" } ] }
+              ]
+            },
+            {
+              "title": "Passé composé with être",
+              "topic": "Grammar",
+              "objectives": "Know which verbs use être and make the participle agree.",
+              "minutes": 20,
+              "bodyHtml": "<h2>Movement and change use <em>être</em></h2><p>About 16 verbs (and all reflexive verbs) use <strong>être</strong>. Most are about coming and going:</p><p>aller → allé · venir → venu · arriver → arrivé · partir → parti · entrer → entré · sortir → sorti · monter → monté · descendre → descendu · rester → resté · tomber → tombé · naître → né · mourir → mort · retourner, rentrer, revenir, devenir</p><h3>Agreement</h3><p>With être, the participle agrees with the subject like an adjective:</p><table><tbody><tr><td>il est allé</td><td>elle est allé<strong>e</strong></td></tr><tr><td>ils sont allé<strong>s</strong></td><td>elles sont allé<strong>es</strong></td></tr></tbody></table><h3>Reflexive verbs</h3><p><em>Je <strong>me suis levé(e)</strong> tôt.</em> · <em>Elle <strong>s'est couchée</strong> tard.</em></p>",
+              "examples": [
+                { "text": "Je suis allé à Paris l'année dernière.", "translation": "I went to Paris last year. (man)" },
+                { "text": "Elle est rentrée à minuit.", "translation": "She came home at midnight." },
+                { "text": "Nous nous sommes levés à six heures.", "translation": "We got up at six o'clock." }
+              ],
+              "vocabulary": [
+                { "word": "partir", "meaning": "to leave", "pronunciation": "par-TEER", "partOfSpeech": "verb" },
+                { "word": "rester", "meaning": "to stay", "pronunciation": "res-TAY", "partOfSpeech": "verb" },
+                { "word": "rentrer", "meaning": "to go / come home", "pronunciation": "rahn-TRAY", "partOfSpeech": "verb" },
+                { "word": "tomber", "meaning": "to fall", "pronunciation": "tohm-BAY", "partOfSpeech": "verb" }
+              ],
+              "questions": [
+                { "type": "MultipleChoice", "skill": "Grammar", "stem": "Nous ___ partis à huit heures.", "options": [ { "text": "sommes", "correct": true }, { "text": "avons" } ] },
+                { "type": "MultipleChoice", "skill": "Grammar", "stem": "Marie est ___ en Italie.", "options": [ { "text": "allée", "correct": true }, { "text": "allé" }, { "text": "allés" } ] },
+                { "type": "FillBlank", "skill": "Grammar", "stem": "Dimanche, je ___ resté à la maison.", "answers": [ "suis" ] },
+                { "type": "Translate", "skill": "Reading", "stem": "Translate into English.", "prompt": "Elle est née en 1990.", "answers": [ "She was born in 1990." ] },
+                { "ref": "fr-m3-speak-1", "type": "Speak", "skill": "Speaking", "points": 3, "stem": "Say what you did. Say:", "prompt": "Ce matin, je me suis levé tôt et je suis allé au travail." }
+              ]
+            },
+            {
+              "title": "Weekend and free time",
+              "topic": "Conversation",
+              "objectives": "Talk about last weekend and your hobbies.",
+              "minutes": 15,
+              "bodyHtml": "<h2>Tu as passé un bon week-end ?</h2><p>Answer with a feeling and two or three things you did:</p><ul><li><em>C'était super / pas mal / ennuyeux.</em> (It was great / not bad / boring.)</li><li><em>Samedi, j'ai fait du sport et j'ai vu des amis.</em></li><li><em>Dimanche, je suis allé(e) au marché.</em></li></ul><p><strong>C'était</strong> (it was) is the imparfait of <em>c'est</em>; use it to describe how something was.</p><h3>Hobbies</h3><p><em>J'adore / J'aime / Je n'aime pas / Je déteste</em> + noun or infinitive:</p><p><em>J'adore le cinéma. J'aime lire. Je déteste courir.</em></p><p>Sports and music: <strong>jouer au</strong> (sport): <em>jouer au foot</em> · <strong>jouer du</strong> (instrument): <em>jouer de la guitare</em> · <strong>faire du</strong>: <em>faire du vélo, faire de la natation</em>.</p>",
+              "examples": [
+                { "text": "Tu as passé un bon week-end ? – Oui, c'était super !", "translation": "Did you have a good weekend? – Yes, it was great!" },
+                { "text": "Je joue au tennis le mercredi.", "translation": "I play tennis on Wednesdays." },
+                { "text": "Ma sœur joue du piano.", "translation": "My sister plays the piano." }
+              ],
+              "vocabulary": [
+                { "word": "le week-end", "meaning": "weekend", "pronunciation": "wee-KEND", "partOfSpeech": "noun (m)" },
+                { "word": "c'était", "meaning": "it was", "pronunciation": "say-TEH", "partOfSpeech": "phrase" },
+                { "word": "ennuyeux / ennuyeuse", "meaning": "boring", "pronunciation": "ahn-nwee-YUH", "partOfSpeech": "adjective" },
+                { "word": "les loisirs", "meaning": "free time, hobbies", "pronunciation": "lay lwa-ZEER", "partOfSpeech": "noun (pl)" }
+              ],
+              "questions": [
+                { "type": "MultipleChoice", "skill": "Grammar", "stem": "Il joue ___ foot.", "options": [ { "text": "au", "correct": true }, { "text": "du" }, { "text": "de la" } ] },
+                { "type": "MultipleChoice", "skill": "Grammar", "stem": "Elle joue ___ guitare.", "options": [ { "text": "de la", "correct": true }, { "text": "à la" }, { "text": "au" } ] },
+                { "type": "MatchPairs", "skill": "Vocabulary", "stem": "Match the phrases.", "pairs": { "C'était super": "It was great", "pas mal": "not bad", "ennuyeux": "boring", "J'adore": "I love" } },
+                { "type": "ListenChoose", "skill": "Listening", "stem": "Listen. What did he do on Sunday?", "prompt": "Samedi, j'ai travaillé, mais dimanche je suis allé à la piscine.", "options": [ { "text": "went to the swimming pool", "correct": true }, { "text": "worked" }, { "text": "played tennis" } ] },
+                { "ref": "fr-m3-write-1", "type": "Writing", "skill": "Writing", "points": 5, "stem": "Write 60-80 words in French about your last weekend. Use the passé composé with avoir and être, say how it was (C'était…), and mention a hobby you enjoy." }
+              ]
+            },
+            {
+              "title": "Object pronouns: le, la, lui, leur",
+              "topic": "Grammar",
+              "objectives": "Replace nouns with direct and indirect object pronouns.",
+              "minutes": 20,
+              "bodyHtml": "<h2>Avoid repeating the noun</h2><h3>Direct (what? whom?)</h3><p><strong>le</strong> (him / it, m), <strong>la</strong> (her / it, f), <strong>l'</strong> (before a vowel), <strong>les</strong> (them)</p><p><em>Tu vois Marie ? – Oui, je <strong>la</strong> vois.</em> · <em>Tu prends le bus ? – Oui, je <strong>le</strong> prends.</em></p><h3>Indirect (to whom?)</h3><p><strong>lui</strong> (to him / her), <strong>leur</strong> (to them). Used with verbs like <em>parler à, téléphoner à, donner à, dire à</em>.</p><p><em>Je téléphone à ma mère. → Je <strong>lui</strong> téléphone.</em></p><h3>Position: before the verb</h3><p><em>Je <strong>le</strong> connais. Je ne <strong>le</strong> connais pas.</em> With two verbs, before the infinitive: <em>Je vais <strong>lui</strong> parler.</em></p><p><strong>me, te, nous, vous</strong> work for both: <em>Tu <strong>me</strong> vois ? Je <strong>te</strong> téléphone ce soir.</em></p>",
+              "examples": [
+                { "text": "Tu connais Paul ? – Oui, je le connais.", "translation": "Do you know Paul? – Yes, I know him." },
+                { "text": "Je lui donne un cadeau.", "translation": "I'm giving him / her a present." },
+                { "text": "Je vais t'appeler demain.", "translation": "I'm going to call you tomorrow." }
+              ],
+              "vocabulary": [
+                { "word": "connaître", "meaning": "to know (a person or place)", "pronunciation": "ko-NETR", "partOfSpeech": "verb" },
+                { "word": "téléphoner à", "meaning": "to phone (someone)", "pronunciation": "tay-lay-fo-NAY a", "partOfSpeech": "verb" },
+                { "word": "donner", "meaning": "to give", "pronunciation": "do-NAY", "partOfSpeech": "verb" },
+                { "word": "le cadeau", "meaning": "present, gift", "pronunciation": "ka-DO", "partOfSpeech": "noun (m)" }
+              ],
+              "questions": [
+                { "type": "MultipleChoice", "skill": "Grammar", "stem": "Tu regardes le film ? – Oui, je ___ regarde.", "options": [ { "text": "le", "correct": true }, { "text": "la" }, { "text": "lui" } ] },
+                { "type": "MultipleChoice", "skill": "Grammar", "stem": "Tu parles à tes parents ? – Oui, je ___ parle.", "options": [ { "text": "leur", "correct": true }, { "text": "les" }, { "text": "lui" } ] },
+                { "type": "FillBlank", "skill": "Grammar", "stem": "Je téléphone à Sophie. → Je ___ téléphone.", "answers": [ "lui" ] },
+                { "type": "Translate", "skill": "Reading", "stem": "Translate into English.", "prompt": "Je ne la connais pas.", "answers": [ "I don't know her.", "I do not know her." ] },
+                { "type": "ListenChoose", "skill": "Listening", "stem": "Listen. What is she giving her brother?", "prompt": "C'est l'anniversaire de mon frère, je lui offre un livre.", "options": [ { "text": "a book", "correct": true }, { "text": "a phone" }, { "text": "a cake" } ] }
+              ]
+            },
+            {
+              "title": "The imparfait: c'était, il y avait",
+              "topic": "Grammar",
+              "objectives": "Describe how things were in the past with common imparfait forms.",
+              "minutes": 10,
+              "isCore": false,
+              "bodyHtml": "<h2>Description in the past</h2><p>The <strong>imparfait</strong> describes background, habits and states: <em>Quand j'étais petit, j'habitais à la campagne.</em></p><p>Formation: <em>nous</em> form minus <em>-ons</em> + <strong>-ais, -ais, -ait, -ions, -iez, -aient</strong>. (Only être is irregular: <em>ét-</em>.)</p><p>Most useful: <strong>c'était</strong> (it was), <strong>il y avait</strong> (there was / were), <strong>il faisait</strong> beau (the weather was nice), <strong>j'avais</strong> (I had).</p>",
+              "examples": [
+                { "text": "C'était génial, il faisait très beau.", "translation": "It was great; the weather was really nice." },
+                { "text": "Il y avait beaucoup de monde.", "translation": "There were a lot of people." }
+              ],
+              "vocabulary": [
+                { "word": "il y avait", "meaning": "there was / there were", "pronunciation": "eel-ya-a-VEH", "partOfSpeech": "phrase" },
+                { "word": "la campagne", "meaning": "countryside", "pronunciation": "kahm-PAN-y", "partOfSpeech": "noun (f)" }
+              ],
+              "questions": [
+                { "type": "MultipleChoice", "skill": "Grammar", "stem": "Quand j'___ petit, j'aimais le chocolat.", "options": [ { "text": "étais", "correct": true }, { "text": "ai été" }, { "text": "suis" } ] },
+                { "type": "MultipleChoice", "skill": "Vocabulary", "stem": "\"Il y avait beaucoup de monde\" means…", "options": [ { "text": "There were a lot of people.", "correct": true }, { "text": "The world was big." }, { "text": "He had many friends." } ] }
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Plans and opinions",
+          "objective": "Talk about the future, give opinions with reasons, book a hotel and compare things.",
+          "level": "A2",
+          "monthNo": 3,
+          "lectures": [
+            {
+              "title": "Talking about the future: aller + infinitive",
+              "topic": "Grammar",
+              "objectives": "Talk about plans with the futur proche and recognise the simple future.",
+              "minutes": 15,
+              "bodyHtml": "<h2>Le futur proche</h2><p>The easiest way to talk about plans: <strong>aller</strong> (present) + <strong>infinitive</strong>.</p><p><em>Je <strong>vais visiter</strong> Paris.</em> · <em>On <strong>va manger</strong> au restaurant.</em> · <em>Ils <strong>vont partir</strong> demain.</em></p><p>Negative: <em>Je <strong>ne</strong> vais <strong>pas</strong> travailler demain.</em></p><h3>Recognising the simple future</h3><p>In writing and for predictions, you'll see the <strong>futur simple</strong>: infinitive + <em>-ai, -as, -a, -ons, -ez, -ont</em>: <em>Je parler<strong>ai</strong>. Il pleuvr<strong>a</strong> demain.</em> Irregular stems: <em>ser- (être), aur- (avoir), ir- (aller), fer- (faire)</em>.</p><p>Time words: <strong>demain</strong>, <strong>ce soir</strong>, <strong>la semaine prochaine</strong>, <strong>l'année prochaine</strong>, <strong>bientôt</strong>.</p>",
+              "examples": [
+                { "text": "Ce soir, je vais regarder un film.", "translation": "This evening I'm going to watch a film." },
+                { "text": "L'année prochaine, nous allons voyager au Canada.", "translation": "Next year we're going to travel to Canada." },
+                { "text": "Il pleuvra demain.", "translation": "It will rain tomorrow." }
+              ],
+              "vocabulary": [
+                { "word": "demain", "meaning": "tomorrow", "pronunciation": "duh-MAN", "partOfSpeech": "adverb" },
+                { "word": "prochain / prochaine", "meaning": "next", "pronunciation": "pro-SHAN / pro-SHEN", "partOfSpeech": "adjective" },
+                { "word": "bientôt", "meaning": "soon", "pronunciation": "byan-TO", "partOfSpeech": "adverb" },
+                { "word": "voyager", "meaning": "to travel", "pronunciation": "vwa-ya-ZHAY", "partOfSpeech": "verb" }
+              ],
+              "questions": [
+                { "type": "MultipleChoice", "skill": "Grammar", "stem": "Demain, nous ___ partir en vacances.", "options": [ { "text": "allons", "correct": true }, { "text": "vont" }, { "text": "allez" } ] },
+                { "type": "FillBlank", "skill": "Grammar", "stem": "Je vais ___ mes amis ce soir. (voir)", "answers": [ "voir" ] },
+                { "type": "ReorderWords", "skill": "Grammar", "stem": "Put the words in order: \"I'm not going to work tomorrow.\"", "answers": [ "Je ne vais pas travailler demain" ] },
+                { "type": "ListenChoose", "skill": "Listening", "stem": "Listen. When are they going to Spain?", "prompt": "Le mois prochain, on va aller en Espagne avec les enfants.", "options": [ { "text": "next month", "correct": true }, { "text": "next week" }, { "text": "tomorrow" } ] },
+                { "type": "Speak", "skill": "Speaking", "points": 3, "stem": "Talk about a plan. Say:", "prompt": "L'année prochaine, je vais visiter la France." }
+              ]
+            },
+            {
+              "title": "Giving opinions and reasons",
+              "topic": "Conversation",
+              "objectives": "Say what you think, agree and disagree, and give reasons with parce que.",
+              "minutes": 20,
+              "bodyHtml": "<h2>À mon avis…</h2><ul><li><strong>Je pense que</strong> c'est une bonne idée. (I think that…)</li><li><strong>Je trouve que</strong> ce film est nul. (I find that…)</li><li><strong>À mon avis</strong>, Paris est trop cher. (In my opinion…)</li></ul><h3>Agreeing and disagreeing</h3><table><tbody><tr><td>Je suis d'accord.</td><td>I agree.</td></tr><tr><td>Tu as raison.</td><td>You're right.</td></tr><tr><td>Je ne suis pas d'accord.</td><td>I don't agree.</td></tr><tr><td>Ce n'est pas vrai !</td><td>That's not true!</td></tr></tbody></table><h3>Giving reasons</h3><p><strong>parce que</strong> (because) + clause: <em>J'apprends le français <strong>parce que</strong> je veux travailler à Paris.</em> (Before a vowel: <em>parce qu'il…</em>)</p><p><strong>Pourquoi ?</strong> (Why?) · <strong>donc</strong> (so) · <strong>mais</strong> (but)</p>",
+              "examples": [
+                { "text": "À mon avis, c'est trop cher.", "translation": "In my opinion, it's too expensive." },
+                { "text": "Je suis d'accord, tu as raison.", "translation": "I agree; you're right." },
+                { "text": "J'apprends le français parce que j'adore la culture française.", "translation": "I'm learning French because I love French culture." }
+              ],
+              "vocabulary": [
+                { "word": "penser", "meaning": "to think", "pronunciation": "pahn-SAY", "partOfSpeech": "verb" },
+                { "word": "à mon avis", "meaning": "in my opinion", "pronunciation": "a mo-na-VEE", "partOfSpeech": "phrase" },
+                { "word": "être d'accord", "meaning": "to agree", "pronunciation": "etr da-KOR", "partOfSpeech": "phrase" },
+                { "word": "parce que", "meaning": "because", "pronunciation": "pars-KUH", "partOfSpeech": "conjunction" }
+              ],
+              "questions": [
+                { "type": "MultipleChoice", "skill": "Vocabulary", "stem": "\"Tu as raison\" means…", "options": [ { "text": "You're right.", "correct": true }, { "text": "You have a reason." }, { "text": "You're wrong." } ] },
+                { "type": "FillBlank", "skill": "Vocabulary", "stem": "Je reste à la maison ___ que je suis malade.", "answers": [ "parce" ] },
+                { "type": "MatchPairs", "skill": "Vocabulary", "stem": "Match the phrases.", "pairs": { "À mon avis": "In my opinion", "Je suis d'accord": "I agree", "Pourquoi ?": "Why?", "donc": "so" } },
+                { "type": "ListenChoose", "skill": "Listening", "stem": "Listen. Why is she learning French?", "prompt": "J'apprends le français parce que mon mari est de Montréal.", "options": [ { "text": "Her husband is from Montreal.", "correct": true }, { "text": "She works in Paris." }, { "text": "She loves French films." } ] },
+                { "ref": "fr-m3-speak-2", "type": "Speak", "skill": "Speaking", "points": 3, "stem": "Give your opinion. Say:", "prompt": "À mon avis, Paris est une belle ville, mais c'est trop cher." }
+              ]
+            },
+            {
+              "title": "Travel: booking a hotel",
+              "topic": "Conversation",
+              "objectives": "Book a room, ask about details and write a short formal email.",
+              "minutes": 20,
+              "bodyHtml": "<h2>À la réception</h2><ul><li><em>Bonjour, j'ai <strong>réservé</strong> une chambre au nom de Khan.</em></li><li><em>Vous avez une <strong>chambre double / simple</strong> de libre ?</em></li><li><em>C'est pour <strong>combien de nuits</strong> ? – Pour trois nuits, du 5 au 8 mai.</em></li><li><em>Le <strong>petit-déjeuner est compris</strong> ?</em> (Is breakfast included?)</li><li><em>Il y a le <strong>wifi</strong> ?</em> (said \"wee-FEE\")</li><li><em>À quelle heure faut-il <strong>libérer la chambre</strong> ?</em> (What time is check-out?)</li></ul><h3>Formal email</h3><p>Start: <strong>Madame, Monsieur,</strong> · End: <strong>Cordialement,</strong> or <strong>Je vous prie d'agréer mes salutations distinguées.</strong></p>",
+              "examples": [
+                { "text": "Vous avez une chambre double de libre ?", "translation": "Do you have a double room available?" },
+                { "text": "Le petit-déjeuner est compris ?", "translation": "Is breakfast included?" },
+                { "text": "J'ai réservé une chambre pour deux nuits.", "translation": "I've booked a room for two nights." }
+              ],
+              "vocabulary": [
+                { "word": "la chambre", "meaning": "(bed)room", "pronunciation": "SHAHMBR", "partOfSpeech": "noun (f)" },
+                { "word": "réserver", "meaning": "to book", "pronunciation": "ray-zair-VAY", "partOfSpeech": "verb" },
+                { "word": "la nuit", "meaning": "night", "pronunciation": "NWEE", "partOfSpeech": "noun (f)" },
+                { "word": "compris", "meaning": "included", "pronunciation": "kohm-PREE", "partOfSpeech": "adjective" }
+              ],
+              "questions": [
+                { "type": "MultipleChoice", "skill": "Vocabulary", "stem": "\"une chambre simple\" is a…", "options": [ { "text": "single room", "correct": true }, { "text": "simple room" }, { "text": "double room" } ] },
+                { "type": "FillBlank", "skill": "Grammar", "stem": "J'ai ___ une chambre. (réserver, passé composé)", "answers": [ "réservé" ] },
+                { "type": "MultipleChoice", "skill": "Vocabulary", "stem": "How do you end a formal email?", "options": [ { "text": "Cordialement", "correct": true }, { "text": "Salut" }, { "text": "À plus" } ] },
+                { "type": "ListenChoose", "skill": "Listening", "stem": "Listen. How many nights does the guest want?", "prompt": "Bonjour, je voudrais une chambre double pour quatre nuits, s'il vous plaît.", "options": [ { "text": "four", "correct": true }, { "text": "two" }, { "text": "three" } ] },
+                { "ref": "fr-m3-write-2", "type": "Writing", "skill": "Writing", "points": 5, "stem": "Write a short formal email (60-80 words) in French to a hotel. Ask for a double room for two nights, ask if breakfast is included and what time check-in is. Use \"Madame, Monsieur,\" and \"Cordialement\"." }
+              ]
+            },
+            {
+              "title": "Comparing things",
+              "topic": "Grammar",
+              "objectives": "Compare with plus, moins, aussi … que and use superlatives.",
+              "minutes": 15,
+              "isCore": false,
+              "bodyHtml": "<h2>plus / moins / aussi … que</h2><p><em>Le train est <strong>plus</strong> rapide <strong>que</strong> le bus.</em> · <em>Lyon est <strong>moins</strong> grand <strong>que</strong> Paris.</em> · <em>Marie est <strong>aussi</strong> grande <strong>que</strong> moi.</em></p><h3>Superlative</h3><p><strong>le / la / les plus</strong> + adjective: <em>C'est <strong>la plus belle</strong> ville de France.</em></p><h3>Irregular</h3><p>bon → <strong>meilleur</strong> (better) → le meilleur · bien → <strong>mieux</strong> → le mieux</p><p><em>Ce restaurant est <strong>meilleur que</strong> l'autre.</em> (not <em>plus bon</em>!)</p>",
+              "examples": [
+                { "text": "Le train est plus rapide que la voiture.", "translation": "The train is faster than the car." },
+                { "text": "C'est le meilleur gâteau du monde !", "translation": "It's the best cake in the world!" }
+              ],
+              "vocabulary": [
+                { "word": "meilleur", "meaning": "better / best", "pronunciation": "may-YUR", "partOfSpeech": "adjective" },
+                { "word": "rapide", "meaning": "fast", "pronunciation": "ra-PEED", "partOfSpeech": "adjective" }
+              ],
+              "questions": [
+                { "type": "MultipleChoice", "skill": "Grammar", "stem": "Ce café est ___ que l'autre.", "options": [ { "text": "meilleur", "correct": true }, { "text": "plus bon" }, { "text": "mieux" } ] },
+                { "type": "FillBlank", "skill": "Grammar", "stem": "Paris est plus grand ___ Lyon.", "answers": [ "que" ] },
+                { "type": "MultipleChoice", "skill": "Grammar", "stem": "C'est ___ belle plage de la région.", "options": [ { "text": "la plus", "correct": true }, { "text": "plus" }, { "text": "le plus" } ] }
+              ]
+            }
+          ]
+        }
+      ],
+      "exams": [
+        {
+          "title": "Month 3 exam: The past, plans and opinions",
+          "monthNo": 3,
+          "timeLimitMinutes": 40,
+          "instructions": "Answer every section. Speaking and writing answers are checked by a teacher (or AI when confident).",
+          "sections": [
+            { "title": "Vocabulary", "skill": "Vocabulary", "count": 5 },
+            { "title": "Grammar", "skill": "Grammar", "count": 7 },
+            { "title": "Reading", "skill": "Reading", "count": 3 },
+            { "title": "Listening", "skill": "Listening", "count": 4 },
+            { "title": "Speaking", "questions": [ "fr-m3-speak-1", "fr-m3-speak-2" ] },
+            { "title": "Writing", "questions": [ "fr-m3-write-1", "fr-m3-write-2" ] }
+          ]
+        }
+      ]
+    }
+  ]
+}

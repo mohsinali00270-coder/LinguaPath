@@ -1,0 +1,285 @@
+{
+  "format": "linguapath-seed",
+  "version": 1,
+  "description": "Russian Essentials (A1 → A2), month 1: The Cyrillic alphabet and first words; People and things; Month 1 exam.",
+
+  "language": { "isoCode": "ru", "name": "Russian", "nativeName": "Русский", "ttsVoice": "ru-RU-SvetlanaNeural", "sttLocale": "ru-RU", "minLevel": "A1", "maxLevel": "C1" },
+
+  "courses": [
+    {
+      "title": "Russian Essentials (A1 → A2)",
+      "description": "Everyday Russian for beginners: read Cyrillic, introduce yourself, talk about family and daily life, get around town, talk about the past and make plans.",
+      "startLevel": "A1",
+      "endLevel": "A2",
+      "sortOrder": 1,
+      "modules": [
+        {
+          "title": "The Cyrillic alphabet and first words",
+          "objective": "Read and pronounce all 33 Cyrillic letters, understand stress, and greet people.",
+          "level": "A1",
+          "monthNo": 1,
+          "lectures": [
+            {
+              "title": "Familiar letters and false friends",
+              "topic": "Pronunciation",
+              "objectives": "Read the Cyrillic letters that look like English letters, including the ones that sound different.",
+              "minutes": 15,
+              "bodyHtml": "<h2>Easy letters</h2><p>These look and sound (almost) like English: <strong>А</strong> (a in <em>father</em>), <strong>К</strong> (k), <strong>М</strong> (m), <strong>О</strong> (o), <strong>Т</strong> (t), <strong>Е</strong> (ye in <em>yes</em>).</p><p>Read: <strong>мама</strong> (mum), <strong>кот</strong> (cat), <strong>там</strong> (there), <strong>Москва</strong>.</p><h2>False friends</h2><p>These look like English letters but sound different:</p><table><thead><tr><th>Letter</th><th>Sound</th><th>Example</th></tr></thead><tbody><tr><td>В в</td><td>v</td><td>вода (water)</td></tr><tr><td>Н н</td><td>n</td><td>нет (no)</td></tr><tr><td>Р р</td><td>rolled r</td><td>рот (mouth)</td></tr><tr><td>С с</td><td>s</td><td>сок (juice)</td></tr><tr><td>У у</td><td>oo</td><td>утро (morning)</td></tr><tr><td>Х х</td><td>kh (as in Scottish <em>loch</em>)</td><td>хорошо (good)</td></tr></tbody></table><blockquote>Read <strong>ресторан</strong> letter by letter: r-e-s-t-o-r-a-n. You can already read it!</blockquote>",
+              "examples": [
+                { "text": "Это мама.", "translation": "This is mum." },
+                { "text": "Там кот.", "translation": "There's a cat there." },
+                { "text": "Это ресторан.", "translation": "This is a restaurant." }
+              ],
+              "vocabulary": [
+                { "word": "кот", "meaning": "cat (male)", "pronunciation": "kot", "partOfSpeech": "noun" },
+                { "word": "вода", "meaning": "water", "pronunciation": "va-DA", "partOfSpeech": "noun" },
+                { "word": "нет", "meaning": "no", "pronunciation": "nyet", "partOfSpeech": "particle" },
+                { "word": "сок", "meaning": "juice", "pronunciation": "sok", "partOfSpeech": "noun" }
+              ],
+              "questions": [
+                { "type": "MultipleChoice", "skill": "Vocabulary", "stem": "What sound does the Russian letter \"Р\" make?", "options": [ { "text": "r", "correct": true }, { "text": "p" }, { "text": "b" } ] },
+                { "type": "MultipleChoice", "skill": "Vocabulary", "stem": "What sound does the Russian letter \"Н\" make?", "options": [ { "text": "n", "correct": true }, { "text": "h" }, { "text": "m" } ] },
+                { "type": "MatchPairs", "skill": "Vocabulary", "stem": "Match the letter to its sound.", "pairs": { "В": "v", "С": "s", "У": "oo", "Х": "kh" } },
+                { "type": "ListenChoose", "skill": "Listening", "stem": "Which word do you hear?", "prompt": "ресторан", "options": [ { "text": "ресторан", "correct": true }, { "text": "рот" }, { "text": "сок" } ] },
+                { "ref": "ru-m1-speak-1", "type": "Speak", "skill": "Speaking", "points": 3, "stem": "Read this aloud.", "prompt": "Это ресторан." }
+              ]
+            },
+            {
+              "title": "New letters",
+              "topic": "Pronunciation",
+              "objectives": "Read the Cyrillic letters that have no English look-alike.",
+              "minutes": 20,
+              "bodyHtml": "<h2>The rest of the alphabet</h2><table><thead><tr><th>Letter</th><th>Sound</th><th>Example</th></tr></thead><tbody><tr><td>Б б</td><td>b</td><td>банк</td></tr><tr><td>Г г</td><td>g (as in <em>go</em>)</td><td>газета (newspaper)</td></tr><tr><td>Д д</td><td>d</td><td>дом (house)</td></tr><tr><td>Ж ж</td><td>zh (s in <em>pleasure</em>)</td><td>журнал (magazine)</td></tr><tr><td>З з</td><td>z</td><td>зонт (umbrella)</td></tr><tr><td>И и</td><td>ee</td><td>мир (peace)</td></tr><tr><td>Й й</td><td>y (in <em>boy</em>)</td><td>чай (tea)</td></tr><tr><td>Л л</td><td>l</td><td>лампа</td></tr><tr><td>П п</td><td>p</td><td>папа (dad)</td></tr><tr><td>Ф ф</td><td>f</td><td>фото</td></tr><tr><td>Ц ц</td><td>ts</td><td>центр</td></tr><tr><td>Ч ч</td><td>ch</td><td>чай</td></tr><tr><td>Ш ш / Щ щ</td><td>sh / soft shsh</td><td>школа / борщ</td></tr><tr><td>Ы ы</td><td>a deep \"i\" (no English equivalent)</td><td>мы (we)</td></tr><tr><td>Э э</td><td>e (in <em>bet</em>)</td><td>это (this)</td></tr><tr><td>Ю ю / Я я / Ё ё</td><td>yu / ya / yo</td><td>юг / я / ёж</td></tr></tbody></table><h3>Signs without a sound</h3><p><strong>Ь</strong> (soft sign) softens the consonant before it: <em>мать</em> (mother). <strong>Ъ</strong> (hard sign) is rare and keeps sounds apart: <em>объект</em>.</p>",
+              "examples": [
+                { "text": "Это мой дом.", "translation": "This is my house." },
+                { "text": "Я пью чай.", "translation": "I'm drinking tea." },
+                { "text": "Мы в центре.", "translation": "We're in the centre." }
+              ],
+              "vocabulary": [
+                { "word": "дом", "meaning": "house, home", "pronunciation": "dom", "partOfSpeech": "noun" },
+                { "word": "чай", "meaning": "tea", "pronunciation": "chai", "partOfSpeech": "noun" },
+                { "word": "школа", "meaning": "school", "pronunciation": "SHKO-la", "partOfSpeech": "noun" },
+                { "word": "мы", "meaning": "we", "pronunciation": "my (deep i)", "partOfSpeech": "pronoun" }
+              ],
+              "questions": [
+                { "type": "MultipleChoice", "skill": "Vocabulary", "stem": "What sound does \"Ч\" make?", "options": [ { "text": "ch", "correct": true }, { "text": "sh" }, { "text": "ts" } ] },
+                { "type": "MultipleChoice", "skill": "Vocabulary", "stem": "Which letter sounds like \"ts\"?", "options": [ { "text": "Ц", "correct": true }, { "text": "Щ" }, { "text": "Ж" } ] },
+                { "type": "MatchPairs", "skill": "Vocabulary", "stem": "Match the word to its meaning.", "pairs": { "дом": "house", "чай": "tea", "школа": "school", "мы": "we" } },
+                { "type": "ListenChoose", "skill": "Listening", "stem": "Which word do you hear?", "prompt": "школа", "options": [ { "text": "школа", "correct": true }, { "text": "щека" }, { "text": "жёлтый" } ] },
+                { "type": "TrueFalse", "skill": "Reading", "stem": "The soft sign \"Ь\" has its own sound.", "answers": [ "False" ], "explanation": "It has no sound; it softens the consonant before it." }
+              ]
+            },
+            {
+              "title": "Stress and vowel reduction",
+              "topic": "Pronunciation",
+              "objectives": "Understand word stress and how unstressed О and Е change.",
+              "minutes": 15,
+              "bodyHtml": "<h2>One strong vowel</h2><p>Every Russian word has one stressed syllable, and it can be anywhere. Stress isn't written in normal texts, but learner materials mark it: <em>молоко́</em>.</p><h3>Unstressed О sounds like А</h3><ul><li>молоко́ (milk) → \"ma-la-KO\"</li><li>хорошо́ (good) → \"kha-ra-SHO\"</li><li>вода́ (water) → \"va-DA\"</li></ul><h3>Unstressed Е and Я sound like a short \"i\"</h3><p>сестра́ (sister) → \"sis-TRA\", язы́к (language) → \"yi-ZYK\"</p><h3>Stress can change meaning</h3><p><strong>за́мок</strong> (castle) vs <strong>замо́к</strong> (lock)</p><blockquote>Always learn a new word with its stress. It's like learning the spelling.</blockquote>",
+              "examples": [
+                { "text": "Молоко очень вкусное.", "translation": "The milk is very tasty." },
+                { "text": "Всё хорошо.", "translation": "Everything is fine." },
+                { "text": "Моя сестра дома.", "translation": "My sister is at home." }
+              ],
+              "vocabulary": [
+                { "word": "молоко", "meaning": "milk", "pronunciation": "ma-la-KO", "partOfSpeech": "noun" },
+                { "word": "хорошо", "meaning": "good, well", "pronunciation": "kha-ra-SHO", "partOfSpeech": "adverb" },
+                { "word": "сестра", "meaning": "sister", "pronunciation": "sis-TRA", "partOfSpeech": "noun" },
+                { "word": "ударение", "meaning": "stress (in a word)", "pronunciation": "u-da-RYE-ni-ye", "partOfSpeech": "noun" }
+              ],
+              "questions": [
+                { "type": "MultipleChoice", "skill": "Vocabulary", "stem": "How is \"молоко\" pronounced?", "options": [ { "text": "ma-la-KO", "correct": true }, { "text": "MO-lo-ko" }, { "text": "mo-lo-KO" } ] },
+                { "type": "TrueFalse", "skill": "Reading", "stem": "An unstressed О in Russian usually sounds like А.", "answers": [ "True" ] },
+                { "type": "MultipleChoice", "skill": "Reading", "stem": "\"за́мок\" (stress on the first syllable) means…", "options": [ { "text": "castle", "correct": true }, { "text": "lock" } ] },
+                { "type": "ListenChoose", "skill": "Listening", "stem": "Which word do you hear?", "prompt": "хорошо", "options": [ { "text": "хорошо", "correct": true }, { "text": "молоко" }, { "text": "вода" } ] },
+                { "type": "Speak", "skill": "Speaking", "points": 3, "stem": "Read aloud. Remember: unstressed О sounds like А.", "prompt": "Всё хорошо, спасибо." }
+              ]
+            },
+            {
+              "title": "Greetings and introductions",
+              "topic": "Conversation",
+              "objectives": "Greet people formally and informally, say your name and ask how someone is.",
+              "minutes": 15,
+              "bodyHtml": "<h2>Hello</h2><table><tbody><tr><td><strong>Здравствуйте!</strong></td><td>Hello (formal / to a group)</td></tr><tr><td><strong>Привет!</strong></td><td>Hi (informal)</td></tr><tr><td>Доброе утро / Добрый день / Добрый вечер</td><td>Good morning / afternoon / evening</td></tr></tbody></table><h3>Names</h3><p><strong>Меня зовут</strong> Анна. (literally \"Me they-call Anna\")</p><p><strong>Как вас зовут?</strong> (formal) / <strong>Как тебя зовут?</strong> (informal) – What's your name?</p><p><strong>Очень приятно!</strong> – Nice to meet you!</p><h3>How are you?</h3><p><strong>Как дела?</strong> – <em>Хорошо, спасибо. А у тебя?</em> / <em>Нормально.</em></p><h3>Goodbye</h3><p><strong>До свидания!</strong> (formal), <strong>Пока!</strong> (informal)</p>",
+              "examples": [
+                { "text": "Здравствуйте! Меня зовут Анна.", "translation": "Hello! My name is Anna." },
+                { "text": "Как дела? – Хорошо, спасибо.", "translation": "How are you? – Fine, thanks." },
+                { "text": "Очень приятно! Пока!", "translation": "Nice to meet you! Bye!" }
+              ],
+              "vocabulary": [
+                { "word": "здравствуйте", "meaning": "hello (formal)", "pronunciation": "ZDRAST-vuy-tye", "partOfSpeech": "interjection" },
+                { "word": "привет", "meaning": "hi", "pronunciation": "pri-VYET", "partOfSpeech": "interjection" },
+                { "word": "спасибо", "meaning": "thank you", "pronunciation": "spa-SEE-ba", "partOfSpeech": "interjection" },
+                { "word": "до свидания", "meaning": "goodbye", "pronunciation": "da svi-DA-ni-ya", "partOfSpeech": "phrase" }
+              ],
+              "questions": [
+                { "type": "MatchPairs", "skill": "Vocabulary", "stem": "Match the Russian with the English.", "pairs": { "Привет": "hi", "Спасибо": "thank you", "Пока": "bye", "Очень приятно": "nice to meet you" } },
+                { "type": "MultipleChoice", "skill": "Vocabulary", "stem": "You meet your teacher. Which greeting is correct?", "options": [ { "text": "Здравствуйте!", "correct": true }, { "text": "Привет!" }, { "text": "Пока!" } ] },
+                { "type": "FillBlank", "skill": "Grammar", "stem": "Меня ___ Иван. (my name is)", "answers": [ "зовут" ] },
+                { "type": "Translate", "skill": "Reading", "stem": "Translate into English.", "prompt": "Как вас зовут?", "answers": [ "What is your name?", "What's your name?" ] },
+                { "type": "ListenChoose", "skill": "Listening", "stem": "Listen. What is the person's name?", "prompt": "Привет! Меня зовут Дима.", "options": [ { "text": "Dima", "correct": true }, { "text": "Ivan" }, { "text": "Anna" } ] }
+              ]
+            },
+            {
+              "title": "Ты or вы?",
+              "topic": "Culture",
+              "objectives": "Know when to use informal ты and formal вы.",
+              "minutes": 10,
+              "isCore": false,
+              "bodyHtml": "<h2>Two kinds of \"you\"</h2><ul><li><strong>ты</strong>: friends, family, children, classmates, pets.</li><li><strong>вы</strong>: adults you don't know, older people, teachers, officials, shop staff, and <em>any group</em> of people.</li></ul><p>Greetings follow the same pattern: <em>Привет</em> goes with ты, <em>Здравствуйте</em> with вы.</p><blockquote>Switching to ты is often suggested by the older person: <em>\"Давай на ты!\"</em> (Let's use ты.)</blockquote>",
+              "examples": [
+                { "text": "Давай на ты!", "translation": "Let's use \"ты\" with each other!" },
+                { "text": "Извините, вы не знаете, где метро?", "translation": "Excuse me, do you know where the metro is?" }
+              ],
+              "vocabulary": [
+                { "word": "ты", "meaning": "you (informal, one person)", "pronunciation": "ty", "partOfSpeech": "pronoun" },
+                { "word": "вы", "meaning": "you (formal or plural)", "pronunciation": "vy", "partOfSpeech": "pronoun" }
+              ],
+              "questions": [
+                { "type": "MultipleChoice", "skill": "Reading", "stem": "You speak to two friends at once. You use…", "options": [ { "text": "вы", "correct": true }, { "text": "ты" } ] },
+                { "type": "MultipleChoice", "skill": "Reading", "stem": "You ask a stranger in the street for help. You use…", "options": [ { "text": "вы", "correct": true }, { "text": "ты" } ] }
+              ]
+            }
+          ]
+        },
+        {
+          "title": "People and things",
+          "objective": "Talk about people and objects: noun gender, family, numbers and what you have.",
+          "level": "A1",
+          "monthNo": 1,
+          "lectures": [
+            {
+              "title": "Это… and noun gender",
+              "topic": "Grammar",
+              "objectives": "Say \"this is…\" and recognise masculine, feminine and neuter nouns.",
+              "minutes": 20,
+              "bodyHtml": "<h2>No \"is\", no \"a\" or \"the\"</h2><p>In the present tense Russian leaves out \"to be\", and it has no articles: <strong>Это дом.</strong> = This is a house / the house. <strong>Я студент.</strong> = I am a student.</p><h2>Three genders</h2><p>You can usually tell the gender from the ending:</p><table><thead><tr><th>Masculine (он)</th><th>Feminine (она)</th><th>Neuter (оно)</th></tr></thead><tbody><tr><td>consonant / -й</td><td>-а / -я</td><td>-о / -е</td></tr><tr><td>дом, стол, чай</td><td>мама, книга, неделя</td><td>окно, море, письмо</td></tr></tbody></table><p>Nouns in <strong>-ь</strong> can be either: <em>словарь</em> (m), <em>дверь</em> (f). Learn them one by one.</p><p>Words like <strong>папа</strong> and <strong>дедушка</strong> end in -а but are masculine because they're men.</p><h3>Questions</h3><p><strong>Кто это?</strong> (Who is it?) – for people and animals. <strong>Что это?</strong> (What is it?) – for things.</p>",
+              "examples": [
+                { "text": "Что это? – Это книга.", "translation": "What is this? – It's a book." },
+                { "text": "Кто это? – Это мой папа.", "translation": "Who is this? – It's my dad." },
+                { "text": "Окно большое.", "translation": "The window is big." }
+              ],
+              "vocabulary": [
+                { "word": "книга", "meaning": "book", "pronunciation": "KNEE-ga", "partOfSpeech": "noun (f)" },
+                { "word": "стол", "meaning": "table", "pronunciation": "stol", "partOfSpeech": "noun (m)" },
+                { "word": "окно", "meaning": "window", "pronunciation": "ak-NO", "partOfSpeech": "noun (n)" },
+                { "word": "это", "meaning": "this is, it is", "pronunciation": "E-ta", "partOfSpeech": "pronoun" }
+              ],
+              "questions": [
+                { "type": "MultipleChoice", "skill": "Grammar", "stem": "What gender is \"книга\"?", "options": [ { "text": "feminine", "correct": true }, { "text": "masculine" }, { "text": "neuter" } ] },
+                { "type": "MultipleChoice", "skill": "Grammar", "stem": "What gender is \"окно\"?", "options": [ { "text": "neuter", "correct": true }, { "text": "feminine" }, { "text": "masculine" } ] },
+                { "type": "MultipleChoice", "skill": "Grammar", "stem": "___ это? – Это мой брат.", "options": [ { "text": "Кто", "correct": true }, { "text": "Что" }, { "text": "Где" } ] },
+                { "type": "Translate", "skill": "Reading", "stem": "Translate into English.", "prompt": "Я студент.", "answers": [ "I am a student.", "I'm a student." ] },
+                { "type": "TrueFalse", "skill": "Reading", "stem": "\"Папа\" ends in -а, so it is feminine.", "answers": [ "False" ], "explanation": "It refers to a man, so it's masculine." }
+              ]
+            },
+            {
+              "title": "My family: мой, моя, моё",
+              "topic": "Vocabulary",
+              "objectives": "Name family members and use my / your with the right gender.",
+              "minutes": 15,
+              "bodyHtml": "<h2>Семья</h2><table><tbody><tr><td>мама / мать</td><td>mother</td><td>папа / отец</td><td>father</td></tr><tr><td>сестра</td><td>sister</td><td>брат</td><td>brother</td></tr><tr><td>дочь</td><td>daughter</td><td>сын</td><td>son</td></tr><tr><td>бабушка</td><td>grandmother</td><td>дедушка</td><td>grandfather</td></tr></tbody></table><p>Plural: <strong>родители</strong> (parents), <strong>дети</strong> (children).</p><h3>My / your agree with the noun</h3><table><thead><tr><th></th><th>my</th><th>your (ты)</th></tr></thead><tbody><tr><td>masculine</td><td>мой брат</td><td>твой брат</td></tr><tr><td>feminine</td><td>моя сестра</td><td>твоя сестра</td></tr><tr><td>neuter</td><td>моё окно</td><td>твоё окно</td></tr><tr><td>plural</td><td>мои родители</td><td>твои родители</td></tr></tbody></table><p><strong>его</strong> (his), <strong>её</strong> (her) and <strong>их</strong> (their) never change.</p>",
+              "examples": [
+                { "text": "Это моя мама.", "translation": "This is my mum." },
+                { "text": "Мой брат врач.", "translation": "My brother is a doctor." },
+                { "text": "Мои родители живут в Казани.", "translation": "My parents live in Kazan." }
+              ],
+              "vocabulary": [
+                { "word": "семья", "meaning": "family", "pronunciation": "sim-YA", "partOfSpeech": "noun" },
+                { "word": "брат", "meaning": "brother", "pronunciation": "brat", "partOfSpeech": "noun" },
+                { "word": "родители", "meaning": "parents", "pronunciation": "ra-DEE-ti-li", "partOfSpeech": "noun (plural)" },
+                { "word": "бабушка", "meaning": "grandmother", "pronunciation": "BA-bush-ka", "partOfSpeech": "noun" }
+              ],
+              "questions": [
+                { "type": "MultipleChoice", "skill": "Grammar", "stem": "Это ___ сестра.", "options": [ { "text": "моя", "correct": true }, { "text": "мой" }, { "text": "моё" } ] },
+                { "type": "MultipleChoice", "skill": "Grammar", "stem": "Это ___ брат.", "options": [ { "text": "мой", "correct": true }, { "text": "моя" }, { "text": "мои" } ] },
+                { "type": "MatchPairs", "skill": "Vocabulary", "stem": "Match the family words.", "pairs": { "сын": "son", "дочь": "daughter", "дедушка": "grandfather", "родители": "parents" } },
+                { "type": "ListenChoose", "skill": "Listening", "stem": "Listen. Who is a doctor?", "prompt": "Мой брат врач, а моя сестра учитель.", "options": [ { "text": "the brother", "correct": true }, { "text": "the sister" }, { "text": "the father" } ] },
+                { "ref": "ru-m1-write-1", "type": "Writing", "skill": "Writing", "points": 5, "stem": "Write 4-5 sentences in Russian about yourself and your family: your name (Меня зовут…), and two or three family members (Это мой/моя…, Мой брат…)." }
+              ]
+            },
+            {
+              "title": "Numbers 0-20",
+              "topic": "Vocabulary",
+              "objectives": "Count to 20 and say your age.",
+              "minutes": 15,
+              "bodyHtml": "<h2>Counting</h2><p>0 ноль, 1 один, 2 два, 3 три, 4 четыре, 5 пять, 6 шесть, 7 семь, 8 восемь, 9 девять, 10 десять</p><p>11 одиннадцать, 12 двенадцать, 13 тринадцать, 14 четырнадцать, 15 пятнадцать, 16 шестнадцать, 17 семнадцать, 18 восемнадцать, 19 девятнадцать, 20 двадцать</p><h3>Pattern</h3><p>11-19 end in <strong>-надцать</strong> (from \"on ten\").</p><h3>Age</h3><p><strong>Сколько тебе лет?</strong> (How old are you?)</p><ul><li>1, 21: <em>Мне двадцать один <strong>год</strong>.</em></li><li>2-4: <em>Мне три <strong>года</strong>.</em></li><li>5-20: <em>Мне двадцать <strong>лет</strong>.</em></li></ul>",
+              "examples": [
+                { "text": "Мне двадцать лет.", "translation": "I am twenty years old." },
+                { "text": "У меня два брата.", "translation": "I have two brothers." },
+                { "text": "Сколько тебе лет?", "translation": "How old are you?" }
+              ],
+              "vocabulary": [
+                { "word": "один", "meaning": "one", "pronunciation": "a-DEEN", "partOfSpeech": "number" },
+                { "word": "пять", "meaning": "five", "pronunciation": "pyat'", "partOfSpeech": "number" },
+                { "word": "десять", "meaning": "ten", "pronunciation": "DYE-syat'", "partOfSpeech": "number" },
+                { "word": "двадцать", "meaning": "twenty", "pronunciation": "DVA-tsat'", "partOfSpeech": "number" }
+              ],
+              "questions": [
+                { "type": "MatchPairs", "skill": "Vocabulary", "stem": "Match the numbers.", "pairs": { "три": "3", "семь": "7", "двенадцать": "12", "двадцать": "20" } },
+                { "type": "MultipleChoice", "skill": "Grammar", "stem": "Мне двадцать ___.", "options": [ { "text": "лет", "correct": true }, { "text": "год" }, { "text": "года" } ] },
+                { "type": "MultipleChoice", "skill": "Grammar", "stem": "Ему три ___.", "options": [ { "text": "года", "correct": true }, { "text": "лет" }, { "text": "год" } ] },
+                { "type": "ListenChoose", "skill": "Listening", "stem": "Which number do you hear?", "prompt": "пятнадцать", "options": [ { "text": "15", "correct": true }, { "text": "5" }, { "text": "50" } ] },
+                { "ref": "ru-m1-speak-2", "type": "Speak", "skill": "Speaking", "points": 3, "stem": "Say your age like this:", "prompt": "Мне двадцать лет." }
+              ]
+            },
+            {
+              "title": "Having: у меня есть",
+              "topic": "Grammar",
+              "objectives": "Say what you have with у меня есть and ask questions with где.",
+              "minutes": 20,
+              "bodyHtml": "<h2>\"At me there is\"</h2><p>Russian has no common verb for \"to have\". Instead: <strong>у меня есть</strong> + the thing (literally \"at me there is…\").</p><table><tbody><tr><td>у меня есть</td><td>I have</td></tr><tr><td>у тебя есть</td><td>you have</td></tr><tr><td>у него / у неё есть</td><td>he / she has</td></tr><tr><td>у нас / у вас / у них есть</td><td>we / you / they have</td></tr></tbody></table><p><em>У меня есть машина.</em> – I have a car.<br><em>У тебя есть брат?</em> – Do you have a brother? (just raise your voice)</p><p>Answer: <em>Да, есть.</em> (Yes, I do.)</p><h3>Где? (Where?)</h3><p><em>Где мой телефон?</em> – <em>Вот он!</em> (Here it is!) / <em>Там.</em> (There.) / <em>Здесь.</em> (Here.)</p>",
+              "examples": [
+                { "text": "У меня есть кошка.", "translation": "I have a cat." },
+                { "text": "У тебя есть машина? – Да, есть.", "translation": "Do you have a car? – Yes, I do." },
+                { "text": "Где мой телефон? – Вот он!", "translation": "Where's my phone? – Here it is!" }
+              ],
+              "vocabulary": [
+                { "word": "машина", "meaning": "car", "pronunciation": "ma-SHEE-na", "partOfSpeech": "noun" },
+                { "word": "телефон", "meaning": "phone", "pronunciation": "ti-li-FON", "partOfSpeech": "noun" },
+                { "word": "где", "meaning": "where", "pronunciation": "gdye", "partOfSpeech": "question word" },
+                { "word": "здесь", "meaning": "here", "pronunciation": "zdyes'", "partOfSpeech": "adverb" }
+              ],
+              "questions": [
+                { "type": "MultipleChoice", "skill": "Grammar", "stem": "How do you say \"I have a car\"?", "options": [ { "text": "У меня есть машина.", "correct": true }, { "text": "Я есть машина." }, { "text": "Меня машина." } ] },
+                { "type": "FillBlank", "skill": "Grammar", "stem": "У ___ есть брат? (you, informal)", "answers": [ "тебя" ] },
+                { "type": "ReorderWords", "skill": "Grammar", "stem": "Put the words in order: \"She has a cat.\"", "answers": [ "У неё есть кошка" ] },
+                { "type": "Translate", "skill": "Reading", "stem": "Translate into English.", "prompt": "Где мой телефон?", "answers": [ "Where is my phone?", "Where's my phone?" ] },
+                { "type": "ListenChoose", "skill": "Listening", "stem": "Listen. What does she have?", "prompt": "У меня есть собака и кошка.", "options": [ { "text": "a dog and a cat", "correct": true }, { "text": "a car and a cat" }, { "text": "two cats" } ] }
+              ]
+            },
+            {
+              "title": "Russian names and patronymics",
+              "topic": "Culture",
+              "objectives": "Understand first names, patronymics, surnames and short forms.",
+              "minutes": 10,
+              "isCore": false,
+              "bodyHtml": "<h2>Three names</h2><p><strong>Анна Сергеевна Иванова</strong>: first name + patronymic (her father is Сергей) + surname.</p><ul><li>Male patronymics end in <strong>-ович / -евич</strong>: Иван Петрович.</li><li>Female ones end in <strong>-овна / -евна</strong>: Ольга Ивановна.</li></ul><p>Use <strong>first name + patronymic</strong> with teachers, older colleagues and officials.</p><h3>Short names</h3><p>Friends use short forms: Александр → Саша, Дмитрий → Дима, Екатерина → Катя, Мария → Маша.</p>",
+              "examples": [ { "text": "Анна Сергеевна, можно вопрос?", "translation": "Anna Sergeyevna, may I ask a question?" } ],
+              "vocabulary": [ { "word": "отчество", "meaning": "patronymic", "pronunciation": "OT-chist-va", "partOfSpeech": "noun" } ],
+              "questions": [
+                { "type": "MultipleChoice", "skill": "Reading", "stem": "Иван Петрович: what is his father's name?", "options": [ { "text": "Пётр", "correct": true }, { "text": "Иван" }, { "text": "Павел" } ] },
+                { "type": "MultipleChoice", "skill": "Reading", "stem": "\"Саша\" is a short form of…", "options": [ { "text": "Александр", "correct": true }, { "text": "Сергей" }, { "text": "Дмитрий" } ] }
+              ]
+            }
+          ]
+        }
+      ],
+      "exams": [
+        {
+          "title": "Month 1 exam: Alphabet and first words",
+          "monthNo": 1,
+          "timeLimitMinutes": 30,
+          "instructions": "Answer every section. Speaking and writing answers are checked by a teacher (or AI when confident).",
+          "sections": [
+            { "title": "Vocabulary", "skill": "Vocabulary", "count": 6 },
+            { "title": "Grammar", "skill": "Grammar", "count": 5 },
+            { "title": "Reading", "skill": "Reading", "count": 3 },
+            { "title": "Listening", "skill": "Listening", "count": 4 },
+            { "title": "Speaking", "questions": [ "ru-m1-speak-1", "ru-m1-speak-2" ] },
+            { "title": "Writing", "questions": [ "ru-m1-write-1" ] }
+          ]
+        }
+      ]
+    }
+  ]
+}

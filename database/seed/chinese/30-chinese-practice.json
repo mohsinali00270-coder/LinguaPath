@@ -1,0 +1,94 @@
+{
+  "format": "linguapath-seed",
+  "version": 1,
+  "description": "Mandarin Chinese practice library (A1-B1): reading passages with comprehension questions, writing tasks, speaking (shadowing) sentences and short dictations that match the Mandarin Chinese Essentials course.",
+
+  "language": { "isoCode": "zh", "name": "Chinese (Mandarin)", "nativeName": "中文", "ttsVoice": "zh-CN-XiaoxiaoNeural", "sttLocale": "zh-CN", "minLevel": "A1", "maxLevel": "C1" },
+
+  "practice": [
+    {
+      "type": "Read", "level": "A1", "title": "我叫王明", "topic": "Introductions",
+      "text": "你好！我叫王明，我是中国人。我今年二十二岁，是大学生。我家有四口人：爸爸、妈妈、姐姐和我。我爸爸是医生，妈妈是老师。我姐姐在银行工作。我喜欢踢足球和听音乐。",
+      "translation": "Hello! My name is Wang Ming and I'm Chinese. I'm twenty-two this year and I'm a university student. There are four people in my family: dad, mum, my older sister and me. My dad is a doctor and my mum is a teacher. My sister works in a bank. I like playing football and listening to music.",
+      "questions": [
+        { "question": "How old is Wang Ming?", "options": [ "20", "22", "24" ], "correct": 1 },
+        { "question": "What does his mother do?", "options": [ "She's a doctor.", "She's a teacher.", "She works in a bank." ], "correct": 1 },
+        { "question": "王明喜欢什么？", "options": [ "踢足球和听音乐", "看书和爬山", "做饭" ], "correct": 0 }
+      ]
+    },
+    {
+      "type": "Read", "level": "A1", "title": "我的一天", "topic": "Daily routine",
+      "text": "我每天早上七点起床，七点半吃早饭。八点我坐地铁去公司。我在一家电脑公司工作。中午十二点我跟同事一起吃午饭。下午六点下班。晚上我在家做饭、看电视，十一点睡觉。",
+      "translation": "Every day I get up at 7 a.m. and have breakfast at 7:30. At eight I take the metro to the office. I work at a computer company. At noon I have lunch with colleagues. I finish work at 6 p.m. In the evening I cook and watch TV at home, and go to bed at eleven.",
+      "questions": [
+        { "question": "How does the writer get to work?", "options": [ "By bus", "By metro", "On foot" ], "correct": 1 },
+        { "question": "Who does the writer have lunch with?", "options": [ "Colleagues", "Family", "Alone" ], "correct": 0 },
+        { "question": "他几点睡觉？", "options": [ "十点", "十二点", "十一点" ], "correct": 2 }
+      ]
+    },
+    {
+      "type": "Read", "level": "A2", "title": "去北京旅游", "topic": "Travel",
+      "text": "上个月我和朋友去北京旅游了。我们坐飞机去的，飞了三个小时。第一天我们去了天安门和故宫，人非常多。第二天我们去爬了长城，虽然很累，但是风景特别美。我们还吃了北京烤鸭，非常好吃。我觉得北京比上海冷，可是我很喜欢那里。",
+      "translation": "Last month my friend and I travelled to Beijing. We flew there; the flight took three hours. On the first day we went to Tiananmen and the Forbidden City; there were lots of people. On the second day we climbed the Great Wall. It was tiring, but the views were especially beautiful. We also ate Peking roast duck, which was delicious. I think Beijing is colder than Shanghai, but I really like it there.",
+      "questions": [
+        { "question": "How did they travel to Beijing?", "options": [ "By train", "By plane", "By car" ], "correct": 1 },
+        { "question": "What did they do on the second day?", "options": [ "Visited the Forbidden City", "Climbed the Great Wall", "Went shopping" ], "correct": 1 },
+        { "question": "What does the writer think of Beijing?", "options": [ "It's colder than Shanghai, but they like it.", "It's too crowded to enjoy.", "It's hotter than Shanghai." ], "correct": 0 }
+      ]
+    },
+    {
+      "type": "Read", "level": "A2", "title": "在饭馆", "topic": "Food and drink",
+      "text": "昨天晚上，我和家人去了一家清真饭馆。服务员给了我们菜单。爸爸点了牛肉面，妈妈点了饺子，我要了一盘炒饭和一杯绿茶。菜很快就来了，都很好吃，而且不太贵。一共一百五十块。我们用手机扫码付了钱。",
+      "translation": "Yesterday evening my family and I went to a halal restaurant. The waiter gave us the menu. Dad ordered beef noodles, Mum ordered dumplings, and I had a plate of fried rice and a cup of green tea. The food came quickly; it was all tasty and not too expensive. It came to 150 yuan in total. We paid by scanning the code with a phone.",
+      "questions": [
+        { "question": "What did Mum order?", "options": [ "Beef noodles", "Dumplings", "Fried rice" ], "correct": 1 },
+        { "question": "How much did the meal cost?", "options": [ "50 yuan", "105 yuan", "150 yuan" ], "correct": 2 },
+        { "question": "How did they pay?", "options": [ "In cash", "By phone (scanning a code)", "By credit card" ], "correct": 1 }
+      ]
+    },
+    {
+      "type": "Read", "level": "B1", "title": "网上购物", "topic": "Modern life",
+      "text": "现在，很多中国人喜欢在网上买东西。因为网上的东西种类多，价格也比商店便宜，所以越来越多的人选择网购。买了东西以后，一般两三天就能收到，有时候当天就能到。不过，网购也有缺点：有时候东西的质量不好，或者跟图片不一样。所以很多人买东西以前会先看看别人的评价。",
+      "translation": "Nowadays many Chinese people like to shop online. Because online goods come in many varieties and prices are cheaper than in shops, more and more people choose online shopping. After buying something, it usually arrives in two or three days, and sometimes the same day. However, online shopping has disadvantages too: sometimes the quality is poor, or the item differs from the picture. So many people read other people's reviews before buying.",
+      "questions": [
+        { "question": "Why do more people shop online?", "options": [ "More variety and lower prices", "Shops are closed", "It's faster to pay" ], "correct": 0 },
+        { "question": "How quickly do items usually arrive?", "options": [ "In a week", "In two or three days", "In a month" ], "correct": 1 },
+        { "question": "What do many people do before buying?", "options": [ "Visit the shop", "Read other people's reviews", "Call the seller" ], "correct": 1 }
+      ]
+    },
+
+    { "type": "Write", "level": "A1", "title": "介绍你自己", "topic": "Introductions",
+      "text": "用汉字或拼音写一段自我介绍（30-50字）：你叫什么名字？你多大？你是哪国人？你喜欢做什么？",
+      "translation": "Write a self-introduction (30-50 characters) in characters or pinyin: What's your name? How old are you? What's your nationality? What do you like doing?" },
+    { "type": "Write", "level": "A1", "title": "我的家", "topic": "Family",
+      "text": "写一写你的家人（40-60字）：你家有几口人？他们是谁？他们做什么工作？",
+      "translation": "Write about your family (40-60 characters): How many people are in your family? Who are they? What do they do?" },
+    { "type": "Write", "level": "A2", "title": "我的周末", "topic": "Free time",
+      "text": "给朋友写一条消息（60-80字），说说你上个周末做了什么。用\"了\"和\"跟……一起\"。",
+      "translation": "Write a message to a friend (60-80 characters) about what you did last weekend. Use 了 and 跟……一起." },
+    { "type": "Write", "level": "A2", "title": "预订酒店", "topic": "Travel",
+      "text": "给酒店写一条消息（50-70字）：你想预订一个房间。问问价格、早餐和退房时间。",
+      "translation": "Write a message to a hotel (50-70 characters): you want to book a room. Ask about the price, breakfast and check-out time." },
+    { "type": "Write", "level": "B1", "title": "城市还是农村？", "topic": "Opinions",
+      "text": "你觉得住在城市好还是住在农村好？写80-100字，用\"因为……所以……\"说两个理由。",
+      "translation": "Do you think it's better to live in the city or the countryside? Write 80-100 characters and give two reasons with 因为……所以……." },
+
+    { "type": "Speak", "level": "A1", "title": "问好", "topic": "Greetings", "text": "你好！你好吗？", "translation": "Hello! How are you? (Nǐ hǎo! Nǐ hǎo ma?)" },
+    { "type": "Speak", "level": "A1", "title": "自我介绍", "topic": "Introductions", "text": "我叫阿里，我是巴基斯坦人。", "translation": "My name is Ali; I'm Pakistani. (Wǒ jiào Ālǐ, wǒ shì Bājīsītǎn rén.)" },
+    { "type": "Speak", "level": "A1", "title": "声调练习", "topic": "Pronunciation", "text": "妈妈骂马吗？", "translation": "Is mum scolding the horse? (Māma mà mǎ ma?)" },
+    { "type": "Speak", "level": "A1", "title": "在饭馆", "topic": "Food and drink", "text": "我要一碗米饭。", "translation": "I'd like a bowl of rice. (Wǒ yào yì wǎn mǐfàn.)" },
+    { "type": "Speak", "level": "A2", "title": "问路", "topic": "Directions", "text": "请问，地铁站在哪儿？", "translation": "Excuse me, where's the metro station? (Qǐngwèn, dìtiě zhàn zài nǎr?)" },
+    { "type": "Speak", "level": "A2", "title": "买东西", "topic": "Shopping", "text": "这个多少钱？太贵了！", "translation": "How much is this? Too expensive! (Zhège duōshao qián? Tài guì le!)" },
+    { "type": "Speak", "level": "A2", "title": "上个周末", "topic": "Free time", "text": "上个周末我去爬山了。", "translation": "Last weekend I went hiking. (Shàng ge zhōumò wǒ qù pá shān le.)" },
+    { "type": "Speak", "level": "B1", "title": "我的理由", "topic": "Opinions", "text": "因为我想去中国工作，所以我学习汉语。", "translation": "Because I want to work in China, I'm learning Chinese. (Yīnwèi wǒ xiǎng qù Zhōngguó gōngzuò, suǒyǐ wǒ xuéxí Hànyǔ.)" },
+
+    { "type": "Listen", "level": "A1", "title": "听写 1", "topic": "Greetings", "text": "谢谢你。", "translation": "Thank you. (Xièxie nǐ.)" },
+    { "type": "Listen", "level": "A1", "title": "听写 2", "topic": "Introductions", "text": "我是学生。", "translation": "I am a student. (Wǒ shì xuésheng.)" },
+    { "type": "Listen", "level": "A1", "title": "听写 3", "topic": "Family", "text": "我有一个哥哥。", "translation": "I have an older brother. (Wǒ yǒu yí ge gēge.)" },
+    { "type": "Listen", "level": "A1", "title": "听写 4", "topic": "Food and drink", "text": "我想喝茶。", "translation": "I'd like to drink tea. (Wǒ xiǎng hē chá.)" },
+    { "type": "Listen", "level": "A2", "title": "听写 5", "topic": "Time", "text": "现在八点半。", "translation": "It's half past eight now. (Xiànzài bā diǎn bàn.)" },
+    { "type": "Listen", "level": "A2", "title": "听写 6", "topic": "Shopping", "text": "这个多少钱？", "translation": "How much is this? (Zhège duōshao qián?)" },
+    { "type": "Listen", "level": "A2", "title": "听写 7", "topic": "Free time", "text": "我去过上海。", "translation": "I've been to Shanghai. (Wǒ qù guo Shànghǎi.)" },
+    { "type": "Listen", "level": "B1", "title": "听写 8", "topic": "Weather", "text": "明天会下雨。", "translation": "It will rain tomorrow. (Míngtiān huì xià yǔ.)" }
+  ]
+}

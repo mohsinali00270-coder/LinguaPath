@@ -1,0 +1,287 @@
+{
+  "format": "linguapath-seed",
+  "version": 1,
+  "description": "Spanish Intermediate (A2 → B1), month 1: Talking about the past; Health and advice; Month 1 exam. Follows on from the built-in Spanish Essentials (A1 → A2) course.",
+
+  "language": { "isoCode": "es", "name": "Spanish", "nativeName": "Español", "ttsVoice": "es-ES-ElviraNeural", "sttLocale": "es-ES", "minLevel": "A1", "maxLevel": "C1" },
+
+  "courses": [
+    {
+      "title": "Spanish Intermediate (A2 → B1)",
+      "description": "The next step after Spanish Essentials: tell stories in the past, talk about health, plans and work, give opinions and start using the subjunctive.",
+      "startLevel": "A2",
+      "endLevel": "B1",
+      "sortOrder": 2,
+      "modules": [
+        {
+          "title": "Talking about the past",
+          "objective": "Tell what happened with the preterite, describe how things were with the imperfect, and combine both in a story.",
+          "level": "A2",
+          "monthNo": 1,
+          "lectures": [
+            {
+              "title": "The preterite: regular verbs",
+              "topic": "Grammar",
+              "objectives": "Form the preterite of -ar, -er and -ir verbs for finished actions.",
+              "minutes": 20,
+              "bodyHtml": "<h2>Finished actions</h2><p>The <strong>pretérito indefinido</strong> tells what happened at a specific time in the past: <em>Ayer <strong>compré</strong> pan.</em></p><table><thead><tr><th></th><th>hablar</th><th>comer</th><th>vivir</th></tr></thead><tbody><tr><td>yo</td><td>habl<strong>é</strong></td><td>com<strong>í</strong></td><td>viv<strong>í</strong></td></tr><tr><td>tú</td><td>habl<strong>aste</strong></td><td>com<strong>iste</strong></td><td>viv<strong>iste</strong></td></tr><tr><td>él / ella / usted</td><td>habl<strong>ó</strong></td><td>com<strong>ió</strong></td><td>viv<strong>ió</strong></td></tr><tr><td>nosotros</td><td>habl<strong>amos</strong></td><td>com<strong>imos</strong></td><td>viv<strong>imos</strong></td></tr><tr><td>vosotros</td><td>habl<strong>asteis</strong></td><td>com<strong>isteis</strong></td><td>viv<strong>isteis</strong></td></tr><tr><td>ellos / ustedes</td><td>habl<strong>aron</strong></td><td>com<strong>ieron</strong></td><td>viv<strong>ieron</strong></td></tr></tbody></table><blockquote>The accent matters: <em>hablo</em> (I speak) vs <em>habló</em> (he spoke).</blockquote><h3>Spelling changes in the yo form</h3><p>-car → <strong>-qué</strong> (busqué), -gar → <strong>-gué</strong> (llegué), -zar → <strong>-cé</strong> (empecé).</p><p>Time words: <strong>ayer, anoche, la semana pasada, el año pasado, hace dos días</strong>.</p>",
+              "examples": [
+                { "text": "Anoche cenamos en un restaurante peruano.", "translation": "Last night we had dinner at a Peruvian restaurant." },
+                { "text": "¿Viviste en Madrid?", "translation": "Did you live in Madrid?" },
+                { "text": "Llegué tarde al trabajo.", "translation": "I arrived late for work." }
+              ],
+              "vocabulary": [
+                { "word": "ayer", "meaning": "yesterday", "pronunciation": "a-YER", "partOfSpeech": "adverb" },
+                { "word": "anoche", "meaning": "last night", "pronunciation": "a-NO-che", "partOfSpeech": "adverb" },
+                { "word": "pasado / pasada", "meaning": "last (week, year…)", "pronunciation": "pa-SA-do", "partOfSpeech": "adjective" },
+                { "word": "hace (+ time)", "meaning": "… ago", "pronunciation": "A-se / A-the", "partOfSpeech": "phrase" }
+              ],
+              "questions": [
+                { "type": "FillBlank", "skill": "Grammar", "stem": "Ayer yo ___ con mi madre. (hablar)", "answers": [ "hablé" ] },
+                { "type": "MultipleChoice", "skill": "Grammar", "stem": "Ellos ___ paella el domingo.", "options": [ { "text": "comieron", "correct": true }, { "text": "comimos" }, { "text": "comen" } ] },
+                { "type": "MultipleChoice", "skill": "Grammar", "stem": "Yo ___ a las nueve. (llegar)", "options": [ { "text": "llegué", "correct": true }, { "text": "llegé" }, { "text": "llegó" } ] },
+                { "type": "Translate", "skill": "Reading", "stem": "Translate into English.", "prompt": "Hace dos años viví en Chile.", "answers": [ "Two years ago I lived in Chile.", "I lived in Chile two years ago." ] },
+                { "type": "ListenChoose", "skill": "Listening", "stem": "Listen. Where did they eat last night?", "prompt": "Anoche cenamos en un restaurante mexicano.", "options": [ { "text": "at a Mexican restaurant", "correct": true }, { "text": "at home" }, { "text": "at a friend's house" } ] }
+              ]
+            },
+            {
+              "title": "The preterite: irregular verbs",
+              "topic": "Grammar",
+              "objectives": "Use the most common irregular preterites: ser/ir, tener, estar, hacer, poder, decir.",
+              "minutes": 25,
+              "bodyHtml": "<h2>Ser and ir: the same!</h2><p>fui, fuiste, fue, fuimos, fuisteis, fueron. Context tells you which: <em>Fui a Lima</em> (I went) / <em>Fue increíble</em> (It was).</p><h3>Irregular stems (no accents!)</h3><p>These take the endings <strong>-e, -iste, -o, -imos, -isteis, -ieron</strong>:</p><table><tbody><tr><td>tener</td><td><strong>tuv</strong>-</td><td>tuve, tuvo</td></tr><tr><td>estar</td><td><strong>estuv</strong>-</td><td>estuve, estuvo</td></tr><tr><td>poder</td><td><strong>pud</strong>-</td><td>pude, pudo</td></tr><tr><td>poner</td><td><strong>pus</strong>-</td><td>puse, puso</td></tr><tr><td>hacer</td><td><strong>hic</strong>-</td><td>hice, <strong>hizo</strong></td></tr><tr><td>querer</td><td><strong>quis</strong>-</td><td>quise, quiso</td></tr><tr><td>venir</td><td><strong>vin</strong>-</td><td>vine, vino</td></tr><tr><td>decir</td><td><strong>dij</strong>-</td><td>dije, dijo, <strong>dijeron</strong></td></tr></tbody></table><p><strong>dar</strong> and <strong>ver</strong>: di, diste, dio… / vi, viste, vio…</p>",
+              "examples": [
+                { "text": "El verano pasado fuimos a la playa.", "translation": "Last summer we went to the beach." },
+                { "text": "¿Qué hiciste el fin de semana?", "translation": "What did you do at the weekend?" },
+                { "text": "No pude venir porque tuve mucho trabajo.", "translation": "I couldn't come because I had a lot of work." }
+              ],
+              "vocabulary": [
+                { "word": "el fin de semana", "meaning": "the weekend", "pronunciation": "el fin de se-MA-na", "partOfSpeech": "noun" },
+                { "word": "la playa", "meaning": "beach", "pronunciation": "PLA-ya", "partOfSpeech": "noun" },
+                { "word": "increíble", "meaning": "amazing, incredible", "pronunciation": "in-kre-EE-ble", "partOfSpeech": "adjective" },
+                { "word": "el viaje", "meaning": "trip", "pronunciation": "BYA-he", "partOfSpeech": "noun" }
+              ],
+              "questions": [
+                { "type": "MultipleChoice", "skill": "Grammar", "stem": "¿Qué ___ tú ayer?", "options": [ { "text": "hiciste", "correct": true }, { "text": "haciste" }, { "text": "hizo" } ] },
+                { "type": "FillBlank", "skill": "Grammar", "stem": "El viaje ___ increíble. (ser)", "answers": [ "fue" ] },
+                { "type": "MultipleChoice", "skill": "Grammar", "stem": "Yo no ___ ir a la fiesta.", "options": [ { "text": "pude", "correct": true }, { "text": "podí" }, { "text": "pudo" } ] },
+                { "type": "ReorderWords", "skill": "Grammar", "stem": "Put the words in order: \"Last summer we went to the beach.\"", "answers": [ "El verano pasado fuimos a la playa" ] },
+                { "type": "ListenChoose", "skill": "Listening", "stem": "Listen. Why couldn't she come?", "prompt": "Lo siento, no pude venir porque estuve enferma.", "options": [ { "text": "She was ill.", "correct": true }, { "text": "She had to work." }, { "text": "She was travelling." } ] }
+              ]
+            },
+            {
+              "title": "The imperfect: how things used to be",
+              "topic": "Grammar",
+              "objectives": "Describe habits, backgrounds and descriptions in the past with the imperfect.",
+              "minutes": 20,
+              "bodyHtml": "<h2>El pretérito imperfecto</h2><p>Use it for <strong>habits</strong> (used to), <strong>descriptions</strong> and <strong>ongoing situations</strong> in the past.</p><table><thead><tr><th></th><th>-ar (hablar)</th><th>-er / -ir (comer)</th></tr></thead><tbody><tr><td>yo</td><td>habl<strong>aba</strong></td><td>com<strong>ía</strong></td></tr><tr><td>tú</td><td>habl<strong>abas</strong></td><td>com<strong>ías</strong></td></tr><tr><td>él / ella</td><td>habl<strong>aba</strong></td><td>com<strong>ía</strong></td></tr><tr><td>nosotros</td><td>habl<strong>ábamos</strong></td><td>com<strong>íamos</strong></td></tr><tr><td>ellos</td><td>habl<strong>aban</strong></td><td>com<strong>ían</strong></td></tr></tbody></table><p>Only three irregulars: <strong>ser</strong> (era), <strong>ir</strong> (iba), <strong>ver</strong> (veía).</p><p><em>Cuando <strong>era</strong> pequeño, <strong>vivía</strong> en un pueblo y <strong>jugaba</strong> en la calle.</em></p><p>Clue words: <strong>antes, de niño, siempre, todos los días, normalmente</strong>.</p>",
+              "examples": [
+                { "text": "De niña, iba a la escuela a pie.", "translation": "As a child, I used to walk to school." },
+                { "text": "Mi abuelo era muy alto y tenía el pelo blanco.", "translation": "My grandfather was very tall and had white hair." },
+                { "text": "Antes no había internet.", "translation": "There used to be no internet." }
+              ],
+              "vocabulary": [
+                { "word": "de niño / de niña", "meaning": "as a child", "pronunciation": "de NEE-nyo", "partOfSpeech": "phrase" },
+                { "word": "antes", "meaning": "before, in the past", "pronunciation": "AN-tes", "partOfSpeech": "adverb" },
+                { "word": "el pueblo", "meaning": "village, small town", "pronunciation": "PWE-blo", "partOfSpeech": "noun" },
+                { "word": "había", "meaning": "there was / there were", "pronunciation": "a-BEE-a", "partOfSpeech": "verb" }
+              ],
+              "questions": [
+                { "type": "FillBlank", "skill": "Grammar", "stem": "Cuando era pequeño, ___ mucho la tele. (ver)", "answers": [ "veía" ] },
+                { "type": "MultipleChoice", "skill": "Grammar", "stem": "Nosotros ___ en un pueblo.", "options": [ { "text": "vivíamos", "correct": true }, { "text": "vivimos" }, { "text": "vivábamos" } ] },
+                { "type": "MultipleChoice", "skill": "Grammar", "stem": "Mi casa ___ grande y bonita.", "options": [ { "text": "era", "correct": true }, { "text": "fue" }, { "text": "iba" } ] },
+                { "type": "Translate", "skill": "Reading", "stem": "Translate into English.", "prompt": "Antes no había internet.", "answers": [ "Before there was no internet.", "There used to be no internet.", "In the past there was no internet." ] },
+                { "ref": "es2-m1-speak-1", "type": "Speak", "skill": "Speaking", "points": 3, "stem": "Talk about your childhood. Say:", "prompt": "Cuando era niño, vivía en una ciudad grande y jugaba al fútbol todos los días." }
+              ]
+            },
+            {
+              "title": "Telling a story: preterite and imperfect together",
+              "topic": "Grammar",
+              "objectives": "Combine the two past tenses and use story connectors.",
+              "minutes": 20,
+              "bodyHtml": "<h2>Background + events</h2><ul><li><strong>Imperfect</strong>: the scene, what was going on: <em>Hacía sol. Yo caminaba por el parque…</em></li><li><strong>Preterite</strong>: what happened: <em>…cuando <strong>vi</strong> a un viejo amigo.</em></li></ul><p>Typical pattern: <em>[imperfect] cuando [preterite]</em>: <em><strong>Estaba</strong> en la ducha cuando <strong>sonó</strong> el teléfono.</em></p><h3>Story connectors</h3><p><strong>Primero</strong> (first), <strong>luego / después</strong> (then), <strong>de repente</strong> (suddenly), <strong>al final</strong> (in the end), <strong>mientras</strong> (while), <strong>por eso</strong> (that's why)</p>",
+              "examples": [
+                { "text": "Llovía mucho cuando salimos de casa.", "translation": "It was raining hard when we left home." },
+                { "text": "Mientras cocinaba, mi hermano llegó.", "translation": "While I was cooking, my brother arrived." },
+                { "text": "De repente, se apagaron las luces.", "translation": "Suddenly, the lights went out." }
+              ],
+              "vocabulary": [
+                { "word": "de repente", "meaning": "suddenly", "pronunciation": "de re-PEN-te", "partOfSpeech": "adverb" },
+                { "word": "mientras", "meaning": "while", "pronunciation": "MYEN-tras", "partOfSpeech": "conjunction" },
+                { "word": "al final", "meaning": "in the end", "pronunciation": "al fi-NAL", "partOfSpeech": "phrase" },
+                { "word": "sonar", "meaning": "to ring, to sound", "pronunciation": "so-NAR", "partOfSpeech": "verb" }
+              ],
+              "questions": [
+                { "type": "MultipleChoice", "skill": "Grammar", "stem": "Yo ___ la tele cuando mi madre llamó.", "options": [ { "text": "veía", "correct": true }, { "text": "vi" }, { "text": "veo" } ] },
+                { "type": "MultipleChoice", "skill": "Grammar", "stem": "Estaba en la ducha cuando ___ el teléfono.", "options": [ { "text": "sonó", "correct": true }, { "text": "sonaba" }, { "text": "suena" } ] },
+                { "type": "MatchPairs", "skill": "Vocabulary", "stem": "Match the connectors.", "pairs": { "de repente": "suddenly", "mientras": "while", "al final": "in the end", "luego": "then" } },
+                { "type": "ListenChoose", "skill": "Listening", "stem": "Listen. What happened while she was walking?", "prompt": "Caminaba por el parque cuando vi a un viejo amigo del colegio.", "options": [ { "text": "She saw an old school friend.", "correct": true }, { "text": "It started to rain." }, { "text": "She lost her phone." } ] },
+                { "ref": "es2-m1-write-1", "type": "Writing", "skill": "Writing", "points": 5, "stem": "Write a short story (80-100 words) in Spanish about a memorable day. Describe the scene with the imperfect (hacía, había, estaba…) and the events with the preterite, using at least three connectors (primero, de repente, al final…)." }
+              ]
+            },
+            {
+              "title": "Hace and desde hace",
+              "topic": "Grammar",
+              "objectives": "Say how long ago something happened and how long something has been going on.",
+              "minutes": 10,
+              "isCore": false,
+              "bodyHtml": "<h2>Ago vs for</h2><ul><li><strong>hace + time</strong> + preterite = <em>ago</em>: <em>Llegué <strong>hace tres meses</strong>.</em></li><li><strong>desde hace + time</strong> + present = <em>for (and still)</em>: <em>Estudio español <strong>desde hace</strong> un año.</em></li><li><strong>¿Cuánto tiempo hace que…?</strong> (How long have you…?) <em>¿Cuánto tiempo hace que vives aquí?</em></li></ul>",
+              "examples": [
+                { "text": "Vivo en Sevilla desde hace dos años.", "translation": "I've been living in Seville for two years." },
+                { "text": "Terminé la universidad hace cinco años.", "translation": "I finished university five years ago." }
+              ],
+              "vocabulary": [
+                { "word": "desde hace", "meaning": "for (a period, still ongoing)", "pronunciation": "DES-de A-se", "partOfSpeech": "phrase" },
+                { "word": "el mes", "meaning": "month", "pronunciation": "mes", "partOfSpeech": "noun" }
+              ],
+              "questions": [
+                { "type": "MultipleChoice", "skill": "Grammar", "stem": "\"I've been learning Spanish for a year.\"", "options": [ { "text": "Estudio español desde hace un año.", "correct": true }, { "text": "Estudié español hace un año." }, { "text": "Estudio español hace un año que." } ] },
+                { "type": "FillBlank", "skill": "Grammar", "stem": "Llegué a España ___ tres meses. (ago)", "answers": [ "hace" ] }
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Health and advice",
+          "objective": "Talk about health and the body, use object pronouns, give advice and instructions.",
+          "level": "A2",
+          "monthNo": 1,
+          "lectures": [
+            {
+              "title": "The body and saying what hurts",
+              "topic": "Vocabulary",
+              "objectives": "Name parts of the body and say what hurts with doler and tener.",
+              "minutes": 20,
+              "bodyHtml": "<h2>El cuerpo</h2><p>la cabeza (head), la garganta (throat), el estómago (stomach), la espalda (back), el brazo (arm), la pierna (leg), el pie (foot), los ojos (eyes), los dientes (teeth)</p><h3>Doler works like gustar</h3><p><em><strong>Me duele</strong> la cabeza.</em> (My head hurts.) · <em><strong>Me duelen</strong> los pies.</em> (My feet hurt.)</p><p>Use <strong>el / la</strong>, not <em>mi</em>, with parts of the body: <em>Me duele <strong>la</strong> espalda</em>.</p><h3>Tener + illness</h3><p><em>Tengo fiebre</em> (a temperature), <em>tengo tos</em> (a cough), <em>tengo gripe</em> (flu), <em>tengo un resfriado</em> (a cold), <em>estoy mareado/a</em> (dizzy).</p>",
+              "examples": [
+                { "text": "Me duele mucho la garganta.", "translation": "My throat really hurts." },
+                { "text": "¿Te duelen los ojos?", "translation": "Do your eyes hurt?" },
+                { "text": "Tengo fiebre y tos.", "translation": "I've got a temperature and a cough." }
+              ],
+              "vocabulary": [
+                { "word": "doler", "meaning": "to hurt", "pronunciation": "do-LER", "partOfSpeech": "verb" },
+                { "word": "la cabeza", "meaning": "head", "pronunciation": "ka-BE-sa", "partOfSpeech": "noun" },
+                { "word": "la fiebre", "meaning": "fever, temperature", "pronunciation": "FYE-bre", "partOfSpeech": "noun" },
+                { "word": "la espalda", "meaning": "back", "pronunciation": "es-PAL-da", "partOfSpeech": "noun" }
+              ],
+              "questions": [
+                { "type": "MultipleChoice", "skill": "Grammar", "stem": "Me ___ las piernas.", "options": [ { "text": "duelen", "correct": true }, { "text": "duele" }, { "text": "dolen" } ] },
+                { "type": "MultipleChoice", "skill": "Grammar", "stem": "Choose the correct sentence.", "options": [ { "text": "Me duele la cabeza.", "correct": true }, { "text": "Me duele mi cabeza." }, { "text": "Yo duelo la cabeza." } ] },
+                { "type": "MatchPairs", "skill": "Vocabulary", "stem": "Match the body parts.", "pairs": { "la garganta": "throat", "el estómago": "stomach", "la pierna": "leg", "los dientes": "teeth" } },
+                { "type": "ListenChoose", "skill": "Listening", "stem": "Listen. What's wrong with him?", "prompt": "Doctora, tengo fiebre y me duele el estómago.", "options": [ { "text": "a temperature and stomach ache", "correct": true }, { "text": "a cough and a sore throat" }, { "text": "a headache" } ] },
+                { "type": "Speak", "skill": "Speaking", "points": 3, "stem": "Tell the doctor how you feel. Say:", "prompt": "Me duele la cabeza y tengo un poco de fiebre." }
+              ]
+            },
+            {
+              "title": "Object pronouns: lo, la, le",
+              "topic": "Grammar",
+              "objectives": "Replace direct and indirect objects with pronouns and place them correctly.",
+              "minutes": 20,
+              "bodyHtml": "<h2>Direct object (what? whom?)</h2><p><strong>lo</strong> (him / it, m), <strong>la</strong> (her / it, f), <strong>los</strong>, <strong>las</strong> (them)</p><p><em>¿Compraste el pan? – Sí, <strong>lo</strong> compré.</em> · <em>¿Ves a María? – Sí, <strong>la</strong> veo.</em></p><h3>Indirect object (to whom?)</h3><p><strong>le</strong> (to him / her / you formal), <strong>les</strong> (to them): <em><strong>Le</strong> escribo a mi abuela.</em></p><h3>Position</h3><ul><li>Before a conjugated verb: <em><strong>Lo</strong> tengo.</em></li><li>Attached to an infinitive or gerund: <em>Voy a comprar<strong>lo</strong>. Estoy haciéndo<strong>lo</strong>.</em></li></ul><h3>Two pronouns: le → se</h3><p><em>Le doy el libro → <strong>Se lo</strong> doy.</em> (I give it to him.)</p>",
+              "examples": [
+                { "text": "¿Tienes las llaves? – No, no las tengo.", "translation": "Have you got the keys? – No, I haven't got them." },
+                { "text": "Le regalé un libro a mi padre.", "translation": "I gave my father a book." },
+                { "text": "Te lo explico mañana.", "translation": "I'll explain it to you tomorrow." }
+              ],
+              "vocabulary": [
+                { "word": "las llaves", "meaning": "keys", "pronunciation": "YA-bes", "partOfSpeech": "noun" },
+                { "word": "regalar", "meaning": "to give (as a present)", "pronunciation": "re-ga-LAR", "partOfSpeech": "verb" },
+                { "word": "explicar", "meaning": "to explain", "pronunciation": "eks-pli-KAR", "partOfSpeech": "verb" },
+                { "word": "prestar", "meaning": "to lend", "pronunciation": "pres-TAR", "partOfSpeech": "verb" }
+              ],
+              "questions": [
+                { "type": "MultipleChoice", "skill": "Grammar", "stem": "¿Compraste la leche? – Sí, ___ compré.", "options": [ { "text": "la", "correct": true }, { "text": "lo" }, { "text": "le" } ] },
+                { "type": "MultipleChoice", "skill": "Grammar", "stem": "___ escribo una carta a mi abuela.", "options": [ { "text": "Le", "correct": true }, { "text": "La" }, { "text": "Lo" } ] },
+                { "type": "FillBlank", "skill": "Grammar", "stem": "Le doy el regalo a Ana. → ___ lo doy.", "answers": [ "Se" ] },
+                { "type": "ReorderWords", "skill": "Grammar", "stem": "Put the words in order: \"I'm going to buy it.\"", "answers": [ "Voy a comprarlo", "Lo voy a comprar" ] },
+                { "type": "Translate", "skill": "Reading", "stem": "Translate into English.", "prompt": "No las tengo.", "answers": [ "I don't have them.", "I haven't got them." ] }
+              ]
+            },
+            {
+              "title": "Giving advice",
+              "topic": "Conversation",
+              "objectives": "Give advice with tener que, deber and hay que.",
+              "minutes": 15,
+              "bodyHtml": "<h2>What should I do?</h2><ul><li><strong>Tienes que</strong> + infinitive (you have to): <em>Tienes que descansar.</em></li><li><strong>Deberías</strong> + infinitive (you should): <em>Deberías ir al médico.</em></li><li><strong>Hay que</strong> + infinitive (one must, general): <em>Hay que beber mucha agua.</em></li><li><strong>¿Por qué no…?</strong> (Why don't you…?): <em>¿Por qué no tomas un té?</em></li></ul><h3>At the doctor's</h3><p><em>¿Qué le pasa?</em> (What's the matter?) · <em>Le voy a recetar un jarabe.</em> (I'll prescribe a syrup.) · <em>Tome esta pastilla tres veces al día.</em></p>",
+              "examples": [
+                { "text": "Deberías dormir más.", "translation": "You should sleep more." },
+                { "text": "Hay que comer fruta todos los días.", "translation": "You need to eat fruit every day." },
+                { "text": "¿Qué le pasa? – Me duele la espalda.", "translation": "What's the matter? – My back hurts." }
+              ],
+              "vocabulary": [
+                { "word": "deberías", "meaning": "you should", "pronunciation": "de-be-REE-as", "partOfSpeech": "verb" },
+                { "word": "descansar", "meaning": "to rest", "pronunciation": "des-kan-SAR", "partOfSpeech": "verb" },
+                { "word": "la pastilla", "meaning": "pill, tablet", "pronunciation": "pas-TEE-ya", "partOfSpeech": "noun" },
+                { "word": "el médico / la médica", "meaning": "doctor", "pronunciation": "ME-di-ko", "partOfSpeech": "noun" }
+              ],
+              "questions": [
+                { "type": "MultipleChoice", "skill": "Vocabulary", "stem": "\"Deberías descansar\" means…", "options": [ { "text": "You should rest.", "correct": true }, { "text": "You rested." }, { "text": "You can't rest." } ] },
+                { "type": "FillBlank", "skill": "Grammar", "stem": "Tienes ___ ir al médico.", "answers": [ "que" ] },
+                { "type": "MultipleChoice", "skill": "Vocabulary", "stem": "The doctor asks \"What's the matter?\" She says…", "options": [ { "text": "¿Qué le pasa?", "correct": true }, { "text": "¿Qué hora es?" }, { "text": "¿Qué le gusta?" } ] },
+                { "type": "ListenChoose", "skill": "Listening", "stem": "Listen. How often must he take the tablet?", "prompt": "Tome esta pastilla dos veces al día, después de comer.", "options": [ { "text": "twice a day, after eating", "correct": true }, { "text": "three times a day" }, { "text": "once a day, before eating" } ] },
+                { "ref": "es2-m1-speak-2", "type": "Speak", "skill": "Speaking", "points": 3, "stem": "Give a friend advice. Say:", "prompt": "Deberías descansar y beber mucha agua." }
+              ]
+            },
+            {
+              "title": "Commands: the tú imperative",
+              "topic": "Grammar",
+              "objectives": "Give instructions and directions with affirmative tú commands.",
+              "minutes": 20,
+              "bodyHtml": "<h2>Do this!</h2><p>The affirmative <strong>tú</strong> command is the same as the <em>él / ella</em> present form:</p><p><em>hablar → <strong>habla</strong> · comer → <strong>come</strong> · abrir → <strong>abre</strong></em></p><h3>Eight irregulars</h3><p>decir → <strong>di</strong> · hacer → <strong>haz</strong> · ir → <strong>ve</strong> · poner → <strong>pon</strong> · salir → <strong>sal</strong> · ser → <strong>sé</strong> · tener → <strong>ten</strong> · venir → <strong>ven</strong></p><h3>Pronouns attach to the end</h3><p><em>Dímelo.</em> (Tell me.) · <em>Siéntate.</em> (Sit down.) · <em>Cómpralo.</em> (Buy it.) — add an accent to keep the stress.</p><p>Polite (usted) commands use another form: <em>Tome, Siga, Gire</em>. You'll see them in recipes and directions.</p>",
+              "examples": [
+                { "text": "Ven aquí, por favor.", "translation": "Come here, please." },
+                { "text": "Pon la mesa y siéntate.", "translation": "Set the table and sit down." },
+                { "text": "Haz los deberes antes de cenar.", "translation": "Do your homework before dinner." }
+              ],
+              "vocabulary": [
+                { "word": "ven", "meaning": "come! (tú)", "pronunciation": "ben", "partOfSpeech": "verb" },
+                { "word": "haz", "meaning": "do! make! (tú)", "pronunciation": "as / ath", "partOfSpeech": "verb" },
+                { "word": "siéntate", "meaning": "sit down! (tú)", "pronunciation": "SYEN-ta-te", "partOfSpeech": "verb" },
+                { "word": "los deberes", "meaning": "homework", "pronunciation": "de-BE-res", "partOfSpeech": "noun" }
+              ],
+              "questions": [
+                { "type": "MultipleChoice", "skill": "Grammar", "stem": "___ la ventana, por favor. (abrir)", "options": [ { "text": "Abre", "correct": true }, { "text": "Abres" }, { "text": "Abrir" } ] },
+                { "type": "FillBlank", "skill": "Grammar", "stem": "___ aquí ahora mismo. (venir, tú)", "answers": [ "Ven" ] },
+                { "type": "MatchPairs", "skill": "Grammar", "stem": "Match the infinitive with its tú command.", "pairs": { "hacer": "haz", "poner": "pon", "salir": "sal", "decir": "di" } },
+                { "type": "ListenChoose", "skill": "Listening", "stem": "Listen. What does the mother ask?", "prompt": "Pon la mesa y llama a tu hermano, por favor.", "options": [ { "text": "Set the table and call your brother.", "correct": true }, { "text": "Do your homework." }, { "text": "Go to bed." } ] }
+              ]
+            },
+            {
+              "title": "At the pharmacy",
+              "topic": "Culture",
+              "objectives": "Use pharmacy vocabulary and understand how pharmacies work.",
+              "minutes": 10,
+              "isCore": false,
+              "bodyHtml": "<h2>La farmacia</h2><p>Look for the green cross. Pharmacists in Spain and Latin America often give advice for minor problems, and some medicine needs a <strong>receta</strong> (prescription).</p><p>At night, one pharmacy in each area is <strong>de guardia</strong> (on duty); a list is posted on every pharmacy door.</p><ul><li><em>¿Tiene algo para la tos?</em> (Do you have something for a cough?)</li><li><em>¿Necesito receta?</em> (Do I need a prescription?)</li></ul>",
+              "examples": [ { "text": "¿Tiene algo para el dolor de cabeza?", "translation": "Do you have anything for a headache?" } ],
+              "vocabulary": [
+                { "word": "la receta", "meaning": "prescription; recipe", "pronunciation": "re-SE-ta", "partOfSpeech": "noun" },
+                { "word": "de guardia", "meaning": "on duty", "pronunciation": "de GWAR-dya", "partOfSpeech": "phrase" }
+              ],
+              "questions": [
+                { "type": "MultipleChoice", "skill": "Vocabulary", "stem": "\"Farmacia de guardia\" is…", "options": [ { "text": "the pharmacy that's open at night", "correct": true }, { "text": "a hospital pharmacy" }, { "text": "a closed pharmacy" } ] },
+                { "type": "TrueFalse", "skill": "Reading", "stem": "\"Receta\" can mean both prescription and recipe.", "answers": [ "True" ] }
+              ]
+            }
+          ]
+        }
+      ],
+      "exams": [
+        {
+          "title": "Month 1 exam: The past, health and advice",
+          "monthNo": 1,
+          "timeLimitMinutes": 40,
+          "instructions": "Answer every section. Speaking and writing answers are checked by a teacher (or AI when confident).",
+          "sections": [
+            { "title": "Vocabulary", "skill": "Vocabulary", "count": 5 },
+            { "title": "Grammar", "skill": "Grammar", "count": 8 },
+            { "title": "Reading", "skill": "Reading", "count": 3 },
+            { "title": "Listening", "skill": "Listening", "count": 4 },
+            { "title": "Speaking", "questions": [ "es2-m1-speak-1", "es2-m1-speak-2" ] },
+            { "title": "Writing", "questions": [ "es2-m1-write-1" ] }
+          ]
+        }
+      ]
+    }
+  ]
+}

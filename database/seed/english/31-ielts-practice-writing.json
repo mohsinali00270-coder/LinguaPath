@@ -1,0 +1,59 @@
+{
+  "format": "linguapath-seed",
+  "version": 1,
+  "description": "IELTS Writing practice: original Task 1 (graphs, tables, process, map) and Task 2 (all five essay types) prompts. The app's AI writing check gives feedback.",
+
+  "language": { "isoCode": "en" },
+
+  "practice": [
+    {
+      "type": "Write", "level": "B2", "title": "IELTS Task 1: Commuting by transport type (line graph)", "topic": "IELTS Writing Task 1 · Line graph",
+      "text": "You should spend about 20 minutes on this task. Write at least 150 words.\n\nThe line graph shows the percentage of workers in one city who travelled to work by car, bus and bicycle between 2000 and 2020.\n\nCar: 2000 – 60%, 2005 – 62%, 2010 – 58%, 2015 – 50%, 2020 – 45%\nBus: 2000 – 30%, 2005 – 28%, 2010 – 27%, 2015 – 28%, 2020 – 25%\nBicycle: 2000 – 5%, 2005 – 6%, 2010 – 10%, 2015 – 17%, 2020 – 25%\n\nSummarise the information by selecting and reporting the main features, and make comparisons where relevant."
+    },
+    {
+      "type": "Write", "level": "B2", "title": "IELTS Task 1: Household spending (two pie charts)", "topic": "IELTS Writing Task 1 · Pie charts",
+      "text": "You should spend about 20 minutes on this task. Write at least 150 words.\n\nThe two pie charts show how an average family in one country spent its income in 1990 and 2020.\n\n1990: Housing 25%, Food 30%, Transport 15%, Entertainment 5%, Education 10%, Other 15%\n2020: Housing 35%, Food 18%, Transport 14%, Entertainment 12%, Education 13%, Other 8%\n\nSummarise the information by selecting and reporting the main features, and make comparisons where relevant."
+    },
+    {
+      "type": "Write", "level": "B2", "title": "IELTS Task 1: University students by subject (table)", "topic": "IELTS Writing Task 1 · Table",
+      "text": "You should spend about 20 minutes on this task. Write at least 150 words.\n\nThe table shows the number of students (in thousands) enrolled in four subject areas at universities in one country in 2010 and 2020.\n\nSubject | 2010 | 2020\nBusiness | 120 | 150\nEngineering | 80 | 95\nComputer science | 40 | 110\nArts and humanities | 100 | 70\n\nSummarise the information by selecting and reporting the main features, and make comparisons where relevant."
+    },
+    {
+      "type": "Write", "level": "C1", "title": "IELTS Task 1: How recycled glass bottles are made (process)", "topic": "IELTS Writing Task 1 · Process",
+      "text": "You should spend about 20 minutes on this task. Write at least 150 words.\n\nThe diagram shows how glass bottles are recycled. The stages are:\n1. Used bottles are collected from homes and recycling points.\n2. They are taken by truck to a cleaning plant.\n3. Bottles are washed in high-pressure water.\n4. They are sorted by colour (clear, green, brown).\n5. The glass is crushed into small pieces.\n6. The crushed glass is melted in a furnace with sand and other materials.\n7. The liquid glass is moulded into new bottles.\n8. New bottles are filled and sent to shops.\n\nSummarise the information by selecting and reporting the main features."
+    },
+    {
+      "type": "Write", "level": "C1", "title": "IELTS Task 1: Changes to a seaside town (maps)", "topic": "IELTS Writing Task 1 · Maps",
+      "text": "You should spend about 20 minutes on this task. Write at least 150 words.\n\nThe two maps show the seaside town of Westport in 1990 and today.\n\n1990: a small fishing harbour in the south; farmland to the east; one main road running north to south; a row of houses along the beach; a forest in the north-west.\nToday: the harbour has become a marina for leisure boats; the farmland has been replaced by a hotel and a car park; a new road runs east to west along the coast; the beach houses have become shops and cafés; the forest remains but is smaller, with a new walking trail.\n\nSummarise the information by selecting and reporting the main features, and make comparisons where relevant."
+    },
+
+    {
+      "type": "Write", "level": "B2", "title": "IELTS Task 2: Online learning (opinion)", "topic": "IELTS Writing Task 2 · Opinion",
+      "text": "You should spend about 40 minutes on this task. Write at least 250 words.\n\nSome people think that online courses will soon replace traditional classroom learning.\n\nTo what extent do you agree or disagree?\n\nGive reasons for your answer and include any relevant examples from your own knowledge or experience."
+    },
+    {
+      "type": "Write", "level": "B2", "title": "IELTS Task 2: Children and technology (discussion)", "topic": "IELTS Writing Task 2 · Discussion",
+      "text": "You should spend about 40 minutes on this task. Write at least 250 words.\n\nSome people believe that children should be given smartphones at a young age so they can stay in contact with their parents. Others think that young children should not have smartphones at all.\n\nDiscuss both these views and give your own opinion.\n\nGive reasons for your answer and include any relevant examples from your own knowledge or experience."
+    },
+    {
+      "type": "Write", "level": "B2", "title": "IELTS Task 2: Working from home (advantages and disadvantages)", "topic": "IELTS Writing Task 2 · Advantages and disadvantages",
+      "text": "You should spend about 40 minutes on this task. Write at least 250 words.\n\nIn many countries, more and more people are working from home instead of in an office.\n\nDo the advantages of this development outweigh the disadvantages?\n\nGive reasons for your answer and include any relevant examples from your own knowledge or experience."
+    },
+    {
+      "type": "Write", "level": "C1", "title": "IELTS Task 2: Plastic waste (problem and solution)", "topic": "IELTS Writing Task 2 · Problem and solution",
+      "text": "You should spend about 40 minutes on this task. Write at least 250 words.\n\nThe amount of plastic waste produced by households continues to grow, and much of it ends up in rivers and oceans.\n\nWhat are the main causes of this problem? What measures could be taken to solve it?\n\nGive reasons for your answer and include any relevant examples from your own knowledge or experience."
+    },
+    {
+      "type": "Write", "level": "C1", "title": "IELTS Task 2: Living alone (two-part question)", "topic": "IELTS Writing Task 2 · Two-part question",
+      "text": "You should spend about 40 minutes on this task. Write at least 250 words.\n\nIn many countries, the number of people who live alone is increasing.\n\nWhy is this happening? Is this a positive or negative development?\n\nGive reasons for your answer and include any relevant examples from your own knowledge or experience."
+    },
+    {
+      "type": "Write", "level": "C1", "title": "IELTS Task 2: Funding for the arts (opinion)", "topic": "IELTS Writing Task 2 · Opinion",
+      "text": "You should spend about 40 minutes on this task. Write at least 250 words.\n\nSome people argue that governments should spend money on public services such as healthcare and education rather than on the arts, such as museums, theatres and music.\n\nTo what extent do you agree or disagree?\n\nGive reasons for your answer and include any relevant examples from your own knowledge or experience."
+    },
+    {
+      "type": "Write", "level": "C1", "title": "IELTS Task 2: International tourism (discussion)", "topic": "IELTS Writing Task 2 · Discussion",
+      "text": "You should spend about 40 minutes on this task. Write at least 250 words.\n\nSome people say that international tourism brings people from different cultures closer together. Others believe it damages local cultures and the environment.\n\nDiscuss both these views and give your own opinion.\n\nGive reasons for your answer and include any relevant examples from your own knowledge or experience."
+    }
+  ]
+}

@@ -1,0 +1,288 @@
+{
+  "format": "linguapath-seed",
+  "version": 1,
+  "description": "Russian Essentials (A1 → A2), month 2: Everyday life; Around town; Month 2 exam.",
+
+  "language": { "isoCode": "ru", "name": "Russian", "nativeName": "Русский", "ttsVoice": "ru-RU-SvetlanaNeural", "sttLocale": "ru-RU", "minLevel": "A1", "maxLevel": "C1" },
+
+  "courses": [
+    {
+      "title": "Russian Essentials (A1 → A2)",
+      "description": "Everyday Russian for beginners: read Cyrillic, introduce yourself, talk about family and daily life, get around town, talk about the past and make plans.",
+      "startLevel": "A1",
+      "endLevel": "A2",
+      "sortOrder": 1,
+      "modules": [
+        {
+          "title": "Everyday life",
+          "objective": "Use present-tense verbs, say where things are and order in a café.",
+          "level": "A1",
+          "monthNo": 2,
+          "lectures": [
+            {
+              "title": "Present tense: first conjugation",
+              "topic": "Grammar",
+              "objectives": "Conjugate common -ать verbs like читать, работать and знать.",
+              "minutes": 20,
+              "bodyHtml": "<h2>Verbs ending in -ать / -ять</h2><p>Remove <strong>-ть</strong> and add the ending. Example: <strong>читать</strong> (to read) → stem <em>чита-</em>.</p><table><thead><tr><th>Pronoun</th><th>Ending</th><th>читать</th></tr></thead><tbody><tr><td>я</td><td>-ю</td><td>читаю</td></tr><tr><td>ты</td><td>-ешь</td><td>читаешь</td></tr><tr><td>он / она</td><td>-ет</td><td>читает</td></tr><tr><td>мы</td><td>-ем</td><td>читаем</td></tr><tr><td>вы</td><td>-ете</td><td>читаете</td></tr><tr><td>они</td><td>-ют</td><td>читают</td></tr></tbody></table><p>Same pattern: <strong>работать</strong> (to work), <strong>знать</strong> (to know), <strong>делать</strong> (to do), <strong>понимать</strong> (to understand), <strong>гулять</strong> (to walk).</p><blockquote>Russian has one present tense: <em>я читаю</em> = I read / I am reading.</blockquote>",
+              "examples": [
+                { "text": "Я работаю в банке.", "translation": "I work in a bank." },
+                { "text": "Что ты делаешь?", "translation": "What are you doing?" },
+                { "text": "Мы не понимаем.", "translation": "We don't understand." }
+              ],
+              "vocabulary": [
+                { "word": "читать", "meaning": "to read", "pronunciation": "chi-TAT'", "partOfSpeech": "verb" },
+                { "word": "работать", "meaning": "to work", "pronunciation": "ra-BO-tat'", "partOfSpeech": "verb" },
+                { "word": "знать", "meaning": "to know", "pronunciation": "znat'", "partOfSpeech": "verb" },
+                { "word": "делать", "meaning": "to do, to make", "pronunciation": "DYE-lat'", "partOfSpeech": "verb" }
+              ],
+              "questions": [
+                { "type": "FillBlank", "skill": "Grammar", "stem": "Я ___ книгу. (читать)", "answers": [ "читаю" ] },
+                { "type": "MultipleChoice", "skill": "Grammar", "stem": "Что ты ___?", "options": [ { "text": "делаешь", "correct": true }, { "text": "делает" }, { "text": "делаю" } ] },
+                { "type": "FillBlank", "skill": "Grammar", "stem": "Они ___ в школе. (работать)", "answers": [ "работают" ] },
+                { "type": "Translate", "skill": "Reading", "stem": "Translate into English.", "prompt": "Я не знаю.", "answers": [ "I don't know.", "I do not know." ] },
+                { "type": "ListenChoose", "skill": "Listening", "stem": "Listen. Where does she work?", "prompt": "Она работает в банке.", "options": [ { "text": "in a bank", "correct": true }, { "text": "in a school" }, { "text": "in a shop" } ] }
+              ]
+            },
+            {
+              "title": "Present tense: second conjugation",
+              "topic": "Grammar",
+              "objectives": "Conjugate -ить verbs and say what you like doing with любить.",
+              "minutes": 20,
+              "bodyHtml": "<h2>Verbs ending in -ить</h2><p><strong>говорить</strong> (to speak) → stem <em>говор-</em>:</p><table><thead><tr><th>Pronoun</th><th>Ending</th><th>говорить</th></tr></thead><tbody><tr><td>я</td><td>-ю / -у</td><td>говорю</td></tr><tr><td>ты</td><td>-ишь</td><td>говоришь</td></tr><tr><td>он / она</td><td>-ит</td><td>говорит</td></tr><tr><td>мы</td><td>-им</td><td>говорим</td></tr><tr><td>вы</td><td>-ите</td><td>говорите</td></tr><tr><td>они</td><td>-ят / -ат</td><td>говорят</td></tr></tbody></table><h3>любить (to love / like)</h3><p>An extra <strong>л</strong> appears only in the я-form: <strong>я люблю</strong>, ты любишь, он любит…</p><p>Add an infinitive to say what you like doing: <em>Я люблю <strong>читать</strong>.</em> Or a noun: <em>Я люблю <strong>музыку</strong>.</em></p><p>Also: <strong>смотреть</strong> (to watch): смотрю, смотришь… · <strong>звонить</strong> (to call).</p>",
+              "examples": [
+                { "text": "Вы говорите по-английски?", "translation": "Do you speak English?" },
+                { "text": "Я люблю читать.", "translation": "I like reading." },
+                { "text": "Мы смотрим фильм.", "translation": "We're watching a film." }
+              ],
+              "vocabulary": [
+                { "word": "говорить", "meaning": "to speak, to say", "pronunciation": "ga-va-REET'", "partOfSpeech": "verb" },
+                { "word": "любить", "meaning": "to love, to like", "pronunciation": "lyu-BEET'", "partOfSpeech": "verb" },
+                { "word": "смотреть", "meaning": "to watch, to look", "pronunciation": "smat-RYET'", "partOfSpeech": "verb" },
+                { "word": "по-русски", "meaning": "in Russian", "pronunciation": "pa-RUS-ki", "partOfSpeech": "adverb" }
+              ],
+              "questions": [
+                { "type": "MultipleChoice", "skill": "Grammar", "stem": "Я ___ музыку.", "options": [ { "text": "люблю", "correct": true }, { "text": "любю" }, { "text": "любит" } ] },
+                { "type": "FillBlank", "skill": "Grammar", "stem": "Вы ___ по-русски? (говорить)", "answers": [ "говорите" ] },
+                { "type": "MultipleChoice", "skill": "Grammar", "stem": "Они ___ телевизор.", "options": [ { "text": "смотрят", "correct": true }, { "text": "смотрит" }, { "text": "смотрим" } ] },
+                { "type": "ListenChoose", "skill": "Listening", "stem": "Listen. What does he like doing?", "prompt": "Я люблю гулять в парке.", "options": [ { "text": "walking in the park", "correct": true }, { "text": "reading" }, { "text": "watching films" } ] },
+                { "ref": "ru-m2-speak-1", "type": "Speak", "skill": "Speaking", "points": 3, "stem": "Say what languages you speak. Say:", "prompt": "Я говорю по-английски и немного по-русски." }
+              ]
+            },
+            {
+              "title": "Where? The prepositional case",
+              "topic": "Grammar",
+              "objectives": "Say where you are with в / на + the prepositional case.",
+              "minutes": 20,
+              "bodyHtml": "<h2>Где? – в / на + -е</h2><p>To say <em>where</em> something is, use <strong>в</strong> (in) or <strong>на</strong> (on / at) and change the ending — usually to <strong>-е</strong>.</p><table><thead><tr><th>Noun</th><th>Where?</th></tr></thead><tbody><tr><td>Москва</td><td>в Москв<strong>е</strong></td></tr><tr><td>парк</td><td>в парк<strong>е</strong></td></tr><tr><td>школа</td><td>в школ<strong>е</strong></td></tr><tr><td>работа</td><td>на работ<strong>е</strong></td></tr><tr><td>Россия (ends in -ия)</td><td>в Росси<strong>и</strong></td></tr><tr><td>тетрадь (ends in -ь, fem.)</td><td>в тетрад<strong>и</strong></td></tr></tbody></table><h3>в or на?</h3><p><strong>в</strong> for enclosed places and cities; <strong>на</strong> for events, open spaces and some fixed words: <em>на работе, на почте, на улице, на концерте</em>.</p><p><em>Где ты живёшь? – Я живу в Москве.</em> (жить: живу, живёшь, живёт…)</p>",
+              "examples": [
+                { "text": "Я живу в Москве.", "translation": "I live in Moscow." },
+                { "text": "Папа на работе.", "translation": "Dad is at work." },
+                { "text": "Дети гуляют в парке.", "translation": "The children are walking in the park." }
+              ],
+              "vocabulary": [
+                { "word": "жить", "meaning": "to live (я живу, ты живёшь)", "pronunciation": "zhit'", "partOfSpeech": "verb" },
+                { "word": "работа", "meaning": "work, job", "pronunciation": "ra-BO-ta", "partOfSpeech": "noun" },
+                { "word": "парк", "meaning": "park", "pronunciation": "park", "partOfSpeech": "noun" },
+                { "word": "улица", "meaning": "street", "pronunciation": "U-li-tsa", "partOfSpeech": "noun" }
+              ],
+              "questions": [
+                { "type": "MultipleChoice", "skill": "Grammar", "stem": "Я живу в ___.", "options": [ { "text": "Москве", "correct": true }, { "text": "Москва" }, { "text": "Москву" } ] },
+                { "type": "MultipleChoice", "skill": "Grammar", "stem": "Мама ___ работе.", "options": [ { "text": "на", "correct": true }, { "text": "в" } ] },
+                { "type": "FillBlank", "skill": "Grammar", "stem": "Мы гуляем в ___. (парк)", "answers": [ "парке" ] },
+                { "type": "Translate", "skill": "Reading", "stem": "Translate into English.", "prompt": "Где ты живёшь?", "answers": [ "Where do you live?" ] },
+                { "type": "ListenChoose", "skill": "Listening", "stem": "Listen. Where is Anna?", "prompt": "Анна сейчас в школе, а Иван на работе.", "options": [ { "text": "at school", "correct": true }, { "text": "at work" }, { "text": "at home" } ] }
+              ]
+            },
+            {
+              "title": "In a café",
+              "topic": "Conversation",
+              "objectives": "Order food and drink politely and ask for the bill.",
+              "minutes": 15,
+              "bodyHtml": "<h2>Ordering</h2><ul><li>Официант: <em>Что вы будете?</em> / <em>Что будете заказывать?</em></li><li>Вы: <em><strong>Я буду</strong> чай и блины.</em> (I'll have…)</li><li><em><strong>Можно</strong> меню, пожалуйста?</em> (Can I have the menu?)</li><li><em><strong>Дайте</strong>, пожалуйста, кофе.</em> (Please give me a coffee.)</li></ul><h3>Feminine nouns change after \"want / will have\"</h3><p>The thing you order is the object (accusative case). Feminine <strong>-а → -у</strong>, <strong>-я → -ю</strong>:</p><p><em>каша → Я хочу каш<strong>у</strong>.</em> · <em>пицца → Я буду пицц<strong>у</strong>.</em></p><p>Masculine and neuter things don't change: <em>Я буду суп / салат / молоко.</em></p><h3>Paying</h3><p><em><strong>Счёт</strong>, пожалуйста!</em> (The bill, please!) · <em>Можно картой?</em> (Can I pay by card?)</p>",
+              "examples": [
+                { "text": "Я буду чай с лимоном.", "translation": "I'll have tea with lemon." },
+                { "text": "Можно меню, пожалуйста?", "translation": "Can I have the menu, please?" },
+                { "text": "Счёт, пожалуйста!", "translation": "The bill, please!" }
+              ],
+              "vocabulary": [
+                { "word": "пожалуйста", "meaning": "please; you're welcome", "pronunciation": "pa-ZHA-lus-ta", "partOfSpeech": "particle" },
+                { "word": "счёт", "meaning": "bill", "pronunciation": "shchyot", "partOfSpeech": "noun" },
+                { "word": "блины", "meaning": "pancakes (Russian crêpes)", "pronunciation": "bli-NY", "partOfSpeech": "noun (plural)" },
+                { "word": "хотеть", "meaning": "to want (я хочу, ты хочешь)", "pronunciation": "kha-TYET'", "partOfSpeech": "verb" }
+              ],
+              "questions": [
+                { "type": "MultipleChoice", "skill": "Grammar", "stem": "Я хочу ___. (pizza)", "options": [ { "text": "пиццу", "correct": true }, { "text": "пицца" }, { "text": "пицце" } ] },
+                { "type": "FillBlank", "skill": "Vocabulary", "stem": "___, пожалуйста! (The bill)", "answers": [ "Счёт", "Счет" ] },
+                { "type": "MultipleChoice", "skill": "Vocabulary", "stem": "\"Я буду суп\" in a café means…", "options": [ { "text": "I'll have the soup.", "correct": true }, { "text": "I will be soup." }, { "text": "I made soup." } ] },
+                { "type": "ListenChoose", "skill": "Listening", "stem": "Listen. What does the customer order?", "prompt": "Я буду блины и чай с лимоном.", "options": [ { "text": "pancakes and tea with lemon", "correct": true }, { "text": "soup and coffee" }, { "text": "pizza and juice" } ] },
+                { "type": "Speak", "skill": "Speaking", "points": 3, "stem": "Order in a café. Say:", "prompt": "Можно меню, пожалуйста? Я буду чай и блины." }
+              ]
+            },
+            {
+              "title": "Tea in Russia",
+              "topic": "Culture",
+              "objectives": "Learn about Russian tea traditions.",
+              "minutes": 10,
+              "isCore": false,
+              "bodyHtml": "<h2>Чай – more than a drink</h2><p>Russians drink a lot of tea, usually black, often with lemon, sugar or jam (<em>варенье</em>). Inviting someone <strong>на чай</strong> (for tea) means a friendly chat with sweets and snacks.</p><p>The traditional <strong>самовар</strong> is a large metal urn for heating water. Today it's mostly used for special occasions.</p>",
+              "examples": [
+                { "text": "Приходи к нам на чай!", "translation": "Come over to ours for tea!" },
+                { "text": "Хочешь чаю с вареньем?", "translation": "Would you like some tea with jam?" }
+              ],
+              "vocabulary": [
+                { "word": "варенье", "meaning": "jam (whole-fruit preserve)", "pronunciation": "va-RYE-nye", "partOfSpeech": "noun" },
+                { "word": "самовар", "meaning": "samovar (tea urn)", "pronunciation": "sa-ma-VAR", "partOfSpeech": "noun" }
+              ],
+              "questions": [
+                { "type": "MultipleChoice", "skill": "Reading", "stem": "A \"самовар\" is used to…", "options": [ { "text": "heat water for tea", "correct": true }, { "text": "cook soup" }, { "text": "keep jam" } ] },
+                { "type": "TrueFalse", "skill": "Reading", "stem": "Being invited \"на чай\" usually means a friendly visit with tea and sweets.", "answers": [ "True" ] }
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Around town",
+          "objective": "Use the accusative, say where you are going, tell the time and go shopping.",
+          "level": "A2",
+          "monthNo": 2,
+          "lectures": [
+            {
+              "title": "The accusative case: objects",
+              "topic": "Grammar",
+              "objectives": "Change feminine nouns after verbs like читать, видеть and покупать.",
+              "minutes": 20,
+              "bodyHtml": "<h2>What do you read / see / buy?</h2><p>The direct object of a verb is in the <strong>accusative</strong>. For things, only feminine nouns change:</p><table><thead><tr><th>Gender</th><th>Nominative</th><th>Accusative</th></tr></thead><tbody><tr><td>masculine (thing)</td><td>журнал</td><td>журнал (no change)</td></tr><tr><td>neuter</td><td>письмо</td><td>письмо (no change)</td></tr><tr><td>feminine -а</td><td>книга</td><td>книг<strong>у</strong></td></tr><tr><td>feminine -я</td><td>песня</td><td>песн<strong>ю</strong></td></tr><tr><td>feminine -ь</td><td>тетрадь</td><td>тетрадь (no change)</td></tr></tbody></table><p><em>Я читаю книг<strong>у</strong>. Она слушает музык<strong>у</strong>. Мы покупаем хлеб.</em></p><p>Pronouns: я → <strong>меня</strong>, ты → <strong>тебя</strong>, он → <strong>его</strong>, она → <strong>её</strong>: <em>Я тебя люблю.</em></p>",
+              "examples": [
+                { "text": "Я читаю интересную книгу.", "translation": "I'm reading an interesting book." },
+                { "text": "Она слушает музыку.", "translation": "She's listening to music." },
+                { "text": "Ты меня понимаешь?", "translation": "Do you understand me?" }
+              ],
+              "vocabulary": [
+                { "word": "покупать", "meaning": "to buy", "pronunciation": "pa-ku-PAT'", "partOfSpeech": "verb" },
+                { "word": "слушать", "meaning": "to listen (to)", "pronunciation": "SLU-shat'", "partOfSpeech": "verb" },
+                { "word": "музыка", "meaning": "music", "pronunciation": "MU-zy-ka", "partOfSpeech": "noun" },
+                { "word": "хлеб", "meaning": "bread", "pronunciation": "khlyep", "partOfSpeech": "noun" }
+              ],
+              "questions": [
+                { "type": "MultipleChoice", "skill": "Grammar", "stem": "Она слушает ___.", "options": [ { "text": "музыку", "correct": true }, { "text": "музыка" }, { "text": "музыке" } ] },
+                { "type": "MultipleChoice", "skill": "Grammar", "stem": "Мы покупаем ___.", "options": [ { "text": "хлеб", "correct": true }, { "text": "хлебу" }, { "text": "хлеба" } ] },
+                { "type": "FillBlank", "skill": "Grammar", "stem": "Я читаю ___. (книга)", "answers": [ "книгу" ] },
+                { "type": "Translate", "skill": "Reading", "stem": "Translate into English.", "prompt": "Ты меня понимаешь?", "answers": [ "Do you understand me?" ] },
+                { "type": "ListenChoose", "skill": "Listening", "stem": "Listen. What is he buying?", "prompt": "Я покупаю хлеб и воду.", "options": [ { "text": "bread and water", "correct": true }, { "text": "bread and milk" }, { "text": "juice and water" } ] }
+              ]
+            },
+            {
+              "title": "Where to? Going places and directions",
+              "topic": "Conversation",
+              "objectives": "Use куда + в / на + accusative, идти vs ехать, and give directions.",
+              "minutes": 20,
+              "bodyHtml": "<h2>Где? vs Куда?</h2><p><strong>Где?</strong> (where, location) → prepositional: <em>в школ<strong>е</strong></em>.<br><strong>Куда?</strong> (where to, direction) → accusative: <em>в школ<strong>у</strong></em>.</p><h3>On foot or by transport?</h3><table><thead><tr><th></th><th>идти (on foot)</th><th>ехать (by vehicle)</th></tr></thead><tbody><tr><td>я</td><td>иду</td><td>еду</td></tr><tr><td>ты</td><td>идёшь</td><td>едешь</td></tr><tr><td>он / она</td><td>идёт</td><td>едет</td></tr><tr><td>мы</td><td>идём</td><td>едем</td></tr><tr><td>они</td><td>идут</td><td>едут</td></tr></tbody></table><p><em>Я иду в магазин.</em> · <em>Мы едем в Петербург.</em></p><h3>Directions</h3><p><strong>прямо</strong> (straight on), <strong>налево</strong> (to the left), <strong>направо</strong> (to the right), <strong>рядом</strong> (nearby), <strong>напротив</strong> (opposite).</p><p><em>Извините, как пройти к метро? – Идите прямо, потом налево.</em></p>",
+              "examples": [
+                { "text": "Куда ты идёшь? – Я иду в магазин.", "translation": "Where are you going? – I'm going to the shop." },
+                { "text": "Завтра мы едем в Петербург.", "translation": "Tomorrow we're going to St Petersburg." },
+                { "text": "Идите прямо, потом направо.", "translation": "Go straight on, then right." }
+              ],
+              "vocabulary": [
+                { "word": "куда", "meaning": "where to", "pronunciation": "ku-DA", "partOfSpeech": "question word" },
+                { "word": "идти", "meaning": "to go (on foot)", "pronunciation": "it-TEE", "partOfSpeech": "verb" },
+                { "word": "ехать", "meaning": "to go (by transport)", "pronunciation": "YE-khat'", "partOfSpeech": "verb" },
+                { "word": "налево / направо", "meaning": "to the left / to the right", "pronunciation": "na-LYE-va / na-PRA-va", "partOfSpeech": "adverb" }
+              ],
+              "questions": [
+                { "type": "MultipleChoice", "skill": "Grammar", "stem": "___ ты идёшь? – В парк.", "options": [ { "text": "Куда", "correct": true }, { "text": "Где" }, { "text": "Кто" } ] },
+                { "type": "MultipleChoice", "skill": "Grammar", "stem": "Я иду в ___. (to school)", "options": [ { "text": "школу", "correct": true }, { "text": "школе" }, { "text": "школа" } ] },
+                { "type": "MultipleChoice", "skill": "Grammar", "stem": "We're going to Moscow by train: Мы ___ в Москву.", "options": [ { "text": "едем", "correct": true }, { "text": "идём" }, { "text": "идут" } ] },
+                { "type": "MatchPairs", "skill": "Vocabulary", "stem": "Match the directions.", "pairs": { "прямо": "straight on", "налево": "to the left", "направо": "to the right", "напротив": "opposite" } },
+                { "ref": "ru-m2-speak-2", "type": "Speak", "skill": "Speaking", "points": 3, "stem": "Ask the way to the metro. Say:", "prompt": "Извините, как пройти к метро?" }
+              ]
+            },
+            {
+              "title": "Time and days of the week",
+              "topic": "Vocabulary",
+              "objectives": "Ask and tell the time and say on which day something happens.",
+              "minutes": 15,
+              "bodyHtml": "<h2>Который час?</h2><p>Also: <strong>Сколько времени?</strong> The word for \"hour\" changes with the number:</p><ul><li>1: <em>час</em> (Сейчас час.)</li><li>2-4: <em>часа</em> (Сейчас три часа.)</li><li>5-12: <em>часов</em> (Сейчас семь часов.)</li></ul><p>At what time? <strong>в</strong> + time: <em>в восемь часов</em>.</p><h3>Days: в + accusative</h3><table><tbody><tr><td>в понедельник</td><td>on Monday</td></tr><tr><td>во вторник</td><td>on Tuesday</td></tr><tr><td>в среду</td><td>on Wednesday</td></tr><tr><td>в четверг</td><td>on Thursday</td></tr><tr><td>в пятницу</td><td>on Friday</td></tr><tr><td>в субботу</td><td>on Saturday</td></tr><tr><td>в воскресенье</td><td>on Sunday</td></tr></tbody></table><p>Days aren't capitalised in Russian.</p>",
+              "examples": [
+                { "text": "Который час? – Сейчас три часа.", "translation": "What time is it? – It's three o'clock." },
+                { "text": "Урок в восемь часов.", "translation": "The lesson is at eight o'clock." },
+                { "text": "В субботу я отдыхаю.", "translation": "On Saturday I rest." }
+              ],
+              "vocabulary": [
+                { "word": "час", "meaning": "hour; o'clock", "pronunciation": "chas", "partOfSpeech": "noun" },
+                { "word": "сейчас", "meaning": "now", "pronunciation": "si-CHAS", "partOfSpeech": "adverb" },
+                { "word": "понедельник", "meaning": "Monday", "pronunciation": "pa-ni-DYEL'-nik", "partOfSpeech": "noun" },
+                { "word": "суббота", "meaning": "Saturday", "pronunciation": "su-BO-ta", "partOfSpeech": "noun" }
+              ],
+              "questions": [
+                { "type": "MultipleChoice", "skill": "Grammar", "stem": "Сейчас пять ___.", "options": [ { "text": "часов", "correct": true }, { "text": "часа" }, { "text": "час" } ] },
+                { "type": "MultipleChoice", "skill": "Grammar", "stem": "Сейчас два ___.", "options": [ { "text": "часа", "correct": true }, { "text": "часов" }, { "text": "час" } ] },
+                { "type": "FillBlank", "skill": "Grammar", "stem": "В ___ я отдыхаю. (Saturday)", "answers": [ "субботу" ] },
+                { "type": "ListenChoose", "skill": "Listening", "stem": "Listen. When is the meeting?", "prompt": "Встреча в пятницу в десять часов.", "options": [ { "text": "Friday at 10", "correct": true }, { "text": "Thursday at 10" }, { "text": "Friday at 2" } ] },
+                { "type": "MatchPairs", "skill": "Vocabulary", "stem": "Match the days.", "pairs": { "среда": "Wednesday", "четверг": "Thursday", "пятница": "Friday", "воскресенье": "Sunday" } }
+              ]
+            },
+            {
+              "title": "Shopping: how much is it?",
+              "topic": "Conversation",
+              "objectives": "Ask prices and understand рубль / рубля / рублей.",
+              "minutes": 15,
+              "bodyHtml": "<h2>Сколько стоит?</h2><ul><li><em><strong>Сколько стоит</strong> эта куртка?</em> (How much is this jacket?)</li><li><em><strong>Сколько стоят</strong> эти яблоки?</em> (plural)</li><li><em>Дайте, пожалуйста, килограмм яблок.</em></li><li><em>Можно посмотреть?</em> (Can I have a look?)</li><li><em>Я возьму.</em> (I'll take it.)</li></ul><h3>Roubles</h3><p>Like hours, <em>рубль</em> changes with the number:</p><ul><li>1, 21, 31…: <strong>рубль</strong></li><li>2-4, 22-24…: <strong>рубля</strong></li><li>5-20, 25-30…: <strong>рублей</strong></li></ul><p><em>Это стоит сто рублей.</em> (100 roubles)</p><p>Numbers: 30 тридцать, 40 сорок, 50 пятьдесят, 100 сто, 500 пятьсот, 1000 тысяча.</p>",
+              "examples": [
+                { "text": "Сколько стоит эта куртка?", "translation": "How much is this jacket?" },
+                { "text": "Это стоит пятьсот рублей.", "translation": "It costs five hundred roubles." },
+                { "text": "Хорошо, я возьму.", "translation": "OK, I'll take it." }
+              ],
+              "vocabulary": [
+                { "word": "стоить", "meaning": "to cost", "pronunciation": "STO-it'", "partOfSpeech": "verb" },
+                { "word": "рубль", "meaning": "rouble", "pronunciation": "rubl'", "partOfSpeech": "noun" },
+                { "word": "магазин", "meaning": "shop", "pronunciation": "ma-ga-ZEEN", "partOfSpeech": "noun" },
+                { "word": "дорого / дёшево", "meaning": "expensive / cheap", "pronunciation": "DO-ra-ga / DYO-shi-va", "partOfSpeech": "adverb" }
+              ],
+              "questions": [
+                { "type": "MultipleChoice", "skill": "Grammar", "stem": "Это стоит три ___.", "options": [ { "text": "рубля", "correct": true }, { "text": "рублей" }, { "text": "рубль" } ] },
+                { "type": "MultipleChoice", "skill": "Grammar", "stem": "Это стоит сто ___.", "options": [ { "text": "рублей", "correct": true }, { "text": "рубля" }, { "text": "рубль" } ] },
+                { "type": "FillBlank", "skill": "Vocabulary", "stem": "___ стоит эта книга? (How much)", "answers": [ "Сколько" ] },
+                { "type": "ListenChoose", "skill": "Listening", "stem": "Listen. How much is the jacket?", "prompt": "Эта куртка стоит две тысячи рублей.", "options": [ { "text": "2000 roubles", "correct": true }, { "text": "200 roubles" }, { "text": "1000 roubles" } ] },
+                { "ref": "ru-m2-write-1", "type": "Writing", "skill": "Writing", "points": 5, "stem": "Write 5-6 sentences in Russian about your week: what you do on two different days (в понедельник…, в субботу…), at what time, and where you go (Я иду / еду в…)." }
+              ]
+            },
+            {
+              "title": "The Moscow metro",
+              "topic": "Culture",
+              "objectives": "Understand basic metro vocabulary and announcements.",
+              "minutes": 10,
+              "isCore": false,
+              "bodyHtml": "<h2>Метро</h2><p>The Moscow metro is famous for its beautiful stations and trains every 1-2 minutes at peak times. You pay with a card at the barrier.</p><ul><li><strong>станция</strong> – station; <strong>переход</strong> – transfer passage</li><li><strong>выход в город</strong> – exit to the city</li><li><em>Осторожно, двери закрываются!</em> – Careful, the doors are closing!</li><li><em>Следующая станция…</em> – Next station…</li></ul>",
+              "examples": [ { "text": "Осторожно, двери закрываются!", "translation": "Careful, the doors are closing!" } ],
+              "vocabulary": [
+                { "word": "станция", "meaning": "station", "pronunciation": "STAN-tsi-ya", "partOfSpeech": "noun" },
+                { "word": "выход", "meaning": "exit", "pronunciation": "VY-khat", "partOfSpeech": "noun" }
+              ],
+              "questions": [
+                { "type": "MultipleChoice", "skill": "Vocabulary", "stem": "\"выход\" means…", "options": [ { "text": "exit", "correct": true }, { "text": "entrance" }, { "text": "ticket" } ] },
+                { "type": "ListenChoose", "skill": "Listening", "stem": "Listen. What is the announcement about?", "prompt": "Осторожно, двери закрываются!", "options": [ { "text": "The doors are closing.", "correct": true }, { "text": "The next station." }, { "text": "The train is late." } ] }
+              ]
+            }
+          ]
+        }
+      ],
+      "exams": [
+        {
+          "title": "Month 2 exam: Everyday life and around town",
+          "monthNo": 2,
+          "timeLimitMinutes": 35,
+          "instructions": "Answer every section. Speaking and writing answers are checked by a teacher (or AI when confident).",
+          "sections": [
+            { "title": "Vocabulary", "skill": "Vocabulary", "count": 5 },
+            { "title": "Grammar", "skill": "Grammar", "count": 7 },
+            { "title": "Reading", "skill": "Reading", "count": 3 },
+            { "title": "Listening", "skill": "Listening", "count": 4 },
+            { "title": "Speaking", "questions": [ "ru-m2-speak-1", "ru-m2-speak-2" ] },
+            { "title": "Writing", "questions": [ "ru-m2-write-1" ] }
+          ]
+        }
+      ]
+    }
+  ]
+}

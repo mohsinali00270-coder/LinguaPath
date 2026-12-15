@@ -1,0 +1,54 @@
+{
+  "format": "linguapath-seed",
+  "version": 1,
+  "description": "English: publishes the language, adds placement questions (A1-C1) and feed posts. Upload this first.",
+
+  "language": {
+    "isoCode": "en",
+    "name": "English",
+    "nativeName": "English",
+    "direction": "Ltr",
+    "ttsVoice": "en-US-JennyNeural",
+    "sttLocale": "en-US",
+    "minLevel": "A1",
+    "maxLevel": "C1",
+    "status": "Published"
+  },
+
+  "placementQuestions": [
+    { "type": "MultipleChoice", "level": "A1", "skill": "Grammar", "difficulty": 1, "stem": "She ___ from Pakistan.", "options": [ { "text": "is", "correct": true }, { "text": "are" }, { "text": "am" } ] },
+    { "type": "MultipleChoice", "level": "A1", "skill": "Vocabulary", "difficulty": 1, "stem": "Which word is a day of the week?", "options": [ { "text": "Tuesday", "correct": true }, { "text": "January" }, { "text": "Summer" } ] },
+    { "type": "MultipleChoice", "level": "A1", "skill": "Grammar", "difficulty": 1, "stem": "I ___ two brothers.", "options": [ { "text": "have", "correct": true }, { "text": "has" }, { "text": "am" } ] },
+
+    { "type": "MultipleChoice", "level": "A2", "skill": "Grammar", "difficulty": 2, "stem": "Yesterday we ___ to the beach.", "options": [ { "text": "went", "correct": true }, { "text": "go" }, { "text": "have gone" } ] },
+    { "type": "MultipleChoice", "level": "A2", "skill": "Grammar", "difficulty": 2, "stem": "This bag is ___ than that one.", "options": [ { "text": "cheaper", "correct": true }, { "text": "more cheap" }, { "text": "cheapest" } ] },
+    { "type": "MultipleChoice", "level": "A2", "skill": "Vocabulary", "difficulty": 2, "stem": "\"Could you turn ___ the music? It's too loud.\"", "options": [ { "text": "down", "correct": true }, { "text": "up" }, { "text": "on" } ] },
+
+    { "type": "MultipleChoice", "level": "B1", "skill": "Grammar", "difficulty": 3, "stem": "I ___ in this city since 2019.", "options": [ { "text": "have lived", "correct": true }, { "text": "live" }, { "text": "am living" } ] },
+    { "type": "MultipleChoice", "level": "B1", "skill": "Grammar", "difficulty": 3, "stem": "If it rains tomorrow, we ___ the match.", "options": [ { "text": "will cancel", "correct": true }, { "text": "would cancel" }, { "text": "cancelled" } ] },
+    { "type": "MultipleChoice", "level": "B1", "skill": "Vocabulary", "difficulty": 3, "stem": "\"I'm looking forward ___ you.\"", "options": [ { "text": "to seeing", "correct": true }, { "text": "to see" }, { "text": "seeing" } ] },
+
+    { "type": "MultipleChoice", "level": "B2", "skill": "Grammar", "difficulty": 4, "stem": "If I ___ about the traffic, I would have left earlier.", "options": [ { "text": "had known", "correct": true }, { "text": "knew" }, { "text": "would know" } ] },
+    { "type": "MultipleChoice", "level": "B2", "skill": "Grammar", "difficulty": 4, "stem": "The report ___ by the end of the week.", "options": [ { "text": "will have been finished", "correct": true }, { "text": "will finish" }, { "text": "has finished" } ] },
+    { "type": "MultipleChoice", "level": "B2", "skill": "Vocabulary", "difficulty": 4, "stem": "Choose the closest meaning of \"reluctant\".", "options": [ { "text": "unwilling", "correct": true }, { "text": "eager" }, { "text": "careless" } ] },
+
+    { "type": "MultipleChoice", "level": "C1", "skill": "Grammar", "difficulty": 5, "stem": "___ had I arrived than the phone rang.", "options": [ { "text": "No sooner", "correct": true }, { "text": "Hardly" }, { "text": "As soon as" } ] },
+    { "type": "MultipleChoice", "level": "C1", "skill": "Vocabulary", "difficulty": 5, "stem": "The findings ___ the theory that sleep improves memory.", "options": [ { "text": "corroborate", "correct": true }, { "text": "collaborate" }, { "text": "corrode" } ] },
+    { "type": "MultipleChoice", "level": "C1", "skill": "Vocabulary", "difficulty": 5, "stem": "Which word best completes: \"The government's response was widely criticised as ___ and slow.\"", "options": [ { "text": "inadequate", "correct": true }, { "text": "inevitable" }, { "text": "indifferent to" } ] }
+  ],
+
+  "posts": [
+    { "type": "Tip", "level": "A2", "title": "Speak from day one", "tags": "speaking,habits", "pinned": true,
+      "body": "You don't need perfect grammar to start speaking. Say short sentences aloud every day: describe what you are doing, what you see and how you feel. Five minutes of daily speaking beats one hour a week." },
+    { "type": "Tip", "level": "B1", "title": "Shadowing: copy a native speaker", "tags": "speaking,pronunciation",
+      "body": "Play a short audio clip, pause after each sentence and repeat it with the same rhythm and intonation. Record yourself and compare. Shadowing trains your mouth and your ear at the same time." },
+    { "type": "Tip", "level": "B1", "title": "IELTS: know the four parts", "tags": "ielts,exam",
+      "body": "IELTS has four parts: Listening (about 30 minutes), Reading (60 minutes), Writing (60 minutes) and Speaking (11-14 minutes). Listening, Reading and Writing are taken on the same day; Speaking can be on a different day." },
+    { "type": "Tip", "level": "B2", "title": "IELTS Writing: answer the question you were asked", "tags": "ielts,writing",
+      "body": "Before you write Task 2, underline the topic and the instruction (agree/disagree, discuss both views, advantages and disadvantages). Many essays lose marks for Task Response because they discuss the topic but not the exact question." },
+    { "type": "WordOfTheDay", "level": "B2", "title": "Word of the day: substantial", "tags": "vocabulary,ielts",
+      "body": "substantial (adjective) = large in amount or importance. \"There was a substantial increase in sales between 2010 and 2020.\" Useful in IELTS Writing Task 1 instead of \"big\"." },
+    { "type": "CulturalNote", "level": "A2", "title": "Small talk about the weather", "tags": "culture,conversation",
+      "body": "In the UK, talking about the weather is a friendly way to start a conversation with a stranger or a colleague. \"Lovely day, isn't it?\" is not really about the weather; it's an invitation to chat." }
+  ]
+}

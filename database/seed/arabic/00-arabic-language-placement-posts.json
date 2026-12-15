@@ -1,0 +1,55 @@
+{
+  "format": "linguapath-seed",
+  "version": 1,
+  "description": "Arabic (Modern Standard): publishes the language (it ships as Coming soon), adds placement questions (A1-C1) and feed posts. Upload this first.",
+
+  "language": {
+    "isoCode": "ar",
+    "name": "Arabic",
+    "nativeName": "العربية",
+    "direction": "Rtl",
+    "ttsVoice": "ar-SA-ZariyahNeural",
+    "sttLocale": "ar-SA",
+    "minLevel": "A1",
+    "maxLevel": "C1",
+    "status": "Published",
+    "sortOrder": 2
+  },
+
+  "placementQuestions": [
+    { "type": "MultipleChoice", "level": "A1", "skill": "Vocabulary", "difficulty": 1, "stem": "\"شكرا\" (shukran) means…", "options": [ { "text": "thank you", "correct": true }, { "text": "hello" }, { "text": "please" } ] },
+    { "type": "MultipleChoice", "level": "A1", "skill": "Vocabulary", "difficulty": 1, "stem": "Someone says \"السلام عليكم\". You answer…", "options": [ { "text": "وعليكم السلام", "correct": true }, { "text": "مع السلامة" }, { "text": "صباح النور" } ] },
+    { "type": "MultipleChoice", "level": "A1", "skill": "Grammar", "difficulty": 1, "stem": "هذه ___ . (This is a car.)", "options": [ { "text": "سيارة", "correct": true }, { "text": "كتاب" }, { "text": "بيت" } ] },
+
+    { "type": "MultipleChoice", "level": "A2", "skill": "Grammar", "difficulty": 2, "stem": "أمس ___ إلى السوق. (Yesterday I went to the market.)", "options": [ { "text": "ذهبت", "correct": true }, { "text": "أذهب" }, { "text": "سأذهب" } ] },
+    { "type": "MultipleChoice", "level": "A2", "skill": "Grammar", "difficulty": 2, "stem": "البنت ___ . (The girl is tall.)", "options": [ { "text": "طويلة", "correct": true }, { "text": "طويل" }, { "text": "الطويل" } ] },
+    { "type": "MultipleChoice", "level": "A2", "skill": "Grammar", "difficulty": 2, "stem": "\"my book\" is…", "options": [ { "text": "كتابي", "correct": true }, { "text": "كتابك" }, { "text": "كتابه" } ] },
+
+    { "type": "MultipleChoice", "level": "B1", "skill": "Grammar", "difficulty": 3, "stem": "لم ___ الواجب بعد. (I haven't written the homework yet.)", "options": [ { "text": "أكتب", "correct": true }, { "text": "كتبت" }, { "text": "سأكتب" } ] },
+    { "type": "MultipleChoice", "level": "B1", "skill": "Grammar", "difficulty": 3, "stem": "رأيت ثلاثة ___ . (I saw three students.)", "options": [ { "text": "طلاب", "correct": true }, { "text": "طالب" }, { "text": "طالبا" } ] },
+    { "type": "MultipleChoice", "level": "B1", "skill": "Vocabulary", "difficulty": 3, "stem": "\"على الرغم من\" means…", "options": [ { "text": "despite", "correct": true }, { "text": "because of" }, { "text": "instead of" } ] },
+
+    { "type": "MultipleChoice", "level": "B2", "skill": "Grammar", "difficulty": 4, "stem": "لو ___ الوقت لسافرت. (If I had the time, I would travel.)", "options": [ { "text": "كان عندي", "correct": true }, { "text": "يكون عندي" }, { "text": "سيكون عندي" } ] },
+    { "type": "MultipleChoice", "level": "B2", "skill": "Grammar", "difficulty": 4, "stem": "كُتبت الرسالة ___ المدير.", "options": [ { "text": "من قبل", "correct": true }, { "text": "بعد" }, { "text": "عند" } ] },
+    { "type": "MultipleChoice", "level": "B2", "skill": "Vocabulary", "difficulty": 4, "stem": "\"بالإضافة إلى ذلك\" means…", "options": [ { "text": "in addition to that", "correct": true }, { "text": "on the contrary" }, { "text": "as a result" } ] },
+
+    { "type": "MultipleChoice", "level": "C1", "skill": "Vocabulary", "difficulty": 5, "stem": "\"اللي فات مات\" / \"ما فات مات\" means…", "options": [ { "text": "Let bygones be bygones.", "correct": true }, { "text": "Time is money." }, { "text": "Better late than never." } ] },
+    { "type": "MultipleChoice", "level": "C1", "skill": "Grammar", "difficulty": 5, "stem": "إنّ ___ مجتهدون. (Indeed, the students are hard-working.)", "options": [ { "text": "الطلابَ", "correct": true }, { "text": "الطلابُ" }, { "text": "الطلابِ" } ] },
+    { "type": "MultipleChoice", "level": "C1", "skill": "Vocabulary", "difficulty": 5, "stem": "\"الصبر مفتاح الفرج\" means…", "options": [ { "text": "Patience is the key to relief.", "correct": true }, { "text": "Silence is golden." }, { "text": "Knowledge is power." } ] }
+  ],
+
+  "posts": [
+    { "type": "Tip", "level": "A1", "title": "Right to left, but numbers left to right", "tags": "reading,alphabet", "pinned": true,
+      "body": "Arabic is written and read from right to left. Numbers, however, are written left to right: ٢٠٢٦ is 2026. Many Arab countries use these Arabic-Indic digits (٠١٢٣٤٥٦٧٨٩); North Africa mostly uses 0-9." },
+    { "type": "Tip", "level": "A1", "title": "Learn the four shapes", "tags": "alphabet",
+      "body": "Most letters change shape depending on where they are in a word: alone, at the start, in the middle or at the end. ب ← بـ ـبـ ـب. The core of the letter stays the same, so focus on the dots and the main stroke." },
+    { "type": "WordOfTheDay", "level": "A1", "title": "Word of the day: إن شاء الله", "tags": "vocabulary,culture",
+      "body": "إن شاء الله (in shaa' allaah) means \"if God wills\". You'll hear it whenever people talk about the future: \"أراك غدا إن شاء الله\" (See you tomorrow, God willing). Christians and Muslims alike use it." },
+    { "type": "CulturalNote", "level": "A1", "title": "Fusha and dialects", "tags": "culture,dialects",
+      "body": "Modern Standard Arabic (الفصحى) is used in books, news and formal speech across the Arab world. At home, people speak dialects (Egyptian, Levantine, Gulf, Moroccan…). Learning MSA lets you read everywhere and understand the news; dialects come more easily after." },
+    { "type": "CulturalNote", "level": "A2", "title": "Hospitality and Arabic coffee", "tags": "culture",
+      "body": "Guests are often welcomed with Arabic coffee (قهوة عربية) and dates. Take the small cup with your right hand. To say you've had enough, gently shake the cup from side to side when you hand it back." },
+    { "type": "Tip", "level": "A2", "title": "Roots: three letters, many words", "tags": "vocabulary,grammar",
+      "body": "Most Arabic words grow from a three-letter root. From ك ت ب (writing) come كتب (he wrote), كاتب (writer), كتاب (book), مكتب (office, desk) and مكتبة (library). Spotting roots makes new words much easier to guess." }
+  ]
+}

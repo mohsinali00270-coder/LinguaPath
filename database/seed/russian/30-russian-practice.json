@@ -1,0 +1,94 @@
+{
+  "format": "linguapath-seed",
+  "version": 1,
+  "description": "Russian practice library (A1-B1): reading passages with comprehension questions, writing tasks, speaking (shadowing) sentences and dictations that match the Russian Essentials course.",
+
+  "language": { "isoCode": "ru", "name": "Russian", "nativeName": "Русский", "ttsVoice": "ru-RU-SvetlanaNeural", "sttLocale": "ru-RU", "minLevel": "A1", "maxLevel": "C1" },
+
+  "practice": [
+    {
+      "type": "Read", "level": "A1", "title": "Меня зовут Олег", "topic": "Introductions",
+      "text": "Привет! Меня зовут Олег. Мне двадцать пять лет. Я живу в Новосибирске. Я инженер и работаю в большой компании. У меня есть жена и дочь. Жену зовут Марина, она врач. Дочери три года. Вечером я люблю читать и гулять в парке.",
+      "translation": "Hi! My name is Oleg. I'm twenty-five. I live in Novosibirsk. I'm an engineer and I work in a big company. I have a wife and a daughter. My wife's name is Marina; she's a doctor. My daughter is three. In the evening I like reading and walking in the park.",
+      "questions": [
+        { "question": "Где живёт Олег?", "options": [ "В Москве", "В Новосибирске", "В Казани" ], "correct": 1 },
+        { "question": "Кто Марина?", "options": [ "Врач", "Инженер", "Учитель" ], "correct": 0 },
+        { "question": "Сколько лет дочери?", "options": [ "Пять", "Двадцать пять", "Три" ], "correct": 2 }
+      ]
+    },
+    {
+      "type": "Read", "level": "A1", "title": "Моя квартира", "topic": "Home",
+      "text": "Это моя квартира. Она небольшая, но удобная. Здесь есть комната, кухня и ванная. В комнате стоят диван, стол и шкаф. На кухне есть холодильник. Окно большое, поэтому в комнате светло. Квартира на пятом этаже, и в доме есть лифт.",
+      "translation": "This is my flat. It's not big, but it's comfortable. There's a room, a kitchen and a bathroom. In the room there's a sofa, a table and a wardrobe. In the kitchen there's a fridge. The window is big, so the room is bright. The flat is on the fifth floor, and the building has a lift.",
+      "questions": [
+        { "question": "Какая квартира?", "options": [ "Большая и старая", "Небольшая, но удобная", "Тёмная" ], "correct": 1 },
+        { "question": "Почему в комнате светло?", "options": [ "Там много ламп.", "Окно большое.", "Квартира на первом этаже." ], "correct": 1 },
+        { "question": "Что есть в доме?", "options": [ "Лифт", "Гараж", "Бассейн" ], "correct": 0 }
+      ]
+    },
+    {
+      "type": "Read", "level": "A2", "title": "Выходные в Петербурге", "topic": "Travel",
+      "text": "В прошлую субботу мы с другом ездили в Петербург на поезде. Мы приехали рано утром и сначала пошли в Эрмитаж. Там было очень много людей, но музей нам очень понравился. Потом мы гуляли по Невскому проспекту и обедали в маленьком кафе. Вечером пошёл дождь, поэтому мы вернулись в гостиницу. Мы устали, но были очень довольны.",
+      "translation": "Last Saturday my friend and I went to St Petersburg by train. We arrived early in the morning and first went to the Hermitage. There were a lot of people, but we really liked the museum. Then we walked along Nevsky Prospect and had lunch in a little café. In the evening it started to rain, so we went back to the hotel. We were tired but very pleased.",
+      "questions": [
+        { "question": "Как они ездили в Петербург?", "options": [ "На машине", "На поезде", "На самолёте" ], "correct": 1 },
+        { "question": "Куда они пошли сначала?", "options": [ "В Эрмитаж", "В кафе", "В гостиницу" ], "correct": 0 },
+        { "question": "Почему они вернулись в гостиницу?", "options": [ "Они хотели спать.", "Музей закрылся.", "Пошёл дождь." ], "correct": 2 }
+      ]
+    },
+    {
+      "type": "Read", "level": "A2", "title": "Жизнь на даче", "topic": "Culture",
+      "text": "Летом многие русские семьи живут на даче. Дача — это небольшой дом за городом с садом. Бабушка Нина проводит там всё лето. Она выращивает картошку, огурцы и помидоры, а в августе варит варенье из ягод. По выходным к ней приезжают дети и внуки. Вечером вся семья пьёт чай на веранде.",
+      "translation": "In summer many Russian families live at the dacha. A dacha is a small house outside the city with a garden. Grandma Nina spends the whole summer there. She grows potatoes, cucumbers and tomatoes, and in August she makes jam from berries. At weekends her children and grandchildren come to visit. In the evening the whole family drinks tea on the veranda.",
+      "questions": [
+        { "question": "Что такое дача?", "options": [ "Квартира в центре", "Дом за городом с садом", "Гостиница" ], "correct": 1 },
+        { "question": "Что бабушка делает в августе?", "options": [ "Варит варенье", "Едет в город", "Покупает овощи" ], "correct": 0 },
+        { "question": "Когда приезжают дети и внуки?", "options": [ "Каждый день", "Только зимой", "По выходным" ], "correct": 2 }
+      ]
+    },
+    {
+      "type": "Read", "level": "B1", "title": "Удалённая работа", "topic": "Work",
+      "text": "В последние годы всё больше людей работает удалённо. Многим это нравится: не нужно тратить время на дорогу, можно самому планировать свой день и чаще видеть семью. Однако у удалённой работы есть и минусы. Некоторым не хватает общения с коллегами, а другим трудно отделить работу от отдыха. Поэтому многие компании выбирают смешанный формат: сотрудники работают дома два-три дня в неделю.",
+      "translation": "In recent years more and more people have been working remotely. Many like it: there's no need to spend time commuting, you can plan your own day and see your family more often. However, remote work also has downsides. Some people miss contact with colleagues, while others find it hard to separate work from rest. That's why many companies choose a hybrid format: employees work from home two or three days a week.",
+      "questions": [
+        { "question": "Какой плюс удалённой работы назван в тексте?", "options": [ "Больше зарплата", "Не нужно тратить время на дорогу", "Больше отпуск" ], "correct": 1 },
+        { "question": "Чего не хватает некоторым людям?", "options": [ "Общения с коллегами", "Хорошего компьютера", "Свободного времени" ], "correct": 0 },
+        { "question": "Что такое смешанный формат?", "options": [ "Работа только в офисе", "Работа только дома", "Два-три дня дома в неделю" ], "correct": 2 }
+      ]
+    },
+
+    { "type": "Write", "level": "A1", "title": "Расскажите о себе", "topic": "Introductions",
+      "text": "Напишите 30-50 слов о себе: как вас зовут, сколько вам лет, где вы живёте и что вы любите делать.",
+      "translation": "Write 30-50 words about yourself: your name, your age, where you live and what you like doing." },
+    { "type": "Write", "level": "A1", "title": "Моя семья", "topic": "Family",
+      "text": "Напишите 40-60 слов о вашей семье. Как их зовут? Сколько им лет? Кем они работают?",
+      "translation": "Write 40-60 words about your family. What are their names? How old are they? What do they do?" },
+    { "type": "Write", "level": "A2", "title": "Мои выходные", "topic": "Free time",
+      "text": "Напишите сообщение другу (60-80 слов). Что вы делали в прошлые выходные? Куда ходили или ездили? Используйте прошедшее время.",
+      "translation": "Write a message to a friend (60-80 words). What did you do last weekend? Where did you go? Use the past tense." },
+    { "type": "Write", "level": "A2", "title": "Письмо в гостиницу", "topic": "Travel",
+      "text": "Напишите письмо в гостиницу (50-70 слов). Вы хотите забронировать номер. Спросите о цене, завтраке и времени заезда.",
+      "translation": "Write an email to a hotel (50-70 words). You want to book a room. Ask about the price, breakfast and check-in time." },
+    { "type": "Write", "level": "B1", "title": "Город или деревня?", "topic": "Opinions",
+      "text": "Где лучше жить: в городе или в деревне? Напишите 80-100 слов. Дайте две причины (потому что…) и пример.",
+      "translation": "Where is it better to live: in the city or in the countryside? Write 80-100 words. Give two reasons (because…) and an example." },
+
+    { "type": "Speak", "level": "A1", "title": "Приветствие", "topic": "Greetings", "text": "Здравствуйте! Как у вас дела?", "translation": "Hello! How are you?" },
+    { "type": "Speak", "level": "A1", "title": "Знакомство", "topic": "Introductions", "text": "Меня зовут Али. Я из Пакистана.", "translation": "My name is Ali. I'm from Pakistan." },
+    { "type": "Speak", "level": "A1", "title": "Ударение", "topic": "Pronunciation", "text": "Хорошо, молоко, вода.", "translation": "Good, milk, water." },
+    { "type": "Speak", "level": "A1", "title": "В кафе", "topic": "Food and drink", "text": "Можно меню, пожалуйста? Я буду чай.", "translation": "Can I have the menu, please? I'll have tea." },
+    { "type": "Speak", "level": "A2", "title": "Спросить дорогу", "topic": "Directions", "text": "Извините, как пройти к метро?", "translation": "Excuse me, how do I get to the metro?" },
+    { "type": "Speak", "level": "A2", "title": "Прошлые выходные", "topic": "Free time", "text": "В субботу я ходил в кино с друзьями.", "translation": "On Saturday I went to the cinema with friends." },
+    { "type": "Speak", "level": "A2", "title": "В гостинице", "topic": "Travel", "text": "Мне нужен номер на две ночи.", "translation": "I need a room for two nights." },
+    { "type": "Speak", "level": "B1", "title": "Моё мнение", "topic": "Opinions", "text": "Я учу русский, потому что хочу читать русскую литературу.", "translation": "I'm learning Russian because I want to read Russian literature." },
+
+    { "type": "Listen", "level": "A1", "title": "Диктант 1", "topic": "Introductions", "text": "Я живу в Москве.", "translation": "I live in Moscow." },
+    { "type": "Listen", "level": "A1", "title": "Диктант 2", "topic": "Family", "text": "У меня есть брат и сестра.", "translation": "I have a brother and a sister." },
+    { "type": "Listen", "level": "A1", "title": "Диктант 3", "topic": "Daily life", "text": "Мы читаем интересную книгу.", "translation": "We're reading an interesting book." },
+    { "type": "Listen", "level": "A2", "title": "Диктант 4", "topic": "Food and drink", "text": "Счёт, пожалуйста.", "translation": "The bill, please." },
+    { "type": "Listen", "level": "A2", "title": "Диктант 5", "topic": "Directions", "text": "Аптека находится напротив банка.", "translation": "The pharmacy is opposite the bank." },
+    { "type": "Listen", "level": "A2", "title": "Диктант 6", "topic": "Time", "text": "Урок начинается в девять часов.", "translation": "The lesson starts at nine o'clock." },
+    { "type": "Listen", "level": "A2", "title": "Диктант 7", "topic": "Free time", "text": "Вчера мы смотрели новый фильм.", "translation": "Yesterday we watched a new film." },
+    { "type": "Listen", "level": "B1", "title": "Диктант 8", "topic": "Opinions", "text": "Мне кажется, что завтра будет хорошая погода.", "translation": "It seems to me that the weather will be good tomorrow." }
+  ]
+}

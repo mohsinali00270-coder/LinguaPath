@@ -1,0 +1,280 @@
+{
+  "format": "linguapath-seed",
+  "version": 1,
+  "description": "Arabic Essentials (A1 → A2), month 2: People and things; Daily life; Month 2 exam.",
+
+  "language": { "isoCode": "ar", "name": "Arabic", "nativeName": "العربية", "direction": "Rtl", "ttsVoice": "ar-SA-ZariyahNeural", "sttLocale": "ar-SA", "minLevel": "A1", "maxLevel": "C1" },
+
+  "courses": [
+    {
+      "title": "Arabic Essentials (A1 → A2)",
+      "description": "Modern Standard Arabic for beginners: read and write the alphabet, greet people, talk about family and daily life, get around town, talk about the past and make plans.",
+      "startLevel": "A1",
+      "endLevel": "A2",
+      "sortOrder": 1,
+      "modules": [
+        {
+          "title": "People and things",
+          "objective": "Talk about family with possessive endings, use the definite article and adjectives, and ask questions.",
+          "level": "A1",
+          "monthNo": 2,
+          "lectures": [
+            {
+              "title": "My family: possessive endings",
+              "topic": "Vocabulary",
+              "objectives": "Name family members and say my / your / his / her with word endings.",
+              "minutes": 20,
+              "bodyHtml": "<h2>العائلة (the family)</h2><table><tbody><tr><td>أب ab</td><td>father</td><td>أم umm</td><td>mother</td></tr><tr><td>أخ akh</td><td>brother</td><td>أخت ukht</td><td>sister</td></tr><tr><td>ابن ibn</td><td>son</td><td>بنت bint</td><td>daughter</td></tr><tr><td>جد jadd</td><td>grandfather</td><td>جدة jadda</td><td>grandmother</td></tr><tr><td>زوج zawj</td><td>husband</td><td>زوجة zawja</td><td>wife</td></tr></tbody></table><h2>Possessive endings</h2><p>Instead of separate words, Arabic adds an ending to the noun:</p><table><tbody><tr><td>ـي -ii</td><td>my</td><td>بيتي baytii (my house)</td></tr><tr><td>ـكَ -ka / ـكِ -ki</td><td>your (m / f)</td><td>بيتك baytuka / baytuki</td></tr><tr><td>ـه -hu</td><td>his</td><td>بيته baytuhu</td></tr><tr><td>ـها -haa</td><td>her</td><td>بيتها baytuhaa</td></tr><tr><td>ـنا -naa</td><td>our</td><td>بيتنا baytunaa</td></tr></tbody></table><p>With ة, it turns into ت before the ending: <em>زوجة → زوجتي</em> (zawjatii, my wife).</p>",
+              "examples": [
+                { "text": "هذه أمي وهذا أبي.", "translation": "This is my mother and this is my father.", "note": "haadhihi ummii wa haadhaa abii" },
+                { "text": "أختي طبيبة.", "translation": "My sister is a doctor.", "note": "ukhtii ṭabiiba" },
+                { "text": "ما اسم أخيك؟", "translation": "What's your brother's name?", "note": "maa ism akhiika?" }
+              ],
+              "vocabulary": [
+                { "word": "عائلة", "meaning": "family", "pronunciation": "ʿaa'ila", "partOfSpeech": "noun (f)" },
+                { "word": "أخ", "meaning": "brother", "pronunciation": "akh", "partOfSpeech": "noun (m)" },
+                { "word": "أخت", "meaning": "sister", "pronunciation": "ukht", "partOfSpeech": "noun (f)" },
+                { "word": "ابن", "meaning": "son", "pronunciation": "ibn", "partOfSpeech": "noun (m)" }
+              ],
+              "questions": [
+                { "type": "MultipleChoice", "skill": "Grammar", "stem": "\"my house\" is…", "options": [ { "text": "بيتي", "correct": true }, { "text": "بيتك" }, { "text": "بيتها" } ] },
+                { "type": "MultipleChoice", "skill": "Grammar", "stem": "\"her car\" is…", "options": [ { "text": "سيارتها", "correct": true }, { "text": "سيارته" }, { "text": "سيارتي" } ] },
+                { "type": "MatchPairs", "skill": "Vocabulary", "stem": "Match the family words.", "pairs": { "أب": "father", "أم": "mother", "ابن": "son", "جدة": "grandmother" } },
+                { "type": "Translate", "skill": "Reading", "stem": "Translate into English.", "prompt": "أختي طبيبة.", "answers": [ "My sister is a doctor." ] },
+                { "type": "ListenChoose", "skill": "Listening", "stem": "Listen. What is his brother's job?", "prompt": "أخي مهندس وأختي معلمة.", "options": [ { "text": "engineer", "correct": true }, { "text": "teacher" }, { "text": "doctor" } ] }
+              ]
+            },
+            {
+              "title": "\"The\" and adjectives: البيت الكبير",
+              "topic": "Grammar",
+              "objectives": "Tell \"the big house\" from \"the house is big\".",
+              "minutes": 20,
+              "bodyHtml": "<h2>Adjectives agree in definiteness</h2><p>If the noun has <strong>ال</strong>, the adjective also gets <strong>ال</strong>:</p><ul><li><em>بيت كبير</em> (bayt kabiir) = a big house</li><li><em><strong>ال</strong>بيت <strong>ال</strong>كبير</em> (al-bayt al-kabiir) = the big house</li></ul><h2>A sentence or a phrase?</h2><p>If only the noun has ال, it's a full sentence with a hidden \"is\":</p><ul><li><em>البيت كبير.</em> = The house <strong>is</strong> big.</li><li><em>البيت الكبير</em> = the big house (not a sentence)</li></ul><h3>Common adjectives</h3><p>كبير / صغير (big / small) · جديد / قديم (new / old) · جميل (beautiful) · سهل / صعب (easy / difficult) · رخيص / غالٍ (cheap / expensive)</p>",
+              "examples": [
+                { "text": "السيارة الجديدة جميلة.", "translation": "The new car is beautiful.", "note": "as-sayyaara al-jadiida jamiila" },
+                { "text": "اللغة العربية جميلة.", "translation": "The Arabic language is beautiful.", "note": "al-lugha al-ʿarabiyya jamiila" },
+                { "text": "الدرس سهل.", "translation": "The lesson is easy.", "note": "ad-dars sahl" }
+              ],
+              "vocabulary": [
+                { "word": "قديم", "meaning": "old (things)", "pronunciation": "qadiim", "partOfSpeech": "adjective" },
+                { "word": "جميل", "meaning": "beautiful", "pronunciation": "jamiil", "partOfSpeech": "adjective" },
+                { "word": "سهل", "meaning": "easy", "pronunciation": "sahl", "partOfSpeech": "adjective" },
+                { "word": "صعب", "meaning": "difficult", "pronunciation": "ṣaʿb", "partOfSpeech": "adjective" }
+              ],
+              "questions": [
+                { "type": "MultipleChoice", "skill": "Grammar", "stem": "\"the big house\" is…", "options": [ { "text": "البيت الكبير", "correct": true }, { "text": "البيت كبير" }, { "text": "بيت الكبير" } ] },
+                { "type": "MultipleChoice", "skill": "Grammar", "stem": "\"The book is new.\" is…", "options": [ { "text": "الكتاب جديد.", "correct": true }, { "text": "الكتاب الجديد" }, { "text": "كتاب الجديد" } ] },
+                { "type": "MatchPairs", "skill": "Vocabulary", "stem": "Match the opposites.", "pairs": { "كبير": "صغير", "جديد": "قديم", "سهل": "صعب" } },
+                { "type": "Translate", "skill": "Reading", "stem": "Translate into English.", "prompt": "الدرس صعب.", "answers": [ "The lesson is difficult.", "The lesson is hard." ] },
+                { "type": "ListenChoose", "skill": "Listening", "stem": "Listen. What is the car like?", "prompt": "السيارة الجديدة صغيرة وجميلة.", "options": [ { "text": "small and beautiful", "correct": true }, { "text": "big and old" }, { "text": "new and expensive" } ] }
+              ]
+            },
+            {
+              "title": "Asking questions",
+              "topic": "Grammar",
+              "objectives": "Ask yes/no questions with هل and information questions.",
+              "minutes": 15,
+              "bodyHtml": "<h2>Yes / no: هل</h2><p>Put <strong>هل</strong> (hal) at the start: <em>هل أنت طالب؟</em> (Are you a student?) – <em>نعم</em> (naʿam, yes) / <em>لا</em> (laa, no).</p><h2>Question words</h2><table><tbody><tr><td>ما / ماذا</td><td>maa / maadhaa</td><td>what</td></tr><tr><td>من</td><td>man</td><td>who</td></tr><tr><td>أين</td><td>ayna</td><td>where</td></tr><tr><td>متى</td><td>mataa</td><td>when</td></tr><tr><td>كيف</td><td>kayfa</td><td>how</td></tr><tr><td>كم</td><td>kam</td><td>how many / how much</td></tr><tr><td>لماذا</td><td>limaadhaa</td><td>why</td></tr></tbody></table><p>Note: <em>من</em> can be <strong>man</strong> (who) or <strong>min</strong> (from); context tells you.</p>",
+              "examples": [
+                { "text": "هل تتكلم العربية؟ — نعم، قليلا.", "translation": "Do you speak Arabic? — Yes, a little.", "note": "hal tatakallam al-ʿarabiyya? — naʿam, qaliilan" },
+                { "text": "أين المكتبة؟", "translation": "Where's the library?", "note": "ayna al-maktaba?" },
+                { "text": "من هذا؟", "translation": "Who's this?", "note": "man haadhaa?" }
+              ],
+              "vocabulary": [
+                { "word": "هل", "meaning": "question word (yes/no)", "pronunciation": "hal", "partOfSpeech": "particle" },
+                { "word": "أين", "meaning": "where", "pronunciation": "ayna", "partOfSpeech": "question word" },
+                { "word": "متى", "meaning": "when", "pronunciation": "mataa", "partOfSpeech": "question word" },
+                { "word": "نعم / لا", "meaning": "yes / no", "pronunciation": "naʿam / laa", "partOfSpeech": "particle" }
+              ],
+              "questions": [
+                { "type": "MultipleChoice", "skill": "Grammar", "stem": "___ أنت من مصر؟ (Are you from Egypt?)", "options": [ { "text": "هل", "correct": true }, { "text": "ما" }, { "text": "أين" } ] },
+                { "type": "MatchPairs", "skill": "Vocabulary", "stem": "Match the question words.", "pairs": { "أين": "where", "متى": "when", "كيف": "how", "لماذا": "why" } },
+                { "type": "FillBlank", "skill": "Grammar", "stem": "___ المطعم؟ (Where is the restaurant?)", "answers": [ "أين" ] },
+                { "type": "Translate", "skill": "Reading", "stem": "Translate into English.", "prompt": "هل تتكلم العربية؟", "answers": [ "Do you speak Arabic?" ] }
+              ]
+            },
+            {
+              "title": "Where things are: prepositions",
+              "topic": "Grammar",
+              "objectives": "Say where people and things are with في، على، تحت، أمام and عند.",
+              "minutes": 15,
+              "bodyHtml": "<h2>Location words</h2><table><tbody><tr><td>في fii</td><td>in</td><td>في البيت (at home)</td></tr><tr><td>على ʿalaa</td><td>on</td><td>على الطاولة (on the table)</td></tr><tr><td>تحت taḥta</td><td>under</td><td>تحت الكرسي</td></tr><tr><td>أمام amaama</td><td>in front of</td><td>أمام المدرسة</td></tr><tr><td>وراء waraa'a</td><td>behind</td><td>وراء البيت</td></tr><tr><td>بجانب bijaanib</td><td>next to</td><td>بجانب البنك</td></tr></tbody></table><h3>Having: عند</h3><p>Arabic says \"at me there is\": <strong>عندي</strong> (ʿindii) = I have. <em>عندي سيارة.</em> (I have a car.) · <em>عندك؟</em> (Do you have?) · <em>ليس عندي</em> (I don't have).</p><p><strong>هناك</strong> (hunaaka) = there is: <em>هناك مطعم بجانب الفندق.</em></p>",
+              "examples": [
+                { "text": "الكتاب على الطاولة.", "translation": "The book is on the table.", "note": "al-kitaab ʿalaa aṭ-ṭaawila" },
+                { "text": "عندي أخ وأختان.", "translation": "I have a brother and two sisters.", "note": "ʿindii akh wa ukhtaan" },
+                { "text": "هناك صيدلية بجانب البنك.", "translation": "There's a pharmacy next to the bank.", "note": "hunaaka ṣaydaliyya bijaanib al-bank" }
+              ],
+              "vocabulary": [
+                { "word": "في", "meaning": "in, at", "pronunciation": "fii", "partOfSpeech": "preposition" },
+                { "word": "على", "meaning": "on", "pronunciation": "ʿalaa", "partOfSpeech": "preposition" },
+                { "word": "عندي", "meaning": "I have", "pronunciation": "ʿindii", "partOfSpeech": "phrase" },
+                { "word": "هناك", "meaning": "there is / there are", "pronunciation": "hunaaka", "partOfSpeech": "adverb" }
+              ],
+              "questions": [
+                { "type": "MultipleChoice", "skill": "Grammar", "stem": "The cat is under the table: القطة ___ الطاولة.", "options": [ { "text": "تحت", "correct": true }, { "text": "على" }, { "text": "أمام" } ] },
+                { "type": "FillBlank", "skill": "Grammar", "stem": "___ سيارة جديدة. (I have a new car.)", "answers": [ "عندي" ] },
+                { "type": "MatchPairs", "skill": "Vocabulary", "stem": "Match the prepositions.", "pairs": { "في": "in", "على": "on", "أمام": "in front of", "بجانب": "next to" } },
+                { "type": "ListenChoose", "skill": "Listening", "stem": "Listen. Where is the pharmacy?", "prompt": "الصيدلية أمام المستشفى.", "options": [ { "text": "in front of the hospital", "correct": true }, { "text": "behind the hospital" }, { "text": "next to the school" } ] },
+                { "ref": "ar-m2-write-1", "type": "Writing", "skill": "Writing", "points": 5, "stem": "Write 5-6 sentences in Arabic about your family and home: who is in your family (عندي…، أبي…، أمي…), what they do, and describe your house with two adjectives (بيتي كبير…)." }
+              ]
+            },
+            {
+              "title": "Names: Abu and Umm",
+              "topic": "Culture",
+              "objectives": "Understand Arabic naming customs and polite forms of address.",
+              "minutes": 10,
+              "isCore": false,
+              "bodyHtml": "<h2>أبو and أم</h2><p>Parents are often called after their eldest child: a man with a son called Ahmad is <strong>أبو أحمد</strong> (Abu Ahmad, father of Ahmad), his wife <strong>أم أحمد</strong> (Umm Ahmad). It's warm and respectful.</p><p><strong>بن / ابن</strong> (son of) appears in full names: محمد بن سلمان.</p><h3>Addressing people</h3><p>أستاذ / أستاذة (teacher, also polite \"Mr / Ms\"), دكتور (doctor), سيد / سيدة (Mr / Mrs), حاج (for an older man).</p>",
+              "examples": [ { "text": "أهلا يا أبو أحمد!", "translation": "Hello, Abu Ahmad!", "note": "ahlan yaa abuu aḥmad" } ],
+              "vocabulary": [
+                { "word": "أبو", "meaning": "father of (in names)", "pronunciation": "abuu", "partOfSpeech": "noun" },
+                { "word": "أستاذ", "meaning": "teacher; Mr (polite)", "pronunciation": "ustaadh", "partOfSpeech": "noun (m)" }
+              ],
+              "questions": [
+                { "type": "MultipleChoice", "skill": "Reading", "stem": "\"أم سارة\" means…", "options": [ { "text": "the mother of Sara", "correct": true }, { "text": "Sara's sister" }, { "text": "Sara's grandmother" } ] },
+                { "type": "TrueFalse", "skill": "Reading", "stem": "Calling someone \"Abu\" + their eldest child's name is respectful.", "answers": [ "True" ] }
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Daily life",
+          "objective": "Use present-tense verbs, tell the time, describe your day and order food.",
+          "level": "A2",
+          "monthNo": 2,
+          "lectures": [
+            {
+              "title": "The present tense",
+              "topic": "Grammar",
+              "objectives": "Conjugate present-tense verbs with their prefixes and endings.",
+              "minutes": 25,
+              "bodyHtml": "<h2>Prefixes show the person</h2><p>Present verbs add a <strong>prefix</strong> (and sometimes an ending) to the root. Example: <strong>كتب</strong> (k-t-b, to write):</p><table><tbody><tr><td>أنا</td><td><strong>أ</strong>كتب</td><td>aktub</td></tr><tr><td>أنتَ</td><td><strong>ت</strong>كتب</td><td>taktub</td></tr><tr><td>أنتِ</td><td><strong>ت</strong>كتب<strong>ين</strong></td><td>taktubiin</td></tr><tr><td>هو</td><td><strong>ي</strong>كتب</td><td>yaktub</td></tr><tr><td>هي</td><td><strong>ت</strong>كتب</td><td>taktub</td></tr><tr><td>نحن</td><td><strong>ن</strong>كتب</td><td>naktub</td></tr><tr><td>هم</td><td><strong>ي</strong>كتب<strong>ون</strong></td><td>yaktubuun</td></tr></tbody></table><p>Memory trick for the singular prefixes: <strong>أ-ت-ي-ن</strong> (I, you, he, we).</p><p>Common verbs: يدرس (study), يعمل (work), يسكن (live), يشرب (drink), يأكل (eat), يذهب (go).</p><p>Negative: <strong>لا</strong> + verb: <em>لا أعرف</em> (I don't know).</p>",
+              "examples": [
+                { "text": "أسكن في دبي وأعمل في شركة.", "translation": "I live in Dubai and I work at a company.", "note": "askun fii dubayy wa aʿmal fii sharika" },
+                { "text": "ماذا تدرسين؟", "translation": "What do you study? (to a woman)", "note": "maadhaa tadrusiin?" },
+                { "text": "لا أشرب القهوة.", "translation": "I don't drink coffee.", "note": "laa ashrab al-qahwa" }
+              ],
+              "vocabulary": [
+                { "word": "يعمل", "meaning": "he works", "pronunciation": "yaʿmal", "partOfSpeech": "verb" },
+                { "word": "يسكن", "meaning": "he lives", "pronunciation": "yaskun", "partOfSpeech": "verb" },
+                { "word": "يدرس", "meaning": "he studies", "pronunciation": "yadrus", "partOfSpeech": "verb" },
+                { "word": "شركة", "meaning": "company", "pronunciation": "sharika", "partOfSpeech": "noun (f)" }
+              ],
+              "questions": [
+                { "type": "MultipleChoice", "skill": "Grammar", "stem": "أنا ___ في بنك. (I work in a bank.)", "options": [ { "text": "أعمل", "correct": true }, { "text": "يعمل" }, { "text": "نعمل" } ] },
+                { "type": "MultipleChoice", "skill": "Grammar", "stem": "هي ___ في الجامعة. (She studies at the university.)", "options": [ { "text": "تدرس", "correct": true }, { "text": "يدرس" }, { "text": "أدرس" } ] },
+                { "type": "FillBlank", "skill": "Grammar", "stem": "نحن ___ في القاهرة. (We live in Cairo. — سكن)", "answers": [ "نسكن" ] },
+                { "type": "Translate", "skill": "Reading", "stem": "Translate into English.", "prompt": "لا أعرف.", "answers": [ "I don't know.", "I do not know." ] },
+                { "type": "ListenChoose", "skill": "Listening", "stem": "Listen. Where does he live?", "prompt": "أسكن في عمّان وأعمل في مستشفى.", "options": [ { "text": "Amman", "correct": true }, { "text": "Cairo" }, { "text": "Dubai" } ] }
+              ]
+            },
+            {
+              "title": "Telling the time and my day",
+              "topic": "Vocabulary",
+              "objectives": "Tell the time and describe a daily routine.",
+              "minutes": 20,
+              "bodyHtml": "<h2>كم الساعة؟ (What time is it?)</h2><p>Arabic uses <strong>ordinal</strong> numbers for hours: <em>الساعة <strong>الثامنة</strong></em> (8 o'clock).</p><p>الواحدة (1), الثانية (2), الثالثة (3), الرابعة (4), الخامسة (5), السادسة (6), السابعة (7), الثامنة (8), التاسعة (9), العاشرة (10)</p><ul><li><strong>والنصف</strong> wan-niṣf = half past: <em>الثالثة والنصف</em> (3:30)</li><li><strong>والربع</strong> war-rubʿ = quarter past</li><li><strong>إلا ربعا</strong> illaa rubʿan = quarter to</li></ul><p><strong>صباحا</strong> (a.m.) · <strong>مساء</strong> (p.m.)</p><h3>My day</h3><p><em>أستيقظ في الساعة السادسة، ثم أفطر وأذهب إلى العمل.</em> (I wake up at six, then I have breakfast and go to work.)</p><p>ثم (then) · بعد ذلك (after that) · كل يوم (every day)</p>",
+              "examples": [
+                { "text": "كم الساعة؟ — الساعة الرابعة والنصف.", "translation": "What time is it? — Half past four.", "note": "kam as-saaʿa? — as-saaʿa ar-raabiʿa wan-niṣf" },
+                { "text": "أستيقظ كل يوم في الساعة السادسة.", "translation": "I wake up every day at six.", "note": "astayqiẓ kull yawm fis-saaʿa as-saadisa" }
+              ],
+              "vocabulary": [
+                { "word": "الساعة", "meaning": "the hour; clock; o'clock", "pronunciation": "as-saaʿa", "partOfSpeech": "noun (f)" },
+                { "word": "يستيقظ", "meaning": "he wakes up", "pronunciation": "yastayqiẓ", "partOfSpeech": "verb" },
+                { "word": "ثم", "meaning": "then", "pronunciation": "thumma", "partOfSpeech": "conjunction" },
+                { "word": "كل يوم", "meaning": "every day", "pronunciation": "kull yawm", "partOfSpeech": "phrase" }
+              ],
+              "questions": [
+                { "type": "MultipleChoice", "skill": "Vocabulary", "stem": "\"الساعة الخامسة والنصف\" is…", "options": [ { "text": "5:30", "correct": true }, { "text": "5:15" }, { "text": "4:30" } ] },
+                { "type": "MultipleChoice", "skill": "Vocabulary", "stem": "\"8 o'clock\" is…", "options": [ { "text": "الساعة الثامنة", "correct": true }, { "text": "الساعة ثمانية" }, { "text": "ثمانية ساعات" } ] },
+                { "type": "FillBlank", "skill": "Vocabulary", "stem": "أفطر ___ أذهب إلى العمل. (then)", "answers": [ "ثم" ] },
+                { "type": "ListenChoose", "skill": "Listening", "stem": "Listen. When does she wake up?", "prompt": "أستيقظ في الساعة السابعة صباحا.", "options": [ { "text": "7 a.m.", "correct": true }, { "text": "6 a.m." }, { "text": "7 p.m." } ] },
+                { "ref": "ar-m2-speak-1", "type": "Speak", "skill": "Speaking", "points": 3, "stem": "Describe your morning (astayqiẓ fis-saaʿa as-saadisa thumma adhhab ilaa al-ʿamal):", "prompt": "أستيقظ في الساعة السادسة ثم أذهب إلى العمل." }
+              ]
+            },
+            {
+              "title": "Food and drink",
+              "topic": "Conversation",
+              "objectives": "Order food and drink in a café or restaurant.",
+              "minutes": 20,
+              "bodyHtml": "<h2>في المطعم (At the restaurant)</h2><ul><li>النادل: <em>ماذا تريد؟</em> (What would you like?)</li><li>أنت: <em><strong>أريد</strong> كوب شاي، من فضلك.</em> (I'd like a cup of tea, please.)</li><li><em>هل عندكم قائمة الطعام؟</em> (Do you have the menu?)</li><li><em><strong>الحساب</strong>، من فضلك.</em> (The bill, please.)</li></ul><h3>Words</h3><p>شاي (tea), قهوة (coffee), ماء (water), عصير (juice), خبز (bread), أرز / رز (rice), دجاج (chicken), لحم (meat), سمك (fish), سلطة (salad), حلويات (sweets)</p><p><strong>من فضلك</strong> (min faḍlik) = please · <strong>بالهناء والشفاء</strong> (bil-hanaa' wash-shifaa') = Enjoy your meal!</p>",
+              "examples": [
+                { "text": "أريد دجاجا مع أرز وسلطة، من فضلك.", "translation": "I'd like chicken with rice and salad, please.", "note": "uriid dajaajan maʿa aruzz wa salaṭa, min faḍlik" },
+                { "text": "الحساب، من فضلك.", "translation": "The bill, please.", "note": "al-ḥisaab, min faḍlik" }
+              ],
+              "vocabulary": [
+                { "word": "أريد", "meaning": "I want, I'd like", "pronunciation": "uriid", "partOfSpeech": "verb" },
+                { "word": "من فضلك", "meaning": "please", "pronunciation": "min faḍlik", "partOfSpeech": "phrase" },
+                { "word": "الحساب", "meaning": "the bill", "pronunciation": "al-ḥisaab", "partOfSpeech": "noun (m)" },
+                { "word": "ماء", "meaning": "water", "pronunciation": "maa'", "partOfSpeech": "noun (m)" }
+              ],
+              "questions": [
+                { "type": "MatchPairs", "skill": "Vocabulary", "stem": "Match the food words.", "pairs": { "خبز": "bread", "سمك": "fish", "دجاج": "chicken", "عصير": "juice" } },
+                { "type": "MultipleChoice", "skill": "Vocabulary", "stem": "You want to pay. You say…", "options": [ { "text": "الحساب، من فضلك.", "correct": true }, { "text": "قائمة الطعام، من فضلك." }, { "text": "بالهناء والشفاء." } ] },
+                { "type": "FillBlank", "skill": "Vocabulary", "stem": "___ قهوة، من فضلك. (I'd like a coffee, please.)", "answers": [ "أريد" ] },
+                { "type": "ListenChoose", "skill": "Listening", "stem": "Listen. What does the customer order?", "prompt": "أريد سمكا وأرزا وكوب عصير، من فضلك.", "options": [ { "text": "fish, rice and a juice", "correct": true }, { "text": "chicken and salad" }, { "text": "tea and sweets" } ] },
+                { "ref": "ar-m2-speak-2", "type": "Speak", "skill": "Speaking", "points": 3, "stem": "Order in a café (uriid kuub shaay, min faḍlik):", "prompt": "أريد كوب شاي، من فضلك." }
+              ]
+            },
+            {
+              "title": "Days of the week",
+              "topic": "Vocabulary",
+              "objectives": "Say the days and talk about the weekly schedule.",
+              "minutes": 15,
+              "bodyHtml": "<h2>أيام الأسبوع</h2><table><tbody><tr><td>الأحد</td><td>al-aḥad</td><td>Sunday</td></tr><tr><td>الاثنين</td><td>al-ithnayn</td><td>Monday</td></tr><tr><td>الثلاثاء</td><td>ath-thulaathaa'</td><td>Tuesday</td></tr><tr><td>الأربعاء</td><td>al-arbiʿaa'</td><td>Wednesday</td></tr><tr><td>الخميس</td><td>al-khamiis</td><td>Thursday</td></tr><tr><td>الجمعة</td><td>al-jumuʿa</td><td>Friday</td></tr><tr><td>السبت</td><td>as-sabt</td><td>Saturday</td></tr></tbody></table><p>Notice: Sunday to Thursday come from the numbers 1 to 5. Friday (الجمعة) means \"the gathering\", for Friday prayers.</p><p>On a day: <strong>يوم</strong> + day: <em>يوم الجمعة</em> (on Friday). In most Arab countries the weekend is <strong>Friday and Saturday</strong>.</p>",
+              "examples": [
+                { "text": "أعمل من الأحد إلى الخميس.", "translation": "I work from Sunday to Thursday.", "note": "aʿmal min al-aḥad ilaa al-khamiis" },
+                { "text": "يوم الجمعة نزور جدتي.", "translation": "On Friday we visit my grandmother.", "note": "yawm al-jumuʿa nazuur jaddatii" }
+              ],
+              "vocabulary": [
+                { "word": "الأسبوع", "meaning": "the week", "pronunciation": "al-usbuuʿ", "partOfSpeech": "noun (m)" },
+                { "word": "يوم", "meaning": "day", "pronunciation": "yawm", "partOfSpeech": "noun (m)" },
+                { "word": "الجمعة", "meaning": "Friday", "pronunciation": "al-jumuʿa", "partOfSpeech": "noun (f)" },
+                { "word": "عطلة نهاية الأسبوع", "meaning": "the weekend", "pronunciation": "ʿuṭlat nihaayat al-usbuuʿ", "partOfSpeech": "phrase" }
+              ],
+              "questions": [
+                { "type": "MultipleChoice", "skill": "Vocabulary", "stem": "\"الخميس\" is…", "options": [ { "text": "Thursday", "correct": true }, { "text": "Tuesday" }, { "text": "Friday" } ] },
+                { "type": "MatchPairs", "skill": "Vocabulary", "stem": "Match the days.", "pairs": { "الأحد": "Sunday", "الاثنين": "Monday", "السبت": "Saturday", "الأربعاء": "Wednesday" } },
+                { "type": "TrueFalse", "skill": "Reading", "stem": "In most Arab countries the weekend is Friday and Saturday.", "answers": [ "True" ] },
+                { "type": "ListenChoose", "skill": "Listening", "stem": "Listen. Which days does he work?", "prompt": "أعمل من الأحد إلى الخميس.", "options": [ { "text": "Sunday to Thursday", "correct": true }, { "text": "Monday to Friday" }, { "text": "Saturday to Wednesday" } ] }
+              ]
+            },
+            {
+              "title": "Arabic coffee and hospitality",
+              "topic": "Culture",
+              "objectives": "Learn customs for being a guest.",
+              "minutes": 10,
+              "isCore": false,
+              "bodyHtml": "<h2>الضيافة (hospitality)</h2><p>Guests are honoured. Expect coffee, tea, dates and sweets, and expect to be offered food more than once.</p><ul><li>Take and give things with your <strong>right hand</strong>.</li><li>Arabic coffee is served in small cups; shake the cup gently when you've had enough.</li><li>When you enter: <em>السلام عليكم</em>. Your host: <em>أهلا وسهلا! تفضل.</em> (Welcome! Please come in / help yourself.)</li></ul>",
+              "examples": [ { "text": "أهلا وسهلا! تفضل.", "translation": "Welcome! Please come in.", "note": "ahlan wa sahlan! tafaḍḍal" } ],
+              "vocabulary": [
+                { "word": "تفضل", "meaning": "please (come in / help yourself)", "pronunciation": "tafaḍḍal", "partOfSpeech": "verb" },
+                { "word": "ضيف", "meaning": "guest", "pronunciation": "ḍayf", "partOfSpeech": "noun (m)" }
+              ],
+              "questions": [
+                { "type": "MultipleChoice", "skill": "Reading", "stem": "How do you show you've had enough Arabic coffee?", "options": [ { "text": "Gently shake the cup.", "correct": true }, { "text": "Leave it full." }, { "text": "Turn it upside down." } ] },
+                { "type": "MultipleChoice", "skill": "Vocabulary", "stem": "\"تفضل\" is used to…", "options": [ { "text": "invite someone in or offer something", "correct": true }, { "text": "say goodbye" }, { "text": "ask for the bill" } ] }
+              ]
+            }
+          ]
+        }
+      ],
+      "exams": [
+        {
+          "title": "Month 2 exam: People, things and daily life",
+          "monthNo": 2,
+          "timeLimitMinutes": 35,
+          "instructions": "Answer every section. Speaking and writing answers are checked by a teacher (or AI when confident).",
+          "sections": [
+            { "title": "Vocabulary", "skill": "Vocabulary", "count": 6 },
+            { "title": "Grammar", "skill": "Grammar", "count": 6 },
+            { "title": "Reading", "skill": "Reading", "count": 3 },
+            { "title": "Listening", "skill": "Listening", "count": 4 },
+            { "title": "Speaking", "questions": [ "ar-m2-speak-1", "ar-m2-speak-2" ] },
+            { "title": "Writing", "questions": [ "ar-m2-write-1" ] }
+          ]
+        }
+      ]
+    }
+  ]
+}

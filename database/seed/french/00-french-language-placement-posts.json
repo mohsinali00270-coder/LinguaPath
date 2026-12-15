@@ -1,0 +1,55 @@
+{
+  "format": "linguapath-seed",
+  "version": 1,
+  "description": "French: creates or updates and publishes the language, adds placement questions (A1-C1) and feed posts. Upload this first.",
+
+  "language": {
+    "isoCode": "fr",
+    "name": "French",
+    "nativeName": "Français",
+    "direction": "Ltr",
+    "ttsVoice": "fr-FR-DeniseNeural",
+    "sttLocale": "fr-FR",
+    "minLevel": "A1",
+    "maxLevel": "C1",
+    "status": "Published",
+    "sortOrder": 4
+  },
+
+  "placementQuestions": [
+    { "type": "MultipleChoice", "level": "A1", "skill": "Vocabulary", "difficulty": 1, "stem": "\"Merci\" means…", "options": [ { "text": "thank you", "correct": true }, { "text": "please" }, { "text": "goodbye" } ] },
+    { "type": "MultipleChoice", "level": "A1", "skill": "Grammar", "difficulty": 1, "stem": "Je ___ étudiant.", "options": [ { "text": "suis", "correct": true }, { "text": "es" }, { "text": "est" } ] },
+    { "type": "MultipleChoice", "level": "A1", "skill": "Grammar", "difficulty": 1, "stem": "C'est ___ maison.", "options": [ { "text": "ma", "correct": true }, { "text": "mon" }, { "text": "mes" } ] },
+
+    { "type": "MultipleChoice", "level": "A2", "skill": "Grammar", "difficulty": 2, "stem": "Hier, nous ___ au cinéma.", "options": [ { "text": "sommes allés", "correct": true }, { "text": "avons allé" }, { "text": "allons" } ] },
+    { "type": "MultipleChoice", "level": "A2", "skill": "Grammar", "difficulty": 2, "stem": "Je n'ai pas ___ argent.", "options": [ { "text": "d'", "correct": true }, { "text": "de l'" }, { "text": "un" } ] },
+    { "type": "MultipleChoice", "level": "A2", "skill": "Grammar", "difficulty": 2, "stem": "Tu connais Marie ? – Oui, je ___ connais.", "options": [ { "text": "la", "correct": true }, { "text": "lui" }, { "text": "le" } ] },
+
+    { "type": "MultipleChoice", "level": "B1", "skill": "Grammar", "difficulty": 3, "stem": "Quand j'étais petit, je ___ au foot tous les jours.", "options": [ { "text": "jouais", "correct": true }, { "text": "ai joué" }, { "text": "jouerai" } ] },
+    { "type": "MultipleChoice", "level": "B1", "skill": "Grammar", "difficulty": 3, "stem": "Si j'avais le temps, je ___ plus.", "options": [ { "text": "lirais", "correct": true }, { "text": "lirai" }, { "text": "lis" } ] },
+    { "type": "MultipleChoice", "level": "B1", "skill": "Vocabulary", "difficulty": 3, "stem": "\"avoir du mal à\" means…", "options": [ { "text": "to have difficulty doing", "correct": true }, { "text": "to feel bad about" }, { "text": "to hurt someone" } ] },
+
+    { "type": "MultipleChoice", "level": "B2", "skill": "Grammar", "difficulty": 4, "stem": "Il faut que tu ___ tes devoirs.", "options": [ { "text": "fasses", "correct": true }, { "text": "fais" }, { "text": "feras" } ] },
+    { "type": "MultipleChoice", "level": "B2", "skill": "Grammar", "difficulty": 4, "stem": "C'est le livre ___ je t'ai parlé.", "options": [ { "text": "dont", "correct": true }, { "text": "que" }, { "text": "où" } ] },
+    { "type": "MultipleChoice", "level": "B2", "skill": "Vocabulary", "difficulty": 4, "stem": "\"néanmoins\" means…", "options": [ { "text": "nevertheless", "correct": true }, { "text": "therefore" }, { "text": "meanwhile" } ] },
+
+    { "type": "MultipleChoice", "level": "C1", "skill": "Grammar", "difficulty": 5, "stem": "Bien qu'il ___ raison, personne ne l'a écouté.", "options": [ { "text": "ait eu", "correct": true }, { "text": "a eu" }, { "text": "aurait" } ] },
+    { "type": "MultipleChoice", "level": "C1", "skill": "Vocabulary", "difficulty": 5, "stem": "\"Ce n'est pas la mer à boire\" means…", "options": [ { "text": "It's not that difficult.", "correct": true }, { "text": "It's very expensive." }, { "text": "It's out of the question." } ] },
+    { "type": "MultipleChoice", "level": "C1", "skill": "Grammar", "difficulty": 5, "stem": "Choose the correct sentence.", "options": [ { "text": "Les lettres qu'il a écrites sont arrivées.", "correct": true }, { "text": "Les lettres qu'il a écrit sont arrivé." }, { "text": "Les lettres qu'il a écrits sont arrivés." } ] }
+  ],
+
+  "posts": [
+    { "type": "Tip", "level": "A1", "title": "Silent final letters", "tags": "pronunciation", "pinned": true,
+      "body": "Most final consonants in French are silent: petit, grand, vous, Paris. A useful rule: C, R, F and L at the end are often pronounced (think of the word CaReFuL): avec, bonjour, neuf, sel." },
+    { "type": "Tip", "level": "A1", "title": "Learn nouns with le or la", "tags": "grammar,vocabulary",
+      "body": "Every French noun is masculine or feminine, and the ending doesn't always tell you. Learn each new noun with its article: le livre, la table, le problème, la voiture." },
+    { "type": "WordOfTheDay", "level": "A1", "title": "Word of the day: d'accord", "tags": "vocabulary,conversation",
+      "body": "d'accord (da-KOR) = OK, agreed. \"On se voit à 18 h ? – D'accord !\" In casual speech you'll often hear just \"OK\" or \"Ça marche !\" (That works!)" },
+    { "type": "CulturalNote", "level": "A1", "title": "Tu or vous?", "tags": "culture,politeness",
+      "body": "Use vous with people you don't know, older people, in shops and at work unless invited to use tu. Use tu with friends, family, children and people your age in relaxed settings. Always start with \"Bonjour\" when you enter a shop." },
+    { "type": "CulturalNote", "level": "A2", "title": "La bise", "tags": "culture,greetings",
+      "body": "Friends and family often greet each other with la bise: light kisses on the cheeks. The number (one to four) depends on the region! In professional settings a handshake is more usual." },
+    { "type": "Tip", "level": "A2", "title": "Liaison", "tags": "pronunciation",
+      "body": "A silent final consonant is often pronounced when the next word starts with a vowel: les amis (lay-za-MEE), vous avez (voo-za-VAY), un enfant (uh-nahn-FAHN). This is called liaison." }
+  ]
+}

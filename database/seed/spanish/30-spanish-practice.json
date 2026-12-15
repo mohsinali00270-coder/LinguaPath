@@ -1,0 +1,94 @@
+{
+  "format": "linguapath-seed",
+  "version": 1,
+  "description": "Spanish practice library (A2-B1): reading passages with comprehension questions, writing tasks, speaking (shadowing) sentences and dictations that match the Spanish Intermediate course. Titles don't repeat the built-in sample practice.",
+
+  "language": { "isoCode": "es", "name": "Spanish", "nativeName": "Español", "ttsVoice": "es-ES-ElviraNeural", "sttLocale": "es-ES", "minLevel": "A1", "maxLevel": "C1" },
+
+  "practice": [
+    {
+      "type": "Read", "level": "A2", "title": "Mi infancia en el pueblo", "topic": "Childhood",
+      "text": "Cuando era pequeña, vivía con mis abuelos en un pueblo cerca de Granada. La casa era vieja pero muy grande, y tenía un jardín con naranjos. Todas las mañanas iba a la escuela a pie con mis primos. Por las tardes jugábamos en la plaza hasta la hora de cenar. Un verano, mi abuelo me regaló una bicicleta roja. ¡Fue el mejor regalo de mi vida!",
+      "translation": "When I was little, I lived with my grandparents in a village near Granada. The house was old but very big, and it had a garden with orange trees. Every morning I walked to school with my cousins. In the afternoons we played in the square until dinnertime. One summer, my grandfather gave me a red bicycle. It was the best present of my life!",
+      "questions": [
+        { "question": "¿Con quién vivía de pequeña?", "options": [ "Con sus padres", "Con sus abuelos", "Con sus primos" ], "correct": 1 },
+        { "question": "¿Cómo iba a la escuela?", "options": [ "En bicicleta", "En autobús", "A pie" ], "correct": 2 },
+        { "question": "¿Qué le regaló su abuelo?", "options": [ "Una bicicleta roja", "Un naranjo", "Un libro" ], "correct": 0 }
+      ]
+    },
+    {
+      "type": "Read", "level": "A2", "title": "Un viaje con problemas", "topic": "Travel",
+      "text": "El mes pasado fui a Cancún con mi novio. El primer problema fue el vuelo: tuvo cuatro horas de retraso. Cuando por fin llegamos, mi maleta no apareció. En el hotel, el aire acondicionado de la habitación no funcionaba, así que pedimos otra habitación. A pesar de todo, el resto del viaje fue maravilloso: el mar era de un azul increíble y la comida estaba buenísima.",
+      "translation": "Last month I went to Cancún with my boyfriend. The first problem was the flight: it was four hours late. When we finally arrived, my suitcase didn't turn up. At the hotel, the room's air conditioning wasn't working, so we asked for another room. Despite everything, the rest of the trip was wonderful: the sea was an incredible blue and the food was delicious.",
+      "questions": [
+        { "question": "¿Cuánto retraso tuvo el vuelo?", "options": [ "Dos horas", "Cuatro horas", "Un día" ], "correct": 1 },
+        { "question": "¿Qué problema había en la habitación?", "options": [ "Estaba sucia.", "Era muy pequeña.", "El aire acondicionado no funcionaba." ], "correct": 2 },
+        { "question": "¿Cómo fue el resto del viaje?", "options": [ "Maravilloso", "Aburrido", "Muy caro" ], "correct": 0 }
+      ]
+    },
+    {
+      "type": "Read", "level": "B1", "title": "Buscar trabajo en otro país", "topic": "Work",
+      "text": "Hace dos años, Daniel decidió mudarse de Bogotá a Madrid para buscar trabajo como ingeniero. Al principio no fue fácil: tuvo que homologar su título y mandó más de cincuenta currículos. Por fin, después de seis meses, una empresa de energías renovables lo llamó para una entrevista. Hoy está contento con su trabajo, aunque dice que echa de menos a su familia y la comida colombiana. A quienes quieren hacer lo mismo, les recomienda que tengan paciencia y que no se rindan.",
+      "translation": "Two years ago, Daniel decided to move from Bogotá to Madrid to look for work as an engineer. At first it wasn't easy: he had to get his degree recognised and sent more than fifty CVs. Finally, after six months, a renewable energy company called him for an interview. Today he's happy with his job, although he says he misses his family and Colombian food. To those who want to do the same, he recommends being patient and not giving up.",
+      "questions": [
+        { "question": "¿Por qué se mudó Daniel a Madrid?", "options": [ "Para estudiar", "Para buscar trabajo", "Para vivir con su familia" ], "correct": 1 },
+        { "question": "¿Cuánto tiempo tardó en encontrar trabajo?", "options": [ "Seis meses", "Dos años", "Un mes" ], "correct": 0 },
+        { "question": "¿Qué recomienda Daniel?", "options": [ "Volver a casa pronto", "Mandar pocos currículos", "Tener paciencia y no rendirse" ], "correct": 2 }
+      ]
+    },
+    {
+      "type": "Read", "level": "B1", "title": "¿Ciudad o campo?", "topic": "Opinions",
+      "text": "Cada vez más jóvenes españoles dejan las grandes ciudades para vivir en pueblos pequeños. Gracias al teletrabajo, pueden trabajar desde casa y disfrutar de una vida más tranquila y barata. Sin embargo, no todo es perfecto: en muchos pueblos hay pocos servicios, el transporte público es escaso y a veces internet no funciona bien. Los expertos creen que es necesario que el Gobierno invierta más en estas zonas para que la gente se quede.",
+      "translation": "More and more young Spaniards are leaving big cities to live in small villages. Thanks to remote working, they can work from home and enjoy a quieter, cheaper life. However, not everything is perfect: many villages have few services, public transport is scarce and sometimes the internet doesn't work well. Experts believe the government needs to invest more in these areas so that people stay.",
+      "questions": [
+        { "question": "¿Qué permite a los jóvenes vivir en el campo?", "options": [ "El teletrabajo", "Los sueldos altos", "El transporte público" ], "correct": 0 },
+        { "question": "¿Cuál es un problema de los pueblos?", "options": [ "Son muy caros.", "Hay pocos servicios.", "Hay demasiada gente." ], "correct": 1 },
+        { "question": "Según los expertos, ¿qué debe hacer el Gobierno?", "options": [ "Construir más ciudades", "Invertir más en estas zonas", "Prohibir el teletrabajo" ], "correct": 1 }
+      ]
+    },
+    {
+      "type": "Read", "level": "B1", "title": "El Día de Muertos", "topic": "Culture",
+      "text": "En México, el 1 y el 2 de noviembre se celebra el Día de Muertos. Las familias preparan altares en casa con fotos de sus seres queridos, velas, flores de cempasúchil y la comida que más les gustaba. Creen que esos días las almas vuelven para visitarlos. Aunque el tema es la muerte, la fiesta es alegre: hay música, dulces en forma de calavera y el famoso pan de muerto. En 2008 la UNESCO la declaró Patrimonio Cultural Inmaterial de la Humanidad.",
+      "translation": "In Mexico, the Day of the Dead is celebrated on 1 and 2 November. Families prepare altars at home with photos of their loved ones, candles, marigold flowers and the food they liked most. They believe that on those days the souls come back to visit them. Although the theme is death, the festival is joyful: there's music, skull-shaped sweets and the famous 'bread of the dead'. In 2008 UNESCO declared it Intangible Cultural Heritage of Humanity.",
+      "questions": [
+        { "question": "¿Qué ponen las familias en los altares?", "options": [ "Regalos de cumpleaños", "Fotos, velas, flores y comida", "Solo flores blancas" ], "correct": 1 },
+        { "question": "¿Cómo es el ambiente de la fiesta?", "options": [ "Triste y silencioso", "Alegre, con música y dulces", "Formal y religioso solamente" ], "correct": 1 },
+        { "question": "¿Qué pasó en 2008?", "options": [ "La UNESCO la declaró patrimonio.", "Se celebró por primera vez.", "Se cambió la fecha." ], "correct": 0 }
+      ]
+    },
+
+    { "type": "Write", "level": "A2", "title": "Un recuerdo de mi infancia", "topic": "Childhood",
+      "text": "Escribe 70-90 palabras sobre un recuerdo de tu infancia. ¿Dónde vivías? ¿Cómo era tu vida? ¿Qué pasó ese día? Usa el imperfecto y el indefinido.",
+      "translation": "Write 70-90 words about a childhood memory. Where did you live? What was your life like? What happened that day? Use the imperfect and the preterite." },
+    { "type": "Write", "level": "A2", "title": "Consejos para un amigo enfermo", "topic": "Health",
+      "text": "Tu amigo está enfermo. Escríbele un mensaje (50-70 palabras) con tres consejos. Usa deberías, tienes que y el imperativo.",
+      "translation": "Your friend is ill. Write them a message (50-70 words) with three pieces of advice. Use deberías, tienes que and the imperative." },
+    { "type": "Write", "level": "B1", "title": "Carta de presentación", "topic": "Work",
+      "text": "Escribe un correo formal (90-110 palabras) para solicitar un puesto de trabajo. Habla de tu experiencia (pretérito perfecto), tus habilidades y por qué quieres el puesto.",
+      "translation": "Write a formal email (90-110 words) applying for a job. Talk about your experience (present perfect), your skills and why you want the job." },
+    { "type": "Write", "level": "B1", "title": "Una reclamación", "topic": "Travel",
+      "text": "Escribe una reclamación (90-110 palabras) a un hotel donde tuviste problemas. Explica qué pasó y qué solución pides.",
+      "translation": "Write a complaint (90-110 words) to a hotel where you had problems. Explain what happened and what solution you're asking for." },
+    { "type": "Write", "level": "B1", "title": "Mi opinión sobre las redes sociales", "topic": "Opinions",
+      "text": "¿Las redes sociales son buenas o malas para los jóvenes? Escribe 100-120 palabras. Usa creo que / no creo que, es importante que + subjuntivo y una frase con si.",
+      "translation": "Are social networks good or bad for young people? Write 100-120 words. Use creo que / no creo que, es importante que + subjunctive and a sentence with si." },
+
+    { "type": "Speak", "level": "A2", "title": "Mi fin de semana pasado", "topic": "Free time", "text": "El sábado fui al cine con mis amigos y después cenamos juntos.", "translation": "On Saturday I went to the cinema with my friends and then we had dinner together." },
+    { "type": "Speak", "level": "A2", "title": "Cuando era niño", "topic": "Childhood", "text": "Cuando era niño, vivía en un pueblo pequeño cerca del mar.", "translation": "When I was a child, I lived in a small village near the sea." },
+    { "type": "Speak", "level": "A2", "title": "En el médico", "topic": "Health", "text": "Me duele la garganta y tengo un poco de fiebre.", "translation": "My throat hurts and I have a slight temperature." },
+    { "type": "Speak", "level": "B1", "title": "Una invitación", "topic": "Plans", "text": "¿Te apetece ir a un concierto el viernes por la noche?", "translation": "Do you fancy going to a concert on Friday night?" },
+    { "type": "Speak", "level": "B1", "title": "En la entrevista", "topic": "Work", "text": "He trabajado cinco años en atención al cliente y se me dan bien los idiomas.", "translation": "I've worked in customer service for five years and I'm good at languages." },
+    { "type": "Speak", "level": "B1", "title": "Un deseo", "topic": "Wishes", "text": "Espero que tengas un buen viaje y que vuelvas pronto.", "translation": "I hope you have a good trip and come back soon." },
+    { "type": "Speak", "level": "B1", "title": "Una queja", "topic": "Travel", "text": "Perdone, la ducha no funciona. ¿Podría cambiarme de habitación?", "translation": "Excuse me, the shower doesn't work. Could I change rooms?" },
+    { "type": "Speak", "level": "B1", "title": "Si tuviera tiempo", "topic": "Opinions", "text": "Si tuviera más tiempo, aprendería a tocar la guitarra.", "translation": "If I had more time, I'd learn to play the guitar." },
+
+    { "type": "Listen", "level": "A2", "title": "Dictado intermedio 1", "topic": "Free time", "text": "Ayer fuimos a la playa con mis primos.", "translation": "Yesterday we went to the beach with my cousins." },
+    { "type": "Listen", "level": "A2", "title": "Dictado intermedio 2", "topic": "Childhood", "text": "De niño jugaba al fútbol todos los días.", "translation": "As a child I played football every day." },
+    { "type": "Listen", "level": "A2", "title": "Dictado intermedio 3", "topic": "Health", "text": "Me duele la cabeza desde esta mañana.", "translation": "I've had a headache since this morning." },
+    { "type": "Listen", "level": "B1", "title": "Dictado intermedio 4", "topic": "Plans", "text": "El año que viene viviré en Barcelona.", "translation": "Next year I'll live in Barcelona." },
+    { "type": "Listen", "level": "B1", "title": "Dictado intermedio 5", "topic": "Work", "text": "Todavía no he terminado el informe.", "translation": "I haven't finished the report yet." },
+    { "type": "Listen", "level": "B1", "title": "Dictado intermedio 6", "topic": "Wishes", "text": "Quiero que vengas a mi fiesta.", "translation": "I want you to come to my party." },
+    { "type": "Listen", "level": "B1", "title": "Dictado intermedio 7", "topic": "Opinions", "text": "No creo que sea una buena idea.", "translation": "I don't think it's a good idea." },
+    { "type": "Listen", "level": "B1", "title": "Dictado intermedio 8", "topic": "Travel", "text": "Si hace buen tiempo, iremos a la montaña.", "translation": "If the weather's good, we'll go to the mountains." }
+  ]
+}

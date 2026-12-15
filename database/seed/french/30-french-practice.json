@@ -1,0 +1,94 @@
+{
+  "format": "linguapath-seed",
+  "version": 1,
+  "description": "French practice library (A1-B1): reading passages with comprehension questions, writing tasks, speaking (shadowing) sentences and dictations that match the French Essentials course.",
+
+  "language": { "isoCode": "fr", "name": "French", "nativeName": "Français", "ttsVoice": "fr-FR-DeniseNeural", "sttLocale": "fr-FR", "minLevel": "A1", "maxLevel": "C1" },
+
+  "practice": [
+    {
+      "type": "Read", "level": "A1", "title": "Je m'appelle Camille", "topic": "Introductions",
+      "text": "Bonjour ! Je m'appelle Camille et j'ai vingt-trois ans. Je suis française, je viens de Bordeaux, mais j'habite à Lille. Je suis étudiante en médecine. J'ai un frère, il s'appelle Hugo. Il est cuisinier dans un restaurant. Le week-end, j'aime faire du vélo et aller au cinéma.",
+      "translation": "Hello! My name is Camille and I'm twenty-three. I'm French; I come from Bordeaux, but I live in Lille. I'm a medical student. I have a brother; his name is Hugo. He's a cook in a restaurant. At the weekend I like cycling and going to the cinema.",
+      "questions": [
+        { "question": "Où habite Camille ?", "options": [ "À Bordeaux", "À Lille", "À Paris" ], "correct": 1 },
+        { "question": "Quel est le métier d'Hugo ?", "options": [ "Il est médecin.", "Il est étudiant.", "Il est cuisinier." ], "correct": 2 },
+        { "question": "Qu'est-ce que Camille aime faire le week-end ?", "options": [ "Faire du vélo et aller au cinéma", "Cuisiner", "Lire" ], "correct": 0 }
+      ]
+    },
+    {
+      "type": "Read", "level": "A1", "title": "Mon appartement", "topic": "Home",
+      "text": "J'habite dans un petit appartement au centre-ville. Il y a une chambre, un salon, une cuisine et une salle de bains. Dans le salon, il y a un grand canapé bleu et une table. La chambre est claire parce qu'il y a une grande fenêtre. L'appartement est au quatrième étage, mais il n'y a pas d'ascenseur !",
+      "translation": "I live in a small flat in the town centre. There's a bedroom, a living room, a kitchen and a bathroom. In the living room there's a big blue sofa and a table. The bedroom is bright because there's a big window. The flat is on the fourth floor, but there's no lift!",
+      "questions": [
+        { "question": "Où est l'appartement ?", "options": [ "À la campagne", "Au centre-ville", "Près de la plage" ], "correct": 1 },
+        { "question": "De quelle couleur est le canapé ?", "options": [ "Rouge", "Vert", "Bleu" ], "correct": 2 },
+        { "question": "Qu'est-ce qu'il n'y a pas ?", "options": [ "Un ascenseur", "Une cuisine", "Une fenêtre" ], "correct": 0 }
+      ]
+    },
+    {
+      "type": "Read", "level": "A2", "title": "Un week-end à Paris", "topic": "Travel",
+      "text": "Le week-end dernier, je suis allée à Paris avec mon amie Julie. Nous avons pris le train à sept heures et nous sommes arrivées à neuf heures. D'abord, nous avons visité le musée du Louvre. Il y avait beaucoup de monde, mais c'était magnifique. L'après-midi, nous nous sommes promenées au bord de la Seine. Le soir, il a commencé à pleuvoir, alors nous avons dîné dans un petit restaurant. C'était un week-end génial !",
+      "translation": "Last weekend I went to Paris with my friend Julie. We took the train at seven o'clock and arrived at nine. First we visited the Louvre museum. There were a lot of people, but it was magnificent. In the afternoon we walked along the Seine. In the evening it started to rain, so we had dinner in a small restaurant. It was a brilliant weekend!",
+      "questions": [
+        { "question": "Comment sont-elles allées à Paris ?", "options": [ "En voiture", "En train", "En avion" ], "correct": 1 },
+        { "question": "Qu'est-ce qu'elles ont fait l'après-midi ?", "options": [ "Elles ont visité le Louvre.", "Elles se sont promenées au bord de la Seine.", "Elles ont fait du shopping." ], "correct": 1 },
+        { "question": "Pourquoi ont-elles dîné au restaurant ?", "options": [ "Il a commencé à pleuvoir.", "C'était l'anniversaire de Julie.", "Elles avaient très faim." ], "correct": 0 }
+      ]
+    },
+    {
+      "type": "Read", "level": "A2", "title": "Le marché du samedi", "topic": "Shopping",
+      "text": "En France, beaucoup de villes ont un marché une ou deux fois par semaine. Monsieur Martin va au marché tous les samedis matin. Il achète des fruits, des légumes, du fromage et du pain frais. Il préfère le marché au supermarché parce que les produits sont plus frais et qu'il peut parler avec les vendeurs. Le marché ferme à treize heures, donc il doit arriver tôt.",
+      "translation": "In France, many towns have a market once or twice a week. Mr Martin goes to the market every Saturday morning. He buys fruit, vegetables, cheese and fresh bread. He prefers the market to the supermarket because the products are fresher and he can talk to the sellers. The market closes at 1 p.m., so he has to arrive early.",
+      "questions": [
+        { "question": "Quand Monsieur Martin va-t-il au marché ?", "options": [ "Le dimanche après-midi", "Le samedi matin", "Tous les jours" ], "correct": 1 },
+        { "question": "Pourquoi préfère-t-il le marché ?", "options": [ "C'est moins cher.", "Les produits sont plus frais.", "C'est plus près de chez lui." ], "correct": 1 },
+        { "question": "Pourquoi doit-il arriver tôt ?", "options": [ "Le marché ferme à treize heures.", "Il travaille l'après-midi.", "Il n'y a plus de pain." ], "correct": 0 }
+      ]
+    },
+    {
+      "type": "Read", "level": "B1", "title": "Le télétravail", "topic": "Work",
+      "text": "Depuis quelques années, de plus en plus de Français travaillent de chez eux, au moins une partie de la semaine. Pour beaucoup, c'est un vrai avantage : ils ne perdent plus de temps dans les transports et ils peuvent mieux organiser leur journée. Cependant, certains se sentent isolés et regrettent les échanges avec leurs collègues. D'autres ont du mal à séparer vie professionnelle et vie privée. C'est pourquoi de nombreuses entreprises proposent un système hybride, avec deux ou trois jours au bureau par semaine.",
+      "translation": "For a few years now, more and more French people have been working from home, at least part of the week. For many, it's a real advantage: they no longer waste time commuting and they can organise their day better. However, some feel isolated and miss contact with their colleagues. Others find it hard to separate their work life from their private life. That's why many companies offer a hybrid system, with two or three days a week in the office.",
+      "questions": [
+        { "question": "Quel avantage du télétravail est mentionné ?", "options": [ "On gagne plus d'argent.", "On ne perd pas de temps dans les transports.", "On a plus de vacances." ], "correct": 1 },
+        { "question": "Quel est un inconvénient ?", "options": [ "Certains se sentent isolés.", "L'ordinateur est trop cher.", "Il faut se lever plus tôt." ], "correct": 0 },
+        { "question": "Que proposent beaucoup d'entreprises ?", "options": [ "Le télétravail tous les jours", "Le bureau tous les jours", "Deux ou trois jours au bureau par semaine" ], "correct": 2 }
+      ]
+    },
+
+    { "type": "Write", "level": "A1", "title": "Présentez-vous", "topic": "Introductions",
+      "text": "Écrivez 30-50 mots sur vous : votre nom, votre âge, votre nationalité, où vous habitez et ce que vous aimez faire.",
+      "translation": "Write 30-50 words about yourself: your name, age, nationality, where you live and what you like doing." },
+    { "type": "Write", "level": "A1", "title": "Ma famille", "topic": "Family",
+      "text": "Écrivez 40-60 mots sur votre famille. Comment s'appellent-ils ? Quel âge ont-ils ? Qu'est-ce qu'ils font ?",
+      "translation": "Write 40-60 words about your family. What are their names? How old are they? What do they do?" },
+    { "type": "Write", "level": "A2", "title": "Mon dernier week-end", "topic": "Free time",
+      "text": "Écrivez un message (60-80 mots) à un ami. Qu'est-ce que vous avez fait le week-end dernier ? Utilisez le passé composé avec avoir et être.",
+      "translation": "Write a message (60-80 words) to a friend. What did you do last weekend? Use the passé composé with avoir and être." },
+    { "type": "Write", "level": "A2", "title": "E-mail à un hôtel", "topic": "Travel",
+      "text": "Écrivez un e-mail formel (60-80 mots) à un hôtel. Vous voulez réserver une chambre. Demandez le prix, si le petit-déjeuner est compris et l'heure d'arrivée.",
+      "translation": "Write a formal email (60-80 words) to a hotel. You want to book a room. Ask the price, whether breakfast is included and the check-in time." },
+    { "type": "Write", "level": "B1", "title": "Ville ou campagne ?", "topic": "Opinions",
+      "text": "Où préférez-vous vivre : en ville ou à la campagne ? Écrivez 80-100 mots. Donnez deux raisons avec « parce que » et un exemple.",
+      "translation": "Where would you rather live: in the city or in the countryside? Write 80-100 words. Give two reasons with \"parce que\" and an example." },
+
+    { "type": "Speak", "level": "A1", "title": "Salutations", "topic": "Greetings", "text": "Bonjour madame ! Comment allez-vous ?", "translation": "Hello madam! How are you?" },
+    { "type": "Speak", "level": "A1", "title": "Se présenter", "topic": "Introductions", "text": "Je m'appelle Ali et je viens du Pakistan.", "translation": "My name is Ali and I come from Pakistan." },
+    { "type": "Speak", "level": "A1", "title": "Les sons", "topic": "Pronunciation", "text": "Trois petits chats boivent du lait.", "translation": "Three little cats are drinking milk." },
+    { "type": "Speak", "level": "A1", "title": "Au café", "topic": "Food and drink", "text": "Je voudrais un thé et un croissant, s'il vous plaît.", "translation": "I'd like a tea and a croissant, please." },
+    { "type": "Speak", "level": "A2", "title": "Demander son chemin", "topic": "Directions", "text": "Excusez-moi, où est la gare, s'il vous plaît ?", "translation": "Excuse me, where's the station, please?" },
+    { "type": "Speak", "level": "A2", "title": "Le week-end dernier", "topic": "Free time", "text": "Samedi, je suis allé au cinéma avec des amis.", "translation": "On Saturday I went to the cinema with friends." },
+    { "type": "Speak", "level": "A2", "title": "À l'hôtel", "topic": "Travel", "text": "J'ai réservé une chambre double pour trois nuits.", "translation": "I've booked a double room for three nights." },
+    { "type": "Speak", "level": "B1", "title": "Mon opinion", "topic": "Opinions", "text": "J'apprends le français parce que je voudrais étudier en France.", "translation": "I'm learning French because I'd like to study in France." },
+
+    { "type": "Listen", "level": "A1", "title": "Dictée 1", "topic": "Introductions", "text": "J'habite à Paris.", "translation": "I live in Paris." },
+    { "type": "Listen", "level": "A1", "title": "Dictée 2", "topic": "Family", "text": "Ma sœur a deux enfants.", "translation": "My sister has two children." },
+    { "type": "Listen", "level": "A1", "title": "Dictée 3", "topic": "Daily routine", "text": "Je me lève à sept heures.", "translation": "I get up at seven o'clock." },
+    { "type": "Listen", "level": "A2", "title": "Dictée 4", "topic": "Food and drink", "text": "L'addition, s'il vous plaît.", "translation": "The bill, please." },
+    { "type": "Listen", "level": "A2", "title": "Dictée 5", "topic": "Directions", "text": "La pharmacie est en face de la banque.", "translation": "The pharmacy is opposite the bank." },
+    { "type": "Listen", "level": "A2", "title": "Dictée 6", "topic": "Travel", "text": "Le train a dix minutes de retard.", "translation": "The train is ten minutes late." },
+    { "type": "Listen", "level": "A2", "title": "Dictée 7", "topic": "Free time", "text": "Hier, nous avons regardé un film.", "translation": "Yesterday we watched a film." },
+    { "type": "Listen", "level": "B1", "title": "Dictée 8", "topic": "Opinions", "text": "Je pense qu'il fera beau demain.", "translation": "I think the weather will be nice tomorrow." }
+  ]
+}

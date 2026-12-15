@@ -1,0 +1,34 @@
+{
+  "format": "linguapath-seed",
+  "version": 1,
+  "description": "IELTS Speaking practice: model answers for Parts 1, 2 and 3 to read aloud. The app scores pronunciation word by word.",
+
+  "language": { "isoCode": "en" },
+
+  "practice": [
+    { "type": "Speak", "level": "B1", "title": "IELTS Speaking Part 1: Hometown", "topic": "IELTS Speaking · Part 1",
+      "text": "I come from a fairly large city in the north of the country. What I like most about it is the food, especially the street food in the old town." },
+    { "type": "Speak", "level": "B1", "title": "IELTS Speaking Part 1: Work or study", "topic": "IELTS Speaking · Part 1",
+      "text": "At the moment I'm studying computer science. I chose it because I've always been interested in how technology works." },
+    { "type": "Speak", "level": "B1", "title": "IELTS Speaking Part 1: Free time", "topic": "IELTS Speaking · Part 1",
+      "text": "In my free time I usually go for a walk or meet my friends. It helps me switch off after a busy week." },
+    { "type": "Speak", "level": "B2", "title": "IELTS Speaking Part 1: Mornings", "topic": "IELTS Speaking · Part 1",
+      "text": "I'd say I'm more of a morning person. I feel much more focused early in the day, so I try to do my hardest tasks before lunch." },
+    { "type": "Speak", "level": "B2", "title": "IELTS Speaking Part 2: Opening a talk", "topic": "IELTS Speaking · Part 2",
+      "text": "I'd like to talk about a trip I took a few years ago to the mountains, which was one of the most memorable experiences of my life." },
+    { "type": "Speak", "level": "B2", "title": "IELTS Speaking Part 2: Describing a person", "topic": "IELTS Speaking · Part 2",
+      "text": "The person I admire most is my grandmother. Despite having very little money, she raised five children and made sure all of them went to university." },
+    { "type": "Speak", "level": "B2", "title": "IELTS Speaking Part 2: Explaining why", "topic": "IELTS Speaking · Part 2",
+      "text": "The main reason it was so special was that it was the first time I had travelled without my family, so I felt really independent." },
+    { "type": "Speak", "level": "C1", "title": "IELTS Speaking Part 3: Comparing generations", "topic": "IELTS Speaking · Part 3",
+      "text": "Compared to a generation ago, young people today have far more choice, but I'd argue that this also puts them under a great deal of pressure." },
+    { "type": "Speak", "level": "C1", "title": "IELTS Speaking Part 3: Speculating", "topic": "IELTS Speaking · Part 3",
+      "text": "It's likely that in the future more people will work remotely, which could reduce traffic but might also make people feel more isolated." },
+    { "type": "Speak", "level": "C1", "title": "IELTS Speaking Part 3: Balanced answer", "topic": "IELTS Speaking · Part 3",
+      "text": "On the one hand, tourism creates jobs and brings money into local communities. On the other hand, it can damage the environment if it isn't managed carefully." },
+    { "type": "Speak", "level": "C1", "title": "IELTS Speaking Part 3: Buying time", "topic": "IELTS Speaking · Part 3",
+      "text": "That's an interesting question. I haven't really thought about it before, but I suppose the main reason is that cities offer better opportunities." },
+    { "type": "Speak", "level": "C1", "title": "IELTS Speaking: Complex sentence", "topic": "IELTS Speaking · Grammatical range",
+      "text": "If I had more free time, I would definitely take up painting, which is something I've always wanted to try." }
+  ]
+}

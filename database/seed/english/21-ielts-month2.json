@@ -1,0 +1,267 @@
+{
+  "format": "linguapath-seed",
+  "version": 1,
+  "description": "IELTS Preparation (B1 → C1), month 2: Reading skills; Writing Task 1; Month 2 exam. Original material.",
+
+  "language": { "isoCode": "en" },
+
+  "courses": [
+    {
+      "title": "IELTS Preparation (B1 → C1)",
+      "description": "Prepare for IELTS Academic: strategies and practice for Listening, Reading, Writing Task 1 and 2, and Speaking Parts 1-3, with band-score guidance.",
+      "startLevel": "B1",
+      "endLevel": "C1",
+      "sortOrder": 2,
+      "modules": [
+        {
+          "title": "Reading skills",
+          "objective": "Read faster and more accurately: skimming, scanning, True/False/Not Given, matching headings and completion tasks.",
+          "level": "B2",
+          "monthNo": 2,
+          "lectures": [
+            {
+              "title": "Skimming and scanning",
+              "topic": "Reading",
+              "objectives": "Skim for the main idea and scan for specific information without reading every word.",
+              "minutes": 20,
+              "bodyHtml": "<h2>You don't have time to read everything</h2><p>Three passages, 40 questions, 60 minutes. That's about <strong>20 minutes per passage</strong>, including answering. You need two fast-reading skills.</p><h3>Skimming = main idea</h3><p>Read the title, the first and last paragraphs, and the <strong>first sentence of each paragraph</strong>. Spend 2-3 minutes. Ask: <em>What is this text about? What does each paragraph do?</em></p><h3>Scanning = specific detail</h3><p>Look for something specific: a <strong>name, date, number or capital letter</strong>. Move your eyes quickly down the page until you find it, then read the sentences around it carefully.</p><blockquote>Scan for the <strong>easy-to-spot words</strong> in the question (names, numbers, technical terms) and then read that part of the text slowly.</blockquote>",
+              "examples": [
+                { "text": "The first sentence of a paragraph usually gives its main idea.", "note": "Topic sentence" },
+                { "text": "Scan for '1859' to find the paragraph about the discovery." }
+              ],
+              "vocabulary": [
+                { "word": "skim", "meaning": "to read quickly for the general idea", "pronunciation": "skim", "partOfSpeech": "verb" },
+                { "word": "scan", "meaning": "to look quickly for a specific piece of information", "pronunciation": "skan", "partOfSpeech": "verb" },
+                { "word": "topic sentence", "meaning": "the sentence that states a paragraph's main idea", "pronunciation": "TOP-ik SEN-tens", "partOfSpeech": "noun" }
+              ],
+              "questions": [
+                { "type": "MatchPairs", "skill": "Reading", "stem": "Match the task to the best reading skill.", "pairs": { "Find the year the bridge opened": "scanning", "Decide what the whole text is about": "skimming", "Check if a statement agrees with the writer": "careful reading" } },
+                { "type": "MultipleChoice", "skill": "Reading", "stem": "About how long should you spend on each Reading passage?", "options": [ { "text": "20 minutes", "correct": true }, { "text": "40 minutes" }, { "text": "10 minutes" } ] },
+                { "type": "MultipleChoice", "skill": "Reading", "stem": "Read: \"Coffee arrived in Europe in the 17th century. Within fifty years, coffee houses had opened in London, Paris and Vienna.\" Where did coffee houses NOT open, according to the text?", "options": [ { "text": "Rome", "correct": true }, { "text": "Vienna" }, { "text": "London" } ] },
+                { "type": "TrueFalse", "skill": "Reading", "stem": "When skimming, you should read every word carefully.", "answers": [ "False" ] },
+                { "type": "FillBlank", "skill": "Vocabulary", "stem": "The ___ sentence of a paragraph usually gives its main idea.", "answers": [ "topic", "first" ] }
+              ]
+            },
+            {
+              "title": "True / False / Not Given",
+              "topic": "Reading",
+              "objectives": "Tell the difference between False (contradicts the text) and Not Given (no information).",
+              "minutes": 25,
+              "bodyHtml": "<h2>The most misunderstood question type</h2><table><thead><tr><th>Answer</th><th>Meaning</th></tr></thead><tbody><tr><td><strong>TRUE</strong></td><td>The statement agrees with the text.</td></tr><tr><td><strong>FALSE</strong></td><td>The text says the <strong>opposite</strong>.</td></tr><tr><td><strong>NOT GIVEN</strong></td><td>The text says <strong>nothing</strong> about it, so you can't know.</td></tr></tbody></table><h3>Example</h3><p><em>Text: \"The museum, which opened in 1998, attracts over a million visitors a year, most of them tourists.\"</em></p><ul><li>The museum opened in the 1990s. → <strong>TRUE</strong></li><li>Most visitors are local people. → <strong>FALSE</strong> (most are tourists)</li><li>Entry to the museum is free. → <strong>NOT GIVEN</strong> (price is never mentioned)</li></ul><h3>Watch for qualifiers</h3><p>Small words change meaning: <em>all / some / most</em>, <em>always / often</em>, <em>only</em>. \"All visitors are tourists\" would be FALSE because the text says <em>most</em>.</p><blockquote>Don't use your own knowledge. Judge only by what the text says.</blockquote>",
+              "examples": [
+                { "text": "The museum, which opened in 1998, attracts over a million visitors a year, most of them tourists.", "note": "Use this sentence for the examples in the lesson." },
+                { "text": "Qualifiers such as 'most', 'only' and 'always' often decide the answer." }
+              ],
+              "vocabulary": [
+                { "word": "contradict", "meaning": "to say the opposite of", "pronunciation": "kon-truh-DIKT", "partOfSpeech": "verb" },
+                { "word": "qualifier", "meaning": "a word that limits a statement (some, most, only)", "pronunciation": "KWOL-ih-fy-er", "partOfSpeech": "noun" },
+                { "word": "assumption", "meaning": "something you believe without proof", "pronunciation": "uh-SUMP-shun", "partOfSpeech": "noun" }
+              ],
+              "questions": [
+                { "type": "MultipleChoice", "skill": "Reading", "stem": "Text: \"The museum attracts over a million visitors a year, most of them tourists.\" Statement: \"Most visitors are local people.\"", "options": [ { "text": "FALSE", "correct": true }, { "text": "TRUE" }, { "text": "NOT GIVEN" } ], "explanation": "The text says most are tourists: the opposite." },
+                { "type": "MultipleChoice", "skill": "Reading", "stem": "Text: \"The museum attracts over a million visitors a year.\" Statement: \"Entry to the museum is free.\"", "options": [ { "text": "NOT GIVEN", "correct": true }, { "text": "TRUE" }, { "text": "FALSE" } ], "explanation": "The price is never mentioned." },
+                { "type": "MultipleChoice", "skill": "Reading", "stem": "Text: \"Some species of bamboo can grow almost a metre in a single day.\" Statement: \"All bamboo grows a metre a day.\"", "options": [ { "text": "FALSE", "correct": true }, { "text": "TRUE" }, { "text": "NOT GIVEN" } ], "explanation": "\"Some\" ≠ \"all\"." },
+                { "type": "MultipleChoice", "skill": "Reading", "stem": "Text: \"The bridge was completed in 1932 after six years of construction.\" Statement: \"Work on the bridge began in 1926.\"", "options": [ { "text": "TRUE", "correct": true }, { "text": "FALSE" }, { "text": "NOT GIVEN" } ], "explanation": "1932 − 6 = 1926." },
+                { "type": "TrueFalse", "skill": "Reading", "stem": "\"NOT GIVEN\" means the text says the opposite of the statement.", "answers": [ "False" ] }
+              ]
+            },
+            {
+              "title": "Matching headings",
+              "topic": "Reading",
+              "objectives": "Choose the heading that sums up a whole paragraph, not just one detail.",
+              "minutes": 20,
+              "bodyHtml": "<h2>Main idea, not a detail</h2><p>A heading summarises the <strong>whole paragraph</strong>. Wrong headings often match a single word or detail in the paragraph.</p><h3>Strategy</h3><ol><li>Read the list of headings first and note how they differ.</li><li>Read each paragraph's first and last sentences, then skim the middle.</li><li>Ask: <em>What is the writer doing here?</em> Describing a problem? Comparing? Giving a solution? Explaining history?</li><li>Choose the heading; cross out ones you've used (each is used once).</li></ol><h3>Example</h3><p><em>Paragraph: \"Early bicycles were heavy and dangerous. The 'penny-farthing', with its huge front wheel, often threw riders over the handlebars. It was not until the 1880s that the 'safety bicycle', with two equal wheels and a chain, made cycling popular.\"</em></p><p>Best heading: <strong>How a design change made cycling safer</strong>, not \"The penny-farthing\" (just a detail).</p>",
+              "examples": [
+                { "text": "It was not until the 1880s that the safety bicycle made cycling popular.", "note": "This sentence carries the main idea." },
+                { "text": "Each heading can be used only once, and there are more headings than paragraphs." }
+              ],
+              "vocabulary": [
+                { "word": "summarise", "meaning": "to give the main points briefly", "pronunciation": "SUM-uh-ryz", "partOfSpeech": "verb" },
+                { "word": "handlebars", "meaning": "the bar you hold to steer a bicycle", "pronunciation": "HAN-dul-barz", "partOfSpeech": "noun" },
+                { "word": "not until", "meaning": "only at that time and not before", "pronunciation": "not un-TIL", "partOfSpeech": "phrase" }
+              ],
+              "questions": [
+                { "type": "MultipleChoice", "skill": "Reading", "stem": "Paragraph: \"Early bicycles were heavy and dangerous. The penny-farthing often threw riders over the handlebars. It was not until the 1880s that the safety bicycle made cycling popular.\" Best heading?", "options": [ { "text": "How a design change made cycling safer", "correct": true }, { "text": "The penny-farthing" }, { "text": "Cycling accidents today" } ] },
+                { "type": "MultipleChoice", "skill": "Reading", "stem": "Paragraph: \"Urban gardens provide fresh food, but their benefits go further. They bring neighbours together, reduce stress and give children a place to learn about nature.\" Best heading?", "options": [ { "text": "The wider value of urban gardens", "correct": true }, { "text": "How to grow vegetables" }, { "text": "Children and nature" } ] },
+                { "type": "TrueFalse", "skill": "Reading", "stem": "A heading that matches one word in the paragraph is usually correct.", "answers": [ "False" ] },
+                { "type": "FillBlank", "skill": "Reading", "stem": "In matching headings there are usually ___ headings than paragraphs.", "answers": [ "more" ] },
+                { "type": "MultipleChoice", "skill": "Vocabulary", "stem": "\"It was not until 1880 that…\" means:", "options": [ { "text": "It happened in 1880 and not before.", "correct": true }, { "text": "It stopped in 1880." }, { "text": "It never happened." } ] }
+              ]
+            },
+            {
+              "title": "Sentence and summary completion",
+              "topic": "Reading",
+              "objectives": "Complete sentences and summaries with words from the text, keeping the grammar correct.",
+              "minutes": 20,
+              "bodyHtml": "<h2>Copy exactly, check the grammar</h2><p>You complete a sentence or summary with words <strong>from the passage</strong> (or from a box). Answers must fit the grammar and the word limit.</p><h3>Strategy</h3><ol><li>Read the sentence and predict the <strong>type of word</strong>: noun, verb, adjective, number?</li><li>Find the paraphrased part in the text.</li><li>Copy the words <strong>exactly</strong>, with the same spelling.</li><li>Read the full sentence again: does it make grammatical sense?</li></ol><h3>Example</h3><p><em>Text: \"Honeybees communicate the location of food through a movement known as the waggle dance.\"</em></p><p><em>Bees use a ______ to tell others where food is.</em> → <strong>waggle dance</strong> (noun, 2 words)</p><blockquote>Summaries usually follow the order of the text, but a summary may cover only one or two paragraphs.</blockquote>",
+              "examples": [
+                { "text": "Honeybees communicate the location of food through a movement known as the waggle dance." },
+                { "text": "After 'a' or 'the', the missing word is almost always a noun.", "note": "Grammar clue" }
+              ],
+              "vocabulary": [
+                { "word": "summary", "meaning": "a short version of the main points", "pronunciation": "SUM-uh-ree", "partOfSpeech": "noun" },
+                { "word": "location", "meaning": "the place where something is", "pronunciation": "loh-KAY-shun", "partOfSpeech": "noun" },
+                { "word": "fit", "meaning": "to be correct for a space or sentence", "pronunciation": "fit", "partOfSpeech": "verb" }
+              ],
+              "questions": [
+                { "type": "FillBlank", "skill": "Reading", "stem": "Text: \"Honeybees communicate the location of food through a movement known as the waggle dance.\" Complete: Bees use the ___ to show where food is. (TWO WORDS)", "answers": [ "waggle dance" ] },
+                { "type": "FillBlank", "skill": "Reading", "stem": "Text: \"The library's rare manuscripts are stored in a climate-controlled vault beneath the main building.\" Complete: Rare manuscripts are kept in a ___ under the library. (ONE WORD)", "answers": [ "vault" ] },
+                { "type": "MultipleChoice", "skill": "Grammar", "stem": "\"The researchers found that the drug was highly ___.\" Which word type is missing?", "options": [ { "text": "an adjective", "correct": true }, { "text": "a verb" }, { "text": "a number" } ] },
+                { "type": "TrueFalse", "skill": "Reading", "stem": "You may change the form of a word from the text to fit the gap (e.g. 'grow' → 'growth').", "answers": [ "False" ], "explanation": "Copy the words exactly as they appear." },
+                { "type": "ListenChoose", "skill": "Listening", "stem": "Listen. How do bees share the location of food?", "prompt": "Honeybees tell each other where food is through a movement called the waggle dance.", "options": [ { "text": "by dancing", "correct": true }, { "text": "by sound" }, { "text": "by smell" } ] }
+              ]
+            },
+            {
+              "title": "Managing your time in Reading",
+              "topic": "Exam strategy",
+              "objectives": "Use a time plan so you answer all 40 questions.",
+              "minutes": 10,
+              "isCore": false,
+              "bodyHtml": "<h2>A simple time plan</h2><ul><li>Passage 1: 17 minutes</li><li>Passage 2: 20 minutes</li><li>Passage 3 (hardest): 23 minutes</li></ul><h3>Rules</h3><ul><li>Don't spend more than 2 minutes on one question. Guess, mark it, and move on.</li><li>Do question types you're good at first within a passage.</li><li>On paper, write answers directly on the answer sheet; there's no transfer time.</li></ul>",
+              "examples": [ { "text": "If you're stuck, guess, mark the question and come back later." } ],
+              "vocabulary": [ { "word": "stuck", "meaning": "unable to continue", "pronunciation": "stuk", "partOfSpeech": "adjective" } ],
+              "questions": [
+                { "type": "MultipleChoice", "skill": "Reading", "stem": "Which passage usually needs the most time?", "options": [ { "text": "Passage 3", "correct": true }, { "text": "Passage 1" }, { "text": "They're all equal" } ] },
+                { "type": "TrueFalse", "skill": "Reading", "stem": "You get 10 extra minutes to transfer Reading answers in the paper test.", "answers": [ "False" ] }
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Writing Task 1",
+          "objective": "Describe graphs, charts, tables, processes and maps accurately in at least 150 words with a clear overview.",
+          "level": "B2",
+          "monthNo": 2,
+          "lectures": [
+            {
+              "title": "Task 1 structure and the overview",
+              "topic": "Writing",
+              "objectives": "Write a four-paragraph Task 1 answer with a clear overview of the main trends.",
+              "minutes": 20,
+              "bodyHtml": "<h2>20 minutes, 150+ words</h2><p>Task 1 is worth one third of your Writing score. Use a simple, reliable structure.</p><ol><li><strong>Introduction (1 sentence):</strong> paraphrase the task. <em>The line graph illustrates the number of visitors to three museums between 2010 and 2020.</em></li><li><strong>Overview (2 sentences):</strong> the <strong>main trends or biggest differences</strong>, with no numbers. <em>Overall, visits to the Science Museum rose sharply, while the other two remained fairly stable.</em></li><li><strong>Body 1 and Body 2:</strong> key details with data, grouped logically.</li></ol><h3>Why the overview matters</h3><p>Without a clear overview, your Task Achievement score is usually limited to <strong>band 5</strong>. It's the most important paragraph.</p><blockquote>Don't give opinions or reasons. Task 1 only describes what the data shows.</blockquote>",
+              "examples": [
+                { "text": "The line graph illustrates the number of visitors to three museums between 2010 and 2020.", "note": "Introduction: paraphrase the task" },
+                { "text": "Overall, visits to the Science Museum rose sharply, while the other two remained fairly stable.", "note": "Overview: main trend, no numbers" }
+              ],
+              "vocabulary": [
+                { "word": "illustrate", "meaning": "to show", "pronunciation": "IL-uh-strayt", "partOfSpeech": "verb" },
+                { "word": "overview", "meaning": "a summary of the main features", "pronunciation": "OH-ver-vyoo", "partOfSpeech": "noun" },
+                { "word": "trend", "meaning": "a general direction of change", "pronunciation": "trend", "partOfSpeech": "noun" }
+              ],
+              "questions": [
+                { "type": "MultipleChoice", "skill": "Writing", "stem": "What should the overview contain?", "options": [ { "text": "The main trends, without detailed numbers", "correct": true }, { "text": "Every number in the chart" }, { "text": "Your opinion about the data" } ] },
+                { "type": "TrueFalse", "skill": "Reading", "stem": "In Task 1 you should explain the reasons for the changes.", "answers": [ "False" ] },
+                { "type": "FillBlank", "skill": "Vocabulary", "stem": "The graph ___ the number of visitors between 2010 and 2020. (show, formal)", "answers": [ "illustrates", "shows", "depicts" ] },
+                { "type": "ReorderWords", "skill": "Grammar", "stem": "Put the words in order to make an overview sentence.", "answers": [ "Overall visits to the museum rose sharply" ] },
+                { "type": "MultipleChoice", "skill": "Writing", "stem": "Without an overview, your Task Achievement is usually limited to band…", "options": [ { "text": "5", "correct": true }, { "text": "7" }, { "text": "8" } ] }
+              ]
+            },
+            {
+              "title": "Language of trends: line graphs",
+              "topic": "Writing",
+              "objectives": "Describe increases, decreases and stability with accurate verbs, nouns and adverbs.",
+              "minutes": 20,
+              "bodyHtml": "<h2>Two ways to describe change</h2><table><thead><tr><th>Verb + adverb</th><th>Adjective + noun</th></tr></thead><tbody><tr><td>Sales <strong>rose sharply</strong>.</td><td>There was a <strong>sharp rise</strong> in sales.</td></tr><tr><td>Prices <strong>fell slightly</strong>.</td><td>There was a <strong>slight fall</strong> in prices.</td></tr><tr><td>The number <strong>remained stable</strong>.</td><td>The number showed <strong>little change</strong>.</td></tr></tbody></table><h3>Useful words</h3><ul><li><strong>Up:</strong> increase, rise, grow, climb; <strong>peak</strong> at (highest point)</li><li><strong>Down:</strong> decrease, fall, drop, decline; <strong>hit a low</strong> of</li><li><strong>Speed:</strong> sharply, dramatically, steadily, gradually, slightly</li><li><strong>Movement:</strong> fluctuate (go up and down), level off, plateau</li></ul><h3>Prepositions with numbers</h3><p>rose <strong>from</strong> 20% <strong>to</strong> 35% · rose <strong>by</strong> 15% · peaked <strong>at</strong> 50% · a rise <strong>of</strong> 15%</p>",
+              "examples": [
+                { "text": "The number of cyclists rose steadily from 2,000 to 5,000.", "note": "from … to …" },
+                { "text": "Unemployment peaked at 12% in 2009 before falling gradually." },
+                { "text": "There was a sharp drop of 30% in sales in March." }
+              ],
+              "vocabulary": [
+                { "word": "fluctuate", "meaning": "to go up and down irregularly", "pronunciation": "FLUK-choo-ayt", "partOfSpeech": "verb" },
+                { "word": "peak", "meaning": "to reach the highest point", "pronunciation": "peek", "partOfSpeech": "verb / noun" },
+                { "word": "plateau", "meaning": "to stay at the same level after rising", "pronunciation": "PLAT-oh", "partOfSpeech": "verb / noun" },
+                { "word": "gradually", "meaning": "slowly, over a long time", "pronunciation": "GRAJ-oo-uh-lee", "partOfSpeech": "adverb" }
+              ],
+              "questions": [
+                { "type": "FillBlank", "skill": "Grammar", "stem": "Sales rose ___ 20% to 35%.", "answers": [ "from" ] },
+                { "type": "FillBlank", "skill": "Grammar", "stem": "Prices increased ___ 10% (the size of the change).", "answers": [ "by" ] },
+                { "type": "MultipleChoice", "skill": "Vocabulary", "stem": "The figure went up and down many times. It…", "options": [ { "text": "fluctuated", "correct": true }, { "text": "plateaued" }, { "text": "peaked" } ] },
+                { "type": "MultipleChoice", "skill": "Grammar", "stem": "Choose the correct phrase: \"There was a ___ in sales.\"", "options": [ { "text": "sharp rise", "correct": true }, { "text": "sharply rise" }, { "text": "sharp rose" } ] },
+                { "type": "MatchPairs", "skill": "Vocabulary", "stem": "Match the verb to the adverb that means the same as the phrase.", "pairs": { "rose dramatically": "a very big, fast increase", "fell slightly": "a small decrease", "grew steadily": "a regular, continuous increase" } }
+              ]
+            },
+            {
+              "title": "Comparing data: bar charts, pie charts and tables",
+              "topic": "Writing",
+              "objectives": "Compare and group data using comparatives, superlatives and proportion language.",
+              "minutes": 20,
+              "bodyHtml": "<h2>Compare, don't list</h2><p>For charts and tables, the examiner wants <strong>comparisons</strong>, not a list of every number.</p><h3>Comparison language</h3><ul><li>X was <strong>higher than</strong> Y / X was <strong>twice as high as</strong> Y</li><li>The <strong>largest proportion</strong> of… / the <strong>least popular</strong>…</li><li>X accounted for 40%, <strong>whereas</strong> Y made up only 10%.</li><li><strong>Similarly</strong>… / <strong>By contrast</strong>…</li></ul><h3>Fractions and percentages</h3><table><tbody><tr><td>25%</td><td>a quarter</td></tr><tr><td>33%</td><td>a third</td></tr><tr><td>50%</td><td>half</td></tr><tr><td>just over 50%</td><td>a slight majority</td></tr><tr><td>75%</td><td>three quarters</td></tr></tbody></table><blockquote>Group similar items: \"Rent and food together accounted for over half of spending.\"</blockquote>",
+              "examples": [
+                { "text": "Rent accounted for 40% of spending, whereas transport made up only 10%.", "note": "accounted for / made up = was" },
+                { "text": "Twice as many students chose science as chose art." },
+                { "text": "Just under a third of respondents preferred online shopping." }
+              ],
+              "vocabulary": [
+                { "word": "account for", "meaning": "to form a particular amount of a total", "pronunciation": "uh-KOWNT for", "partOfSpeech": "phrasal verb" },
+                { "word": "proportion", "meaning": "a part of a whole", "pronunciation": "pruh-POR-shun", "partOfSpeech": "noun" },
+                { "word": "whereas", "meaning": "used to compare two different facts", "pronunciation": "wair-AZ", "partOfSpeech": "conjunction" },
+                { "word": "respondent", "meaning": "a person who answers a survey", "pronunciation": "rih-SPON-dent", "partOfSpeech": "noun" }
+              ],
+              "questions": [
+                { "type": "MultipleChoice", "skill": "Vocabulary", "stem": "33% is approximately…", "options": [ { "text": "a third", "correct": true }, { "text": "a quarter" }, { "text": "half" } ] },
+                { "type": "FillBlank", "skill": "Grammar", "stem": "Rent accounted ___ 40% of total spending.", "answers": [ "for" ] },
+                { "type": "MultipleChoice", "skill": "Grammar", "stem": "A = 20, B = 40. Which sentence is correct?", "options": [ { "text": "B was twice as high as A.", "correct": true }, { "text": "B was twice higher than A." }, { "text": "A was twice as high as B." } ] },
+                { "type": "FillBlank", "skill": "Vocabulary", "stem": "Men preferred football, ___ women preferred tennis. (comparing two facts)", "answers": [ "whereas", "while" ] },
+                { "type": "ListenChoose", "skill": "Listening", "stem": "Listen. What proportion of respondents preferred online shopping?", "prompt": "Just under a third of respondents said they preferred shopping online.", "options": [ { "text": "about 30%", "correct": true }, { "text": "about 50%" }, { "text": "about 75%" } ] }
+              ]
+            },
+            {
+              "title": "Processes and maps",
+              "topic": "Writing",
+              "objectives": "Describe a process with the passive and sequencing, and describe changes on a map.",
+              "minutes": 20,
+              "bodyHtml": "<h2>Processes: passive + sequence</h2><p>In a process (how bricks are made, how tea is produced) we focus on <strong>what happens</strong>, not who does it, so use the <strong>passive</strong>.</p><p><em>First, the clay <strong>is dug</strong> from the ground. It <strong>is then mixed</strong> with water and <strong>shaped</strong> into bricks. After that, the bricks <strong>are dried</strong> for 48 hours.</em></p><p>Sequencers: <strong>first, next, then, after that, once…, finally</strong>. Overview: say how many stages and where it starts and ends.</p><h2>Maps: describing change</h2><ul><li>The forest <strong>was cleared</strong> to make way for houses.</li><li>A new road <strong>was built</strong> to the north of the village.</li><li>The school <strong>was extended</strong> / <strong>was converted into</strong> a library.</li></ul><blockquote>Map overview: the biggest changes, e.g. \"the village became much more developed, with farmland replaced by housing\".</blockquote>",
+              "examples": [
+                { "text": "The clay is dug from the ground and then mixed with water.", "note": "Present passive for a process" },
+                { "text": "Between 2000 and 2020, the farmland was replaced by housing.", "note": "Past passive for maps" },
+                { "text": "Once the bricks have dried, they are heated in a kiln." }
+              ],
+              "vocabulary": [
+                { "word": "stage", "meaning": "one step in a process", "pronunciation": "stayj", "partOfSpeech": "noun" },
+                { "word": "convert into", "meaning": "to change something into something else", "pronunciation": "kun-VURT IN-too", "partOfSpeech": "verb" },
+                { "word": "make way for", "meaning": "to be removed so something new can be built", "pronunciation": "mayk WAY for", "partOfSpeech": "phrase" },
+                { "word": "kiln", "meaning": "a very hot oven for bricks or pottery", "pronunciation": "kiln", "partOfSpeech": "noun" }
+              ],
+              "questions": [
+                { "type": "MultipleChoice", "skill": "Grammar", "stem": "Process description: \"The leaves ___ by hand.\"", "options": [ { "text": "are picked", "correct": true }, { "text": "pick" }, { "text": "are picking" } ] },
+                { "type": "FillBlank", "skill": "Grammar", "stem": "The old factory was converted ___ apartments.", "answers": [ "into" ] },
+                { "type": "ReorderWords", "skill": "Grammar", "stem": "Put the words in order.", "answers": [ "The forest was cleared to make way for houses" ] },
+                { "type": "TrueFalse", "skill": "Reading", "stem": "The passive is used in process descriptions because the focus is on the action, not on who does it.", "answers": [ "True" ] },
+                { "ref": "ielts-m2-write-task1", "type": "Writing", "skill": "Writing", "points": 9, "stem": "IELTS Writing Task 1 (20 minutes, at least 150 words). The table shows the percentage of households in a city that owned a car, a bicycle and a computer in 2000, 2010 and 2020. Car: 55%, 60%, 52%. Bicycle: 40%, 35%, 48%. Computer: 20%, 65%, 90%. Summarise the information by selecting and reporting the main features, and make comparisons where relevant.", "explanation": "Graded on Task Achievement, Coherence and Cohesion, Lexical Resource, and Grammatical Range and Accuracy. A strong answer has a clear overview (computers rose dramatically; bicycles recovered after 2010; cars changed little)." }
+              ]
+            },
+            {
+              "title": "Common Task 1 mistakes",
+              "topic": "Writing",
+              "objectives": "Avoid the mistakes that most often cost marks in Task 1.",
+              "minutes": 10,
+              "isCore": false,
+              "bodyHtml": "<h2>Avoid these</h2><ul><li><strong>No overview.</strong> Always write one.</li><li><strong>Listing every number.</strong> Select the key features.</li><li><strong>Wrong tense.</strong> Past data → past tense; future projections → <em>is expected/predicted to</em>.</li><li><strong>Copying the question.</strong> Paraphrase it.</li><li><strong>Under 150 words.</strong> You lose marks; aim for 170-190.</li><li><strong>Opinions or reasons.</strong> Not needed.</li></ul>",
+              "examples": [ { "text": "The number is predicted to reach 3 million by 2030.", "note": "Future projections" } ],
+              "vocabulary": [ { "word": "projection", "meaning": "an estimate of a future figure", "pronunciation": "pruh-JEK-shun", "partOfSpeech": "noun" } ],
+              "questions": [
+                { "type": "MultipleChoice", "skill": "Grammar", "stem": "The chart shows predictions for 2030. Which is correct?", "options": [ { "text": "Sales are expected to reach 5 million.", "correct": true }, { "text": "Sales reached 5 million." }, { "text": "Sales have reached 5 million." } ] },
+                { "type": "TrueFalse", "skill": "Reading", "stem": "A good Task 1 answer mentions every number in the chart.", "answers": [ "False" ] }
+              ]
+            }
+          ]
+        }
+      ],
+      "exams": [
+        {
+          "title": "Month 2 exam: Reading and Writing Task 1",
+          "monthNo": 2,
+          "timeLimitMinutes": 50,
+          "instructions": "Answer every section. The Writing task is graded on the four IELTS criteria.",
+          "sections": [
+            { "title": "Reading", "skill": "Reading", "count": 10 },
+            { "title": "Grammar", "skill": "Grammar", "count": 5 },
+            { "title": "Vocabulary", "skill": "Vocabulary", "count": 5 },
+            { "title": "Writing Task 1", "questions": [ "ielts-m2-write-task1" ] }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,291 @@
+{
+  "format": "linguapath-seed",
+  "version": 1,
+  "description": "Russian Essentials (A1 → A2), month 3: Talking about the past; Plans and opinions; Month 3 exam.",
+
+  "language": { "isoCode": "ru", "name": "Russian", "nativeName": "Русский", "ttsVoice": "ru-RU-SvetlanaNeural", "sttLocale": "ru-RU", "minLevel": "A1", "maxLevel": "C1" },
+
+  "courses": [
+    {
+      "title": "Russian Essentials (A1 → A2)",
+      "description": "Everyday Russian for beginners: read Cyrillic, introduce yourself, talk about family and daily life, get around town, talk about the past and make plans.",
+      "startLevel": "A1",
+      "endLevel": "A2",
+      "sortOrder": 1,
+      "modules": [
+        {
+          "title": "Talking about the past",
+          "objective": "Use the past tense, understand verb aspect, talk about your weekend and use нет + genitive.",
+          "level": "A2",
+          "monthNo": 3,
+          "lectures": [
+            {
+              "title": "The past tense",
+              "topic": "Grammar",
+              "objectives": "Form the past tense, which agrees with gender and number.",
+              "minutes": 20,
+              "bodyHtml": "<h2>Easy to form</h2><p>Remove <strong>-ть</strong> from the infinitive and add <strong>-л</strong>. The ending agrees with the <em>gender</em> of the subject, not the person:</p><table><thead><tr><th>Subject</th><th>Ending</th><th>читать</th><th>быть (to be)</th></tr></thead><tbody><tr><td>я / ты / он (male)</td><td>-л</td><td>читал</td><td>был</td></tr><tr><td>я / ты / она (female)</td><td>-ла</td><td>читала</td><td>была</td></tr><tr><td>оно</td><td>-ло</td><td>читало</td><td>было</td></tr><tr><td>мы / вы / они</td><td>-ли</td><td>читали</td><td>были</td></tr></tbody></table><p>So a man says <em>Я <strong>был</strong> дома</em>, a woman says <em>Я <strong>была</strong> дома</em>.</p><h3>Irregular</h3><p>идти → <strong>шёл, шла, шли</strong> · мочь (can) → <strong>мог, могла, могли</strong></p><p>Time words: <strong>вчера</strong> (yesterday), <strong>на прошлой неделе</strong> (last week), <strong>в прошлом году</strong> (last year).</p>",
+              "examples": [
+                { "text": "Вчера я был дома.", "translation": "Yesterday I was at home. (man speaking)" },
+                { "text": "Она работала в Москве.", "translation": "She worked in Moscow." },
+                { "text": "Мы смотрели фильм.", "translation": "We watched a film." }
+              ],
+              "vocabulary": [
+                { "word": "вчера", "meaning": "yesterday", "pronunciation": "fchi-RA", "partOfSpeech": "adverb" },
+                { "word": "быть", "meaning": "to be", "pronunciation": "byt'", "partOfSpeech": "verb" },
+                { "word": "прошлый", "meaning": "last, previous", "pronunciation": "PROSH-ly", "partOfSpeech": "adjective" },
+                { "word": "дома", "meaning": "at home", "pronunciation": "DO-ma", "partOfSpeech": "adverb" }
+              ],
+              "questions": [
+                { "type": "MultipleChoice", "skill": "Grammar", "stem": "Анна вчера ___ в театре.", "options": [ { "text": "была", "correct": true }, { "text": "был" }, { "text": "были" } ] },
+                { "type": "MultipleChoice", "skill": "Grammar", "stem": "Мы ___ фильм.", "options": [ { "text": "смотрели", "correct": true }, { "text": "смотрел" }, { "text": "смотрела" } ] },
+                { "type": "FillBlank", "skill": "Grammar", "stem": "Иван ___ в банке. (работать, past)", "answers": [ "работал" ] },
+                { "type": "Translate", "skill": "Reading", "stem": "Translate into English.", "prompt": "Где ты был вчера?", "answers": [ "Where were you yesterday?" ] },
+                { "type": "ListenChoose", "skill": "Listening", "stem": "Listen. Where was she yesterday?", "prompt": "Вчера я была на работе весь день.", "options": [ { "text": "at work", "correct": true }, { "text": "at home" }, { "text": "at the theatre" } ] }
+              ]
+            },
+            {
+              "title": "Verb aspect: process or result",
+              "topic": "Grammar",
+              "objectives": "Choose between imperfective and perfective verbs in the past.",
+              "minutes": 25,
+              "bodyHtml": "<h2>Two verbs for one action</h2><p>Most Russian verbs come in pairs:</p><ul><li><strong>Imperfective</strong>: the process, repeated or ongoing actions: <em>Я <strong>читал</strong> книгу весь вечер.</em> (I was reading a book all evening.)</li><li><strong>Perfective</strong>: one complete action with a result: <em>Я <strong>прочитал</strong> книгу.</em> (I read the book / finished it.)</li></ul><table><thead><tr><th>Imperfective</th><th>Perfective</th><th>Meaning</th></tr></thead><tbody><tr><td>читать</td><td>прочитать</td><td>read</td></tr><tr><td>писать</td><td>написать</td><td>write</td></tr><tr><td>делать</td><td>сделать</td><td>do</td></tr><tr><td>покупать</td><td>купить</td><td>buy</td></tr><tr><td>говорить</td><td>сказать</td><td>speak / say</td></tr></tbody></table><h3>Clues</h3><p><strong>Imperfective:</strong> часто, всегда, каждый день, долго, весь день.<br><strong>Perfective:</strong> уже (already), наконец (finally), за + time (in [time]).</p>",
+              "examples": [
+                { "text": "Я читал весь вечер.", "translation": "I was reading all evening." },
+                { "text": "Я уже прочитал эту книгу.", "translation": "I've already read this book." },
+                { "text": "Она купила новый телефон.", "translation": "She bought a new phone." }
+              ],
+              "vocabulary": [
+                { "word": "вид", "meaning": "aspect (of a verb)", "pronunciation": "vit", "partOfSpeech": "noun" },
+                { "word": "уже", "meaning": "already", "pronunciation": "u-ZHE", "partOfSpeech": "adverb" },
+                { "word": "купить", "meaning": "to buy (perfective)", "pronunciation": "ku-PEET'", "partOfSpeech": "verb" },
+                { "word": "написать", "meaning": "to write (perfective)", "pronunciation": "na-pi-SAT'", "partOfSpeech": "verb" }
+              ],
+              "questions": [
+                { "type": "MultipleChoice", "skill": "Grammar", "stem": "Я уже ___ письмо. (finished writing)", "options": [ { "text": "написал", "correct": true }, { "text": "писал" } ] },
+                { "type": "MultipleChoice", "skill": "Grammar", "stem": "Каждый день я ___ газету.", "options": [ { "text": "читал", "correct": true }, { "text": "прочитал" } ] },
+                { "type": "MatchPairs", "skill": "Vocabulary", "stem": "Match the imperfective with its perfective partner.", "pairs": { "читать": "прочитать", "делать": "сделать", "покупать": "купить", "говорить": "сказать" } },
+                { "type": "TrueFalse", "skill": "Reading", "stem": "The perfective aspect focuses on a completed action with a result.", "answers": [ "True" ] },
+                { "ref": "ru-m3-speak-1", "type": "Speak", "skill": "Speaking", "points": 3, "stem": "Say this aloud:", "prompt": "Вчера я купил хлеб и написал письмо." }
+              ]
+            },
+            {
+              "title": "The weekend: where did you go?",
+              "topic": "Conversation",
+              "objectives": "Talk about past trips with ходил / ездил and в выходные.",
+              "minutes": 15,
+              "bodyHtml": "<h2>Как прошли выходные?</h2><p>How was your weekend? For a trip there <em>and back</em> in the past, use:</p><ul><li><strong>ходил / ходила / ходили</strong> (on foot): <em>Я ходил в кино.</em></li><li><strong>ездил / ездила / ездили</strong> (by transport): <em>Мы ездили на дачу.</em></li></ul><h3>Useful answers</h3><ul><li><em>Отлично! / Нормально. / Скучно.</em> (Great / OK / Boring)</li><li><em>В субботу я встречался с друзьями.</em> (I met friends)</li><li><em>В воскресенье я отдыхал дома.</em></li></ul><blockquote><strong>Дача</strong> is a country house with a garden. Many city families spend summer weekends there.</blockquote>",
+              "examples": [
+                { "text": "Как прошли выходные? – Отлично!", "translation": "How was your weekend? – Great!" },
+                { "text": "В субботу мы ездили на дачу.", "translation": "On Saturday we went to the dacha." },
+                { "text": "Я ходила в кино с подругой.", "translation": "I went to the cinema with a (female) friend." }
+              ],
+              "vocabulary": [
+                { "word": "выходные", "meaning": "weekend, days off", "pronunciation": "vy-kha-DNY-ye", "partOfSpeech": "noun (plural)" },
+                { "word": "дача", "meaning": "country house", "pronunciation": "DA-cha", "partOfSpeech": "noun" },
+                { "word": "отдыхать", "meaning": "to rest, relax", "pronunciation": "at-dy-KHAT'", "partOfSpeech": "verb" },
+                { "word": "подруга", "meaning": "(female) friend", "pronunciation": "pa-DRU-ga", "partOfSpeech": "noun" }
+              ],
+              "questions": [
+                { "type": "MultipleChoice", "skill": "Grammar", "stem": "We went to the dacha by car: Мы ___ на дачу.", "options": [ { "text": "ездили", "correct": true }, { "text": "ходили" }, { "text": "едем" } ] },
+                { "type": "MultipleChoice", "skill": "Grammar", "stem": "Она ___ в кино. (went, on foot)", "options": [ { "text": "ходила", "correct": true }, { "text": "ходил" }, { "text": "идёт" } ] },
+                { "type": "MultipleChoice", "skill": "Vocabulary", "stem": "\"Как прошли выходные?\" means…", "options": [ { "text": "How was your weekend?", "correct": true }, { "text": "Where are you going?" }, { "text": "What time is it?" } ] },
+                { "type": "ListenChoose", "skill": "Listening", "stem": "Listen. What did he do on Sunday?", "prompt": "В субботу я ходил в кино, а в воскресенье отдыхал дома.", "options": [ { "text": "rested at home", "correct": true }, { "text": "went to the cinema" }, { "text": "went to the dacha" } ] },
+                { "ref": "ru-m3-write-1", "type": "Writing", "skill": "Writing", "points": 5, "stem": "Write 60-80 words in Russian about your last weekend: where you went (ходил/ездил), what you did, and how it was. Use the past tense with the correct gender ending." }
+              ]
+            },
+            {
+              "title": "Нет + genitive: saying you don't have something",
+              "topic": "Grammar",
+              "objectives": "Use the genitive after нет and у меня нет.",
+              "minutes": 20,
+              "bodyHtml": "<h2>Absence takes the genitive</h2><p>To say something is <em>not there</em> or you <em>don't have</em> it, use <strong>нет</strong> + genitive.</p><table><thead><tr><th>Nominative</th><th>Genitive</th><th>Example</th></tr></thead><tbody><tr><td>брат (m)</td><td>брат<strong>а</strong></td><td>У меня нет брата.</td></tr><tr><td>машина (f -а)</td><td>машин<strong>ы</strong></td><td>У него нет машины.</td></tr><tr><td>книга (after к, г, х, ж, ш, ч, щ)</td><td>книг<strong>и</strong></td><td>Здесь нет книги.</td></tr><tr><td>молоко (n)</td><td>молок<strong>а</strong></td><td>Нет молока.</td></tr><tr><td>время</td><td>времени</td><td>У меня нет времени.</td></tr></tbody></table><p>Compare: <em>У меня <strong>есть</strong> брат.</em> → <em>У меня <strong>нет</strong> брат<strong>а</strong>.</em></p><p>In the past: <strong>не было</strong>: <em>Вчера не было урока.</em></p>",
+              "examples": [
+                { "text": "У меня нет времени.", "translation": "I don't have time." },
+                { "text": "В холодильнике нет молока.", "translation": "There's no milk in the fridge." },
+                { "text": "У неё нет машины.", "translation": "She doesn't have a car." }
+              ],
+              "vocabulary": [
+                { "word": "время", "meaning": "time", "pronunciation": "VRYE-mya", "partOfSpeech": "noun (n)" },
+                { "word": "холодильник", "meaning": "fridge", "pronunciation": "kha-la-DEEL'-nik", "partOfSpeech": "noun" },
+                { "word": "урок", "meaning": "lesson", "pronunciation": "u-ROK", "partOfSpeech": "noun" },
+                { "word": "нет", "meaning": "there is no / no", "pronunciation": "nyet", "partOfSpeech": "particle" }
+              ],
+              "questions": [
+                { "type": "MultipleChoice", "skill": "Grammar", "stem": "У меня нет ___.", "options": [ { "text": "брата", "correct": true }, { "text": "брат" }, { "text": "брату" } ] },
+                { "type": "MultipleChoice", "skill": "Grammar", "stem": "У неё нет ___.", "options": [ { "text": "машины", "correct": true }, { "text": "машина" }, { "text": "машину" } ] },
+                { "type": "FillBlank", "skill": "Grammar", "stem": "Нет ___. (молоко)", "answers": [ "молока" ] },
+                { "type": "Translate", "skill": "Reading", "stem": "Translate into English.", "prompt": "У меня нет времени.", "answers": [ "I don't have time.", "I have no time." ] },
+                { "type": "ListenChoose", "skill": "Listening", "stem": "Listen. What is missing?", "prompt": "Ой, в холодильнике нет молока!", "options": [ { "text": "milk", "correct": true }, { "text": "bread" }, { "text": "water" } ] }
+              ]
+            },
+            {
+              "title": "Months and dates",
+              "topic": "Vocabulary",
+              "objectives": "Say the months and in which month something happens.",
+              "minutes": 10,
+              "isCore": false,
+              "bodyHtml": "<h2>Месяцы</h2><p>январь, февраль, март, апрель, май, июнь, июль, август, сентябрь, октябрь, ноябрь, декабрь (not capitalised).</p><p>In a month: <strong>в</strong> + prepositional: <em>в январе, в мае, в августе, в декабре</em>.</p><p>Birthday: <em>У меня день рождения в мае.</em></p>",
+              "examples": [
+                { "text": "У меня день рождения в мае.", "translation": "My birthday is in May." },
+                { "text": "В декабре очень холодно.", "translation": "It's very cold in December." }
+              ],
+              "vocabulary": [
+                { "word": "месяц", "meaning": "month", "pronunciation": "MYE-syats", "partOfSpeech": "noun" },
+                { "word": "день рождения", "meaning": "birthday", "pronunciation": "dyen' razh-DYE-ni-ya", "partOfSpeech": "noun" }
+              ],
+              "questions": [
+                { "type": "MultipleChoice", "skill": "Grammar", "stem": "У меня день рождения в ___. (May)", "options": [ { "text": "мае", "correct": true }, { "text": "май" }, { "text": "мая" } ] },
+                { "type": "MultipleChoice", "skill": "Vocabulary", "stem": "\"август\" is…", "options": [ { "text": "August", "correct": true }, { "text": "April" }, { "text": "October" } ] }
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Plans and opinions",
+          "objective": "Talk about the future, say what you like, give opinions with reasons and book a hotel.",
+          "level": "A2",
+          "monthNo": 3,
+          "lectures": [
+            {
+              "title": "The future: буду + infinitive",
+              "topic": "Grammar",
+              "objectives": "Talk about future plans with буду and with perfective verbs.",
+              "minutes": 20,
+              "bodyHtml": "<h2>Two ways to talk about the future</h2><h3>1. буду + imperfective infinitive</h3><p>For ongoing or repeated actions: <em>Завтра я <strong>буду работать</strong> весь день.</em></p><table><tbody><tr><td>я буду</td><td>мы будем</td></tr><tr><td>ты будешь</td><td>вы будете</td></tr><tr><td>он / она будет</td><td>они будут</td></tr></tbody></table><h3>2. Perfective verb in the \"present\" form</h3><p>A perfective verb conjugated like the present means a <strong>single completed action in the future</strong>:</p><ul><li><em>Я <strong>позвоню</strong> тебе завтра.</em> (I'll call you tomorrow.)</li><li><em>Я <strong>прочитаю</strong> эту книгу.</em> (I'll read / finish this book.)</li></ul><p>Time words: <strong>завтра</strong> (tomorrow), <strong>послезавтра</strong> (the day after tomorrow), <strong>на следующей неделе</strong> (next week), <strong>скоро</strong> (soon).</p>",
+              "examples": [
+                { "text": "Завтра я буду работать весь день.", "translation": "Tomorrow I'll be working all day." },
+                { "text": "Я позвоню тебе вечером.", "translation": "I'll call you in the evening." },
+                { "text": "Что ты будешь делать в субботу?", "translation": "What will you do on Saturday?" }
+              ],
+              "vocabulary": [
+                { "word": "завтра", "meaning": "tomorrow", "pronunciation": "ZAF-tra", "partOfSpeech": "adverb" },
+                { "word": "позвонить", "meaning": "to call (perfective)", "pronunciation": "pa-zva-NEET'", "partOfSpeech": "verb" },
+                { "word": "скоро", "meaning": "soon", "pronunciation": "SKO-ra", "partOfSpeech": "adverb" },
+                { "word": "следующий", "meaning": "next", "pronunciation": "SLYE-du-yu-shchiy", "partOfSpeech": "adjective" }
+              ],
+              "questions": [
+                { "type": "MultipleChoice", "skill": "Grammar", "stem": "Завтра мы ___ отдыхать.", "options": [ { "text": "будем", "correct": true }, { "text": "будут" }, { "text": "буду" } ] },
+                { "type": "FillBlank", "skill": "Grammar", "stem": "Что ты ___ делать в субботу? (буду / будешь…)", "answers": [ "будешь" ] },
+                { "type": "ReorderWords", "skill": "Grammar", "stem": "Put the words in order: \"I'll call you tomorrow.\"", "answers": [ "Я позвоню тебе завтра" ] },
+                { "type": "ListenChoose", "skill": "Listening", "stem": "Listen. What will she do tomorrow?", "prompt": "Завтра я буду весь день работать дома.", "options": [ { "text": "work at home all day", "correct": true }, { "text": "go to the office" }, { "text": "rest at the dacha" } ] },
+                { "type": "Speak", "skill": "Speaking", "points": 3, "stem": "Say your plan. Say:", "prompt": "На следующей неделе я буду изучать русский язык." }
+              ]
+            },
+            {
+              "title": "Мне нравится: saying what you like",
+              "topic": "Grammar",
+              "objectives": "Use нравится / нравятся with dative pronouns.",
+              "minutes": 20,
+              "bodyHtml": "<h2>\"It pleases me\"</h2><p>Russian often says what you like with <strong>нравиться</strong> (to please). The <em>person</em> is in the dative and the <em>thing</em> is the subject:</p><p><em><strong>Мне</strong> нравится <strong>Москва</strong>.</em> (literally: To me Moscow is pleasing.)</p><h3>Dative pronouns</h3><p>я → <strong>мне</strong>, ты → <strong>тебе</strong>, он → <strong>ему</strong>, она → <strong>ей</strong>, мы → <strong>нам</strong>, вы → <strong>вам</strong>, они → <strong>им</strong></p><h3>Singular or plural?</h3><ul><li>One thing / an activity: <strong>нравится</strong>: <em>Мне нравится этот фильм. Мне нравится гулять.</em></li><li>Several things: <strong>нравятся</strong>: <em>Ей нравятся цветы.</em></li></ul><p>Past: <em>Мне <strong>понравился</strong> фильм.</em> (I liked the film.) · Not: <em>Мне <strong>не</strong> нравится…</em></p>",
+              "examples": [
+                { "text": "Мне нравится Москва.", "translation": "I like Moscow." },
+                { "text": "Ей нравятся цветы.", "translation": "She likes flowers." },
+                { "text": "Тебе нравится этот фильм?", "translation": "Do you like this film?" }
+              ],
+              "vocabulary": [
+                { "word": "нравиться", "meaning": "to be liked by, to please", "pronunciation": "NRA-vit'-sya", "partOfSpeech": "verb" },
+                { "word": "цветы", "meaning": "flowers", "pronunciation": "tsvi-TY", "partOfSpeech": "noun (plural)" },
+                { "word": "фильм", "meaning": "film", "pronunciation": "fil'm", "partOfSpeech": "noun" },
+                { "word": "очень", "meaning": "very, very much", "pronunciation": "O-chin'", "partOfSpeech": "adverb" }
+              ],
+              "questions": [
+                { "type": "MultipleChoice", "skill": "Grammar", "stem": "___ нравится музыка. (I like music)", "options": [ { "text": "Мне", "correct": true }, { "text": "Я" }, { "text": "Меня" } ] },
+                { "type": "MultipleChoice", "skill": "Grammar", "stem": "Ему ___ эти книги.", "options": [ { "text": "нравятся", "correct": true }, { "text": "нравится" } ] },
+                { "type": "FillBlank", "skill": "Grammar", "stem": "___ нравится этот город? (to you, informal)", "answers": [ "Тебе" ] },
+                { "type": "Translate", "skill": "Reading", "stem": "Translate into English.", "prompt": "Мне очень нравится Петербург.", "answers": [ "I really like St Petersburg.", "I like St Petersburg very much." ] },
+                { "type": "ListenChoose", "skill": "Listening", "stem": "Listen. What does she like?", "prompt": "Ей очень нравятся старые фильмы.", "options": [ { "text": "old films", "correct": true }, { "text": "new books" }, { "text": "flowers" } ] }
+              ]
+            },
+            {
+              "title": "Giving opinions and reasons",
+              "topic": "Conversation",
+              "objectives": "Say what you think, agree or disagree, and give reasons with потому что.",
+              "minutes": 15,
+              "bodyHtml": "<h2>Я думаю, что…</h2><ul><li><strong>Я думаю, что</strong> это хорошая идея. (I think that…)</li><li><strong>По-моему</strong>, это дорого. (In my opinion…)</li><li><strong>Мне кажется</strong>, он прав. (It seems to me…)</li></ul><h3>Agreeing and disagreeing</h3><table><tbody><tr><td>Я согласен (m) / согласна (f).</td><td>I agree.</td></tr><tr><td>Ты прав (m) / права (f).</td><td>You're right.</td></tr><tr><td>Я не согласен / не согласна.</td><td>I don't agree.</td></tr><tr><td>Не думаю.</td><td>I don't think so.</td></tr></tbody></table><h3>Reasons: потому что</h3><p><em>Я учу русский, <strong>потому что</strong> хочу жить в Москве.</em> Unlike German, the word order doesn't change after <em>потому что</em>.</p><p>Question: <strong>Почему?</strong> (Why?)</p>",
+              "examples": [
+                { "text": "По-моему, это очень интересно.", "translation": "In my opinion, it's very interesting." },
+                { "text": "Я согласна, ты права.", "translation": "I agree, you're right. (women speaking)" },
+                { "text": "Я учу русский, потому что люблю русскую литературу.", "translation": "I'm learning Russian because I love Russian literature." }
+              ],
+              "vocabulary": [
+                { "word": "думать", "meaning": "to think", "pronunciation": "DU-mat'", "partOfSpeech": "verb" },
+                { "word": "по-моему", "meaning": "in my opinion", "pronunciation": "pa-MO-ye-mu", "partOfSpeech": "phrase" },
+                { "word": "согласен / согласна", "meaning": "agree (m / f)", "pronunciation": "sag-LA-sin / sag-LAS-na", "partOfSpeech": "short adjective" },
+                { "word": "потому что", "meaning": "because", "pronunciation": "pa-ta-MU shta", "partOfSpeech": "conjunction" }
+              ],
+              "questions": [
+                { "type": "MultipleChoice", "skill": "Grammar", "stem": "A woman agrees. She says: \"Я ___.\"", "options": [ { "text": "согласна", "correct": true }, { "text": "согласен" } ] },
+                { "type": "FillBlank", "skill": "Vocabulary", "stem": "Я учу русский, ___ что хочу работать в России.", "answers": [ "потому" ] },
+                { "type": "MatchPairs", "skill": "Vocabulary", "stem": "Match the phrases.", "pairs": { "По-моему": "In my opinion", "Мне кажется": "It seems to me", "Почему?": "Why?", "Не думаю.": "I don't think so." } },
+                { "type": "ListenChoose", "skill": "Listening", "stem": "Listen. Why is he learning Russian?", "prompt": "Я учу русский, потому что моя жена из Москвы.", "options": [ { "text": "His wife is from Moscow.", "correct": true }, { "text": "He works in Russia." }, { "text": "He loves Russian literature." } ] },
+                { "ref": "ru-m3-speak-2", "type": "Speak", "skill": "Speaking", "points": 3, "stem": "Give your opinion. Say:", "prompt": "По-моему, это хорошая идея, потому что это интересно." }
+              ]
+            },
+            {
+              "title": "Travel: booking a hotel",
+              "topic": "Conversation",
+              "objectives": "Book a room and ask questions at reception.",
+              "minutes": 20,
+              "bodyHtml": "<h2>В гостинице</h2><ul><li><em>Здравствуйте, я <strong>забронировал</strong> номер. Моя фамилия Хан.</em></li><li><em>У вас есть <strong>свободный номер</strong>?</em> (a free room)</li><li><em>Мне нужен номер <strong>на две ночи</strong>.</em> (for two nights)</li><li><em>Одноместный или двухместный?</em> (single or double)</li><li><em><strong>Завтрак включён</strong>?</em> (Is breakfast included?)</li><li><em>Какой пароль от Wi-Fi?</em> (What's the Wi-Fi password?)</li></ul><p>Note: in a hotel, a room is a <strong>номер</strong>, not a <em>комната</em>.</p><h3>Formal email</h3><p>Start: <strong>Здравствуйте!</strong> or <strong>Уважаемые господа!</strong> · End: <strong>С уважением,</strong> + your name.</p>",
+              "examples": [
+                { "text": "У вас есть свободный номер?", "translation": "Do you have a free room?" },
+                { "text": "Мне нужен номер на две ночи.", "translation": "I need a room for two nights." },
+                { "text": "Завтрак включён?", "translation": "Is breakfast included?" }
+              ],
+              "vocabulary": [
+                { "word": "гостиница", "meaning": "hotel", "pronunciation": "gas-TEE-ni-tsa", "partOfSpeech": "noun" },
+                { "word": "номер", "meaning": "hotel room; number", "pronunciation": "NO-mir", "partOfSpeech": "noun" },
+                { "word": "забронировать", "meaning": "to book", "pronunciation": "za-bra-NEE-ra-vat'", "partOfSpeech": "verb" },
+                { "word": "завтрак", "meaning": "breakfast", "pronunciation": "ZAF-trak", "partOfSpeech": "noun" }
+              ],
+              "questions": [
+                { "type": "MultipleChoice", "skill": "Vocabulary", "stem": "In a hotel, a \"room\" is…", "options": [ { "text": "номер", "correct": true }, { "text": "комната" }, { "text": "дом" } ] },
+                { "type": "MultipleChoice", "skill": "Vocabulary", "stem": "\"двухместный номер\" is a…", "options": [ { "text": "double room", "correct": true }, { "text": "single room" }, { "text": "two-room flat" } ] },
+                { "type": "FillBlank", "skill": "Vocabulary", "stem": "___ включён? (Is breakfast included?)", "answers": [ "Завтрак" ] },
+                { "type": "ListenChoose", "skill": "Listening", "stem": "Listen. How many nights does the guest need?", "prompt": "Мне нужен двухместный номер на три ночи.", "options": [ { "text": "three", "correct": true }, { "text": "two" }, { "text": "one" } ] },
+                { "ref": "ru-m3-write-2", "type": "Writing", "skill": "Writing", "points": 5, "stem": "Write a short email (50-70 words) in Russian to a hotel. Ask for a double room for two nights, ask if breakfast is included, and end the email politely (С уважением, …)." }
+              ]
+            },
+            {
+              "title": "Talking about the weather",
+              "topic": "Vocabulary",
+              "objectives": "Describe the weather with impersonal sentences.",
+              "minutes": 10,
+              "isCore": false,
+              "bodyHtml": "<h2>Какая сегодня погода?</h2><p>Weather sentences often have no subject: <strong>Холодно.</strong> (It's cold.) <strong>Тепло.</strong> (It's warm.) <strong>Жарко.</strong> (It's hot.)</p><p>Rain and snow \"go\": <strong>Идёт дождь.</strong> (It's raining.) <strong>Идёт снег.</strong> (It's snowing.)</p><p>Temperature: <em>Сегодня минус десять.</em> (−10 °C)</p>",
+              "examples": [
+                { "text": "Сегодня холодно, идёт снег.", "translation": "It's cold today; it's snowing." },
+                { "text": "Летом здесь очень жарко.", "translation": "In summer it's very hot here." }
+              ],
+              "vocabulary": [
+                { "word": "погода", "meaning": "weather", "pronunciation": "pa-GO-da", "partOfSpeech": "noun" },
+                { "word": "снег", "meaning": "snow", "pronunciation": "snyek", "partOfSpeech": "noun" }
+              ],
+              "questions": [
+                { "type": "MultipleChoice", "skill": "Vocabulary", "stem": "\"Идёт дождь\" means…", "options": [ { "text": "It's raining.", "correct": true }, { "text": "It's snowing." }, { "text": "It's windy." } ] },
+                { "type": "MultipleChoice", "skill": "Vocabulary", "stem": "It's hot today: Сегодня ___.", "options": [ { "text": "жарко", "correct": true }, { "text": "холодно" }, { "text": "снег" } ] }
+              ]
+            }
+          ]
+        }
+      ],
+      "exams": [
+        {
+          "title": "Month 3 exam: The past, plans and opinions",
+          "monthNo": 3,
+          "timeLimitMinutes": 40,
+          "instructions": "Answer every section. Speaking and writing answers are checked by a teacher (or AI when confident).",
+          "sections": [
+            { "title": "Vocabulary", "skill": "Vocabulary", "count": 5 },
+            { "title": "Grammar", "skill": "Grammar", "count": 7 },
+            { "title": "Reading", "skill": "Reading", "count": 3 },
+            { "title": "Listening", "skill": "Listening", "count": 4 },
+            { "title": "Speaking", "questions": [ "ru-m3-speak-1", "ru-m3-speak-2" ] },
+            { "title": "Writing", "questions": [ "ru-m3-write-1", "ru-m3-write-2" ] }
+          ]
+        }
+      ]
+    }
+  ]
+}

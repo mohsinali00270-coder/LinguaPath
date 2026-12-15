@@ -1,0 +1,94 @@
+{
+  "format": "linguapath-seed",
+  "version": 1,
+  "description": "German practice library (A1-B1): reading passages with comprehension questions, writing tasks, speaking (shadowing) sentences and dictations that match the German Essentials course.",
+
+  "language": { "isoCode": "de" },
+
+  "practice": [
+    {
+      "type": "Read", "level": "A1", "title": "Ich heiße Jonas", "topic": "Introductions",
+      "text": "Hallo! Ich heiße Jonas und ich bin 24 Jahre alt. Ich komme aus Köln, aber ich wohne jetzt in Hamburg. Ich bin Student und lerne Informatik. Ich habe eine Schwester. Sie heißt Lena und ist Ärztin. In meiner Freizeit spiele ich gern Fußball und koche mit Freunden.",
+      "translation": "Hello! My name is Jonas and I'm 24 years old. I come from Cologne, but I live in Hamburg now. I'm a student and I study computer science. I have a sister. Her name is Lena and she's a doctor. In my free time I like playing football and cooking with friends.",
+      "questions": [
+        { "question": "Wo wohnt Jonas jetzt?", "options": [ "In Köln", "In Hamburg", "In Berlin" ], "correct": 1, "explanation": "\"ich wohne jetzt in Hamburg\"" },
+        { "question": "Was macht Lena?", "options": [ "Sie ist Studentin.", "Sie ist Lehrerin.", "Sie ist Ärztin." ], "correct": 2 },
+        { "question": "Was macht Jonas gern?", "options": [ "Fußball spielen und kochen", "Lesen und schwimmen", "Fernsehen" ], "correct": 0 }
+      ]
+    },
+    {
+      "type": "Read", "level": "A1", "title": "Meine Wohnung", "topic": "Home",
+      "text": "Meine Wohnung ist klein, aber sehr gemütlich. Sie hat zwei Zimmer, eine Küche und ein Bad. Im Wohnzimmer stehen ein großes Sofa und ein Tisch. Das Schlafzimmer ist hell, weil es ein großes Fenster hat. Die Wohnung ist im dritten Stock. Leider gibt es keinen Aufzug.",
+      "translation": "My flat is small but very cosy. It has two rooms, a kitchen and a bathroom. In the living room there's a big sofa and a table. The bedroom is bright because it has a big window. The flat is on the third floor. Unfortunately there's no lift.",
+      "questions": [
+        { "question": "Wie ist die Wohnung?", "options": [ "Groß und modern", "Klein, aber gemütlich", "Alt und dunkel" ], "correct": 1 },
+        { "question": "Warum ist das Schlafzimmer hell?", "options": [ "Es hat ein großes Fenster.", "Es hat viele Lampen.", "Es ist im Erdgeschoss." ], "correct": 0 },
+        { "question": "Was gibt es NICHT?", "options": [ "Eine Küche", "Einen Aufzug", "Ein Bad" ], "correct": 1, "explanation": "\"Leider gibt es keinen Aufzug.\"" }
+      ]
+    },
+    {
+      "type": "Read", "level": "A2", "title": "Ein Tag in Berlin", "topic": "Travel",
+      "text": "Letzten Samstag bin ich mit meiner Freundin nach Berlin gefahren. Wir sind um acht Uhr mit dem Zug losgefahren und waren um zehn Uhr da. Zuerst haben wir das Brandenburger Tor besucht. Dann sind wir zur Museumsinsel gegangen, aber die Schlange vor dem Museum war sehr lang. Deshalb haben wir lieber in einem Café Kuchen gegessen. Am Abend waren wir müde, aber sehr glücklich.",
+      "translation": "Last Saturday I went to Berlin with my girlfriend. We left at eight o'clock by train and were there at ten. First we visited the Brandenburg Gate. Then we went to Museum Island, but the queue in front of the museum was very long. So we ate cake in a café instead. In the evening we were tired but very happy.",
+      "questions": [
+        { "question": "Wie sind sie nach Berlin gefahren?", "options": [ "Mit dem Auto", "Mit dem Bus", "Mit dem Zug" ], "correct": 2 },
+        { "question": "Warum sind sie nicht ins Museum gegangen?", "options": [ "Das Museum war geschlossen.", "Die Schlange war zu lang.", "Es war zu teuer." ], "correct": 1 },
+        { "question": "Wie haben sie sich am Abend gefühlt?", "options": [ "Müde, aber glücklich", "Traurig", "Krank" ], "correct": 0 }
+      ]
+    },
+    {
+      "type": "Read", "level": "A2", "title": "Einkaufen am Samstag", "topic": "Shopping",
+      "text": "In Deutschland sind die meisten Geschäfte am Sonntag geschlossen. Darum kaufen viele Leute am Samstag ein. Frau Becker geht jeden Samstagmorgen auf den Wochenmarkt. Dort kauft sie frisches Obst, Gemüse und Brot. Sie findet den Markt besser als den Supermarkt, weil die Produkte aus der Region kommen. Am Nachmittag ist der Markt schon vorbei, deshalb muss sie früh aufstehen.",
+      "translation": "In Germany most shops are closed on Sundays. That's why many people do their shopping on Saturday. Mrs Becker goes to the weekly market every Saturday morning. There she buys fresh fruit, vegetables and bread. She thinks the market is better than the supermarket because the products come from the region. By the afternoon the market is already over, so she has to get up early.",
+      "questions": [
+        { "question": "Warum kaufen viele Leute am Samstag ein?", "options": [ "Am Samstag ist alles billiger.", "Am Sonntag sind die Geschäfte geschlossen.", "Sie arbeiten am Samstag nicht." ], "correct": 1 },
+        { "question": "Warum findet Frau Becker den Markt besser?", "options": [ "Die Produkte kommen aus der Region.", "Er ist näher.", "Er ist am Sonntag geöffnet." ], "correct": 0 },
+        { "question": "Warum muss sie früh aufstehen?", "options": [ "Sie muss arbeiten.", "Der Markt ist am Nachmittag vorbei.", "Sie frühstückt auf dem Markt." ], "correct": 1 }
+      ]
+    },
+    {
+      "type": "Read", "level": "B1", "title": "Homeoffice: Fluch oder Segen?", "topic": "Work",
+      "text": "Seit einigen Jahren arbeiten viele Deutsche zumindest teilweise von zu Hause aus. Für viele ist das ein großer Vorteil: Sie sparen Zeit, weil sie nicht pendeln müssen, und können Arbeit und Familie besser verbinden. Andere vermissen jedoch den Kontakt zu Kollegen und finden es schwierig, nach Feierabend abzuschalten. Viele Firmen haben deshalb ein Modell gewählt, bei dem die Mitarbeiter zwei oder drei Tage pro Woche ins Büro kommen.",
+      "translation": "For some years now, many Germans have worked at least partly from home. For many, this is a big advantage: they save time because they don't have to commute, and they can combine work and family better. Others, however, miss contact with colleagues and find it hard to switch off after work. Many companies have therefore chosen a model in which employees come to the office two or three days a week.",
+      "questions": [
+        { "question": "Welcher Vorteil wird genannt?", "options": [ "Man verdient mehr Geld.", "Man muss nicht pendeln.", "Man hat mehr Urlaub." ], "correct": 1 },
+        { "question": "Was finden manche Leute schwierig?", "options": [ "Nach der Arbeit abzuschalten", "Den Computer zu benutzen", "Früh aufzustehen" ], "correct": 0 },
+        { "question": "Welches Modell haben viele Firmen gewählt?", "options": [ "Nur Homeoffice", "Nur Büro", "Zwei oder drei Tage im Büro" ], "correct": 2 }
+      ]
+    },
+
+    { "type": "Write", "level": "A1", "title": "Stell dich vor", "topic": "Introductions",
+      "text": "Schreib 30-50 Wörter über dich: Name, Alter, woher du kommst, wo du wohnst und was du gern machst.",
+      "translation": "Write 30-50 words about yourself: name, age, where you come from, where you live and what you like doing." },
+    { "type": "Write", "level": "A1", "title": "Meine Familie", "topic": "Family",
+      "text": "Schreib 40-60 Wörter über deine Familie. Wie heißen sie? Wie alt sind sie? Was machen sie?",
+      "translation": "Write 40-60 words about your family. What are their names? How old are they? What do they do?" },
+    { "type": "Write", "level": "A2", "title": "Mein letztes Wochenende", "topic": "Free time",
+      "text": "Schreib eine Nachricht (60-80 Wörter) an einen Freund. Was hast du letztes Wochenende gemacht? Benutze das Perfekt mit haben und sein.",
+      "translation": "Write a message (60-80 words) to a friend. What did you do last weekend? Use the Perfekt with haben and sein." },
+    { "type": "Write", "level": "A2", "title": "E-Mail an ein Hotel", "topic": "Travel",
+      "text": "Schreib eine formelle E-Mail (60-80 Wörter) an ein Hotel. Du möchtest ein Zimmer reservieren. Frag nach dem Preis, dem Frühstück und dem Check-in.",
+      "translation": "Write a formal email (60-80 words) to a hotel. You want to book a room. Ask about the price, breakfast and check-in." },
+    { "type": "Write", "level": "B1", "title": "Stadt oder Land?", "topic": "Opinions",
+      "text": "Wo möchtest du lieber wohnen: in der Stadt oder auf dem Land? Schreib 80-100 Wörter. Gib zwei Gründe mit \"weil\" und ein Beispiel.",
+      "translation": "Where would you rather live: in the city or in the countryside? Write 80-100 words. Give two reasons with \"weil\" and an example." },
+
+    { "type": "Speak", "level": "A1", "title": "Begrüßung", "topic": "Greetings", "text": "Guten Morgen! Wie geht es Ihnen?", "translation": "Good morning! How are you?" },
+    { "type": "Speak", "level": "A1", "title": "Vorstellung", "topic": "Introductions", "text": "Ich heiße Ali und komme aus Pakistan.", "translation": "My name is Ali and I come from Pakistan." },
+    { "type": "Speak", "level": "A1", "title": "Umlaute", "topic": "Pronunciation", "text": "Die Tür ist grün und das Mädchen ist müde.", "translation": "The door is green and the girl is tired." },
+    { "type": "Speak", "level": "A1", "title": "Im Café", "topic": "Food and drink", "text": "Ich möchte einen Kaffee und ein Stück Kuchen, bitte.", "translation": "I'd like a coffee and a piece of cake, please." },
+    { "type": "Speak", "level": "A2", "title": "Nach dem Weg fragen", "topic": "Directions", "text": "Entschuldigung, wie komme ich zum Bahnhof?", "translation": "Excuse me, how do I get to the station?" },
+    { "type": "Speak", "level": "A2", "title": "Am Wochenende", "topic": "Free time", "text": "Am Samstag bin ich ins Kino gegangen und habe Freunde getroffen.", "translation": "On Saturday I went to the cinema and met friends." },
+    { "type": "Speak", "level": "A2", "title": "Im Hotel", "topic": "Travel", "text": "Ich habe ein Doppelzimmer für drei Nächte reserviert.", "translation": "I've booked a double room for three nights." },
+    { "type": "Speak", "level": "B1", "title": "Meine Meinung", "topic": "Opinions", "text": "Ich lerne Deutsch, weil ich später in Deutschland studieren möchte.", "translation": "I'm learning German because I want to study in Germany later." },
+
+    { "type": "Listen", "level": "A1", "title": "Diktat 1", "topic": "Introductions", "text": "Ich wohne in Berlin.", "translation": "I live in Berlin." },
+    { "type": "Listen", "level": "A1", "title": "Diktat 2", "topic": "Family", "text": "Meine Schwester hat zwei Kinder.", "translation": "My sister has two children." },
+    { "type": "Listen", "level": "A1", "title": "Diktat 3", "topic": "Daily routine", "text": "Ich stehe um sieben Uhr auf.", "translation": "I get up at seven o'clock." },
+    { "type": "Listen", "level": "A2", "title": "Diktat 4", "topic": "Food and drink", "text": "Wir möchten bitte zahlen.", "translation": "We'd like to pay, please." },
+    { "type": "Listen", "level": "A2", "title": "Diktat 5", "topic": "Directions", "text": "Die Apotheke ist neben der Bank.", "translation": "The pharmacy is next to the bank." },
+    { "type": "Listen", "level": "A2", "title": "Diktat 6", "topic": "Travel", "text": "Der Zug hat zehn Minuten Verspätung.", "translation": "The train is ten minutes late." },
+    { "type": "Listen", "level": "A2", "title": "Diktat 7", "topic": "Free time", "text": "Gestern habe ich einen Film gesehen.", "translation": "Yesterday I watched a film." },
+    { "type": "Listen", "level": "B1", "title": "Diktat 8", "topic": "Opinions", "text": "Ich glaube, dass das Wetter morgen besser wird.", "translation": "I think the weather will be better tomorrow." }
+  ]
+}

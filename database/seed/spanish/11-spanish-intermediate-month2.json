@@ -1,0 +1,282 @@
+{
+  "format": "linguapath-seed",
+  "version": 1,
+  "description": "Spanish Intermediate (A2 → B1), month 2: Plans and the future; Work and study; Month 2 exam.",
+
+  "language": { "isoCode": "es", "name": "Spanish", "nativeName": "Español", "ttsVoice": "es-ES-ElviraNeural", "sttLocale": "es-ES", "minLevel": "A1", "maxLevel": "C1" },
+
+  "courses": [
+    {
+      "title": "Spanish Intermediate (A2 → B1)",
+      "description": "The next step after Spanish Essentials: tell stories in the past, talk about health, plans and work, give opinions and start using the subjunctive.",
+      "startLevel": "A2",
+      "endLevel": "B1",
+      "sortOrder": 2,
+      "modules": [
+        {
+          "title": "Plans and the future",
+          "objective": "Talk about the future and hypothetical situations, use por and para, and make invitations.",
+          "level": "B1",
+          "monthNo": 2,
+          "lectures": [
+            {
+              "title": "The future tense",
+              "topic": "Grammar",
+              "objectives": "Form the simple future and use it for predictions and promises.",
+              "minutes": 20,
+              "bodyHtml": "<h2>Infinitive + ending</h2><p>The future adds the same endings to the <strong>whole infinitive</strong> for all verbs: <strong>-é, -ás, -á, -emos, -éis, -án</strong>.</p><p><em>hablar → hablar<strong>é</strong>, hablar<strong>ás</strong>, hablar<strong>á</strong>…</em></p><h3>Irregular stems</h3><table><tbody><tr><td>tener → <strong>tendr</strong>-</td><td>poner → <strong>pondr</strong>-</td><td>salir → <strong>saldr</strong>-</td></tr><tr><td>venir → <strong>vendr</strong>-</td><td>poder → <strong>podr</strong>-</td><td>saber → <strong>sabr</strong>-</td></tr><tr><td>hacer → <strong>har</strong>-</td><td>decir → <strong>dir</strong>-</td><td>querer → <strong>querr</strong>-</td></tr></tbody></table><h3>Future or ir a?</h3><p><strong>ir a + infinitive</strong> is more common in speech for plans: <em>Voy a viajar.</em> The <strong>future</strong> is used for predictions, promises and more distant plans: <em>Mañana lloverá. Te llamaré.</em></p><p>It can also express a guess about now: <em>¿Dónde está Ana? – <strong>Estará</strong> en casa.</em> (She's probably at home.)</p>",
+              "examples": [
+                { "text": "El año que viene viviré en Barcelona.", "translation": "Next year I'll live in Barcelona." },
+                { "text": "Te lo diré mañana.", "translation": "I'll tell you tomorrow." },
+                { "text": "¿Qué hora será? – Serán las diez.", "translation": "I wonder what time it is. – It must be about ten." }
+              ],
+              "vocabulary": [
+                { "word": "el año que viene", "meaning": "next year", "pronunciation": "el A-nyo ke BYE-ne", "partOfSpeech": "phrase" },
+                { "word": "pronto", "meaning": "soon", "pronunciation": "PRON-to", "partOfSpeech": "adverb" },
+                { "word": "algún día", "meaning": "some day", "pronunciation": "al-GOON DEE-a", "partOfSpeech": "phrase" },
+                { "word": "prometer", "meaning": "to promise", "pronunciation": "pro-me-TER", "partOfSpeech": "verb" }
+              ],
+              "questions": [
+                { "type": "FillBlank", "skill": "Grammar", "stem": "Mañana ___ mucho calor. (hacer)", "answers": [ "hará" ] },
+                { "type": "MultipleChoice", "skill": "Grammar", "stem": "Nosotros ___ a las ocho.", "options": [ { "text": "saldremos", "correct": true }, { "text": "saliremos" }, { "text": "saldramos" } ] },
+                { "type": "MultipleChoice", "skill": "Grammar", "stem": "¿Dónde está Pedro? – ___ en el trabajo. (He's probably…)", "options": [ { "text": "Estará", "correct": true }, { "text": "Estuvo" }, { "text": "Estaba" } ] },
+                { "type": "Translate", "skill": "Reading", "stem": "Translate into English.", "prompt": "Algún día tendré una casa en la playa.", "answers": [ "Some day I'll have a house on the beach.", "One day I will have a house on the beach.", "Some day I will have a house by the beach." ] },
+                { "type": "ListenChoose", "skill": "Listening", "stem": "Listen. Where will she live next year?", "prompt": "El año que viene viviré en Valencia con mi hermana.", "options": [ { "text": "in Valencia", "correct": true }, { "text": "in Barcelona" }, { "text": "in Madrid" } ] }
+              ]
+            },
+            {
+              "title": "The conditional: would",
+              "topic": "Grammar",
+              "objectives": "Use the conditional for polite requests, advice and imaginary situations.",
+              "minutes": 20,
+              "bodyHtml": "<h2>Same stems as the future</h2><p>Endings: <strong>-ía, -ías, -ía, -íamos, -íais, -ían</strong>: <em>hablar<strong>ía</strong>, tendr<strong>ía</strong>, har<strong>ía</strong>, podr<strong>ía</strong></em>.</p><h3>Uses</h3><ul><li><strong>Polite requests</strong>: <em>¿<strong>Podría</strong> ayudarme?</em> · <em>Me <strong>gustaría</strong> un café.</em></li><li><strong>Advice</strong>: <em>Yo que tú, <strong>hablaría</strong> con él.</em> (If I were you…)</li><li><strong>Imagining</strong>: <em>Con más tiempo, <strong>viajaría</strong> más.</em></li></ul><blockquote><em>Me gustaría</em> (I'd like) is one of the most useful phrases in Spanish!</blockquote>",
+              "examples": [
+                { "text": "Me gustaría reservar una mesa para dos.", "translation": "I'd like to book a table for two." },
+                { "text": "¿Podrías cerrar la puerta?", "translation": "Could you close the door?" },
+                { "text": "Yo que tú, no diría nada.", "translation": "If I were you, I wouldn't say anything." }
+              ],
+              "vocabulary": [
+                { "word": "me gustaría", "meaning": "I would like", "pronunciation": "me gus-ta-REE-a", "partOfSpeech": "phrase" },
+                { "word": "podría", "meaning": "could (I / he / she / you formal)", "pronunciation": "po-DREE-a", "partOfSpeech": "verb" },
+                { "word": "yo que tú", "meaning": "if I were you", "pronunciation": "yo ke TOO", "partOfSpeech": "phrase" },
+                { "word": "reservar", "meaning": "to book", "pronunciation": "re-ser-BAR", "partOfSpeech": "verb" }
+              ],
+              "questions": [
+                { "type": "MultipleChoice", "skill": "Grammar", "stem": "¿___ abrir la ventana, por favor? (Could you, usted)", "options": [ { "text": "Podría", "correct": true }, { "text": "Podrá" }, { "text": "Puede que" } ] },
+                { "type": "FillBlank", "skill": "Grammar", "stem": "Me ___ visitar México. (gustar, conditional)", "answers": [ "gustaría" ] },
+                { "type": "MultipleChoice", "skill": "Grammar", "stem": "Yo que tú, ___ al médico.", "options": [ { "text": "iría", "correct": true }, { "text": "iré" }, { "text": "fui" } ] },
+                { "type": "ListenChoose", "skill": "Listening", "stem": "Listen. What would he do with more time?", "prompt": "Si tuviera más tiempo, aprendería a tocar la guitarra.", "options": [ { "text": "learn the guitar", "correct": true }, { "text": "travel more" }, { "text": "read more" } ] },
+                { "type": "Speak", "skill": "Speaking", "points": 3, "stem": "Make a polite request. Say:", "prompt": "Buenas tardes, me gustaría reservar una mesa para dos personas." }
+              ]
+            },
+            {
+              "title": "Por and para",
+              "topic": "Grammar",
+              "objectives": "Choose between por and para in common situations.",
+              "minutes": 25,
+              "bodyHtml": "<h2>Two words for \"for\"</h2><table><thead><tr><th>Para (goal / destination)</th><th>Por (cause / route / exchange)</th></tr></thead><tbody><tr><td>purpose: <em>Estudio <strong>para</strong> aprender.</em></td><td>reason: <em>Lo hice <strong>por</strong> ti.</em> (because of you)</td></tr><tr><td>recipient: <em>Es <strong>para</strong> ti.</em></td><td>exchange: <em>Gracias <strong>por</strong> todo. Lo compré <strong>por</strong> 10 euros.</em></td></tr><tr><td>destination: <em>Salgo <strong>para</strong> Madrid.</em></td><td>through / around: <em>Paseamos <strong>por</strong> el centro.</em></td></tr><tr><td>deadline: <em><strong>para</strong> el lunes</em></td><td>duration / time of day: <em><strong>por</strong> la mañana</em></td></tr><tr><td>opinion: <em><strong>Para</strong> mí, es fácil.</em></td><td>means: <em><strong>por</strong> teléfono, <strong>por</strong> correo</em></td></tr></tbody></table><p>Fixed phrases with por: <strong>por favor, por eso, por fin, por ejemplo, por supuesto</strong>.</p>",
+              "examples": [
+                { "text": "Este regalo es para ti. Gracias por venir.", "translation": "This present is for you. Thanks for coming." },
+                { "text": "Necesito el informe para el viernes.", "translation": "I need the report by Friday." },
+                { "text": "Hablamos por teléfono por la noche.", "translation": "We talk on the phone at night." }
+              ],
+              "vocabulary": [
+                { "word": "por eso", "meaning": "that's why", "pronunciation": "por E-so", "partOfSpeech": "phrase" },
+                { "word": "por fin", "meaning": "at last", "pronunciation": "por FIN", "partOfSpeech": "phrase" },
+                { "word": "por supuesto", "meaning": "of course", "pronunciation": "por su-PWES-to", "partOfSpeech": "phrase" },
+                { "word": "el informe", "meaning": "report", "pronunciation": "in-FOR-me", "partOfSpeech": "noun" }
+              ],
+              "questions": [
+                { "type": "MultipleChoice", "skill": "Grammar", "stem": "Gracias ___ tu ayuda.", "options": [ { "text": "por", "correct": true }, { "text": "para" } ] },
+                { "type": "MultipleChoice", "skill": "Grammar", "stem": "Estudio español ___ trabajar en México.", "options": [ { "text": "para", "correct": true }, { "text": "por" } ] },
+                { "type": "MultipleChoice", "skill": "Grammar", "stem": "Paseamos ___ el parque.", "options": [ { "text": "por", "correct": true }, { "text": "para" } ] },
+                { "type": "FillBlank", "skill": "Grammar", "stem": "Necesito el informe ___ mañana. (deadline)", "answers": [ "para" ] },
+                { "type": "MatchPairs", "skill": "Vocabulary", "stem": "Match the phrases.", "pairs": { "por eso": "that's why", "por fin": "at last", "por supuesto": "of course", "por ejemplo": "for example" } }
+              ]
+            },
+            {
+              "title": "Making plans and invitations",
+              "topic": "Conversation",
+              "objectives": "Invite, accept, decline politely and arrange to meet.",
+              "minutes": 15,
+              "bodyHtml": "<h2>Inviting</h2><ul><li><em>¿<strong>Quieres</strong> ir al cine el sábado?</em></li><li><em>¿Te <strong>apetece</strong> tomar algo?</em> (Do you fancy a drink?, Spain)</li><li><em>¿<strong>Qué tal si</strong> vamos a la playa?</em> (How about…?)</li></ul><h3>Accepting and declining</h3><table><tbody><tr><td>¡Claro! / ¡Me encantaría!</td><td>Sure! / I'd love to!</td></tr><tr><td>Vale. / Dale. (Lat. Am.)</td><td>OK.</td></tr><tr><td>Lo siento, no puedo. Es que…</td><td>Sorry, I can't. The thing is…</td></tr><tr><td>Otro día, ¿vale?</td><td>Another day, OK?</td></tr></tbody></table><h3>Arranging</h3><p><em>¿<strong>Dónde quedamos</strong>?</em> (Where shall we meet?) – <em>Quedamos en la plaza a las siete.</em></p>",
+              "examples": [
+                { "text": "¿Te apetece ir a un concierto el viernes?", "translation": "Do you fancy going to a concert on Friday?" },
+                { "text": "Lo siento, no puedo. Es que tengo que trabajar.", "translation": "Sorry, I can't. The thing is, I have to work." },
+                { "text": "Quedamos delante del cine a las ocho.", "translation": "Let's meet in front of the cinema at eight." }
+              ],
+              "vocabulary": [
+                { "word": "quedar", "meaning": "to arrange to meet", "pronunciation": "ke-DAR", "partOfSpeech": "verb" },
+                { "word": "apetecer", "meaning": "to fancy, feel like", "pronunciation": "a-pe-te-SER", "partOfSpeech": "verb" },
+                { "word": "es que…", "meaning": "the thing is…", "pronunciation": "es ke", "partOfSpeech": "phrase" },
+                { "word": "me encantaría", "meaning": "I'd love to", "pronunciation": "me en-kan-ta-REE-a", "partOfSpeech": "phrase" }
+              ],
+              "questions": [
+                { "type": "MultipleChoice", "skill": "Vocabulary", "stem": "\"¿Dónde quedamos?\" means…", "options": [ { "text": "Where shall we meet?", "correct": true }, { "text": "Where are we staying?" }, { "text": "Where is left?" } ] },
+                { "type": "MultipleChoice", "skill": "Vocabulary", "stem": "Which is a polite way to decline?", "options": [ { "text": "Lo siento, no puedo. Es que estoy ocupado.", "correct": true }, { "text": "¡Me encantaría!" }, { "text": "¡Claro que sí!" } ] },
+                { "type": "FillBlank", "skill": "Vocabulary", "stem": "¿Qué tal ___ vamos al parque? (How about…)", "answers": [ "si" ] },
+                { "type": "ListenChoose", "skill": "Listening", "stem": "Listen. Where and when will they meet?", "prompt": "Vale, quedamos en la plaza mayor a las siete y media.", "options": [ { "text": "in the main square at 7:30", "correct": true }, { "text": "at the cinema at 7:00" }, { "text": "at the station at 8:30" } ] },
+                { "ref": "es2-m2-speak-1", "type": "Speak", "skill": "Speaking", "points": 3, "stem": "Invite a friend. Say:", "prompt": "¿Te apetece ir al cine el sábado? Podemos quedar a las ocho." }
+              ]
+            },
+            {
+              "title": "Spanish around the world",
+              "topic": "Culture",
+              "objectives": "Notice differences between Spanish in Spain and Latin America.",
+              "minutes": 10,
+              "isCore": false,
+              "bodyHtml": "<h2>One language, many accents</h2><p>Over 20 countries have Spanish as an official language. You'll be understood everywhere, but some words change:</p><table><thead><tr><th>English</th><th>Spain</th><th>Latin America</th></tr></thead><tbody><tr><td>car</td><td>coche</td><td>carro / auto</td></tr><tr><td>mobile phone</td><td>móvil</td><td>celular</td></tr><tr><td>computer</td><td>ordenador</td><td>computadora</td></tr><tr><td>to drive</td><td>conducir</td><td>manejar</td></tr></tbody></table><p>In much of Spain, <em>c</em> (before e, i) and <em>z</em> sound like English \"th\"; in Latin America they sound like \"s\". Argentina and Uruguay use <strong>vos</strong> instead of tú: <em>vos tenés</em>.</p>",
+              "examples": [ { "text": "¿Me prestas tu celular / tu móvil?", "translation": "Can I borrow your phone?" } ],
+              "vocabulary": [
+                { "word": "el móvil / el celular", "meaning": "mobile phone (Spain / Latin America)", "pronunciation": "MO-bil / se-loo-LAR", "partOfSpeech": "noun" },
+                { "word": "el coche / el carro", "meaning": "car (Spain / Latin America)", "pronunciation": "KO-che / KA-rro", "partOfSpeech": "noun" }
+              ],
+              "questions": [
+                { "type": "MultipleChoice", "skill": "Vocabulary", "stem": "In Mexico, \"computer\" is usually…", "options": [ { "text": "computadora", "correct": true }, { "text": "ordenador" }, { "text": "móvil" } ] },
+                { "type": "TrueFalse", "skill": "Reading", "stem": "In Argentina, people often use \"vos\" instead of \"tú\".", "answers": [ "True" ] }
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Work and study",
+          "objective": "Talk about jobs and experience with the present perfect, use relative clauses and write formal emails.",
+          "level": "B1",
+          "monthNo": 2,
+          "lectures": [
+            {
+              "title": "The present perfect: he hecho",
+              "topic": "Grammar",
+              "objectives": "Use haber + participle for recent actions and life experience.",
+              "minutes": 20,
+              "bodyHtml": "<h2>haber + participle</h2><p>he, has, ha, hemos, habéis, han + participle (-ar → <strong>-ado</strong>, -er/-ir → <strong>-ido</strong>).</p><p><em>Hoy <strong>he trabajado</strong> mucho.</em> · <em>¿<strong>Has estado</strong> en Perú?</em></p><h3>Irregular participles</h3><p>hacer → <strong>hecho</strong> · decir → <strong>dicho</strong> · ver → <strong>visto</strong> · escribir → <strong>escrito</strong> · poner → <strong>puesto</strong> · volver → <strong>vuelto</strong> · abrir → <strong>abierto</strong> · romper → <strong>roto</strong></p><h3>When to use it</h3><ul><li>With time periods that include now: <strong>hoy, esta semana, este año</strong>.</li><li>Experience: <strong>alguna vez, nunca, ya, todavía no</strong>.</li></ul><p>In Spain it's used a lot for recent past; most of Latin America prefers the preterite: <em>Hoy trabajé mucho.</em></p>",
+              "examples": [
+                { "text": "¿Alguna vez has trabajado en un restaurante?", "translation": "Have you ever worked in a restaurant?" },
+                { "text": "Todavía no he terminado el proyecto.", "translation": "I haven't finished the project yet." },
+                { "text": "Esta semana hemos tenido tres reuniones.", "translation": "This week we've had three meetings." }
+              ],
+              "vocabulary": [
+                { "word": "alguna vez", "meaning": "ever", "pronunciation": "al-GOO-na bes", "partOfSpeech": "phrase" },
+                { "word": "todavía no", "meaning": "not yet", "pronunciation": "to-da-BEE-a no", "partOfSpeech": "phrase" },
+                { "word": "ya", "meaning": "already", "pronunciation": "ya", "partOfSpeech": "adverb" },
+                { "word": "la reunión", "meaning": "meeting", "pronunciation": "re-oo-NYON", "partOfSpeech": "noun" }
+              ],
+              "questions": [
+                { "type": "FillBlank", "skill": "Grammar", "stem": "¿Has ___ la nueva película? (ver)", "answers": [ "visto" ] },
+                { "type": "MultipleChoice", "skill": "Grammar", "stem": "Nosotros ya ___ los deberes.", "options": [ { "text": "hemos hecho", "correct": true }, { "text": "hemos hacido" }, { "text": "habemos hecho" } ] },
+                { "type": "MultipleChoice", "skill": "Grammar", "stem": "Todavía no ___ el correo. (I haven't written)", "options": [ { "text": "he escrito", "correct": true }, { "text": "he escribido" }, { "text": "ha escrito" } ] },
+                { "type": "Translate", "skill": "Reading", "stem": "Translate into English.", "prompt": "¿Alguna vez has estado en Perú?", "answers": [ "Have you ever been to Peru?" ] },
+                { "type": "ListenChoose", "skill": "Listening", "stem": "Listen. What hasn't she done yet?", "prompt": "Ya he contestado los correos, pero todavía no he terminado el informe.", "options": [ { "text": "finished the report", "correct": true }, { "text": "answered the emails" }, { "text": "gone to the meeting" } ] }
+              ]
+            },
+            {
+              "title": "Jobs and a job interview",
+              "topic": "Conversation",
+              "objectives": "Talk about your job, skills and experience in an interview.",
+              "minutes": 20,
+              "bodyHtml": "<h2>Hablar del trabajo</h2><ul><li><em>¿A qué te dedicas?</em> (What do you do?) – <em>Soy ingeniera. Trabajo en una empresa de software.</em></li><li><em>Trabajo <strong>como</strong> camarero / <strong>de</strong> camarero.</em></li><li><em>Estoy en paro.</em> (I'm unemployed, Spain) · <em>Busco trabajo.</em></li></ul><h3>En la entrevista</h3><ul><li><em>Hábleme de su experiencia.</em></li><li><em>He trabajado tres años en atención al cliente.</em></li><li><em>Se me da bien trabajar en equipo.</em> (I'm good at teamwork.)</li><li><em>Soy responsable, organizado y puntual.</em></li><li><em>¿Cuál es el horario?</em> (What are the hours?) · <em>¿Cuál es el sueldo?</em> (salary)</li></ul>",
+              "examples": [
+                { "text": "¿A qué te dedicas? – Trabajo como enfermera en un hospital.", "translation": "What do you do? – I work as a nurse in a hospital." },
+                { "text": "Se me dan bien los idiomas.", "translation": "I'm good at languages." },
+                { "text": "He trabajado cinco años en una empresa internacional.", "translation": "I've worked for five years at an international company." }
+              ],
+              "vocabulary": [
+                { "word": "la empresa", "meaning": "company", "pronunciation": "em-PRE-sa", "partOfSpeech": "noun" },
+                { "word": "la entrevista", "meaning": "interview", "pronunciation": "en-tre-BIS-ta", "partOfSpeech": "noun" },
+                { "word": "el sueldo", "meaning": "salary", "pronunciation": "SWEL-do", "partOfSpeech": "noun" },
+                { "word": "el horario", "meaning": "timetable, working hours", "pronunciation": "o-RA-ryo", "partOfSpeech": "noun" }
+              ],
+              "questions": [
+                { "type": "MultipleChoice", "skill": "Vocabulary", "stem": "\"¿A qué te dedicas?\" means…", "options": [ { "text": "What do you do (for a living)?", "correct": true }, { "text": "What are you dedicated to?" }, { "text": "Who do you work for?" } ] },
+                { "type": "MatchPairs", "skill": "Vocabulary", "stem": "Match the work words.", "pairs": { "el sueldo": "salary", "la empresa": "company", "el horario": "working hours", "la entrevista": "interview" } },
+                { "type": "FillBlank", "skill": "Vocabulary", "stem": "Se me ___ bien trabajar en equipo. (I'm good at)", "answers": [ "da" ] },
+                { "type": "ListenChoose", "skill": "Listening", "stem": "Listen. How much experience does she have?", "prompt": "He trabajado cuatro años como recepcionista en un hotel.", "options": [ { "text": "four years as a receptionist", "correct": true }, { "text": "two years as a waitress" }, { "text": "four months in a hotel" } ] },
+                { "ref": "es2-m2-speak-2", "type": "Speak", "skill": "Speaking", "points": 3, "stem": "Answer an interview question. Say:", "prompt": "He trabajado tres años en atención al cliente y se me da bien trabajar en equipo." }
+              ]
+            },
+            {
+              "title": "Relative clauses: que, donde, quien",
+              "topic": "Grammar",
+              "objectives": "Join sentences with relative pronouns.",
+              "minutes": 15,
+              "bodyHtml": "<h2>que (that, which, who)</h2><p>The most common: <em>El libro <strong>que</strong> leo es interesante.</em> · <em>La chica <strong>que</strong> trabaja aquí es mi prima.</em></p><h3>donde (where)</h3><p><em>Es la ciudad <strong>donde</strong> nací.</em></p><h3>quien / quienes (who, after a preposition)</h3><p><em>Es el amigo <strong>con quien</strong> viajé.</em></p><h3>lo que (what, the thing that)</h3><p><em><strong>Lo que</strong> necesito es dormir.</em> (What I need is sleep.) · <em>No entiendo <strong>lo que</strong> dices.</em></p>",
+              "examples": [
+                { "text": "Esta es la empresa donde trabajo.", "translation": "This is the company where I work." },
+                { "text": "El compañero que me ayudó se llama Luis.", "translation": "The colleague who helped me is called Luis." },
+                { "text": "Lo que más me gusta es viajar.", "translation": "What I like most is travelling." }
+              ],
+              "vocabulary": [
+                { "word": "que", "meaning": "that, which, who", "pronunciation": "ke", "partOfSpeech": "pronoun" },
+                { "word": "donde", "meaning": "where", "pronunciation": "DON-de", "partOfSpeech": "adverb" },
+                { "word": "lo que", "meaning": "what, the thing that", "pronunciation": "lo ke", "partOfSpeech": "pronoun" },
+                { "word": "el compañero", "meaning": "colleague, classmate", "pronunciation": "kom-pa-NYE-ro", "partOfSpeech": "noun" }
+              ],
+              "questions": [
+                { "type": "MultipleChoice", "skill": "Grammar", "stem": "Es el restaurante ___ comimos ayer.", "options": [ { "text": "donde", "correct": true }, { "text": "que" }, { "text": "quien" } ] },
+                { "type": "FillBlank", "skill": "Grammar", "stem": "No entiendo lo ___ dices.", "answers": [ "que" ] },
+                { "type": "MultipleChoice", "skill": "Grammar", "stem": "Es la persona con ___ hablé.", "options": [ { "text": "quien", "correct": true }, { "text": "que" }, { "text": "donde" } ] },
+                { "type": "Translate", "skill": "Reading", "stem": "Translate into English.", "prompt": "Lo que necesito es dormir.", "answers": [ "What I need is sleep.", "What I need is to sleep." ] }
+              ]
+            },
+            {
+              "title": "Writing a formal email",
+              "topic": "Writing",
+              "objectives": "Write a short formal email with the right greetings, usted forms and closings.",
+              "minutes": 20,
+              "bodyHtml": "<h2>Structure</h2><ol><li><strong>Greeting</strong>: <em>Estimado señor García:</em> / <em>Estimada señora López:</em> / <em>Estimados señores:</em> (note the colon)</li><li><strong>Reason</strong>: <em>Le escribo para</em> solicitar información sobre… / <em>Me pongo en contacto con usted para</em>…</li><li><strong>Details</strong>, using <em>usted</em>: <em>¿Podría enviarme…?</em> <em>Le agradecería que…</em></li><li><strong>Closing</strong>: <em>Quedo a la espera de su respuesta.</em></li><li><strong>Sign-off</strong>: <em>Atentamente,</em> / <em>Un cordial saludo,</em></li></ol><blockquote>Informal emails start <em>Hola Ana:</em> or <em>Querida Ana:</em> and end <em>Un abrazo</em> or <em>Besos</em>.</blockquote>",
+              "examples": [
+                { "text": "Estimada señora López: Le escribo para solicitar información sobre el curso.", "translation": "Dear Mrs López, I'm writing to request information about the course." },
+                { "text": "Quedo a la espera de su respuesta. Atentamente,", "translation": "I look forward to your reply. Yours sincerely," }
+              ],
+              "vocabulary": [
+                { "word": "estimado / estimada", "meaning": "dear (formal)", "pronunciation": "es-ti-MA-do", "partOfSpeech": "adjective" },
+                { "word": "solicitar", "meaning": "to request, apply for", "pronunciation": "so-li-si-TAR", "partOfSpeech": "verb" },
+                { "word": "atentamente", "meaning": "yours sincerely", "pronunciation": "a-ten-ta-MEN-te", "partOfSpeech": "adverb" },
+                { "word": "adjuntar", "meaning": "to attach", "pronunciation": "ad-hoon-TAR", "partOfSpeech": "verb" }
+              ],
+              "questions": [
+                { "type": "MultipleChoice", "skill": "Writing", "stem": "Which is a formal greeting?", "options": [ { "text": "Estimado señor Ruiz:", "correct": true }, { "text": "¡Hola, Ruiz!" }, { "text": "Querido amigo:" } ] },
+                { "type": "MultipleChoice", "skill": "Writing", "stem": "Which is a formal closing?", "options": [ { "text": "Atentamente,", "correct": true }, { "text": "Un abrazo," }, { "text": "Besos," } ] },
+                { "type": "FillBlank", "skill": "Writing", "stem": "Le escribo ___ solicitar información.", "answers": [ "para" ] },
+                { "ref": "es2-m2-write-1", "type": "Writing", "skill": "Writing", "points": 5, "stem": "Write a formal email (80-100 words) in Spanish applying for a job you saw advertised. Say which job, describe your experience with the present perfect (He trabajado…), mention two skills, and close formally." }
+              ]
+            },
+            {
+              "title": "Work culture: horarios and siesta",
+              "topic": "Culture",
+              "objectives": "Learn about working hours and customs in Spain and Latin America.",
+              "minutes": 10,
+              "isCore": false,
+              "bodyHtml": "<h2>Myths and facts</h2><p>Few people actually take a siesta at work today, but many Spanish shops still close from about 14:00 to 17:00, and lunch is the main meal. In summer, many offices have a <strong>jornada intensiva</strong>: a continuous day from 8:00 to 15:00.</p><p>In Latin America, working hours are often longer and lunch shorter. Greetings matter: say <em>buenos días</em> to everyone when you arrive.</p>",
+              "examples": [ { "text": "En verano tenemos jornada intensiva.", "translation": "In summer we work a continuous morning shift." } ],
+              "vocabulary": [
+                { "word": "la jornada", "meaning": "working day", "pronunciation": "hor-NA-da", "partOfSpeech": "noun" },
+                { "word": "la siesta", "meaning": "afternoon nap", "pronunciation": "SYES-ta", "partOfSpeech": "noun" }
+              ],
+              "questions": [
+                { "type": "MultipleChoice", "skill": "Reading", "stem": "\"Jornada intensiva\" is…", "options": [ { "text": "a continuous working day, usually morning to mid-afternoon", "correct": true }, { "text": "overtime at night" }, { "text": "a day off" } ] },
+                { "type": "TrueFalse", "skill": "Reading", "stem": "Most office workers in Spain take a siesta every day.", "answers": [ "False" ] }
+              ]
+            }
+          ]
+        }
+      ],
+      "exams": [
+        {
+          "title": "Month 2 exam: Plans, work and study",
+          "monthNo": 2,
+          "timeLimitMinutes": 45,
+          "instructions": "Answer every section. Speaking and writing answers are checked by a teacher (or AI when confident).",
+          "sections": [
+            { "title": "Vocabulary", "skill": "Vocabulary", "count": 5 },
+            { "title": "Grammar", "skill": "Grammar", "count": 8 },
+            { "title": "Reading", "skill": "Reading", "count": 3 },
+            { "title": "Listening", "skill": "Listening", "count": 4 },
+            { "title": "Speaking", "questions": [ "es2-m2-speak-1", "es2-m2-speak-2" ] },
+            { "title": "Writing", "questions": [ "es2-m2-write-1" ] }
+          ]
+        }
+      ]
+    }
+  ]
+}

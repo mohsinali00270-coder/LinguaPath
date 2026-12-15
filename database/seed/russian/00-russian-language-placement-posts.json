@@ -1,0 +1,55 @@
+{
+  "format": "linguapath-seed",
+  "version": 1,
+  "description": "Russian: creates and publishes the language, adds placement questions (A1-C1) and feed posts. Upload this first.",
+
+  "language": {
+    "isoCode": "ru",
+    "name": "Russian",
+    "nativeName": "Русский",
+    "direction": "Ltr",
+    "ttsVoice": "ru-RU-SvetlanaNeural",
+    "sttLocale": "ru-RU",
+    "minLevel": "A1",
+    "maxLevel": "C1",
+    "status": "Published",
+    "sortOrder": 13
+  },
+
+  "placementQuestions": [
+    { "type": "MultipleChoice", "level": "A1", "skill": "Vocabulary", "difficulty": 1, "stem": "\"Спасибо\" means…", "options": [ { "text": "thank you", "correct": true }, { "text": "please" }, { "text": "hello" } ] },
+    { "type": "MultipleChoice", "level": "A1", "skill": "Grammar", "difficulty": 1, "stem": "Меня ___ Анна.", "options": [ { "text": "зовут", "correct": true }, { "text": "зовёт" }, { "text": "есть" } ] },
+    { "type": "MultipleChoice", "level": "A1", "skill": "Grammar", "difficulty": 1, "stem": "Это ___ сестра.", "options": [ { "text": "моя", "correct": true }, { "text": "мой" }, { "text": "моё" } ] },
+
+    { "type": "MultipleChoice", "level": "A2", "skill": "Grammar", "difficulty": 2, "stem": "Я живу в ___.", "options": [ { "text": "Москве", "correct": true }, { "text": "Москва" }, { "text": "Москву" } ] },
+    { "type": "MultipleChoice", "level": "A2", "skill": "Grammar", "difficulty": 2, "stem": "Вчера мы ___ в кино.", "options": [ { "text": "ходили", "correct": true }, { "text": "ходим" }, { "text": "пойдём" } ] },
+    { "type": "MultipleChoice", "level": "A2", "skill": "Grammar", "difficulty": 2, "stem": "У меня нет ___.", "options": [ { "text": "брата", "correct": true }, { "text": "брат" }, { "text": "брату" } ] },
+
+    { "type": "MultipleChoice", "level": "B1", "skill": "Grammar", "difficulty": 3, "stem": "Я ___ эту книгу за два дня.", "options": [ { "text": "прочитал", "correct": true }, { "text": "читал" }, { "text": "читаю" } ] },
+    { "type": "MultipleChoice", "level": "B1", "skill": "Grammar", "difficulty": 3, "stem": "Мне нужно ___ в аптеку.", "options": [ { "text": "зайти", "correct": true }, { "text": "зашёл" }, { "text": "захожу" } ] },
+    { "type": "MultipleChoice", "level": "B1", "skill": "Vocabulary", "difficulty": 3, "stem": "\"скучать по дому\" means…", "options": [ { "text": "to miss home", "correct": true }, { "text": "to be bored at home" }, { "text": "to clean the house" } ] },
+
+    { "type": "MultipleChoice", "level": "B2", "skill": "Grammar", "difficulty": 4, "stem": "Если бы у меня было время, я ___ больше.", "options": [ { "text": "читал бы", "correct": true }, { "text": "буду читать" }, { "text": "читаю" } ] },
+    { "type": "MultipleChoice", "level": "B2", "skill": "Grammar", "difficulty": 4, "stem": "Дом, ___ мы живём, очень старый.", "options": [ { "text": "в котором", "correct": true }, { "text": "который" }, { "text": "которого" } ] },
+    { "type": "MultipleChoice", "level": "B2", "skill": "Vocabulary", "difficulty": 4, "stem": "\"несмотря на\" means…", "options": [ { "text": "despite", "correct": true }, { "text": "because of" }, { "text": "instead of" } ] },
+
+    { "type": "MultipleChoice", "level": "C1", "skill": "Grammar", "difficulty": 5, "stem": "Из-за метели ему ___ уехать раньше.", "options": [ { "text": "пришлось", "correct": true }, { "text": "пришёл" }, { "text": "придётся бы" } ] },
+    { "type": "MultipleChoice", "level": "C1", "skill": "Vocabulary", "difficulty": 5, "stem": "\"закрывать глаза на что-либо\" means…", "options": [ { "text": "to turn a blind eye to something", "correct": true }, { "text": "to fall asleep" }, { "text": "to finish something" } ] },
+    { "type": "MultipleChoice", "level": "C1", "skill": "Grammar", "difficulty": 5, "stem": "Choose the correct sentence.", "options": [ { "text": "Прочитав письмо, она улыбнулась.", "correct": true }, { "text": "Прочитав письмо, улыбка появилась на её лице." }, { "text": "Прочитала письмо, она улыбнулась." } ] }
+  ],
+
+  "posts": [
+    { "type": "Tip", "level": "A1", "title": "Learn the alphabet first", "tags": "alphabet,reading", "pinned": true,
+      "body": "The Cyrillic alphabet has 33 letters, and you can learn to read it in a few days. Start with the letters that look and sound like English (А, К, М, О, Т), then the \"false friends\" (В = v, Н = n, Р = r, С = s, У = oo, Х = kh)." },
+    { "type": "Tip", "level": "A1", "title": "Stress changes the sound", "tags": "pronunciation",
+      "body": "In Russian, an unstressed О sounds like А: молоко (milk) is said \"ma-la-KO\". Dictionaries and learner books mark the stressed vowel with an accent, so always learn words with their stress." },
+    { "type": "WordOfTheDay", "level": "A1", "title": "Word of the day: давай", "tags": "vocabulary,conversation",
+      "body": "давай (dah-VAI) = let's / come on / OK. \"Давай пойдём в кино!\" (Let's go to the cinema!) It's also a casual goodbye: \"Ну, давай!\" (Well, see you!)" },
+    { "type": "CulturalNote", "level": "A1", "title": "Ты or вы?", "tags": "culture,politeness",
+      "body": "Use вы with adults you don't know, older people, teachers and in shops. Use ты with friends, family and children. Вы is also the plural \"you\" for any group." },
+    { "type": "CulturalNote", "level": "A2", "title": "Names and patronymics", "tags": "culture,names",
+      "body": "Russians have a first name, a patronymic (from the father's name) and a surname: Анна Сергеевна Иванова. Politely, you address a teacher or colleague by first name + patronymic: \"Анна Сергеевна, можно вопрос?\"" },
+    { "type": "Tip", "level": "A2", "title": "No articles, no \"to be\"", "tags": "grammar",
+      "body": "Russian has no words for \"a\" or \"the\", and \"am / is / are\" are usually left out in the present: Я студент = I am a student. Это мой дом = This is my house." }
+  ]
+}

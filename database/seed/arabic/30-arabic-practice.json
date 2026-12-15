@@ -1,0 +1,94 @@
+{
+  "format": "linguapath-seed",
+  "version": 1,
+  "description": "Arabic practice library (A1-B1): reading passages with comprehension questions, writing tasks, speaking (shadowing) sentences and dictations that match the Arabic Essentials course. Texts are without vowel marks, as in everyday writing.",
+
+  "language": { "isoCode": "ar", "name": "Arabic", "nativeName": "العربية", "direction": "Rtl", "ttsVoice": "ar-SA-ZariyahNeural", "sttLocale": "ar-SA", "minLevel": "A1", "maxLevel": "C1" },
+
+  "practice": [
+    {
+      "type": "Read", "level": "A1", "title": "أنا أحمد", "topic": "Introductions",
+      "text": "مرحبا! اسمي أحمد. أنا من مصر وأسكن في القاهرة. أنا طالب في الجامعة. عندي أخ وأخت. أخي اسمه عمر، وهو مهندس. أختي اسمها ليلى، وهي طالبة في المدرسة. أحب كرة القدم والقراءة.",
+      "translation": "Hello! My name is Ahmad. I'm from Egypt and I live in Cairo. I'm a university student. I have a brother and a sister. My brother's name is Omar, and he's an engineer. My sister's name is Layla, and she's a school student. I like football and reading.",
+      "questions": [
+        { "question": "Where does Ahmad live?", "options": [ "Amman", "Cairo", "Dubai" ], "correct": 1 },
+        { "question": "What is Omar's job?", "options": [ "Teacher", "Doctor", "Engineer" ], "correct": 2 },
+        { "question": "ماذا يحب أحمد؟", "options": [ "كرة القدم والقراءة", "السفر", "الطبخ" ], "correct": 0 }
+      ]
+    },
+    {
+      "type": "Read", "level": "A1", "title": "بيتي", "topic": "Home",
+      "text": "بيتي ليس كبيرا، لكنه جميل. فيه غرفتان ومطبخ وحمام. في غرفة الجلوس كنبة كبيرة وتلفاز. بجانب البيت حديقة صغيرة فيها أشجار. البيت قريب من المسجد والسوق.",
+      "translation": "My house isn't big, but it's beautiful. It has two rooms, a kitchen and a bathroom. In the living room there's a big sofa and a TV. Next to the house there's a small garden with trees. The house is near the mosque and the market.",
+      "questions": [
+        { "question": "What is the house like?", "options": [ "Big and old", "Not big, but beautiful", "Small and ugly" ], "correct": 1 },
+        { "question": "What is next to the house?", "options": [ "A small garden", "A school", "A big shop" ], "correct": 0 },
+        { "question": "The house is near…", "options": [ "the airport", "the hospital", "the mosque and the market" ], "correct": 2 }
+      ]
+    },
+    {
+      "type": "Read", "level": "A2", "title": "يوم في حياة فاطمة", "topic": "Daily routine",
+      "text": "تستيقظ فاطمة كل يوم في الساعة السادسة. تشرب الشاي وتأكل الخبز مع الجبن. في الساعة السابعة والنصف تذهب إلى المستشفى بالحافلة، لأنها ممرضة. تعمل من الأحد إلى الخميس. يوم الجمعة تزور عائلتها وتأكل الغداء معهم.",
+      "translation": "Fatima wakes up every day at six. She drinks tea and eats bread with cheese. At half past seven she goes to the hospital by bus, because she's a nurse. She works from Sunday to Thursday. On Friday she visits her family and has lunch with them.",
+      "questions": [
+        { "question": "What is Fatima's job?", "options": [ "Teacher", "Nurse", "Engineer" ], "correct": 1 },
+        { "question": "How does she go to work?", "options": [ "By car", "On foot", "By bus" ], "correct": 2 },
+        { "question": "What does she do on Friday?", "options": [ "She visits her family.", "She works at the hospital.", "She goes to the market." ], "correct": 0 }
+      ]
+    },
+    {
+      "type": "Read", "level": "A2", "title": "رحلة إلى المغرب", "topic": "Travel",
+      "text": "في الصيف الماضي سافرت مع صديقي إلى المغرب. زرنا مدينة مراكش القديمة وذهبنا إلى السوق. اشتريت هناك حقيبة جميلة من الجلد. أكلنا الطاجين وشربنا الشاي بالنعناع. كان الجو حارا جدا، لكن الرحلة كانت رائعة. أريد أن أزور المغرب مرة ثانية.",
+      "translation": "Last summer I travelled to Morocco with my friend. We visited the old city of Marrakesh and went to the market. There I bought a beautiful leather bag. We ate tagine and drank mint tea. The weather was very hot, but the trip was wonderful. I want to visit Morocco again.",
+      "questions": [
+        { "question": "Which city did they visit?", "options": [ "Marrakesh", "Cairo", "Tunis" ], "correct": 0 },
+        { "question": "What did the writer buy?", "options": [ "A carpet", "A leather bag", "A teapot" ], "correct": 1 },
+        { "question": "How was the weather?", "options": [ "Cold", "Rainy", "Very hot" ], "correct": 2 }
+      ]
+    },
+    {
+      "type": "Read", "level": "B1", "title": "تعلم اللغات", "topic": "Opinions",
+      "text": "يتعلم كثير من الناس اليوم لغة ثانية أو ثالثة. بعضهم يتعلمها للعمل، وبعضهم للسفر أو الدراسة. يقول الخبراء إن تعلم لغة جديدة مفيد للدماغ، ويساعد على فهم الثقافات الأخرى. لكن تعلم اللغة يحتاج إلى صبر ووقت. في رأيي، أفضل طريقة هي أن تتكلم كل يوم، ولو قليلا.",
+      "translation": "Many people today learn a second or third language. Some learn it for work, others for travel or study. Experts say learning a new language is good for the brain and helps you understand other cultures. But learning a language needs patience and time. In my opinion, the best way is to speak every day, even if only a little.",
+      "questions": [
+        { "question": "Why do people learn languages, according to the text?", "options": [ "Only for school", "For work, travel or study", "Because it's easy" ], "correct": 1 },
+        { "question": "What do experts say?", "options": [ "It's good for the brain.", "It's bad for children.", "It's too difficult." ], "correct": 0 },
+        { "question": "What is the writer's advice?", "options": [ "Read one book a month.", "Study grammar only.", "Speak every day, even a little." ], "correct": 2 }
+      ]
+    },
+
+    { "type": "Write", "level": "A1", "title": "عرف بنفسك", "topic": "Introductions",
+      "text": "اكتب ٣٠-٥٠ كلمة عن نفسك: اسمك، من أين أنت، أين تسكن، وماذا تحب.",
+      "translation": "Write 30-50 words about yourself: your name, where you're from, where you live and what you like. (Arabic script, or transliteration if you can't type Arabic yet.)" },
+    { "type": "Write", "level": "A1", "title": "عائلتي", "topic": "Family",
+      "text": "اكتب ٤٠-٦٠ كلمة عن عائلتك: من هم؟ ماذا يعملون؟",
+      "translation": "Write 40-60 words about your family: who are they? What do they do?" },
+    { "type": "Write", "level": "A2", "title": "يومي", "topic": "Daily routine",
+      "text": "اكتب ٥٠-٧٠ كلمة عن يومك العادي: متى تستيقظ؟ ماذا تأكل؟ أين تعمل أو تدرس؟",
+      "translation": "Write 50-70 words about your normal day: when do you wake up? What do you eat? Where do you work or study?" },
+    { "type": "Write", "level": "A2", "title": "عطلتي الماضية", "topic": "Travel",
+      "text": "اكتب ٦٠-٨٠ كلمة عن رحلة أو عطلة. أين ذهبت؟ ماذا فعلت؟ كيف كان الجو؟ استخدم الفعل الماضي.",
+      "translation": "Write 60-80 words about a trip or holiday. Where did you go? What did you do? What was the weather like? Use the past tense." },
+    { "type": "Write", "level": "B1", "title": "المدينة أم القرية؟", "topic": "Opinions",
+      "text": "أين تفضل أن تسكن: في المدينة أم في القرية؟ اكتب ٨٠-١٠٠ كلمة. استخدم \"في رأيي\" و\"لأن\".",
+      "translation": "Where would you rather live: in the city or a village? Write 80-100 words. Use في رأيي and لأن." },
+
+    { "type": "Speak", "level": "A1", "title": "التحية", "topic": "Greetings", "text": "السلام عليكم، كيف حالك؟", "translation": "Peace be upon you, how are you? (as-salaamu ʿalaykum, kayfa ḥaaluk?)" },
+    { "type": "Speak", "level": "A1", "title": "التعارف", "topic": "Introductions", "text": "اسمي علي وأنا من باكستان.", "translation": "My name is Ali and I'm from Pakistan. (ismii ʿalii wa anaa min baakistaan)" },
+    { "type": "Speak", "level": "A1", "title": "أصوات صعبة", "topic": "Pronunciation", "text": "أحب الخبز والعصير.", "translation": "I love bread and juice. (uḥibb al-khubz wal-ʿaṣiir)" },
+    { "type": "Speak", "level": "A1", "title": "في المقهى", "topic": "Food and drink", "text": "أريد كوب قهوة، من فضلك.", "translation": "I'd like a cup of coffee, please. (uriid kuub qahwa, min faḍlik)" },
+    { "type": "Speak", "level": "A2", "title": "السؤال عن الطريق", "topic": "Directions", "text": "عفوا، أين المحطة؟", "translation": "Excuse me, where's the station? (ʿafwan, ayna al-maḥaṭṭa?)" },
+    { "type": "Speak", "level": "A2", "title": "في السوق", "topic": "Shopping", "text": "بكم هذا؟ هذا غال جدا.", "translation": "How much is this? That's very expensive. (bikam haadhaa? haadhaa ghaalin jiddan)" },
+    { "type": "Speak", "level": "A2", "title": "عطلة نهاية الأسبوع", "topic": "Free time", "text": "يوم الجمعة زرت جدتي.", "translation": "On Friday I visited my grandmother. (yawm al-jumuʿa zurtu jaddatii)" },
+    { "type": "Speak", "level": "B1", "title": "رأيي", "topic": "Opinions", "text": "أتعلم العربية لأنني أريد أن أفهم الثقافة العربية.", "translation": "I'm learning Arabic because I want to understand Arab culture. (ataʿallam al-ʿarabiyya li'annanii uriid an afham ath-thaqaafa al-ʿarabiyya)" },
+
+    { "type": "Listen", "level": "A1", "title": "إملاء ١", "topic": "Greetings", "text": "صباح الخير", "translation": "Good morning (ṣabaaḥ al-khayr)" },
+    { "type": "Listen", "level": "A1", "title": "إملاء ٢", "topic": "Introductions", "text": "أنا طالب في الجامعة", "translation": "I am a university student (anaa ṭaalib fil-jaamiʿa)" },
+    { "type": "Listen", "level": "A1", "title": "إملاء ٣", "topic": "Family", "text": "عندي أخ وأخت", "translation": "I have a brother and a sister (ʿindii akh wa ukht)" },
+    { "type": "Listen", "level": "A1", "title": "إملاء ٤", "topic": "Home", "text": "البيت كبير وجميل", "translation": "The house is big and beautiful (al-bayt kabiir wa jamiil)" },
+    { "type": "Listen", "level": "A2", "title": "إملاء ٥", "topic": "Food and drink", "text": "أريد كوب شاي من فضلك", "translation": "I'd like a cup of tea please (uriid kuub shaay min faḍlik)" },
+    { "type": "Listen", "level": "A2", "title": "إملاء ٦", "topic": "Directions", "text": "المسجد بجانب السوق", "translation": "The mosque is next to the market (al-masjid bijaanib as-suuq)" },
+    { "type": "Listen", "level": "A2", "title": "إملاء ٧", "topic": "Free time", "text": "ذهبت إلى السوق أمس", "translation": "I went to the market yesterday (dhahabtu ilaa as-suuq ams)" },
+    { "type": "Listen", "level": "B1", "title": "إملاء ٨", "topic": "Plans", "text": "سأسافر إلى مصر الأسبوع القادم", "translation": "I'll travel to Egypt next week (sa'usaafir ilaa miṣr al-usbuuʿ al-qaadim)" }
+  ]
+}

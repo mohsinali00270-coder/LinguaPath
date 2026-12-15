@@ -1,0 +1,281 @@
+{
+  "format": "linguapath-seed",
+  "version": 1,
+  "description": "Mandarin Chinese Essentials (A1 → A2), month 2: Everyday life; Around town; Month 2 exam.",
+
+  "language": { "isoCode": "zh", "name": "Chinese (Mandarin)", "nativeName": "中文", "ttsVoice": "zh-CN-XiaoxiaoNeural", "sttLocale": "zh-CN", "minLevel": "A1", "maxLevel": "C1" },
+
+  "courses": [
+    {
+      "title": "Mandarin Chinese Essentials (A1 → A2)",
+      "description": "Everyday Mandarin for beginners: tones and pinyin, first characters, introductions, family, daily life, getting around, talking about the past and making plans.",
+      "startLevel": "A1",
+      "endLevel": "A2",
+      "sortOrder": 1,
+      "modules": [
+        {
+          "title": "Everyday life",
+          "objective": "Use basic word order with time and place, tell the time, describe your day and order food.",
+          "level": "A1",
+          "monthNo": 2,
+          "lectures": [
+            {
+              "title": "Word order: who, when, where, what",
+              "topic": "Grammar",
+              "objectives": "Put time and place before the verb.",
+              "minutes": 20,
+              "bodyHtml": "<h2>The basic order</h2><p><strong>Subject + Time + Place + Verb + Object</strong></p><p><em>我 / 明天 / 在家 / 看 / 书。</em> (I / tomorrow / at home / read / books.)</p><p>Time can also go at the very start: <em>明天我在家看书。</em> But <strong>never after the verb</strong> like in English (<s>我看书明天</s>).</p><h3>在 zài + place = at / in</h3><p><em>我<strong>在</strong>银行工作。</em> (I work in a bank.) · <em>他<strong>在</strong>家。</em> (He's at home.)</p><h3>Common verbs</h3><p>吃 chī (eat), 喝 hē (drink), 看 kàn (look / watch / read), 学习 xuéxí (study), 工作 gōngzuò (work), 住 zhù (live)</p>",
+              "examples": [
+                { "text": "我在北京工作。", "translation": "I work in Beijing.", "note": "Wǒ zài Běijīng gōngzuò." },
+                { "text": "明天我在家看电视。", "translation": "Tomorrow I'll watch TV at home.", "note": "Míngtiān wǒ zài jiā kàn diànshì." },
+                { "text": "你住在哪儿？", "translation": "Where do you live?", "note": "Nǐ zhù zài nǎr?" }
+              ],
+              "vocabulary": [
+                { "word": "在", "meaning": "at, in; to be (somewhere)", "pronunciation": "zài", "partOfSpeech": "preposition / verb" },
+                { "word": "工作", "meaning": "to work; job", "pronunciation": "gōngzuò", "partOfSpeech": "verb / noun" },
+                { "word": "明天", "meaning": "tomorrow", "pronunciation": "míngtiān", "partOfSpeech": "noun" },
+                { "word": "学习", "meaning": "to study", "pronunciation": "xuéxí", "partOfSpeech": "verb" }
+              ],
+              "questions": [
+                { "type": "MultipleChoice", "skill": "Grammar", "stem": "Choose the correct sentence: \"I study at school tomorrow.\"", "options": [ { "text": "我明天在学校学习。", "correct": true }, { "text": "我学习在学校明天。" }, { "text": "我学习明天在学校。" } ] },
+                { "type": "ReorderWords", "skill": "Grammar", "stem": "Put the words in order: \"He works in a bank.\"", "answers": [ "他 在 银行 工作" ] },
+                { "type": "FillBlank", "skill": "Grammar", "stem": "我 ___ 家看书。 (I read at home.)", "answers": [ "在" ] },
+                { "type": "Translate", "skill": "Reading", "stem": "Translate into English.", "prompt": "你住在哪儿？", "answers": [ "Where do you live?" ] },
+                { "type": "ListenChoose", "skill": "Listening", "stem": "Listen. Where does she work?", "prompt": "我在医院工作。", "options": [ { "text": "in a hospital", "correct": true }, { "text": "in a bank" }, { "text": "in a school" } ] }
+              ]
+            },
+            {
+              "title": "Telling the time and daily routine",
+              "topic": "Vocabulary",
+              "objectives": "Tell the time and describe your day.",
+              "minutes": 20,
+              "bodyHtml": "<h2>现在几点？ (What time is it?)</h2><ul><li><strong>点</strong> diǎn = o'clock: 八点 (8:00)</li><li><strong>半</strong> bàn = half: 八点半 (8:30)</li><li><strong>刻</strong> kè = quarter: 八点一刻 (8:15)</li><li><strong>分</strong> fēn = minutes: 八点二十分 (8:20)</li></ul><p>2 o'clock is <strong>两点</strong> (liǎng diǎn).</p><h3>Parts of the day (before the time)</h3><p>早上 (morning), 上午 (a.m.), 中午 (noon), 下午 (p.m.), 晚上 (evening): <em>晚上七点</em> = 7 p.m.</p><h3>My day</h3><p><em>我每天早上七点起床，八点上班，晚上十一点睡觉。</em></p><p>起床 qǐchuáng (get up), 上班 shàngbān (start work), 下班 (finish work), 吃饭 (eat a meal), 睡觉 shuìjiào (sleep)</p>",
+              "examples": [
+                { "text": "现在几点？— 三点半。", "translation": "What time is it? — Half past three.", "note": "Xiànzài jǐ diǎn? — Sān diǎn bàn." },
+                { "text": "我每天七点起床。", "translation": "I get up at seven every day.", "note": "Wǒ měitiān qī diǎn qǐchuáng." },
+                { "text": "他晚上十一点睡觉。", "translation": "He goes to bed at 11 p.m.", "note": "Tā wǎnshang shíyī diǎn shuìjiào." }
+              ],
+              "vocabulary": [
+                { "word": "点", "meaning": "o'clock", "pronunciation": "diǎn", "partOfSpeech": "measure word" },
+                { "word": "起床", "meaning": "to get up", "pronunciation": "qǐchuáng", "partOfSpeech": "verb" },
+                { "word": "睡觉", "meaning": "to sleep, go to bed", "pronunciation": "shuìjiào", "partOfSpeech": "verb" },
+                { "word": "每天", "meaning": "every day", "pronunciation": "měitiān", "partOfSpeech": "adverb" }
+              ],
+              "questions": [
+                { "type": "MultipleChoice", "skill": "Vocabulary", "stem": "九点半 is…", "options": [ { "text": "9:30", "correct": true }, { "text": "9:15" }, { "text": "half past eight" } ] },
+                { "type": "MultipleChoice", "skill": "Vocabulary", "stem": "2:00 is…", "options": [ { "text": "两点", "correct": true }, { "text": "二点" }, { "text": "十二点" } ] },
+                { "type": "FillBlank", "skill": "Vocabulary", "stem": "我每天早上七点 ___。 (get up)", "answers": [ "起床" ] },
+                { "type": "ListenChoose", "skill": "Listening", "stem": "Listen. What time does he start work?", "prompt": "我每天早上八点半上班。", "options": [ { "text": "8:30", "correct": true }, { "text": "8:00" }, { "text": "9:30" } ] },
+                { "ref": "zh-m2-speak-1", "type": "Speak", "skill": "Speaking", "points": 3, "stem": "Describe your morning (Wǒ měitiān qī diǎn qǐchuáng):", "prompt": "我每天七点起床。" }
+              ]
+            },
+            {
+              "title": "Adjectives with 很 and asking with 怎么样",
+              "topic": "Grammar",
+              "objectives": "Describe things with 很 + adjective and ask opinions with 怎么样.",
+              "minutes": 15,
+              "bodyHtml": "<h2>No 是 with adjectives</h2><p>Adjectives act like verbs. Use <strong>很</strong> (hěn) as a link; it doesn't really mean \"very\" here:</p><p><em>今天<strong>很</strong>热。</em> (It's hot today.) · <em>这个菜<strong>很</strong>好吃。</em> (This dish is tasty.)</p><p>Stronger: <strong>非常</strong> (fēicháng, extremely), <strong>太……了</strong> (too…): <em>太贵了！</em> (Too expensive!)</p><p>Negative: <strong>不</strong> + adjective: <em>不贵</em> (not expensive).</p><h3>怎么样？ (How is it?)</h3><p><em>北京怎么样？— 很好玩儿！</em> (How's Beijing? — Great fun!)</p><p>Useful adjectives: 好 (good), 大 / 小 (big / small), 忙 (busy), 累 (tired), 贵 / 便宜 (expensive / cheap), 好吃 (tasty)</p>",
+              "examples": [
+                { "text": "今天很冷。", "translation": "It's cold today.", "note": "Jīntiān hěn lěng." },
+                { "text": "这个太贵了！", "translation": "This is too expensive!", "note": "Zhège tài guì le!" },
+                { "text": "你的工作怎么样？— 很忙。", "translation": "How's your job? — Very busy.", "note": "Nǐ de gōngzuò zěnmeyàng? — Hěn máng." }
+              ],
+              "vocabulary": [
+                { "word": "很", "meaning": "very (links adjectives)", "pronunciation": "hěn", "partOfSpeech": "adverb" },
+                { "word": "怎么样", "meaning": "how is it?", "pronunciation": "zěnmeyàng", "partOfSpeech": "pronoun" },
+                { "word": "好吃", "meaning": "tasty", "pronunciation": "hǎochī", "partOfSpeech": "adjective" },
+                { "word": "累", "meaning": "tired", "pronunciation": "lèi", "partOfSpeech": "adjective" }
+              ],
+              "questions": [
+                { "type": "MultipleChoice", "skill": "Grammar", "stem": "How do you say \"I'm tired\"?", "options": [ { "text": "我很累。", "correct": true }, { "text": "我是累。" }, { "text": "我累是。" } ] },
+                { "type": "FillBlank", "skill": "Grammar", "stem": "太贵 ___！ (Too expensive!)", "answers": [ "了" ] },
+                { "type": "MatchPairs", "skill": "Vocabulary", "stem": "Match the opposites.", "pairs": { "大": "小", "贵": "便宜", "冷": "热" } },
+                { "type": "Translate", "skill": "Reading", "stem": "Translate into English.", "prompt": "这个菜很好吃。", "answers": [ "This dish is (very) tasty.", "This dish is tasty.", "This dish is very tasty." ] }
+              ]
+            },
+            {
+              "title": "At a restaurant: ordering food",
+              "topic": "Conversation",
+              "objectives": "Order food and drink, ask for the menu and pay the bill.",
+              "minutes": 20,
+              "bodyHtml": "<h2>在饭馆 (At a restaurant)</h2><ul><li>服务员：<em>你们几位？</em> (How many people?) – <em>两位。</em></li><li><em><strong>服务员！</strong>请给我们菜单。</em> (Waiter! The menu, please.)</li><li><em>你们要什么？</em> (What would you like?)</li><li><em><strong>我要</strong>一碗牛肉面和一杯茶。</em> (I'd like a bowl of beef noodles and a cup of tea.)</li><li><em><strong>不要</strong>辣的。</em> (Not spicy.) · <em>少放辣椒。</em> (Less chilli.)</li><li><em><strong>买单！</strong></em> / <em>结账！</em> (The bill!)</li></ul><h3>Useful words</h3><p>米饭 (rice), 面条 (noodles), 饺子 (dumplings), 鸡肉 / 牛肉 / 猪肉 (chicken / beef / pork), 素菜 (vegetable dishes), 茶 (tea), 水 (water)</p><blockquote>Halal food: look for 清真 (qīngzhēn) restaurants.</blockquote>",
+              "examples": [
+                { "text": "我要一碗牛肉面。", "translation": "I'd like a bowl of beef noodles.", "note": "Wǒ yào yì wǎn niúròu miàn." },
+                { "text": "服务员，买单！", "translation": "Waiter, the bill please!", "note": "Fúwùyuán, mǎidān!" },
+                { "text": "这里有清真菜吗？", "translation": "Is there halal food here?", "note": "Zhèlǐ yǒu qīngzhēn cài ma?" }
+              ],
+              "vocabulary": [
+                { "word": "要", "meaning": "to want, would like", "pronunciation": "yào", "partOfSpeech": "verb" },
+                { "word": "买单", "meaning": "to pay the bill", "pronunciation": "mǎidān", "partOfSpeech": "verb" },
+                { "word": "饺子", "meaning": "dumplings", "pronunciation": "jiǎozi", "partOfSpeech": "noun" },
+                { "word": "辣", "meaning": "spicy", "pronunciation": "là", "partOfSpeech": "adjective" }
+              ],
+              "questions": [
+                { "type": "MultipleChoice", "skill": "Vocabulary", "stem": "You want to pay. You say…", "options": [ { "text": "买单！", "correct": true }, { "text": "菜单！" }, { "text": "再见！" } ] },
+                { "type": "MultipleChoice", "skill": "Grammar", "stem": "我 ___ 一杯茶。 (I'd like a cup of tea.)", "options": [ { "text": "要", "correct": true }, { "text": "是" }, { "text": "在" } ] },
+                { "type": "MatchPairs", "skill": "Vocabulary", "stem": "Match the food.", "pairs": { "米饭": "rice", "面条": "noodles", "饺子": "dumplings", "鸡肉": "chicken" } },
+                { "type": "ListenChoose", "skill": "Listening", "stem": "Listen. What does the customer order?", "prompt": "我要一盘饺子和一碗米饭，不要辣的。", "options": [ { "text": "dumplings and rice, not spicy", "correct": true }, { "text": "noodles and tea" }, { "text": "spicy chicken" } ] },
+                { "type": "Speak", "skill": "Speaking", "points": 3, "stem": "Order in a restaurant (Wǒ yào yì wǎn miàntiáo hé yì bēi chá):", "prompt": "我要一碗面条和一杯茶。" }
+              ]
+            },
+            {
+              "title": "Tea and chopsticks",
+              "topic": "Culture",
+              "objectives": "Learn simple table manners and tea customs.",
+              "minutes": 10,
+              "isCore": false,
+              "bodyHtml": "<h2>At the table</h2><ul><li>Dishes are shared in the middle of the table; take a little at a time.</li><li>Don't stick chopsticks upright in rice: it looks like incense at a funeral.</li><li>When someone pours you tea, tap two fingers on the table to say thanks.</li><li>The host often pays for everyone. Friends may argue politely about who pays!</li></ul><p>Green tea (绿茶 lǜchá) is popular in the south, jasmine tea (茉莉花茶) in the north.</p>",
+              "examples": [ { "text": "请喝茶。", "translation": "Please have some tea.", "note": "Qǐng hē chá." } ],
+              "vocabulary": [
+                { "word": "筷子", "meaning": "chopsticks", "pronunciation": "kuàizi", "partOfSpeech": "noun" },
+                { "word": "绿茶", "meaning": "green tea", "pronunciation": "lǜchá", "partOfSpeech": "noun" }
+              ],
+              "questions": [
+                { "type": "TrueFalse", "skill": "Reading", "stem": "It's polite to leave chopsticks standing upright in your rice.", "answers": [ "False" ] },
+                { "type": "MultipleChoice", "skill": "Vocabulary", "stem": "\"筷子\" are…", "options": [ { "text": "chopsticks", "correct": true }, { "text": "dumplings" }, { "text": "teacups" } ] }
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Around town",
+          "objective": "Ask the way, shop and bargain, use transport, say dates and talk about what you can and want to do.",
+          "level": "A2",
+          "monthNo": 2,
+          "lectures": [
+            {
+              "title": "Asking the way",
+              "topic": "Conversation",
+              "objectives": "Ask where places are and understand simple directions.",
+              "minutes": 20,
+              "bodyHtml": "<h2>……在哪儿？</h2><ul><li><em>请问，地铁站<strong>在哪儿</strong>？</em> (Excuse me, where's the metro station?)</li><li><em>去火车站<strong>怎么走</strong>？</em> (How do I get to the train station?)</li><li><em>远吗？</em> (Is it far?) – <em>不远，走路五分钟。</em> (Not far, five minutes' walk.)</li></ul><h3>Directions</h3><table><tbody><tr><td>一直往前走</td><td>go straight on</td></tr><tr><td>往左拐 / 往右拐</td><td>turn left / right</td></tr><tr><td>在……旁边</td><td>next to…</td></tr><tr><td>在……对面</td><td>opposite…</td></tr><tr><td>前面 / 后面</td><td>in front / behind</td></tr></tbody></table><p><em>银行在超市<strong>旁边</strong>。</em> (The bank is next to the supermarket.)</p>",
+              "examples": [
+                { "text": "请问，地铁站在哪儿？", "translation": "Excuse me, where's the metro station?", "note": "Qǐngwèn, dìtiě zhàn zài nǎr?" },
+                { "text": "一直往前走，然后往右拐。", "translation": "Go straight on, then turn right.", "note": "Yìzhí wǎng qián zǒu, ránhòu wǎng yòu guǎi." },
+                { "text": "银行在超市对面。", "translation": "The bank is opposite the supermarket.", "note": "Yínháng zài chāoshì duìmiàn." }
+              ],
+              "vocabulary": [
+                { "word": "请问", "meaning": "excuse me (may I ask)", "pronunciation": "qǐngwèn", "partOfSpeech": "phrase" },
+                { "word": "怎么走", "meaning": "how to get there", "pronunciation": "zěnme zǒu", "partOfSpeech": "phrase" },
+                { "word": "左 / 右", "meaning": "left / right", "pronunciation": "zuǒ / yòu", "partOfSpeech": "noun" },
+                { "word": "旁边", "meaning": "next to, beside", "pronunciation": "pángbiān", "partOfSpeech": "noun" }
+              ],
+              "questions": [
+                { "type": "MatchPairs", "skill": "Vocabulary", "stem": "Match the directions.", "pairs": { "往左拐": "turn left", "往右拐": "turn right", "一直往前走": "go straight on", "对面": "opposite" } },
+                { "type": "MultipleChoice", "skill": "Grammar", "stem": "去火车站 ___ 走？ (How do I get to the station?)", "options": [ { "text": "怎么", "correct": true }, { "text": "什么" }, { "text": "哪儿" } ] },
+                { "type": "FillBlank", "skill": "Vocabulary", "stem": "___，厕所在哪儿？ (Excuse me, where is the toilet?)", "answers": [ "请问" ] },
+                { "type": "ListenChoose", "skill": "Listening", "stem": "Listen. Where is the bank?", "prompt": "银行在医院旁边。", "options": [ { "text": "next to the hospital", "correct": true }, { "text": "opposite the hospital" }, { "text": "behind the school" } ] },
+                { "ref": "zh-m2-speak-2", "type": "Speak", "skill": "Speaking", "points": 3, "stem": "Ask the way (Qǐngwèn, dìtiě zhàn zài nǎr?):", "prompt": "请问，地铁站在哪儿？" }
+              ]
+            },
+            {
+              "title": "Shopping: 多少钱？",
+              "topic": "Conversation",
+              "objectives": "Ask prices, understand money and bargain politely.",
+              "minutes": 20,
+              "bodyHtml": "<h2>Money</h2><p>The currency is <strong>人民币</strong> (rénmínbì). In speech, 元 yuán is <strong>块</strong> (kuài): <em>十块</em> = 10 yuan. 毛 máo = 0.1 yuan.</p><h3>Numbers over 99</h3><p>百 bǎi (hundred): 三百 (300) · 千 qiān (thousand): 两千 (2000) · 120 = 一百二十</p><h3>Shopping phrases</h3><ul><li><em>这个<strong>多少钱</strong>？</em> (How much is this?)</li><li><em>太贵了！<strong>便宜一点儿</strong>吧。</em> (Too expensive! A bit cheaper, please.)</li><li><em>可以试试吗？</em> (Can I try it?)</li><li><em>我要这个。</em> (I'll take this one.)</li><li><em>可以用微信付吗？</em> (Can I pay with WeChat?)</li></ul>",
+              "examples": [
+                { "text": "这件衣服多少钱？— 两百块。", "translation": "How much is this piece of clothing? — 200 yuan.", "note": "Zhè jiàn yīfu duōshao qián? — Liǎng bǎi kuài." },
+                { "text": "太贵了，便宜一点儿吧。", "translation": "Too expensive — make it a bit cheaper.", "note": "Tài guì le, piányi yìdiǎnr ba." }
+              ],
+              "vocabulary": [
+                { "word": "多少钱", "meaning": "how much (money)?", "pronunciation": "duōshao qián", "partOfSpeech": "phrase" },
+                { "word": "块", "meaning": "yuan (spoken)", "pronunciation": "kuài", "partOfSpeech": "measure word" },
+                { "word": "便宜", "meaning": "cheap", "pronunciation": "piányi", "partOfSpeech": "adjective" },
+                { "word": "百", "meaning": "hundred", "pronunciation": "bǎi", "partOfSpeech": "number" }
+              ],
+              "questions": [
+                { "type": "MultipleChoice", "skill": "Vocabulary", "stem": "\"三百五十块\" is…", "options": [ { "text": "350 yuan", "correct": true }, { "text": "35 yuan" }, { "text": "3,500 yuan" } ] },
+                { "type": "FillBlank", "skill": "Vocabulary", "stem": "这个多少 ___？ (How much is this?)", "answers": [ "钱" ] },
+                { "type": "MultipleChoice", "skill": "Vocabulary", "stem": "You want a lower price. You say…", "options": [ { "text": "便宜一点儿吧。", "correct": true }, { "text": "我要这个。" }, { "text": "可以试试吗？" } ] },
+                { "type": "ListenChoose", "skill": "Listening", "stem": "Listen. How much are the shoes?", "prompt": "这双鞋八十块。", "options": [ { "text": "80 yuan", "correct": true }, { "text": "18 yuan" }, { "text": "800 yuan" } ] },
+                { "ref": "zh-m2-write-1", "type": "Writing", "skill": "Writing", "points": 5, "stem": "Write 5-6 short sentences in Chinese (characters or pinyin) about your daily routine: what time you get up, where you work or study, what you eat, and when you go to bed. Put the time before the verb." }
+              ]
+            },
+            {
+              "title": "Transport: 坐 and 打车",
+              "topic": "Vocabulary",
+              "objectives": "Say how you travel and ask how long it takes.",
+              "minutes": 15,
+              "bodyHtml": "<h2>How do you get there?</h2><p><strong>坐</strong> zuò (to sit / ride) + vehicle: 坐地铁 (by metro), 坐公共汽车 (by bus), 坐火车 (by train), 坐飞机 (by plane)</p><p><strong>开车</strong> (drive), <strong>骑自行车</strong> (ride a bike), <strong>走路</strong> (walk), <strong>打车</strong> (take a taxi)</p><p><em>你怎么去上班？— 我坐地铁去。</em> (How do you get to work? — I go by metro.)</p><h3>How long?</h3><p><em>要多长时间？— 半个小时。</em> (How long does it take? — Half an hour.)</p><p>Taxi: <em>师傅，去机场。</em> (Driver, to the airport.) 师傅 shīfu is a polite way to address a driver.</p>",
+              "examples": [
+                { "text": "我每天坐地铁上班。", "translation": "I take the metro to work every day.", "note": "Wǒ měitiān zuò dìtiě shàngbān." },
+                { "text": "坐火车要两个小时。", "translation": "It takes two hours by train.", "note": "Zuò huǒchē yào liǎng ge xiǎoshí." }
+              ],
+              "vocabulary": [
+                { "word": "坐", "meaning": "to sit; to travel by", "pronunciation": "zuò", "partOfSpeech": "verb" },
+                { "word": "地铁", "meaning": "metro, subway", "pronunciation": "dìtiě", "partOfSpeech": "noun" },
+                { "word": "打车", "meaning": "to take a taxi", "pronunciation": "dǎchē", "partOfSpeech": "verb" },
+                { "word": "小时", "meaning": "hour", "pronunciation": "xiǎoshí", "partOfSpeech": "noun" }
+              ],
+              "questions": [
+                { "type": "MultipleChoice", "skill": "Grammar", "stem": "我 ___ 飞机去上海。 (I'm flying to Shanghai.)", "options": [ { "text": "坐", "correct": true }, { "text": "开" }, { "text": "骑" } ] },
+                { "type": "MatchPairs", "skill": "Vocabulary", "stem": "Match the transport.", "pairs": { "地铁": "metro", "火车": "train", "飞机": "plane", "自行车": "bicycle" } },
+                { "type": "Translate", "skill": "Reading", "stem": "Translate into English.", "prompt": "你怎么去上班？", "answers": [ "How do you get to work?", "How do you go to work?" ] },
+                { "type": "ListenChoose", "skill": "Listening", "stem": "Listen. How does she get to school?", "prompt": "我骑自行车去学校，要十分钟。", "options": [ { "text": "by bike, 10 minutes", "correct": true }, { "text": "by bus, 10 minutes" }, { "text": "on foot, 20 minutes" } ] }
+              ]
+            },
+            {
+              "title": "Can and want: 会, 能, 想",
+              "topic": "Grammar",
+              "objectives": "Say what you can do and want to do.",
+              "minutes": 20,
+              "bodyHtml": "<h2>Three helpful verbs</h2><table><thead><tr><th>Verb</th><th>Meaning</th><th>Example</th></tr></thead><tbody><tr><td>想 xiǎng</td><td>would like to, want to</td><td>我<strong>想</strong>去中国。</td></tr><tr><td>会 huì</td><td>can (a learned skill)</td><td>我<strong>会</strong>说汉语。</td></tr><tr><td>能 néng</td><td>can (be able / allowed)</td><td>明天我<strong>不能</strong>来。</td></tr><tr><td>可以 kěyǐ</td><td>may, can (permission)</td><td>我<strong>可以</strong>进来吗？</td></tr></tbody></table><p>They go before the main verb. Negative: <strong>不</strong> + verb: <em>不会, 不想, 不能</em>.</p><h3>Days and dates</h3><p>星期一 (Monday) … 星期六 (Saturday), 星期天 (Sunday). Dates go big to small: <em>2026年5月8号</em> (year-month-day).</p>",
+              "examples": [
+                { "text": "我想去中国旅游。", "translation": "I'd like to travel to China.", "note": "Wǒ xiǎng qù Zhōngguó lǚyóu." },
+                { "text": "你会开车吗？", "translation": "Can you drive?", "note": "Nǐ huì kāichē ma?" },
+                { "text": "星期六我不能来。", "translation": "I can't come on Saturday.", "note": "Xīngqīliù wǒ bù néng lái." }
+              ],
+              "vocabulary": [
+                { "word": "想", "meaning": "to want to; to think; to miss", "pronunciation": "xiǎng", "partOfSpeech": "verb" },
+                { "word": "会", "meaning": "can (skill)", "pronunciation": "huì", "partOfSpeech": "verb" },
+                { "word": "能", "meaning": "can, be able to", "pronunciation": "néng", "partOfSpeech": "verb" },
+                { "word": "星期", "meaning": "week", "pronunciation": "xīngqī", "partOfSpeech": "noun" }
+              ],
+              "questions": [
+                { "type": "MultipleChoice", "skill": "Grammar", "stem": "我 ___ 游泳。 (I can swim — a learned skill.)", "options": [ { "text": "会", "correct": true }, { "text": "想" }, { "text": "可以" } ] },
+                { "type": "MultipleChoice", "skill": "Grammar", "stem": "我 ___ 进来吗？ (May I come in?)", "options": [ { "text": "可以", "correct": true }, { "text": "会" }, { "text": "想" } ] },
+                { "type": "FillBlank", "skill": "Grammar", "stem": "我 ___ 喝咖啡。 (I'd like to drink coffee.)", "answers": [ "想" ] },
+                { "type": "MultipleChoice", "skill": "Vocabulary", "stem": "星期三 is…", "options": [ { "text": "Wednesday", "correct": true }, { "text": "Tuesday" }, { "text": "Thursday" } ] },
+                { "type": "ListenChoose", "skill": "Listening", "stem": "Listen. Why can't he come?", "prompt": "星期天我不能来，我要工作。", "options": [ { "text": "He has to work on Sunday.", "correct": true }, { "text": "He is ill." }, { "text": "He doesn't want to." } ] }
+              ]
+            },
+            {
+              "title": "Paying with your phone",
+              "topic": "Culture",
+              "objectives": "Understand mobile payment and QR codes in China.",
+              "minutes": 10,
+              "isCore": false,
+              "bodyHtml": "<h2>扫码 (Scan the code)</h2><p>In Chinese cities almost everyone pays by phone with apps like WeChat Pay (微信支付) or Alipay (支付宝). Even street stalls show a QR code (二维码 èrwéimǎ).</p><ul><li><em>我扫你还是你扫我？</em> (Shall I scan you, or will you scan me?)</li><li><em>可以用现金吗？</em> (Can I use cash?)</li></ul><p>Visitors can now link foreign cards to these apps.</p>",
+              "examples": [ { "text": "可以扫码吗？", "translation": "Can I scan the code (to pay)?", "note": "Kěyǐ sǎo mǎ ma?" } ],
+              "vocabulary": [
+                { "word": "扫码", "meaning": "to scan a QR code", "pronunciation": "sǎo mǎ", "partOfSpeech": "verb" },
+                { "word": "现金", "meaning": "cash", "pronunciation": "xiànjīn", "partOfSpeech": "noun" }
+              ],
+              "questions": [
+                { "type": "MultipleChoice", "skill": "Vocabulary", "stem": "\"现金\" means…", "options": [ { "text": "cash", "correct": true }, { "text": "card" }, { "text": "now" } ] },
+                { "type": "TrueFalse", "skill": "Reading", "stem": "Mobile payment by QR code is very common in Chinese cities.", "answers": [ "True" ] }
+              ]
+            }
+          ]
+        }
+      ],
+      "exams": [
+        {
+          "title": "Month 2 exam: Everyday life and around town",
+          "monthNo": 2,
+          "timeLimitMinutes": 35,
+          "instructions": "Answer every section. Speaking and writing answers are checked by a teacher (or AI when confident).",
+          "sections": [
+            { "title": "Vocabulary", "skill": "Vocabulary", "count": 6 },
+            { "title": "Grammar", "skill": "Grammar", "count": 6 },
+            { "title": "Reading", "skill": "Reading", "count": 3 },
+            { "title": "Listening", "skill": "Listening", "count": 4 },
+            { "title": "Speaking", "questions": [ "zh-m2-speak-1", "zh-m2-speak-2" ] },
+            { "title": "Writing", "questions": [ "zh-m2-write-1" ] }
+          ]
+        }
+      ]
+    }
+  ]
+}

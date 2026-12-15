@@ -1,0 +1,292 @@
+{
+  "format": "linguapath-seed",
+  "version": 1,
+  "description": "German Essentials (A1 → A2), month 3: Talking about the past; Plans and opinions; Month 3 exam.",
+
+  "language": { "isoCode": "de" },
+
+  "courses": [
+    {
+      "title": "German Essentials (A1 → A2)",
+      "description": "Everyday German for beginners: greetings, people, daily routines, getting around town, talking about the past and making plans.",
+      "startLevel": "A1",
+      "endLevel": "A2",
+      "sortOrder": 1,
+      "modules": [
+        {
+          "title": "Talking about the past",
+          "objective": "Talk about what you did using the Perfekt with haben and sein, and use the dative.",
+          "level": "A2",
+          "monthNo": 3,
+          "lectures": [
+            {
+              "title": "The Perfekt with haben",
+              "topic": "Grammar",
+              "objectives": "Form the spoken past tense with haben + past participle.",
+              "minutes": 25,
+              "bodyHtml": "<h2>The spoken past</h2><p>In conversation, Germans usually talk about the past with the <strong>Perfekt</strong>: <strong>haben</strong> (position 2) + <strong>past participle</strong> (at the end).</p><p><em>Ich <strong>habe</strong> gestern Pizza <strong>gegessen</strong>.</em></p><h3>Regular verbs: ge- + stem + -t</h3><table><tbody><tr><td>machen</td><td>gemacht</td></tr><tr><td>kaufen</td><td>gekauft</td></tr><tr><td>arbeiten</td><td>gearbeitet</td></tr></tbody></table><h3>Irregular verbs: ge- + (changed) stem + -en</h3><table><tbody><tr><td>essen</td><td>gegessen</td></tr><tr><td>trinken</td><td>getrunken</td></tr><tr><td>sehen</td><td>gesehen</td></tr><tr><td>schreiben</td><td>geschrieben</td></tr></tbody></table><h3>No ge-</h3><p>Verbs ending in <strong>-ieren</strong> and verbs with <strong>be-, ver-, er-</strong>: <em>studiert, besucht, verkauft</em>. Separable verbs put <em>ge</em> in the middle: <em>eingekauft, angerufen</em>.</p>",
+              "examples": [
+                { "text": "Ich habe gestern Pizza gegessen.", "translation": "I ate pizza yesterday." },
+                { "text": "Hast du den Film gesehen?", "translation": "Have you seen the film?" },
+                { "text": "Wir haben am Samstag eingekauft.", "translation": "We went shopping on Saturday." }
+              ],
+              "vocabulary": [
+                { "word": "gestern", "meaning": "yesterday", "pronunciation": "GES-tern", "partOfSpeech": "adverb" },
+                { "word": "das Partizip", "meaning": "past participle", "pronunciation": "par-tee-TSEEP", "partOfSpeech": "noun" },
+                { "word": "besuchen", "meaning": "to visit", "pronunciation": "beh-ZOO-khen", "partOfSpeech": "verb" },
+                { "word": "letzte Woche", "meaning": "last week", "pronunciation": "LETS-teh VO-kheh", "partOfSpeech": "phrase" }
+              ],
+              "questions": [
+                { "type": "MultipleChoice", "skill": "Grammar", "stem": "Ich habe einen Kaffee ___.", "options": [ { "text": "getrunken", "correct": true }, { "text": "getrinkt" }, { "text": "trinken" } ] },
+                { "type": "FillBlank", "skill": "Grammar", "stem": "Wir haben den ganzen Tag ___. (arbeiten)", "answers": [ "gearbeitet" ] },
+                { "type": "MultipleChoice", "skill": "Grammar", "stem": "Sie hat Medizin ___.", "options": [ { "text": "studiert", "correct": true }, { "text": "gestudiert" }, { "text": "studieren" } ] },
+                { "type": "ReorderWords", "skill": "Grammar", "stem": "Put the words in order: \"I ate pizza yesterday.\"", "answers": [ "Ich habe gestern Pizza gegessen" ] },
+                { "type": "ListenChoose", "skill": "Listening", "stem": "Listen. What did they buy?", "prompt": "Wir haben am Samstag einen neuen Tisch gekauft.", "options": [ { "text": "a new table", "correct": true }, { "text": "a new lamp" }, { "text": "a new car" } ] }
+              ]
+            },
+            {
+              "title": "The Perfekt with sein",
+              "topic": "Grammar",
+              "objectives": "Know which verbs use sein in the Perfekt.",
+              "minutes": 20,
+              "bodyHtml": "<h2>Movement and change use <em>sein</em></h2><p>Most verbs use <em>haben</em>, but verbs of <strong>movement from A to B</strong> or <strong>change of state</strong> use <strong>sein</strong>.</p><table><thead><tr><th>Verb</th><th>Perfekt</th></tr></thead><tbody><tr><td>gehen (go)</td><td>ich <strong>bin</strong> gegangen</td></tr><tr><td>fahren (drive/travel)</td><td>ich <strong>bin</strong> gefahren</td></tr><tr><td>fliegen (fly)</td><td>ich <strong>bin</strong> geflogen</td></tr><tr><td>kommen (come)</td><td>ich <strong>bin</strong> gekommen</td></tr><tr><td>aufstehen (get up)</td><td>ich <strong>bin</strong> aufgestanden</td></tr><tr><td>bleiben (stay)</td><td>ich <strong>bin</strong> geblieben</td></tr><tr><td>passieren (happen)</td><td>es <strong>ist</strong> passiert</td></tr></tbody></table><blockquote>Exceptions to remember: <em>bleiben</em> and <em>sein</em> also take sein: <em>Ich bin zu Hause geblieben. Ich bin in Wien gewesen.</em></blockquote>",
+              "examples": [
+                { "text": "Wir sind nach Italien geflogen.", "translation": "We flew to Italy." },
+                { "text": "Ich bin um sechs Uhr aufgestanden.", "translation": "I got up at six o'clock." },
+                { "text": "Was ist passiert?", "translation": "What happened?" }
+              ],
+              "vocabulary": [
+                { "word": "fliegen", "meaning": "to fly", "pronunciation": "FLEE-gen", "partOfSpeech": "verb" },
+                { "word": "bleiben", "meaning": "to stay", "pronunciation": "BLY-ben", "partOfSpeech": "verb" },
+                { "word": "passieren", "meaning": "to happen", "pronunciation": "pah-SEE-ren", "partOfSpeech": "verb" },
+                { "word": "zu Hause", "meaning": "at home", "pronunciation": "tsoo HOW-zeh", "partOfSpeech": "phrase" }
+              ],
+              "questions": [
+                { "type": "MultipleChoice", "skill": "Grammar", "stem": "Wir ___ nach Spanien gefahren.", "options": [ { "text": "sind", "correct": true }, { "text": "haben" }, { "text": "waren" } ] },
+                { "type": "MultipleChoice", "skill": "Grammar", "stem": "Ich ___ einen Brief geschrieben.", "options": [ { "text": "habe", "correct": true }, { "text": "bin" } ] },
+                { "type": "FillBlank", "skill": "Grammar", "stem": "Am Sonntag ___ ich zu Hause geblieben.", "answers": [ "bin" ] },
+                { "type": "Translate", "skill": "Reading", "stem": "Translate into English.", "prompt": "Was ist passiert?", "answers": [ "What happened?", "What has happened?" ] },
+                { "ref": "de-m3-speak-1", "type": "Speak", "skill": "Speaking", "points": 3, "stem": "Say what you did. Say:", "prompt": "Ich bin um sechs Uhr aufgestanden und habe Kaffee getrunken." }
+              ]
+            },
+            {
+              "title": "Weekend and free time",
+              "topic": "Conversation",
+              "objectives": "Ask and talk about last weekend and hobbies.",
+              "minutes": 15,
+              "bodyHtml": "<h2>Wie war dein Wochenende?</h2><p>A favourite Monday question! Answer with a feeling and two or three things you did.</p><ul><li><em>Es war super / ganz gut / langweilig.</em></li><li><em>Am Samstag habe ich Freunde getroffen.</em></li><li><em>Am Sonntag bin ich ins Schwimmbad gegangen.</em></li></ul><h3>Hobbies: gern</h3><p>Add <strong>gern</strong> to a verb to say you like doing it: <em>Ich spiele <strong>gern</strong> Fußball.</em> <strong>Lieber</strong> = prefer, <strong>am liebsten</strong> = like most.</p><p><em>Ich lese gern, ich koche lieber, aber am liebsten reise ich.</em></p>",
+              "examples": [
+                { "text": "Wie war dein Wochenende? – Super! Ich habe Freunde getroffen.", "translation": "How was your weekend? – Great! I met friends." },
+                { "text": "Ich spiele gern Fußball.", "translation": "I like playing football." },
+                { "text": "Am liebsten reise ich.", "translation": "Most of all I like travelling." }
+              ],
+              "vocabulary": [
+                { "word": "das Wochenende", "meaning": "weekend", "pronunciation": "VO-khen-en-deh", "partOfSpeech": "noun" },
+                { "word": "treffen", "meaning": "to meet", "pronunciation": "TREF-en", "partOfSpeech": "verb" },
+                { "word": "gern", "meaning": "gladly (used to say you like doing something)", "pronunciation": "gairn", "partOfSpeech": "adverb" },
+                { "word": "langweilig", "meaning": "boring", "pronunciation": "LANG-vy-likh", "partOfSpeech": "adjective" }
+              ],
+              "questions": [
+                { "type": "MultipleChoice", "skill": "Vocabulary", "stem": "\"Ich koche gern\" means…", "options": [ { "text": "I like cooking.", "correct": true }, { "text": "I have to cook." }, { "text": "I cooked yesterday." } ] },
+                { "type": "FillBlank", "skill": "Grammar", "stem": "Am Samstag habe ich Freunde ___. (treffen)", "answers": [ "getroffen" ] },
+                { "type": "MatchPairs", "skill": "Vocabulary", "stem": "Match the words.", "pairs": { "gern": "like", "lieber": "prefer", "am liebsten": "like most" } },
+                { "type": "ListenChoose", "skill": "Listening", "stem": "Listen. What did she do on Sunday?", "prompt": "Am Samstag habe ich gearbeitet, aber am Sonntag bin ich ins Schwimmbad gegangen.", "options": [ { "text": "went to the swimming pool", "correct": true }, { "text": "worked" }, { "text": "met friends" } ] },
+                { "ref": "de-m3-write-1", "type": "Writing", "skill": "Writing", "points": 5, "stem": "Write 60-80 words in German about your last weekend. Use the Perfekt with haben and sein, and say what you like doing in your free time (gern / lieber)." }
+              ]
+            },
+            {
+              "title": "The dative: mir, dir and giving",
+              "topic": "Grammar",
+              "objectives": "Use dative pronouns and articles for the person who receives something.",
+              "minutes": 20,
+              "bodyHtml": "<h2>Who receives it?</h2><p>With verbs like <strong>geben</strong> (give), <strong>schenken</strong> (give as a present), <strong>zeigen</strong> (show), the person who receives is in the <strong>dative</strong>.</p><p><em>Ich gebe <strong>dem Mann</strong> das Buch.</em></p><table><thead><tr><th></th><th>Nominative</th><th>Dative</th></tr></thead><tbody><tr><td>der</td><td>der Mann</td><td><strong>dem</strong> Mann</td></tr><tr><td>die</td><td>die Frau</td><td><strong>der</strong> Frau</td></tr><tr><td>das</td><td>das Kind</td><td><strong>dem</strong> Kind</td></tr><tr><td>plural</td><td>die Kinder</td><td><strong>den</strong> Kinder<strong>n</strong></td></tr></tbody></table><h3>Pronouns</h3><p>ich → <strong>mir</strong>, du → <strong>dir</strong>, er → <strong>ihm</strong>, sie → <strong>ihr</strong>, wir → <strong>uns</strong>, Sie → <strong>Ihnen</strong></p><p>Some verbs always take the dative: <strong>helfen, gefallen, gehören, danken</strong>: <em>Kannst du <strong>mir</strong> helfen? Das Kleid gefällt <strong>mir</strong>.</em></p>",
+              "examples": [
+                { "text": "Ich schenke meiner Mutter Blumen.", "translation": "I'm giving my mother flowers." },
+                { "text": "Kannst du mir helfen?", "translation": "Can you help me?" },
+                { "text": "Das Kleid gefällt mir.", "translation": "I like the dress." }
+              ],
+              "vocabulary": [
+                { "word": "geben", "meaning": "to give", "pronunciation": "GAY-ben", "partOfSpeech": "verb" },
+                { "word": "schenken", "meaning": "to give as a present", "pronunciation": "SHENK-en", "partOfSpeech": "verb" },
+                { "word": "gefallen", "meaning": "to please (be liked by)", "pronunciation": "geh-FAL-en", "partOfSpeech": "verb" },
+                { "word": "gehören", "meaning": "to belong to", "pronunciation": "geh-HUR-en", "partOfSpeech": "verb" }
+              ],
+              "questions": [
+                { "type": "MultipleChoice", "skill": "Grammar", "stem": "Ich gebe ___ Frau den Schlüssel.", "options": [ { "text": "der", "correct": true }, { "text": "die" }, { "text": "dem" } ] },
+                { "type": "MultipleChoice", "skill": "Grammar", "stem": "Kannst du ___ helfen? (me)", "options": [ { "text": "mir", "correct": true }, { "text": "mich" }, { "text": "ich" } ] },
+                { "type": "FillBlank", "skill": "Grammar", "stem": "Das Buch gehört ___. (him)", "answers": [ "ihm" ] },
+                { "type": "Translate", "skill": "Reading", "stem": "Translate into English.", "prompt": "Die Schuhe gefallen mir.", "answers": [ "I like the shoes." ] },
+                { "type": "ListenChoose", "skill": "Listening", "stem": "Listen. What is she giving her mother?", "prompt": "Ich schenke meiner Mutter ein Buch zum Geburtstag.", "options": [ { "text": "a book", "correct": true }, { "text": "flowers" }, { "text": "a cake" } ] }
+              ]
+            },
+            {
+              "title": "War and hatte",
+              "topic": "Grammar",
+              "objectives": "Use the simple past of sein and haben.",
+              "minutes": 10,
+              "isCore": false,
+              "bodyHtml": "<h2>Short and common</h2><p>For <em>sein</em> and <em>haben</em>, Germans usually use the <strong>Präteritum</strong>, even in speech.</p><table><thead><tr><th></th><th>sein</th><th>haben</th></tr></thead><tbody><tr><td>ich</td><td>war</td><td>hatte</td></tr><tr><td>du</td><td>warst</td><td>hattest</td></tr><tr><td>er/sie/es</td><td>war</td><td>hatte</td></tr><tr><td>wir/sie/Sie</td><td>waren</td><td>hatten</td></tr><tr><td>ihr</td><td>wart</td><td>hattet</td></tr></tbody></table>",
+              "examples": [
+                { "text": "Ich war gestern krank.", "translation": "I was ill yesterday." },
+                { "text": "Wir hatten keine Zeit.", "translation": "We had no time." }
+              ],
+              "vocabulary": [
+                { "word": "krank", "meaning": "ill, sick", "pronunciation": "krank", "partOfSpeech": "adjective" },
+                { "word": "die Zeit", "meaning": "time", "pronunciation": "tsite", "partOfSpeech": "noun" }
+              ],
+              "questions": [
+                { "type": "FillBlank", "skill": "Grammar", "stem": "Wo ___ du gestern? (sein)", "answers": [ "warst" ] },
+                { "type": "MultipleChoice", "skill": "Grammar", "stem": "Wir ___ keine Zeit.", "options": [ { "text": "hatten", "correct": true }, { "text": "hatte" }, { "text": "waren" } ] }
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Plans and opinions",
+          "objective": "Talk about the future, give reasons with weil, say what you think and book a trip.",
+          "level": "A2",
+          "monthNo": 3,
+          "lectures": [
+            {
+              "title": "Talking about the future",
+              "topic": "Grammar",
+              "objectives": "Talk about plans with the present tense plus a time word, and with werden.",
+              "minutes": 15,
+              "bodyHtml": "<h2>Present tense for the future</h2><p>Germans usually use the <strong>present tense + a time expression</strong> for plans: <em>Morgen <strong>fahre</strong> ich nach Berlin.</em></p><h3>werden + infinitive</h3><p>For predictions, promises or when the time isn't clear, use <strong>werden</strong> + infinitive at the end:</p><table><tbody><tr><td>ich werde</td><td>wir werden</td></tr><tr><td>du wirst</td><td>ihr werdet</td></tr><tr><td>er/sie/es wird</td><td>sie/Sie werden</td></tr></tbody></table><p><em>Es <strong>wird</strong> morgen <strong>regnen</strong>.</em> (It will rain tomorrow.) / <em>Ich <strong>werde</strong> dich <strong>anrufen</strong>.</em></p><h3>Useful time words</h3><p>morgen, übermorgen (the day after tomorrow), nächste Woche, nächsten Monat, nächstes Jahr, bald (soon)</p>",
+              "examples": [
+                { "text": "Nächste Woche fahre ich nach Berlin.", "translation": "Next week I'm going to Berlin." },
+                { "text": "Es wird morgen regnen.", "translation": "It will rain tomorrow." },
+                { "text": "Ich werde dich bald besuchen.", "translation": "I'll visit you soon." }
+              ],
+              "vocabulary": [
+                { "word": "werden", "meaning": "will (future); to become", "pronunciation": "VAIR-den", "partOfSpeech": "verb" },
+                { "word": "nächste Woche", "meaning": "next week", "pronunciation": "NEKH-steh VO-kheh", "partOfSpeech": "phrase" },
+                { "word": "bald", "meaning": "soon", "pronunciation": "balt", "partOfSpeech": "adverb" },
+                { "word": "übermorgen", "meaning": "the day after tomorrow", "pronunciation": "UE-ber-mor-gen", "partOfSpeech": "adverb" }
+              ],
+              "questions": [
+                { "type": "FillBlank", "skill": "Grammar", "stem": "Es ___ morgen regnen. (werden)", "answers": [ "wird" ] },
+                { "type": "ReorderWords", "skill": "Grammar", "stem": "Put the words in order: \"I'll visit you soon.\"", "answers": [ "Ich werde dich bald besuchen" ] },
+                { "type": "MultipleChoice", "skill": "Vocabulary", "stem": "\"übermorgen\" means…", "options": [ { "text": "the day after tomorrow", "correct": true }, { "text": "the day before yesterday" }, { "text": "next week" } ] },
+                { "type": "ListenChoose", "skill": "Listening", "stem": "Listen. When is he going to Berlin?", "prompt": "Nächsten Monat fahre ich mit meiner Schwester nach Berlin.", "options": [ { "text": "next month", "correct": true }, { "text": "next week" }, { "text": "tomorrow" } ] },
+                { "type": "Speak", "skill": "Speaking", "points": 3, "stem": "Talk about a plan. Say:", "prompt": "Nächstes Jahr werde ich Deutschland besuchen." }
+              ]
+            },
+            {
+              "title": "Giving reasons: weil and dass",
+              "topic": "Grammar",
+              "objectives": "Join sentences with weil and dass, putting the verb at the end.",
+              "minutes": 20,
+              "bodyHtml": "<h2>The verb goes to the end</h2><p>After <strong>weil</strong> (because) and <strong>dass</strong> (that), the conjugated verb moves to the <strong>end</strong> of its clause. Use a comma before them.</p><ul><li><em>Ich lerne Deutsch. Ich <strong>arbeite</strong> in Berlin.</em><br>→ <em>Ich lerne Deutsch, <strong>weil</strong> ich in Berlin <strong>arbeite</strong>.</em></li><li><em>Ich glaube, <strong>dass</strong> der Film gut <strong>ist</strong>.</em></li></ul><h3>With two verbs</h3><p>The conjugated verb comes last: <em>…, weil ich früh aufstehen <strong>muss</strong>.</em> / <em>…, weil ich nach Wien gefahren <strong>bin</strong>.</em></p><h3>denn = because, normal word order</h3><p><em>Ich bleibe zu Hause, <strong>denn</strong> ich <strong>bin</strong> müde.</em> (no change in order)</p>",
+              "examples": [
+                { "text": "Ich lerne Deutsch, weil ich in Berlin arbeite.", "translation": "I'm learning German because I work in Berlin." },
+                { "text": "Ich glaube, dass sie heute kommt.", "translation": "I think that she's coming today." },
+                { "text": "Ich bleibe zu Hause, weil ich krank bin.", "translation": "I'm staying at home because I'm ill." }
+              ],
+              "vocabulary": [
+                { "word": "weil", "meaning": "because (verb to the end)", "pronunciation": "vile", "partOfSpeech": "conjunction" },
+                { "word": "dass", "meaning": "that", "pronunciation": "das", "partOfSpeech": "conjunction" },
+                { "word": "denn", "meaning": "because (normal word order)", "pronunciation": "den", "partOfSpeech": "conjunction" },
+                { "word": "müde", "meaning": "tired", "pronunciation": "MUE-deh", "partOfSpeech": "adjective" }
+              ],
+              "questions": [
+                { "type": "MultipleChoice", "skill": "Grammar", "stem": "Choose the correct sentence.", "options": [ { "text": "Ich bleibe zu Hause, weil ich krank bin.", "correct": true }, { "text": "Ich bleibe zu Hause, weil ich bin krank." }, { "text": "Ich bleibe zu Hause, weil bin ich krank." } ] },
+                { "type": "ReorderWords", "skill": "Grammar", "stem": "Complete: \"Ich glaube, …\" (that the film is good)", "answers": [ "dass der Film gut ist" ] },
+                { "type": "MultipleChoice", "skill": "Grammar", "stem": "Ich gehe ins Bett, ___ ich bin müde.", "options": [ { "text": "denn", "correct": true }, { "text": "weil" }, { "text": "dass" } ] },
+                { "type": "FillBlank", "skill": "Grammar", "stem": "Ich kann nicht kommen, weil ich arbeiten ___. (müssen)", "answers": [ "muss" ] },
+                { "type": "ListenChoose", "skill": "Listening", "stem": "Listen. Why is he learning German?", "prompt": "Ich lerne Deutsch, weil meine Freundin aus Österreich kommt.", "options": [ { "text": "His girlfriend is from Austria.", "correct": true }, { "text": "He works in Berlin." }, { "text": "He wants to study in Germany." } ] }
+              ]
+            },
+            {
+              "title": "Saying what you think",
+              "topic": "Conversation",
+              "objectives": "Give opinions, agree and disagree in simple German.",
+              "minutes": 15,
+              "bodyHtml": "<h2>Meinungen</h2><ul><li><strong>Ich finde</strong> den Film spannend. (I find / I think)</li><li><strong>Ich glaube / Ich denke</strong>, dass… (I think that…)</li><li><strong>Meiner Meinung nach</strong> ist Berlin zu teuer. (In my opinion; verb comes next!)</li></ul><h3>Agreeing and disagreeing</h3><table><tbody><tr><td>Das stimmt. / Genau!</td><td>That's right. / Exactly!</td></tr><tr><td>Da hast du recht.</td><td>You're right.</td></tr><tr><td>Das finde ich nicht.</td><td>I don't think so.</td></tr><tr><td>Ich bin anderer Meinung.</td><td>I have a different opinion.</td></tr></tbody></table><h3>Useful adjectives</h3><p>spannend (exciting), interessant, langweilig (boring), lustig (funny), praktisch, teuer</p>",
+              "examples": [
+                { "text": "Ich finde den Film sehr spannend.", "translation": "I find the film very exciting." },
+                { "text": "Meiner Meinung nach ist das zu teuer.", "translation": "In my opinion, that's too expensive." },
+                { "text": "Da hast du recht.", "translation": "You're right." }
+              ],
+              "vocabulary": [
+                { "word": "finden", "meaning": "to find; to think (opinion)", "pronunciation": "FIN-den", "partOfSpeech": "verb" },
+                { "word": "die Meinung", "meaning": "opinion", "pronunciation": "MY-noong", "partOfSpeech": "noun" },
+                { "word": "spannend", "meaning": "exciting, gripping", "pronunciation": "SHPAN-ent", "partOfSpeech": "adjective" },
+                { "word": "Das stimmt.", "meaning": "That's right.", "pronunciation": "das shtimt", "partOfSpeech": "phrase" }
+              ],
+              "questions": [
+                { "type": "MultipleChoice", "skill": "Grammar", "stem": "Meiner Meinung nach ___ Berlin sehr schön.", "options": [ { "text": "ist", "correct": true }, { "text": "Berlin ist" }, { "text": "sein" } ] },
+                { "type": "MatchPairs", "skill": "Vocabulary", "stem": "Match the phrases.", "pairs": { "Das stimmt.": "That's right.", "Das finde ich nicht.": "I don't think so.", "Da hast du recht.": "You're right." } },
+                { "type": "FillBlank", "skill": "Vocabulary", "stem": "Ich ___ den Film langweilig. (think/find)", "answers": [ "finde" ] },
+                { "type": "TrueFalse", "skill": "Reading", "stem": "\"Ich bin anderer Meinung\" means \"I agree\".", "answers": [ "False" ] },
+                { "ref": "de-m3-speak-2", "type": "Speak", "skill": "Speaking", "points": 3, "stem": "Give your opinion. Say:", "prompt": "Ich finde Berlin sehr interessant, aber meiner Meinung nach ist es zu teuer." }
+              ]
+            },
+            {
+              "title": "Travel: booking a hotel",
+              "topic": "Conversation",
+              "objectives": "Book a room, ask about details and check in.",
+              "minutes": 20,
+              "bodyHtml": "<h2>An der Rezeption</h2><ul><li><em>Guten Tag, ich habe ein Zimmer reserviert. Mein Name ist Ali.</em></li><li><em>Haben Sie ein Doppelzimmer / Einzelzimmer frei?</em></li><li><em>Für wie viele Nächte?</em> – <em>Für drei Nächte, vom 5. bis zum 8. Mai.</em></li><li><em>Ist das Frühstück inklusive?</em></li><li><em>Gibt es WLAN?</em> (Wi-Fi, said \"VAY-lahn\")</li><li><em>Wann ist der Check-out?</em> – <em>Bis 11 Uhr.</em></li></ul><h3>Writing an email</h3><p>Formal emails start with <strong>Sehr geehrte Damen und Herren,</strong> and end with <strong>Mit freundlichen Grüßen</strong>.</p>",
+              "examples": [
+                { "text": "Haben Sie ein Doppelzimmer frei?", "translation": "Do you have a double room available?" },
+                { "text": "Ist das Frühstück inklusive?", "translation": "Is breakfast included?" },
+                { "text": "Ich habe ein Zimmer für drei Nächte reserviert.", "translation": "I've booked a room for three nights." }
+              ],
+              "vocabulary": [
+                { "word": "das Zimmer", "meaning": "room", "pronunciation": "TSIM-er", "partOfSpeech": "noun" },
+                { "word": "das Doppelzimmer", "meaning": "double room", "pronunciation": "DOP-el-tsim-er", "partOfSpeech": "noun" },
+                { "word": "reservieren", "meaning": "to book, to reserve", "pronunciation": "reh-zer-VEE-ren", "partOfSpeech": "verb" },
+                { "word": "die Nacht (Nächte)", "meaning": "night(s)", "pronunciation": "nakht (NEKH-teh)", "partOfSpeech": "noun" }
+              ],
+              "questions": [
+                { "type": "MultipleChoice", "skill": "Vocabulary", "stem": "\"Einzelzimmer\" is a…", "options": [ { "text": "single room", "correct": true }, { "text": "double room" }, { "text": "dining room" } ] },
+                { "type": "FillBlank", "skill": "Grammar", "stem": "Ich habe ein Zimmer ___. (reservieren, Perfekt)", "answers": [ "reserviert" ] },
+                { "type": "MultipleChoice", "skill": "Vocabulary", "stem": "How do you end a formal email?", "options": [ { "text": "Mit freundlichen Grüßen", "correct": true }, { "text": "Tschüss" }, { "text": "Bis später" } ] },
+                { "type": "ListenChoose", "skill": "Listening", "stem": "Listen. How many nights does the guest want?", "prompt": "Guten Tag, ich möchte ein Doppelzimmer für vier Nächte, bitte.", "options": [ { "text": "four", "correct": true }, { "text": "three" }, { "text": "two" } ] },
+                { "ref": "de-m3-write-2", "type": "Writing", "skill": "Writing", "points": 5, "stem": "Write a short formal email (60-80 words) in German to a hotel. Ask for a double room for two nights, ask if breakfast is included and when check-in is. Use the correct greeting and closing." }
+              ]
+            },
+            {
+              "title": "Comparing things",
+              "topic": "Grammar",
+              "objectives": "Compare with the comparative and superlative.",
+              "minutes": 15,
+              "isCore": false,
+              "bodyHtml": "<h2>-er and am -sten</h2><p>Comparative: add <strong>-er</strong> + <strong>als</strong> (than): <em>Berlin ist größer als München.</em> Superlative: <strong>am -sten</strong>: <em>Hamburg ist am schönsten.</em></p><p>Short adjectives often add an umlaut: <em>alt → älter, groß → größer, jung → jünger</em>.</p><h3>Irregular</h3><p>gut → <strong>besser</strong> → am besten · gern → <strong>lieber</strong> → am liebsten · viel → <strong>mehr</strong> → am meisten</p><p>Equal: <strong>so … wie</strong>: <em>Tom ist so alt wie ich.</em></p>",
+              "examples": [
+                { "text": "Der Zug ist schneller als der Bus.", "translation": "The train is faster than the bus." },
+                { "text": "Tee finde ich besser als Kaffee.", "translation": "I think tea is better than coffee." }
+              ],
+              "vocabulary": [
+                { "word": "als", "meaning": "than", "pronunciation": "als", "partOfSpeech": "conjunction" },
+                { "word": "besser", "meaning": "better", "pronunciation": "BES-er", "partOfSpeech": "adjective" }
+              ],
+              "questions": [
+                { "type": "MultipleChoice", "skill": "Grammar", "stem": "Mein Bruder ist ___ als ich.", "options": [ { "text": "älter", "correct": true }, { "text": "alter" }, { "text": "mehr alt" } ] },
+                { "type": "FillBlank", "skill": "Grammar", "stem": "Der Zug ist schneller ___ der Bus.", "answers": [ "als" ] },
+                { "type": "MultipleChoice", "skill": "Grammar", "stem": "gut → ___", "options": [ { "text": "besser", "correct": true }, { "text": "guter" }, { "text": "mehr gut" } ] }
+              ]
+            }
+          ]
+        }
+      ],
+      "exams": [
+        {
+          "title": "Month 3 exam: The past, plans and opinions",
+          "monthNo": 3,
+          "timeLimitMinutes": 40,
+          "instructions": "Answer every section. Speaking and writing answers are checked by a teacher (or AI when confident).",
+          "sections": [
+            { "title": "Vocabulary", "skill": "Vocabulary", "count": 5 },
+            { "title": "Grammar", "skill": "Grammar", "count": 7 },
+            { "title": "Reading", "skill": "Reading", "count": 3 },
+            { "title": "Listening", "skill": "Listening", "count": 4 },
+            { "title": "Speaking", "questions": [ "de-m3-speak-1", "de-m3-speak-2" ] },
+            { "title": "Writing", "questions": [ "de-m3-write-1", "de-m3-write-2" ] }
+          ]
+        }
+      ]
+    }
+  ]
+}

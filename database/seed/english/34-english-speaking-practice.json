@@ -1,0 +1,64 @@
+{
+  "format": "linguapath-seed",
+  "version": 1,
+  "description": "English Speaking practice library (A2-B2): reading passages, writing tasks, speaking (shadowing) sentences and dictations that match the English Speaking course topics.",
+
+  "language": { "isoCode": "en" },
+
+  "practice": [
+    {
+      "type": "Read", "level": "A2", "title": "A new neighbour", "topic": "Small talk",
+      "text": "Last week a new family moved into the flat next to mine. On Saturday morning I met the father, Omar, in the lift. He was carrying a big box, so I held the door for him. We started chatting about the weather, and then he told me they had moved from Lahore because of his new job at the hospital. He has two children, and they are starting at the local school next month. Before he left, he invited me for tea on Sunday afternoon.",
+      "translation": "پچھلے ہفتے ایک نیا خاندان میرے ساتھ والے فلیٹ میں آیا۔ ہفتے کی صبح میری ملاقات لفٹ میں والد، عمر، سے ہوئی۔ وہ ایک بڑا ڈبہ اٹھائے ہوئے تھے، اس لیے میں نے ان کے لیے دروازہ پکڑا۔ ہم نے موسم کے بارے میں بات شروع کی، پھر انہوں نے بتایا کہ وہ ہسپتال میں نئی نوکری کی وجہ سے لاہور سے آئے ہیں۔ ان کے دو بچے ہیں جو اگلے مہینے مقامی اسکول جانا شروع کریں گے۔ جانے سے پہلے انہوں نے مجھے اتوار کی سہ پہر چائے پر بلایا۔",
+      "questions": [
+        { "question": "Where did the writer meet Omar?", "options": [ "In the lift", "At the hospital", "At the school" ], "correct": 0 },
+        { "question": "Why did Omar's family move?", "options": [ "For the children's school", "For his new job", "To be near family" ], "correct": 1, "explanation": "\"because of his new job at the hospital\"" },
+        { "question": "What did Omar invite the writer to?", "options": [ "Dinner on Saturday", "Tea on Sunday", "A party next month" ], "correct": 1 }
+      ]
+    },
+    {
+      "type": "Read", "level": "B1", "title": "The art of small talk", "topic": "Conversation",
+      "text": "Many people say they hate small talk, but it plays an important role in our lives. Short conversations about the weather, traffic or weekend plans help strangers feel comfortable with each other and can lead to deeper conversations later. Researchers have even found that people who chat briefly with a barista or a bus driver report feeling happier than those who avoid such contact. The secret to good small talk is curiosity: ask open questions, listen to the answers, and share a little about yourself in return. Most importantly, don't worry about saying something clever. A friendly tone matters far more than perfect words.",
+      "questions": [
+        { "question": "According to the text, what can small talk lead to?", "options": [ "Arguments", "Deeper conversations", "Fewer friends" ], "correct": 1 },
+        { "question": "What did researchers find about people who chat with a barista?", "options": [ "They feel happier", "They spend more money", "They feel more tired" ], "correct": 0 },
+        { "question": "What does the writer say matters most?", "options": [ "Saying something clever", "Perfect grammar", "A friendly tone" ], "correct": 2 }
+      ]
+    },
+    {
+      "type": "Read", "level": "B2", "title": "Why stories stick", "topic": "Storytelling",
+      "text": "Psychologists have long observed that people remember stories far better than lists of facts. When we hear a story, our brains don't just process language; they simulate the events, activating areas linked to movement, emotion and the senses. This is why a presenter who opens with a short personal anecdote often holds an audience's attention more effectively than one who begins with statistics. However, a good story needs structure. It should introduce a situation, build tension through a problem or conflict, and end with a resolution that connects back to the speaker's main point. Without that final link, even the most entertaining story can leave listeners wondering why it was told.",
+      "questions": [
+        { "question": "According to the text, why do we remember stories well?", "options": [ "They are usually short", "Our brains simulate the events", "They contain statistics" ], "correct": 1 },
+        { "question": "What does a good story need, according to the writer?", "options": [ "A happy ending", "Structure", "Many characters" ], "correct": 1 },
+        { "question": "What happens if a story doesn't connect to the main point?", "options": [ "Listeners may not understand why it was told", "The audience will laugh", "It becomes more memorable" ], "correct": 0 }
+      ]
+    },
+
+    { "type": "Write", "level": "A2", "title": "Email to a new classmate", "topic": "Introductions",
+      "text": "Write an email (50-70 words) to a new classmate. Introduce yourself, say where you're from, what you do and one hobby, and suggest meeting for coffee.",
+      "translation": "ایک نئے ہم جماعت کو ای میل (50-70 الفاظ) لکھیں۔ اپنا تعارف کرائیں، بتائیں کہ آپ کہاں سے ہیں، کیا کرتے ہیں اور ایک مشغلہ، اور کافی پر ملنے کی تجویز دیں۔" },
+    { "type": "Write", "level": "B1", "title": "A complaint to a restaurant", "topic": "Everyday situations",
+      "text": "You had a bad experience at a restaurant: the food was cold and you waited a long time. Write a polite email (80-100 words) to the manager explaining what happened and what you would like them to do.",
+      "translation": "ریسٹورنٹ میں آپ کا تجربہ برا رہا: کھانا ٹھنڈا تھا اور آپ نے بہت انتظار کیا۔ مینیجر کو شائستہ ای میل (80-100 الفاظ) لکھیں جس میں بتائیں کیا ہوا اور آپ کیا چاہتے ہیں۔" },
+    { "type": "Write", "level": "B2", "title": "A memorable day", "topic": "Storytelling",
+      "text": "Write a short story (120-150 words) about a day that didn't go as planned. Use the past simple and past continuous, sequencing words (first, then, in the end) and at least two feeling adjectives.",
+      "translation": "ایک ایسے دن کے بارے میں مختصر کہانی (120-150 الفاظ) لکھیں جو منصوبے کے مطابق نہیں گزرا۔ پاسٹ سمپل اور پاسٹ کنٹینیوس، ترتیب والے الفاظ اور کم از کم دو احساسات والے صفات استعمال کریں۔" },
+
+    { "type": "Speak", "level": "A2", "title": "Introducing yourself", "topic": "Introductions", "text": "Hi, I'm Sara. I'm from Karachi, and I work as a nurse. Nice to meet you!", "translation": "ہیلو، میں سارہ ہوں۔ میں کراچی سے ہوں اور نرس کے طور پر کام کرتی ہوں۔ آپ سے مل کر خوشی ہوئی!" },
+    { "type": "Speak", "level": "A2", "title": "Weekend small talk", "topic": "Small talk", "text": "Did you have a good weekend? I went to the beach with my cousins.", "translation": "کیا آپ کا ویک اینڈ اچھا گزرا؟ میں اپنے کزنز کے ساتھ ساحل پر گیا تھا۔" },
+    { "type": "Speak", "level": "A2", "title": "Th sounds", "topic": "Pronunciation", "text": "I think these three things are worth thinking about.", "translation": "میرے خیال میں یہ تین چیزیں سوچنے کے قابل ہیں۔" },
+    { "type": "Speak", "level": "B1", "title": "Ordering in a café", "topic": "Everyday situations", "text": "Could I have a large cappuccino and a slice of chocolate cake, please?", "translation": "کیا مجھے ایک بڑا کیپوچینو اور چاکلیٹ کیک کا ایک ٹکڑا مل سکتا ہے؟" },
+    { "type": "Speak", "level": "B1", "title": "On the phone", "topic": "Everyday situations", "text": "Hello, this is Ahmed. Could you ask Ms Khan to call me back when she's free?", "translation": "ہیلو، میں احمد ہوں۔ کیا آپ مس خان کو کہہ سکتے ہیں کہ فارغ ہو کر مجھے واپس کال کریں؟" },
+    { "type": "Speak", "level": "B1", "title": "Disagreeing politely", "topic": "Opinions", "text": "I see your point, but I'm not so sure. On the other hand, it would save a lot of time.", "translation": "میں آپ کی بات سمجھتا ہوں، لیکن مجھے اتنا یقین نہیں۔ دوسری طرف، اس سے کافی وقت بچے گا۔" },
+    { "type": "Speak", "level": "B2", "title": "Telling a story", "topic": "Storytelling", "text": "I was waiting for the bus when, out of the blue, an old school friend tapped me on the shoulder.", "translation": "میں بس کا انتظار کر رہا تھا کہ اچانک ایک پرانے اسکول کے دوست نے میرے کندھے پر ہاتھ رکھا۔" },
+    { "type": "Speak", "level": "B2", "title": "Presentation opening", "topic": "Presentations", "text": "Good morning, everyone. Today I'd like to talk about three simple ways to improve your health.", "translation": "سب کو صبح بخیر۔ آج میں اپنی صحت بہتر بنانے کے تین آسان طریقوں پر بات کرنا چاہوں گا۔" },
+
+    { "type": "Listen", "level": "A2", "title": "Dictation: greetings", "topic": "Small talk", "text": "Nice to meet you. Where are you from?", "translation": "آپ سے مل کر خوشی ہوئی۔ آپ کہاں سے ہیں؟" },
+    { "type": "Listen", "level": "A2", "title": "Dictation: the weather", "topic": "Small talk", "text": "It's freezing today, isn't it?", "translation": "آج بہت سردی ہے، ہے نا؟" },
+    { "type": "Listen", "level": "B1", "title": "Dictation: shopping", "topic": "Everyday situations", "text": "Do you have this jacket in a medium?", "translation": "کیا آپ کے پاس یہ جیکٹ میڈیم سائز میں ہے؟" },
+    { "type": "Listen", "level": "B1", "title": "Dictation: directions", "topic": "Everyday situations", "text": "Take the second left and the bank is opposite the post office.", "translation": "دوسرا بائیں موڑ لیں اور بینک ڈاک خانے کے سامنے ہے۔" },
+    { "type": "Listen", "level": "B2", "title": "Dictation: a story", "topic": "Storytelling", "text": "While we were having dinner, the lights suddenly went out.", "translation": "جب ہم رات کا کھانا کھا رہے تھے، اچانک بتیاں بند ہو گئیں۔" },
+    { "type": "Listen", "level": "B2", "title": "Dictation: a presentation", "topic": "Presentations", "text": "Moving on to my second point, let's look at the costs.", "translation": "اپنے دوسرے نکتے کی طرف بڑھتے ہوئے، آئیں لاگت پر نظر ڈالیں۔" }
+  ]
+}

@@ -1,0 +1,272 @@
+{
+  "format": "linguapath-seed",
+  "version": 1,
+  "description": "IELTS Preparation (B1 → C1), month 1: Getting to know IELTS; Listening skills; Month 1 exam. Original material, not taken from official test papers.",
+
+  "language": { "isoCode": "en" },
+
+  "courses": [
+    {
+      "title": "IELTS Preparation (B1 → C1)",
+      "description": "Prepare for IELTS Academic: strategies and practice for Listening, Reading, Writing Task 1 and 2, and Speaking Parts 1-3, with band-score guidance.",
+      "startLevel": "B1",
+      "endLevel": "C1",
+      "sortOrder": 2,
+      "modules": [
+        {
+          "title": "Getting to know IELTS",
+          "objective": "Understand the test format, how band scores work and how to plan your preparation.",
+          "level": "B1",
+          "monthNo": 1,
+          "lectures": [
+            {
+              "title": "The IELTS test at a glance",
+              "topic": "Exam strategy",
+              "objectives": "Know the four parts of IELTS, their timing and the difference between Academic and General Training.",
+              "minutes": 15,
+              "bodyHtml": "<h2>Four skills, one score</h2><table><thead><tr><th>Part</th><th>Time</th><th>What you do</th></tr></thead><tbody><tr><td>Listening</td><td>about 30 min</td><td>4 recordings, 40 questions</td></tr><tr><td>Reading</td><td>60 min</td><td>3 long texts, 40 questions</td></tr><tr><td>Writing</td><td>60 min</td><td>Task 1 (150+ words) and Task 2 (250+ words)</td></tr><tr><td>Speaking</td><td>11-14 min</td><td>Face-to-face interview in 3 parts</td></tr></tbody></table><h3>Academic or General Training?</h3><ul><li><strong>Academic:</strong> for university study and many professional registrations. Reading texts come from books and journals; Writing Task 1 describes a graph, chart, process or map.</li><li><strong>General Training:</strong> often for work or migration. Reading uses everyday texts; Writing Task 1 is a letter.</li></ul><p>Listening and Speaking are the same for both. This course focuses on <strong>Academic</strong>.</p><blockquote>Always check which version your university or organisation needs before you book.</blockquote>",
+              "examples": [
+                { "text": "The Listening test has four sections and forty questions.", "note": "Fact to remember" },
+                { "text": "In Academic Writing Task 1, you describe visual information such as a graph.", "note": "Academic only" },
+                { "text": "The Speaking test is a face-to-face conversation with an examiner." }
+              ],
+              "vocabulary": [
+                { "word": "Academic module", "meaning": "the IELTS version for university study", "pronunciation": "ak-uh-DEM-ik MOD-yool", "partOfSpeech": "noun" },
+                { "word": "General Training", "meaning": "the IELTS version for work and migration", "pronunciation": "JEN-er-ul TRAY-ning", "partOfSpeech": "noun" },
+                { "word": "examiner", "meaning": "the person who tests and scores you", "pronunciation": "ig-ZAM-in-er", "partOfSpeech": "noun" }
+              ],
+              "questions": [
+                { "type": "MultipleChoice", "skill": "Reading", "stem": "How long is the IELTS Reading test?", "options": [ { "text": "60 minutes", "correct": true }, { "text": "30 minutes" }, { "text": "90 minutes" } ] },
+                { "type": "MultipleChoice", "skill": "Reading", "stem": "Which part is DIFFERENT between Academic and General Training?", "options": [ { "text": "Reading and Writing", "correct": true }, { "text": "Listening and Speaking" }, { "text": "Only Speaking" } ] },
+                { "type": "TrueFalse", "skill": "Reading", "stem": "In Academic Writing Task 1 you write a letter.", "answers": [ "False" ], "explanation": "Academic Task 1 describes visual information; the letter is General Training." },
+                { "type": "MatchPairs", "skill": "Vocabulary", "stem": "Match each part to its length.", "pairs": { "Listening": "about 30 minutes", "Reading": "60 minutes", "Writing": "60 minutes", "Speaking": "11-14 minutes" } },
+                { "type": "FillBlank", "skill": "Vocabulary", "stem": "Writing Task 2 requires at least ___ words.", "answers": [ "250" ] }
+              ]
+            },
+            {
+              "title": "Understanding band scores",
+              "topic": "Exam strategy",
+              "objectives": "Understand the 0-9 band scale, how the overall score is calculated and the four Writing/Speaking criteria.",
+              "minutes": 15,
+              "bodyHtml": "<h2>The 9-band scale</h2><p>Each skill gets a band from 0 to 9, in half bands (6.0, 6.5, 7.0…). The <strong>overall band</strong> is the average of the four, rounded to the nearest half band.</p><p><em>Example: L 7.0 + R 6.5 + W 6.0 + S 6.5 = 26 ÷ 4 = 6.5 overall.</em></p><h3>Listening and Reading</h3><p>Your raw score out of 40 is converted to a band. Roughly, 30/40 in Listening is about band 7.</p><h3>Writing and Speaking criteria</h3><table><thead><tr><th>Writing</th><th>Speaking</th></tr></thead><tbody><tr><td>Task Achievement / Task Response</td><td>Fluency and Coherence</td></tr><tr><td>Coherence and Cohesion</td><td>Lexical Resource</td></tr><tr><td>Lexical Resource</td><td>Grammatical Range and Accuracy</td></tr><tr><td>Grammatical Range and Accuracy</td><td>Pronunciation</td></tr></tbody></table><p>Each criterion counts for <strong>25%</strong>. Improving your weakest criterion is the fastest way to raise your band.</p>",
+              "examples": [
+                { "text": "My target is an overall band of 7.0 with no skill below 6.5.", "note": "A typical university requirement" },
+                { "text": "Lexical Resource means the range and accuracy of your vocabulary." }
+              ],
+              "vocabulary": [
+                { "word": "band", "meaning": "a score level on the IELTS 0-9 scale", "pronunciation": "band", "partOfSpeech": "noun" },
+                { "word": "criterion (pl. criteria)", "meaning": "a standard used to judge something", "pronunciation": "kry-TEER-ee-un", "partOfSpeech": "noun" },
+                { "word": "coherence", "meaning": "how logically ideas are organised and connected", "pronunciation": "koh-HEER-uns", "partOfSpeech": "noun" },
+                { "word": "lexical resource", "meaning": "your range and accuracy of vocabulary", "pronunciation": "LEK-sih-kul rih-SORS", "partOfSpeech": "noun" }
+              ],
+              "questions": [
+                { "type": "MultipleChoice", "skill": "Reading", "stem": "L 7.0, R 7.0, W 6.0, S 6.0. What is the overall band?", "options": [ { "text": "6.5", "correct": true }, { "text": "6.0" }, { "text": "7.0" } ] },
+                { "type": "MultipleChoice", "skill": "Vocabulary", "stem": "Which is NOT a Speaking criterion?", "options": [ { "text": "Task Achievement", "correct": true }, { "text": "Pronunciation" }, { "text": "Fluency and Coherence" } ] },
+                { "type": "TrueFalse", "skill": "Reading", "stem": "Each of the four Writing criteria is worth 25% of the Writing band.", "answers": [ "True" ] },
+                { "type": "MatchPairs", "skill": "Vocabulary", "stem": "Match the criterion to what it measures.", "pairs": { "Lexical Resource": "vocabulary", "Coherence and Cohesion": "organisation and linking", "Grammatical Range and Accuracy": "grammar" } },
+                { "type": "FillBlank", "skill": "Vocabulary", "stem": "Bands are given in whole and ___ bands, for example 6.5.", "answers": [ "half" ] }
+              ]
+            },
+            {
+              "title": "Making a study plan",
+              "topic": "Exam strategy",
+              "objectives": "Set a target band, find your weakest skill and build a weekly study routine.",
+              "minutes": 15,
+              "bodyHtml": "<h2>Start with a diagnostic</h2><p>Do one full practice test under exam timing. Note your band for each skill. Your <strong>weakest skill</strong> gets the most study time.</p><h3>A sample week (1 hour a day)</h3><table><thead><tr><th>Day</th><th>Focus</th></tr></thead><tbody><tr><td>Mon / Thu</td><td>Listening: one section + review mistakes</td></tr><tr><td>Tue / Fri</td><td>Reading: one passage, timed (20 min)</td></tr><tr><td>Wed</td><td>Writing Task 1 + vocabulary for trends</td></tr><tr><td>Sat</td><td>Writing Task 2 essay</td></tr><tr><td>Daily</td><td>10 min speaking aloud on a Part 2 topic</td></tr></tbody></table><h3>Keep an error log</h3><p>Write down every mistake: the question type, why you were wrong and the correct answer. Review it every week. Patterns will appear.</p><blockquote>Realistic progress: about half a band in 6-8 weeks of regular study, depending on your level.</blockquote>",
+              "examples": [
+                { "text": "My weakest skill is Writing, so I'll write two essays a week." },
+                { "text": "I keep an error log of every Reading question I get wrong." }
+              ],
+              "vocabulary": [
+                { "word": "diagnostic test", "meaning": "a test to find your strengths and weaknesses", "pronunciation": "dy-ug-NOS-tik test", "partOfSpeech": "noun" },
+                { "word": "error log", "meaning": "a record of your mistakes", "pronunciation": "ER-er log", "partOfSpeech": "noun" },
+                { "word": "under exam conditions", "meaning": "with real timing and no help", "pronunciation": "UN-der ig-ZAM kun-DISH-unz", "partOfSpeech": "phrase" }
+              ],
+              "questions": [
+                { "type": "MultipleChoice", "skill": "Reading", "stem": "What should you do first when you start preparing?", "options": [ { "text": "Take a timed diagnostic test", "correct": true }, { "text": "Memorise model essays" }, { "text": "Book the exam for next week" } ] },
+                { "type": "TrueFalse", "skill": "Reading", "stem": "An error log helps you notice the types of questions you often get wrong.", "answers": [ "True" ] },
+                { "type": "FillBlank", "skill": "Vocabulary", "stem": "Practise reading passages under exam ___ (with real timing).", "answers": [ "conditions" ] },
+                { "type": "ReorderWords", "skill": "Grammar", "stem": "Put the words in order.", "answers": [ "My weakest skill is writing so I will practise it more" ] },
+                { "ref": "ielts-m1-write-1", "type": "Writing", "skill": "Writing", "points": 5, "stem": "Write 120-150 words: describe your IELTS goal (target band and why you need it), your strongest and weakest skills, and your weekly study plan." }
+              ]
+            },
+            {
+              "title": "Academic vocabulary basics",
+              "topic": "Vocabulary",
+              "objectives": "Learn high-frequency academic words that appear across all four IELTS skills.",
+              "minutes": 20,
+              "bodyHtml": "<h2>Words that appear everywhere</h2><p>Some words appear again and again in academic English. Learning them helps your Reading and Listening scores and your Lexical Resource in Writing and Speaking.</p><table><thead><tr><th>Word</th><th>Meaning</th><th>Example</th></tr></thead><tbody><tr><td>significant</td><td>large or important</td><td>a significant increase</td></tr><tr><td>approximately</td><td>about</td><td>approximately 40%</td></tr><tr><td>factor</td><td>one cause or influence</td><td>a key factor in success</td></tr><tr><td>contribute (to)</td><td>help cause</td><td>Pollution contributes to illness.</td></tr><tr><td>consequently</td><td>as a result</td><td>Prices rose; consequently, sales fell.</td></tr></tbody></table><h3>Learn words in families and collocations</h3><p><strong>analyse</strong> (v) – <strong>analysis</strong> (n) – <strong>analytical</strong> (adj). And learn the words that go with them: <em>carry out an analysis</em>, <em>a detailed analysis</em>.</p>",
+              "examples": [
+                { "text": "There was a significant increase in online shopping.", "note": "Useful for Writing Task 1" },
+                { "text": "Approximately 40% of students live at home." },
+                { "text": "Lack of sleep contributes to poor concentration." }
+              ],
+              "vocabulary": [
+                { "word": "significant", "meaning": "large or important enough to notice", "pronunciation": "sig-NIF-ih-kunt", "partOfSpeech": "adjective" },
+                { "word": "consequently", "meaning": "as a result", "pronunciation": "KON-sih-kwent-lee", "partOfSpeech": "adverb" },
+                { "word": "collocation", "meaning": "words that are often used together", "pronunciation": "kol-uh-KAY-shun", "partOfSpeech": "noun" },
+                { "word": "factor", "meaning": "one of the things that causes a result", "pronunciation": "FAK-ter", "partOfSpeech": "noun" }
+              ],
+              "questions": [
+                { "type": "MultipleChoice", "skill": "Vocabulary", "stem": "\"Approximately\" means:", "options": [ { "text": "about", "correct": true }, { "text": "exactly" }, { "text": "never" } ] },
+                { "type": "FillBlank", "skill": "Vocabulary", "stem": "Stress can contribute ___ health problems.", "answers": [ "to" ] },
+                { "type": "MultipleChoice", "skill": "Vocabulary", "stem": "Which is the noun form of \"analyse\"?", "options": [ { "text": "analysis", "correct": true }, { "text": "analytical" }, { "text": "analysed" } ] },
+                { "type": "MatchPairs", "skill": "Vocabulary", "stem": "Match the academic word to a simpler one.", "pairs": { "significant": "big / important", "consequently": "so / as a result", "approximately": "about", "obtain": "get" } },
+                { "type": "ListenChoose", "skill": "Listening", "stem": "Listen. By how much did the figure change?", "prompt": "There was a significant rise of approximately fifteen percent.", "options": [ { "text": "about 15%", "correct": true }, { "text": "exactly 50%" }, { "text": "about 5%" } ] }
+              ]
+            },
+            {
+              "title": "Test day tips",
+              "topic": "Exam strategy",
+              "objectives": "Know what to expect on test day and avoid simple mistakes.",
+              "minutes": 10,
+              "isCore": false,
+              "bodyHtml": "<h2>Before the test</h2><ul><li>Bring the <strong>same ID</strong> you used to register.</li><li>Arrive early; you can't enter late.</li><li>Sleep well. A tired brain loses marks in Reading.</li></ul><h2>During the test</h2><ul><li><strong>Paper test:</strong> in Listening you get 10 minutes to transfer answers; in Reading you don't, so write answers directly on the answer sheet.</li><li><strong>Computer test:</strong> type answers directly; check spelling.</li><li>Never leave an answer blank: there is no penalty for wrong answers.</li></ul><blockquote>Speaking is a conversation, not a speech. Smile, listen to the question and answer it directly.</blockquote>",
+              "examples": [ { "text": "There is no penalty for a wrong answer, so always guess." } ],
+              "vocabulary": [
+                { "word": "penalty", "meaning": "a punishment, such as losing marks", "pronunciation": "PEN-ul-tee", "partOfSpeech": "noun" },
+                { "word": "transfer", "meaning": "to move information from one place to another", "pronunciation": "trans-FUR", "partOfSpeech": "verb" }
+              ],
+              "questions": [
+                { "type": "TrueFalse", "skill": "Reading", "stem": "In IELTS, you lose marks for wrong answers, so leave hard questions blank.", "answers": [ "False" ] },
+                { "type": "MultipleChoice", "skill": "Reading", "stem": "In the paper-based Reading test, extra time to transfer answers is…", "options": [ { "text": "not given", "correct": true }, { "text": "10 minutes" }, { "text": "5 minutes" } ] }
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Listening skills",
+          "objective": "Master the four Listening sections and the main question types: form completion, multiple choice, maps and lectures.",
+          "level": "B2",
+          "monthNo": 1,
+          "lectures": [
+            {
+              "title": "The four Listening sections",
+              "topic": "Listening",
+              "objectives": "Know what each section sounds like and how to use the reading time before each recording.",
+              "minutes": 15,
+              "bodyHtml": "<h2>Getting harder as you go</h2><table><thead><tr><th>Section</th><th>Situation</th><th>Example</th></tr></thead><tbody><tr><td>1</td><td>Everyday conversation, 2 people</td><td>Booking a hotel room</td></tr><tr><td>2</td><td>Everyday monologue</td><td>A guide describing a museum</td></tr><tr><td>3</td><td>Academic discussion, 2-4 people</td><td>Students planning a project with a tutor</td></tr><tr><td>4</td><td>Academic lecture</td><td>A talk on marine biology</td></tr></tbody></table><h3>You hear each recording ONCE</h3><p>Use the time before each section to:</p><ol><li><strong>Read the questions</strong> and underline keywords.</li><li><strong>Predict</strong> the type of answer: a number? a name? a noun?</li><li>Notice the <strong>word limit</strong>: \"NO MORE THAN TWO WORDS AND/OR A NUMBER\".</li></ol><blockquote>The answers come in the same order as the questions. If you miss one, move on immediately.</blockquote>",
+              "examples": [
+                { "text": "Write NO MORE THAN TWO WORDS AND/OR A NUMBER for each answer.", "note": "A typical instruction: check the word limit every time." },
+                { "text": "Section 4 is a lecture with no break in the middle." }
+              ],
+              "vocabulary": [
+                { "word": "monologue", "meaning": "a talk by one person", "pronunciation": "MON-uh-log", "partOfSpeech": "noun" },
+                { "word": "predict", "meaning": "to guess what will come", "pronunciation": "prih-DIKT", "partOfSpeech": "verb" },
+                { "word": "word limit", "meaning": "the maximum number of words allowed in an answer", "pronunciation": "WURD lim-it", "partOfSpeech": "noun" }
+              ],
+              "questions": [
+                { "type": "MultipleChoice", "skill": "Listening", "stem": "Which Listening section is an academic lecture?", "options": [ { "text": "Section 4", "correct": true }, { "text": "Section 1" }, { "text": "Section 2" } ] },
+                { "type": "TrueFalse", "skill": "Reading", "stem": "In IELTS Listening, you hear each recording twice.", "answers": [ "False" ] },
+                { "type": "MultipleChoice", "skill": "Reading", "stem": "The limit is \"NO MORE THAN TWO WORDS\". Which answer breaks the rule?", "options": [ { "text": "the old wooden bridge", "correct": true }, { "text": "wooden bridge" }, { "text": "bridge" } ] },
+                { "type": "ListenChoose", "skill": "Listening", "stem": "Listen. What does the caller want to book?", "prompt": "Good morning. I'd like to book a double room for three nights, please, from the fifth of June.", "options": [ { "text": "a double room", "correct": true }, { "text": "a single room" }, { "text": "a table for three" } ] },
+                { "type": "ListenChoose", "skill": "Listening", "stem": "Listen. How many nights is the booking?", "prompt": "Good morning. I'd like to book a double room for three nights, please, from the fifth of June.", "options": [ { "text": "three", "correct": true }, { "text": "five" }, { "text": "two" } ] }
+              ]
+            },
+            {
+              "title": "Form and note completion: names, numbers and spelling",
+              "topic": "Listening",
+              "objectives": "Catch spelled names, numbers, dates and addresses accurately.",
+              "minutes": 20,
+              "bodyHtml": "<h2>Small details, easy marks</h2><p>Section 1 often asks you to complete a form. The answers are <strong>names, numbers, dates, postcodes and prices</strong>, and the spelling must be correct.</p><h3>Common traps</h3><ul><li><strong>Self-correction:</strong> \"It's on the 13th… no, sorry, the 30th.\" The <em>last</em> answer counts.</li><li><strong>Teen vs ty:</strong> four<strong>teen</strong> (stress at the end) vs <strong>for</strong>ty (stress at the start).</li><li><strong>Double letters:</strong> \"double L\" = LL.</li><li><strong>Similar letters:</strong> A/E/I, G/J, M/N, B/V.</li></ul><h3>Writing numbers and dates</h3><p>You can write <em>15th March</em> or <em>March 15</em>. Write prices with the symbol (<em>£12.50</em>). Phone numbers: digits only.</p><blockquote>Practise the alphabet aloud. Many candidates lose marks because they confuse E and I or G and J.</blockquote>",
+              "examples": [
+                { "text": "My surname is Whitfield: W-H-I-T-F-I-E-L-D.", "note": "Listen for every letter" },
+                { "text": "The course starts on the thirteenth… sorry, the thirtieth of May.", "note": "The correction is the answer: 30th May" },
+                { "text": "The fee is fifteen pounds, not fifty.", "note": "Listen to the stress: fifTEEN vs FIFty" }
+              ],
+              "vocabulary": [
+                { "word": "surname", "meaning": "family name", "pronunciation": "SUR-naym", "partOfSpeech": "noun" },
+                { "word": "postcode", "meaning": "letters and numbers in an address for mail (US: zip code)", "pronunciation": "POHST-kohd", "partOfSpeech": "noun" },
+                { "word": "distractor", "meaning": "a wrong answer that sounds correct", "pronunciation": "dih-STRAK-ter", "partOfSpeech": "noun" }
+              ],
+              "questions": [
+                { "type": "ListenChoose", "skill": "Listening", "stem": "Listen. What is the surname?", "prompt": "My surname is Whitfield. That's W, H, I, T, F, I, E, L, D.", "options": [ { "text": "Whitfield", "correct": true }, { "text": "Witfield" }, { "text": "Whitfeild" } ] },
+                { "type": "ListenChoose", "skill": "Listening", "stem": "Listen. When does the course start?", "prompt": "The course starts on the thirteenth of May. Oh, sorry, I'm wrong, it's the thirtieth.", "options": [ { "text": "30th May", "correct": true }, { "text": "13th May" }, { "text": "3rd May" } ] },
+                { "type": "ListenChoose", "skill": "Listening", "stem": "Listen. How much is the fee?", "prompt": "The membership fee is fifteen pounds a month.", "options": [ { "text": "£15", "correct": true }, { "text": "£50" }, { "text": "£5" } ] },
+                { "type": "TrueFalse", "skill": "Reading", "stem": "If a speaker corrects themselves, you should write the first answer you heard.", "answers": [ "False" ] },
+                { "type": "FillBlank", "skill": "Listening", "stem": "\"Double L\" means the letter L is written ___ times.", "answers": [ "two", "2" ] }
+              ]
+            },
+            {
+              "title": "Multiple choice and distractors",
+              "topic": "Listening",
+              "objectives": "Avoid distractors by listening for meaning and paraphrase, not matching words.",
+              "minutes": 20,
+              "bodyHtml": "<h2>The word you hear is often the wrong answer</h2><p>IELTS speakers often mention <strong>all the options</strong>, then reject some. This is a <strong>distractor</strong>.</p><p><em>Q: Why did Mark choose this university? A) location B) cost C) reputation</em></p><p><em>Mark: \"It's in a lovely city, but that wasn't really important to me. And it's not cheap! What decided it was the research the department is famous for.\"</em> → <strong>C</strong></p><h3>Listen for paraphrase</h3><p>The recording rarely uses the same words as the question. <em>reputation</em> → \"famous for\". <em>cost</em> → \"not cheap\".</p><h3>Strategy</h3><ol><li>Read the question stem and underline the key idea.</li><li>Think of synonyms for each option.</li><li>Wait for the speaker's <strong>final decision</strong>: listen for <em>but, actually, in the end, what decided it</em>.</li></ol>",
+              "examples": [
+                { "text": "It's in a lovely city, but that wasn't really important to me.", "note": "Location is mentioned and then rejected: a distractor." },
+                { "text": "What decided it was the research the department is famous for.", "note": "famous for = reputation" }
+              ],
+              "vocabulary": [
+                { "word": "paraphrase", "meaning": "to say the same idea in different words", "pronunciation": "PAR-uh-frayz", "partOfSpeech": "verb / noun" },
+                { "word": "reputation", "meaning": "what people generally think about something", "pronunciation": "rep-yoo-TAY-shun", "partOfSpeech": "noun" },
+                { "word": "reject", "meaning": "to say no to an idea or option", "pronunciation": "rih-JEKT", "partOfSpeech": "verb" }
+              ],
+              "questions": [
+                { "type": "ListenChoose", "skill": "Listening", "stem": "Listen. Why did Mark choose the university?", "prompt": "It's in a lovely city, but that wasn't important to me. And it's not cheap. What decided it was the research the department is famous for.", "options": [ { "text": "its reputation", "correct": true }, { "text": "its location" }, { "text": "its low cost" } ] },
+                { "type": "ListenChoose", "skill": "Listening", "stem": "Listen. How will the group travel?", "prompt": "We thought about taking the train, and the coach is cheaper, but in the end we've decided to hire a minibus so we can stop where we like.", "options": [ { "text": "by minibus", "correct": true }, { "text": "by train" }, { "text": "by coach" } ] },
+                { "type": "MatchPairs", "skill": "Vocabulary", "stem": "Match the word to its paraphrase.", "pairs": { "cost": "price", "reputation": "what it's famous for", "location": "where it is", "decided": "made up their mind" } },
+                { "type": "TrueFalse", "skill": "Reading", "stem": "If you hear the exact words from option A, option A must be correct.", "answers": [ "False" ] },
+                { "type": "MultipleChoice", "skill": "Vocabulary", "stem": "Which word often signals that the speaker is about to give the final answer?", "options": [ { "text": "actually", "correct": true }, { "text": "also" }, { "text": "and" } ] }
+              ]
+            },
+            {
+              "title": "Maps, plans and diagram labelling",
+              "topic": "Listening",
+              "objectives": "Follow directions and locations to label a map or plan.",
+              "minutes": 20,
+              "bodyHtml": "<h2>Find your starting point</h2><p>Map questions usually appear in Section 2. Before listening, find the <strong>\"You are here\"</strong> point or the entrance, and look at the compass (north, south, east, west).</p><h3>Location language</h3><table><tbody><tr><td>opposite / facing</td><td>next to / beside / adjacent to</td></tr><tr><td>in the north-east corner</td><td>at the far end of the corridor</td></tr><tr><td>just past the reception</td><td>between the café and the shop</td></tr><tr><td>on your left as you enter</td><td>at the top of the stairs</td></tr></tbody></table><h3>Strategy</h3><ol><li>Name the labelled places on the map quickly in your head.</li><li>Follow the speaker with your pencil like a GPS.</li><li>The questions follow the speaker's route, in order.</li></ol><blockquote>\"Left\" and \"right\" depend on which way you face. Turn the map in your mind if needed.</blockquote>",
+              "examples": [
+                { "text": "The gift shop is on your left as you enter, just past the reception.", "note": "Start from the entrance" },
+                { "text": "The café is in the north-east corner, opposite the garden." }
+              ],
+              "vocabulary": [
+                { "word": "adjacent to", "meaning": "next to", "pronunciation": "uh-JAY-sunt too", "partOfSpeech": "preposition" },
+                { "word": "corridor", "meaning": "a long passage inside a building", "pronunciation": "KOR-ih-dor", "partOfSpeech": "noun" },
+                { "word": "far end", "meaning": "the end that is furthest from you", "pronunciation": "FAR end", "partOfSpeech": "noun" }
+              ],
+              "questions": [
+                { "type": "ListenChoose", "skill": "Listening", "stem": "Listen. Where is the gift shop?", "prompt": "As you come in through the main entrance, the gift shop is on your left, just past the reception desk.", "options": [ { "text": "on the left, after reception", "correct": true }, { "text": "on the right, before reception" }, { "text": "opposite the entrance" } ] },
+                { "type": "ListenChoose", "skill": "Listening", "stem": "Listen. Where is the café?", "prompt": "The café is at the far end of the corridor, next to the toilets and opposite the lecture hall.", "options": [ { "text": "at the far end of the corridor", "correct": true }, { "text": "next to the lecture hall" }, { "text": "at the entrance" } ] },
+                { "type": "MultipleChoice", "skill": "Vocabulary", "stem": "\"Adjacent to\" means:", "options": [ { "text": "next to", "correct": true }, { "text": "far from" }, { "text": "above" } ] },
+                { "type": "TrueFalse", "skill": "Reading", "stem": "In map questions, the answers usually follow the order of the speaker's route.", "answers": [ "True" ] },
+                { "type": "FillBlank", "skill": "Vocabulary", "stem": "The library is in the north-east ___ of the campus.", "answers": [ "corner" ] }
+              ]
+            },
+            {
+              "title": "Lectures and signposting (Section 4)",
+              "topic": "Listening",
+              "objectives": "Use a lecturer's signposting to follow a long academic talk.",
+              "minutes": 15,
+              "isCore": false,
+              "bodyHtml": "<h2>No break, no second chance</h2><p>Section 4 is about 10 questions on a lecture with no pause. The answers are often in notes or a summary. <strong>Signpost words</strong> tell you a new answer is coming.</p><ul><li><strong>New point:</strong> Let's turn to… / Another factor is…</li><li><strong>Example:</strong> A good illustration of this is…</li><li><strong>Contrast:</strong> However… / In contrast…</li><li><strong>Conclusion:</strong> To summarise… / The main implication is…</li></ul><blockquote>Read the headings in the notes before you listen. They show the lecture's structure.</blockquote>",
+              "examples": [ { "text": "Let's now turn to the second factor, which is water temperature.", "note": "\"turn to\" = new point coming" } ],
+              "vocabulary": [
+                { "word": "implication", "meaning": "a possible effect or result", "pronunciation": "im-plih-KAY-shun", "partOfSpeech": "noun" },
+                { "word": "illustration", "meaning": "an example that explains an idea", "pronunciation": "il-uh-STRAY-shun", "partOfSpeech": "noun" }
+              ],
+              "questions": [
+                { "type": "ListenChoose", "skill": "Listening", "stem": "Listen. What is the second factor?", "prompt": "Let's now turn to the second factor affecting coral growth, which is water temperature.", "options": [ { "text": "water temperature", "correct": true }, { "text": "sunlight" }, { "text": "pollution" } ] },
+                { "type": "MultipleChoice", "skill": "Vocabulary", "stem": "\"A good illustration of this is…\" introduces:", "options": [ { "text": "an example", "correct": true }, { "text": "a conclusion" }, { "text": "a contrast" } ] }
+              ]
+            }
+          ]
+        }
+      ],
+      "exams": [
+        {
+          "title": "Month 1 exam: IELTS basics and Listening",
+          "monthNo": 1,
+          "timeLimitMinutes": 35,
+          "instructions": "Answer every section. The Listening section plays each recording once, as in the real test.",
+          "sections": [
+            { "title": "Listening", "skill": "Listening", "count": 8 },
+            { "title": "Reading", "skill": "Reading", "count": 5 },
+            { "title": "Vocabulary", "skill": "Vocabulary", "count": 5 },
+            { "title": "Writing", "questions": [ "ielts-m1-write-1" ] }
+          ]
+        }
+      ]
+    }
+  ]
+}

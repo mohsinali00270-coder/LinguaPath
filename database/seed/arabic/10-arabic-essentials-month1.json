@@ -1,0 +1,285 @@
+{
+  "format": "linguapath-seed",
+  "version": 1,
+  "description": "Arabic Essentials (A1 → A2), month 1: The Arabic alphabet; First words; Month 1 exam. Modern Standard Arabic.",
+
+  "language": { "isoCode": "ar", "name": "Arabic", "nativeName": "العربية", "direction": "Rtl", "ttsVoice": "ar-SA-ZariyahNeural", "sttLocale": "ar-SA", "minLevel": "A1", "maxLevel": "C1" },
+
+  "courses": [
+    {
+      "title": "Arabic Essentials (A1 → A2)",
+      "description": "Modern Standard Arabic for beginners: read and write the alphabet, greet people, talk about family and daily life, get around town, talk about the past and make plans.",
+      "startLevel": "A1",
+      "endLevel": "A2",
+      "sortOrder": 1,
+      "modules": [
+        {
+          "title": "The Arabic alphabet",
+          "objective": "Read the 28 letters in their joined forms, recognise short and long vowels, and pronounce the sounds that don't exist in English.",
+          "level": "A1",
+          "monthNo": 1,
+          "lectures": [
+            {
+              "title": "Right to left: letters and shapes",
+              "topic": "Reading",
+              "objectives": "Understand right-to-left writing, joined letters and the four letter shapes.",
+              "minutes": 20,
+              "bodyHtml": "<h2>How Arabic writing works</h2><ul><li>Arabic is read and written <strong>from right to left</strong>.</li><li>There are <strong>28 letters</strong>, all consonants or long vowels.</li><li>There are <strong>no capital letters</strong>.</li><li>Letters <strong>join</strong> to the next letter, like handwriting.</li></ul><h3>Four shapes</h3><p>A letter can look a little different alone, at the start, in the middle or at the end of a word:</p><table><thead><tr><th>Alone</th><th>Start</th><th>Middle</th><th>End</th></tr></thead><tbody><tr><td>ب</td><td>بـ</td><td>ـبـ</td><td>ـب</td></tr><tr><td>ت</td><td>تـ</td><td>ـتـ</td><td>ـت</td></tr><tr><td>ن</td><td>نـ</td><td>ـنـ</td><td>ـن</td></tr></tbody></table><h3>Dots matter</h3><p>ب (b) has one dot below, ت (t) two above, ث (th) three above, ن (n) one above, ي (y) two below. Same shape, different letters!</p><p>Read: <strong>بنت</strong> (bint, girl) = ب + ن + ت.</p>",
+              "examples": [
+                { "text": "بنت", "translation": "girl", "note": "bint" },
+                { "text": "بيت", "translation": "house", "note": "bayt" },
+                { "text": "ثابت", "translation": "fixed, steady", "note": "thaabit" }
+              ],
+              "vocabulary": [
+                { "word": "بيت", "meaning": "house", "pronunciation": "bayt", "partOfSpeech": "noun (m)" },
+                { "word": "بنت", "meaning": "girl; daughter", "pronunciation": "bint", "partOfSpeech": "noun (f)" },
+                { "word": "باب", "meaning": "door", "pronunciation": "baab", "partOfSpeech": "noun (m)" },
+                { "word": "حرف", "meaning": "letter (of the alphabet)", "pronunciation": "ḥarf", "partOfSpeech": "noun (m)" }
+              ],
+              "questions": [
+                { "type": "MultipleChoice", "skill": "Reading", "stem": "Which direction is Arabic read?", "options": [ { "text": "right to left", "correct": true }, { "text": "left to right" }, { "text": "top to bottom" } ] },
+                { "type": "MultipleChoice", "skill": "Vocabulary", "stem": "Which letter is \"t\"?", "options": [ { "text": "ت", "correct": true }, { "text": "ب" }, { "text": "ث" } ] },
+                { "type": "MatchPairs", "skill": "Vocabulary", "stem": "Match the letter to its sound.", "pairs": { "ب": "b", "ت": "t", "ن": "n", "ي": "y" } },
+                { "type": "TrueFalse", "skill": "Reading", "stem": "Arabic has capital letters at the start of sentences.", "answers": [ "False" ] },
+                { "type": "ListenChoose", "skill": "Listening", "stem": "Which word do you hear?", "prompt": "بيت", "options": [ { "text": "بيت (house)", "correct": true }, { "text": "بنت (girl)" }, { "text": "باب (door)" } ] }
+              ]
+            },
+            {
+              "title": "Letters that don't join forward",
+              "topic": "Reading",
+              "objectives": "Recognise the six letters that never connect to the letter after them.",
+              "minutes": 15,
+              "bodyHtml": "<h2>Six \"stubborn\" letters</h2><p>These letters join to the letter <em>before</em> them but <strong>never to the letter after</strong>, so they leave a small gap:</p><table><thead><tr><th>Letter</th><th>Sound</th><th>Example</th></tr></thead><tbody><tr><td>ا</td><td>aa (long a)</td><td>باب baab (door)</td></tr><tr><td>د</td><td>d</td><td>ورد ward (roses)</td></tr><tr><td>ذ</td><td>dh (as in <em>this</em>)</td><td>ذهب dhahab (gold)</td></tr><tr><td>ر</td><td>rolled r</td><td>رجل rajul (man)</td></tr><tr><td>ز</td><td>z</td><td>زيت zayt (oil)</td></tr><tr><td>و</td><td>w / long oo</td><td>ولد walad (boy)</td></tr></tbody></table><p>Look at <strong>دار</strong> (house, home): د ا ر — three letters, none joined forward.</p>",
+              "examples": [
+                { "text": "ولد", "translation": "boy", "note": "walad" },
+                { "text": "رجل", "translation": "man", "note": "rajul" },
+                { "text": "ورد", "translation": "roses", "note": "ward" }
+              ],
+              "vocabulary": [
+                { "word": "ولد", "meaning": "boy", "pronunciation": "walad", "partOfSpeech": "noun (m)" },
+                { "word": "رجل", "meaning": "man", "pronunciation": "rajul", "partOfSpeech": "noun (m)" },
+                { "word": "زيت", "meaning": "oil", "pronunciation": "zayt", "partOfSpeech": "noun (m)" },
+                { "word": "دار", "meaning": "house, home", "pronunciation": "daar", "partOfSpeech": "noun (f)" }
+              ],
+              "questions": [
+                { "type": "MultipleChoice", "skill": "Reading", "stem": "Which letter never joins to the letter after it?", "options": [ { "text": "ر", "correct": true }, { "text": "ب" }, { "text": "ن" } ] },
+                { "type": "MultipleChoice", "skill": "Vocabulary", "stem": "Which letter sounds like \"th\" in \"this\"?", "options": [ { "text": "ذ", "correct": true }, { "text": "د" }, { "text": "ز" } ] },
+                { "type": "MatchPairs", "skill": "Vocabulary", "stem": "Match the word to its meaning.", "pairs": { "ولد": "boy", "رجل": "man", "زيت": "oil", "باب": "door" } },
+                { "type": "ListenChoose", "skill": "Listening", "stem": "Which word do you hear?", "prompt": "ولد", "options": [ { "text": "ولد (boy)", "correct": true }, { "text": "ورد (roses)" }, { "text": "رجل (man)" } ] },
+                { "ref": "ar-m1-speak-1", "type": "Speak", "skill": "Speaking", "points": 3, "stem": "Read these words aloud (walad, bint, bayt):", "prompt": "ولد، بنت، بيت" }
+              ]
+            },
+            {
+              "title": "Short and long vowels",
+              "topic": "Pronunciation",
+              "objectives": "Read short-vowel marks and the long vowels ا و ي.",
+              "minutes": 20,
+              "bodyHtml": "<h2>Long vowels are letters</h2><table><tbody><tr><td>ا</td><td>aa</td><td>باب baab</td></tr><tr><td>و</td><td>uu</td><td>نور nuur (light)</td></tr><tr><td>ي</td><td>ii</td><td>كبير kabiir (big)</td></tr></tbody></table><h2>Short vowels are small marks</h2><table><tbody><tr><td>ـَ (fatḥa)</td><td>a</td><td>بَ ba</td></tr><tr><td>ـُ (ḍamma)</td><td>u</td><td>بُ bu</td></tr><tr><td>ـِ (kasra)</td><td>i</td><td>بِ bi</td></tr><tr><td>ـْ (sukūn)</td><td>no vowel</td><td>بْ b</td></tr><tr><td>ـّ (shadda)</td><td>double letter</td><td>بّ bb</td></tr></tbody></table><blockquote>Everyday texts usually <strong>leave out the short-vowel marks</strong>: كتب can be kataba (he wrote) or kutub (books). Beginner books and the Qur'an show them; context tells you the rest.</blockquote>",
+              "examples": [
+                { "text": "كَتَبَ", "translation": "he wrote", "note": "kataba" },
+                { "text": "كُتُب", "translation": "books", "note": "kutub" },
+                { "text": "نور", "translation": "light", "note": "nuur" }
+              ],
+              "vocabulary": [
+                { "word": "كبير", "meaning": "big", "pronunciation": "kabiir", "partOfSpeech": "adjective" },
+                { "word": "صغير", "meaning": "small", "pronunciation": "ṣaghiir", "partOfSpeech": "adjective" },
+                { "word": "نور", "meaning": "light", "pronunciation": "nuur", "partOfSpeech": "noun (m)" },
+                { "word": "كتب", "meaning": "he wrote (kataba) / books (kutub)", "pronunciation": "kataba / kutub", "partOfSpeech": "verb / noun" }
+              ],
+              "questions": [
+                { "type": "MultipleChoice", "skill": "Reading", "stem": "Which mark gives the short \"u\" sound?", "options": [ { "text": "ـُ (ḍamma)", "correct": true }, { "text": "ـَ (fatḥa)" }, { "text": "ـِ (kasra)" } ] },
+                { "type": "MultipleChoice", "skill": "Reading", "stem": "What does shadda (ـّ) do?", "options": [ { "text": "doubles the letter", "correct": true }, { "text": "removes the vowel" }, { "text": "makes it a long a" } ] },
+                { "type": "MatchPairs", "skill": "Vocabulary", "stem": "Match the long vowel letter to its sound.", "pairs": { "ا": "aa", "و": "uu", "ي": "ii" } },
+                { "type": "TrueFalse", "skill": "Reading", "stem": "Newspapers usually write all the short-vowel marks.", "answers": [ "False" ] },
+                { "type": "ListenChoose", "skill": "Listening", "stem": "Which word do you hear?", "prompt": "كبير", "options": [ { "text": "كبير (big)", "correct": true }, { "text": "صغير (small)" }, { "text": "كتاب (book)" } ] }
+              ]
+            },
+            {
+              "title": "Sounds that are new for English speakers",
+              "topic": "Pronunciation",
+              "objectives": "Pronounce the throat sounds and the emphatic letters.",
+              "minutes": 20,
+              "bodyHtml": "<h2>From the throat</h2><table><thead><tr><th>Letter</th><th>How</th><th>Example</th></tr></thead><tbody><tr><td>ح (ḥ)</td><td>a strong breathy h, like fogging a mirror</td><td>حب ḥubb (love)</td></tr><tr><td>خ (kh)</td><td>like Scottish <em>loch</em></td><td>خبز khubz (bread)</td></tr><tr><td>ع (ʿ)</td><td>a squeeze in the throat (no English equivalent)</td><td>عين ʿayn (eye)</td></tr><tr><td>غ (gh)</td><td>like a French r, gargled</td><td>غرفة ghurfa (room)</td></tr><tr><td>ق (q)</td><td>a k from deep in the throat</td><td>قلب qalb (heart)</td></tr></tbody></table><h2>Emphatic (heavy) letters</h2><p>Said with the back of the tongue raised; they make nearby vowels sound deeper:</p><p>ص (ṣ, heavy s) · ض (ḍ, heavy d) · ط (ṭ, heavy t) · ظ (ẓ, heavy dh)</p><p>Compare: <strong>سيف</strong> sayf (sword) and <strong>صيف</strong> ṣayf (summer).</p><blockquote>Urdu and Persian speakers already know many of these letters!</blockquote>",
+              "examples": [
+                { "text": "خبز", "translation": "bread", "note": "khubz" },
+                { "text": "عين", "translation": "eye; spring (of water)", "note": "ʿayn" },
+                { "text": "صيف", "translation": "summer", "note": "ṣayf" }
+              ],
+              "vocabulary": [
+                { "word": "خبز", "meaning": "bread", "pronunciation": "khubz", "partOfSpeech": "noun (m)" },
+                { "word": "قلب", "meaning": "heart", "pronunciation": "qalb", "partOfSpeech": "noun (m)" },
+                { "word": "عين", "meaning": "eye", "pronunciation": "ʿayn", "partOfSpeech": "noun (f)" },
+                { "word": "صيف", "meaning": "summer", "pronunciation": "ṣayf", "partOfSpeech": "noun (m)" }
+              ],
+              "questions": [
+                { "type": "MultipleChoice", "skill": "Vocabulary", "stem": "Which letter sounds like the \"ch\" in Scottish \"loch\"?", "options": [ { "text": "خ", "correct": true }, { "text": "ح" }, { "text": "ع" } ] },
+                { "type": "MultipleChoice", "skill": "Vocabulary", "stem": "Which is an emphatic (heavy) letter?", "options": [ { "text": "ص", "correct": true }, { "text": "س" }, { "text": "ت" } ] },
+                { "type": "MatchPairs", "skill": "Vocabulary", "stem": "Match the word to its meaning.", "pairs": { "خبز": "bread", "قلب": "heart", "عين": "eye", "صيف": "summer" } },
+                { "type": "ListenChoose", "skill": "Listening", "stem": "Which word do you hear?", "prompt": "قلب", "options": [ { "text": "قلب (heart)", "correct": true }, { "text": "كلب (dog)" }, { "text": "قلم (pen)" } ] },
+                { "type": "Speak", "skill": "Speaking", "points": 3, "stem": "Say these words (khubz, qalb, ʿayn):", "prompt": "خبز، قلب، عين" }
+              ]
+            },
+            {
+              "title": "Sun and moon letters",
+              "topic": "Pronunciation",
+              "objectives": "Pronounce the article ال correctly before sun and moon letters.",
+              "minutes": 10,
+              "isCore": false,
+              "bodyHtml": "<h2>The word for \"the\": ال</h2><p><strong>ال</strong> (al-) is joined to the noun: <em>بيت → البيت</em> (al-bayt, the house).</p><p>Before <strong>moon letters</strong> the l is pronounced: <em>القمر</em> al-qamar (the moon), <em>الكتاب</em> al-kitaab.</p><p>Before <strong>sun letters</strong> (ت ث د ذ ر ز س ش ص ض ط ظ ل ن) the l is silent and the next letter doubles: <em>الشمس</em> ash-shams (the sun), <em>النور</em> an-nuur.</p>",
+              "examples": [
+                { "text": "الشمس والقمر", "translation": "the sun and the moon", "note": "ash-shams wal-qamar" }
+              ],
+              "vocabulary": [
+                { "word": "الشمس", "meaning": "the sun", "pronunciation": "ash-shams", "partOfSpeech": "noun (f)" },
+                { "word": "القمر", "meaning": "the moon", "pronunciation": "al-qamar", "partOfSpeech": "noun (m)" }
+              ],
+              "questions": [
+                { "type": "MultipleChoice", "skill": "Reading", "stem": "How is \"السيارة\" (the car) pronounced?", "options": [ { "text": "as-sayyaara", "correct": true }, { "text": "al-sayyaara" }, { "text": "sayyaara" } ] },
+                { "type": "MultipleChoice", "skill": "Reading", "stem": "Is ك a sun letter or a moon letter?", "options": [ { "text": "moon letter (al-kitaab)", "correct": true }, { "text": "sun letter (ak-kitaab)" } ] }
+              ]
+            }
+          ]
+        },
+        {
+          "title": "First words",
+          "objective": "Greet people, introduce yourself, make simple sentences without \"to be\", use masculine and feminine, and count to ten.",
+          "level": "A1",
+          "monthNo": 1,
+          "lectures": [
+            {
+              "title": "Greetings",
+              "topic": "Conversation",
+              "objectives": "Greet people, reply to greetings, thank and say goodbye.",
+              "minutes": 15,
+              "bodyHtml": "<h2>Greetings come in pairs</h2><table><thead><tr><th>Greeting</th><th>Reply</th></tr></thead><tbody><tr><td><strong>السلام عليكم</strong> as-salaamu ʿalaykum (Peace be upon you)</td><td><strong>وعليكم السلام</strong> wa ʿalaykum as-salaam</td></tr><tr><td><strong>صباح الخير</strong> ṣabaaḥ al-khayr (Good morning)</td><td><strong>صباح النور</strong> ṣabaaḥ an-nuur</td></tr><tr><td><strong>مساء الخير</strong> masaa' al-khayr (Good evening)</td><td><strong>مساء النور</strong> masaa' an-nuur</td></tr><tr><td><strong>مرحبا</strong> marḥaban (Hello)</td><td><strong>أهلا</strong> ahlan / أهلا وسهلا (Welcome)</td></tr></tbody></table><h3>How are you?</h3><p><strong>كيف حالك؟</strong> (kayfa ḥaaluk? to a man / ḥaaluki? to a woman) – <em>بخير، الحمد لله.</em> (bikhayr, al-ḥamdu lillaah — Fine, thank God.)</p><h3>Thanks and goodbye</h3><p><strong>شكرا</strong> (shukran) – <strong>عفوا</strong> (ʿafwan, you're welcome) · <strong>مع السلامة</strong> (maʿa as-salaama, goodbye)</p>",
+              "examples": [
+                { "text": "السلام عليكم! — وعليكم السلام.", "translation": "Peace be upon you! — And upon you peace.", "note": "as-salaamu ʿalaykum — wa ʿalaykum as-salaam" },
+                { "text": "كيف حالك؟ — بخير، الحمد لله.", "translation": "How are you? — Fine, thank God.", "note": "kayfa ḥaaluk? — bikhayr, al-ḥamdu lillaah" },
+                { "text": "شكرا! — عفوا.", "translation": "Thank you! — You're welcome.", "note": "shukran — ʿafwan" }
+              ],
+              "vocabulary": [
+                { "word": "مرحبا", "meaning": "hello", "pronunciation": "marḥaban", "partOfSpeech": "interjection" },
+                { "word": "شكرا", "meaning": "thank you", "pronunciation": "shukran", "partOfSpeech": "interjection" },
+                { "word": "عفوا", "meaning": "you're welcome; excuse me", "pronunciation": "ʿafwan", "partOfSpeech": "interjection" },
+                { "word": "مع السلامة", "meaning": "goodbye", "pronunciation": "maʿa as-salaama", "partOfSpeech": "phrase" }
+              ],
+              "questions": [
+                { "type": "MultipleChoice", "skill": "Vocabulary", "stem": "Someone says \"صباح الخير\". You reply…", "options": [ { "text": "صباح النور", "correct": true }, { "text": "مساء النور" }, { "text": "مع السلامة" } ] },
+                { "type": "MatchPairs", "skill": "Vocabulary", "stem": "Match the Arabic with the English.", "pairs": { "مرحبا": "hello", "شكرا": "thank you", "مع السلامة": "goodbye", "عفوا": "you're welcome" } },
+                { "type": "FillBlank", "skill": "Vocabulary", "stem": "كيف ___ ؟ (How are you?)", "answers": [ "حالك" ] },
+                { "type": "Translate", "skill": "Reading", "stem": "Translate into English.", "prompt": "بخير، الحمد لله.", "answers": [ "Fine, thank God.", "Fine, praise God.", "I'm fine, thank God." ] },
+                { "type": "ListenChoose", "skill": "Listening", "stem": "Listen. What time of day is it?", "prompt": "مساء الخير", "options": [ { "text": "evening", "correct": true }, { "text": "morning" }, { "text": "night-time goodbye" } ] }
+              ]
+            },
+            {
+              "title": "I am…: sentences without \"to be\"",
+              "topic": "Grammar",
+              "objectives": "Use personal pronouns and make nominal sentences.",
+              "minutes": 20,
+              "bodyHtml": "<h2>Pronouns</h2><table><tbody><tr><td>أنا anaa</td><td>I</td></tr><tr><td>أنتَ anta</td><td>you (to a man)</td></tr><tr><td>أنتِ anti</td><td>you (to a woman)</td></tr><tr><td>هو huwa</td><td>he</td></tr><tr><td>هي hiya</td><td>she</td></tr><tr><td>نحن naḥnu</td><td>we</td></tr><tr><td>أنتم antum</td><td>you (plural)</td></tr><tr><td>هم hum</td><td>they</td></tr></tbody></table><h2>No \"am / is / are\"</h2><p>In the present, Arabic just puts two words together:</p><p><em><strong>أنا طالب.</strong></em> (anaa ṭaalib) = I [am a] student.<br><em><strong>هي مهندسة.</strong></em> (hiya muhandisa) = She [is an] engineer.<br><em><strong>البيت كبير.</strong></em> (al-bayt kabiir) = The house [is] big.</p><h3>Names and origin</h3><p><em>اسمي علي.</em> (ismii ʿalii — My name is Ali.) · <em>ما اسمك؟</em> (maa ismuk? — What's your name?)<br><em>أنا من باكستان.</em> (anaa min baakistaan — I'm from Pakistan.)</p>",
+              "examples": [
+                { "text": "أنا طالب.", "translation": "I am a student. (man)", "note": "anaa ṭaalib" },
+                { "text": "اسمي فاطمة. أنا من مصر.", "translation": "My name is Fatima. I'm from Egypt.", "note": "ismii faaṭima. anaa min miṣr." },
+                { "text": "ما اسمك؟", "translation": "What's your name?", "note": "maa ismuk? / maa ismuki?" }
+              ],
+              "vocabulary": [
+                { "word": "أنا", "meaning": "I", "pronunciation": "anaa", "partOfSpeech": "pronoun" },
+                { "word": "اسم", "meaning": "name", "pronunciation": "ism", "partOfSpeech": "noun (m)" },
+                { "word": "طالب", "meaning": "student (m)", "pronunciation": "ṭaalib", "partOfSpeech": "noun (m)" },
+                { "word": "من", "meaning": "from", "pronunciation": "min", "partOfSpeech": "preposition" }
+              ],
+              "questions": [
+                { "type": "MultipleChoice", "skill": "Grammar", "stem": "How do you say \"I am a teacher\" (man)?", "options": [ { "text": "أنا معلم.", "correct": true }, { "text": "أنا هو معلم." }, { "text": "معلم أنا هو." } ] },
+                { "type": "MultipleChoice", "skill": "Grammar", "stem": "\"you\" talking to a woman is…", "options": [ { "text": "أنتِ", "correct": true }, { "text": "أنتَ" }, { "text": "هي" } ] },
+                { "type": "FillBlank", "skill": "Grammar", "stem": "___ علي. (My name is Ali.)", "answers": [ "اسمي" ] },
+                { "type": "ReorderWords", "skill": "Grammar", "stem": "Put the words in order: \"I am from Pakistan.\"", "answers": [ "أنا من باكستان" ] },
+                { "type": "ListenChoose", "skill": "Listening", "stem": "Listen. Where is she from?", "prompt": "مرحبا، اسمي سارة وأنا من الأردن.", "options": [ { "text": "Jordan", "correct": true }, { "text": "Egypt" }, { "text": "Morocco" } ] }
+              ]
+            },
+            {
+              "title": "Masculine and feminine",
+              "topic": "Grammar",
+              "objectives": "Recognise feminine nouns with ة and make adjectives agree.",
+              "minutes": 20,
+              "bodyHtml": "<h2>Two genders</h2><p>Most feminine nouns end in <strong>ة</strong> (taa' marbuuṭa), pronounced \"a\" at the end of a word:</p><table><thead><tr><th>Masculine</th><th>Feminine</th></tr></thead><tbody><tr><td>طالب ṭaalib (student)</td><td>طالبة ṭaaliba</td></tr><tr><td>معلم muʿallim (teacher)</td><td>معلمة muʿallima</td></tr><tr><td>صديق ṣadiiq (friend)</td><td>صديقة ṣadiiqa</td></tr></tbody></table><p>Some feminine nouns have no ة: <em>أم</em> (mother), <em>بنت</em> (girl), and most country and city names: <em>مصر</em>.</p><h3>Adjectives follow the noun and agree</h3><p><em>ولد <strong>طويل</strong></em> (a tall boy) · <em>بنت <strong>طويلة</strong></em> (a tall girl)</p><p><em>هذا كتاب جديد.</em> (This is a new book.) · <em>هذه سيارة جديدة.</em> (This is a new car.)</p>",
+              "examples": [
+                { "text": "هي طالبة ذكية.", "translation": "She is a clever student.", "note": "hiya ṭaaliba dhakiyya" },
+                { "text": "هذا صديقي وهذه صديقتي.", "translation": "This is my (male) friend and this is my (female) friend.", "note": "haadhaa ṣadiiqii wa haadhihi ṣadiiqatii" }
+              ],
+              "vocabulary": [
+                { "word": "هذا / هذه", "meaning": "this (m / f)", "pronunciation": "haadhaa / haadhihi", "partOfSpeech": "pronoun" },
+                { "word": "جديد / جديدة", "meaning": "new (m / f)", "pronunciation": "jadiid / jadiida", "partOfSpeech": "adjective" },
+                { "word": "طويل / طويلة", "meaning": "tall, long (m / f)", "pronunciation": "ṭawiil / ṭawiila", "partOfSpeech": "adjective" },
+                { "word": "سيارة", "meaning": "car", "pronunciation": "sayyaara", "partOfSpeech": "noun (f)" }
+              ],
+              "questions": [
+                { "type": "MultipleChoice", "skill": "Grammar", "stem": "The feminine of معلم (teacher) is…", "options": [ { "text": "معلمة", "correct": true }, { "text": "معلمون" }, { "text": "المعلم" } ] },
+                { "type": "MultipleChoice", "skill": "Grammar", "stem": "سيارة ___ (a new car)", "options": [ { "text": "جديدة", "correct": true }, { "text": "جديد" } ] },
+                { "type": "MultipleChoice", "skill": "Grammar", "stem": "___ كتاب. (This is a book.)", "options": [ { "text": "هذا", "correct": true }, { "text": "هذه" } ] },
+                { "type": "Translate", "skill": "Reading", "stem": "Translate into English.", "prompt": "هي طالبة جديدة.", "answers": [ "She is a new student.", "She's a new student." ] },
+                { "ref": "ar-m1-speak-2", "type": "Speak", "skill": "Speaking", "points": 3, "stem": "Introduce yourself (ismii ʿalii, anaa ṭaalib, anaa min baakistaan):", "prompt": "اسمي علي، أنا طالب، أنا من باكستان." }
+              ]
+            },
+            {
+              "title": "Numbers 0-10",
+              "topic": "Vocabulary",
+              "objectives": "Count to ten and read Arabic-Indic digits.",
+              "minutes": 15,
+              "bodyHtml": "<h2>Counting</h2><table><thead><tr><th>Digit</th><th>Word</th><th>Say</th></tr></thead><tbody><tr><td>٠</td><td>صفر</td><td>ṣifr</td></tr><tr><td>١</td><td>واحد</td><td>waaḥid</td></tr><tr><td>٢</td><td>اثنان</td><td>ithnaan</td></tr><tr><td>٣</td><td>ثلاثة</td><td>thalaatha</td></tr><tr><td>٤</td><td>أربعة</td><td>arbaʿa</td></tr><tr><td>٥</td><td>خمسة</td><td>khamsa</td></tr><tr><td>٦</td><td>ستة</td><td>sitta</td></tr><tr><td>٧</td><td>سبعة</td><td>sabʿa</td></tr><tr><td>٨</td><td>ثمانية</td><td>thamaaniya</td></tr><tr><td>٩</td><td>تسعة</td><td>tisʿa</td></tr><tr><td>١٠</td><td>عشرة</td><td>ʿashara</td></tr></tbody></table><blockquote>The word <em>صفر</em> (ṣifr) gave English the words <em>zero</em> and <em>cipher</em>.</blockquote><p>Phone numbers are read digit by digit; numbers are written left to right: ٠٥٥ ١٢٣ ٤٥٦٧.</p>",
+              "examples": [
+                { "text": "عندي ثلاثة إخوة.", "translation": "I have three brothers.", "note": "ʿindii thalaathat ikhwa" },
+                { "text": "رقم الغرفة ٧.", "translation": "The room number is 7.", "note": "raqm al-ghurfa sabʿa" }
+              ],
+              "vocabulary": [
+                { "word": "واحد", "meaning": "one", "pronunciation": "waaḥid", "partOfSpeech": "number" },
+                { "word": "خمسة", "meaning": "five", "pronunciation": "khamsa", "partOfSpeech": "number" },
+                { "word": "عشرة", "meaning": "ten", "pronunciation": "ʿashara", "partOfSpeech": "number" },
+                { "word": "رقم", "meaning": "number", "pronunciation": "raqm", "partOfSpeech": "noun (m)" }
+              ],
+              "questions": [
+                { "type": "MatchPairs", "skill": "Vocabulary", "stem": "Match the digit to the word.", "pairs": { "٣": "ثلاثة", "٥": "خمسة", "٨": "ثمانية", "١٠": "عشرة" } },
+                { "type": "MultipleChoice", "skill": "Vocabulary", "stem": "Which digit is ٧?", "options": [ { "text": "7", "correct": true }, { "text": "8" }, { "text": "6" } ] },
+                { "type": "MultipleChoice", "skill": "Vocabulary", "stem": "\"أربعة\" is…", "options": [ { "text": "4", "correct": true }, { "text": "14" }, { "text": "40" } ] },
+                { "type": "ListenChoose", "skill": "Listening", "stem": "Which number do you hear?", "prompt": "تسعة", "options": [ { "text": "9", "correct": true }, { "text": "7" }, { "text": "2" } ] },
+                { "ref": "ar-m1-write-1", "type": "Writing", "skill": "Writing", "points": 5, "stem": "Write 4-5 short sentences in Arabic (Arabic script, or transliteration if you can't type Arabic yet): greet the reader, say your name (اسمي…), where you're from (أنا من…), your job or studies (أنا طالب / طالبة…), and say goodbye." }
+              ]
+            },
+            {
+              "title": "Fusha and dialects",
+              "topic": "Culture",
+              "objectives": "Understand the difference between Modern Standard Arabic and spoken dialects.",
+              "minutes": 10,
+              "isCore": false,
+              "bodyHtml": "<h2>One language, many voices</h2><p><strong>الفصحى</strong> (al-fuṣḥaa, Modern Standard Arabic) is used in writing, news, speeches and the Qur'an. It's understood across the 20+ Arab countries.</p><p>At home and on the street, people speak <strong>العامية</strong> (dialect). The big groups: Egyptian, Levantine (Syria, Lebanon, Jordan, Palestine), Gulf, Iraqi and Maghrebi (Morocco, Algeria, Tunisia).</p><table><thead><tr><th>English</th><th>Fuṣḥaa</th><th>Egyptian</th><th>Levantine</th></tr></thead><tbody><tr><td>How are you?</td><td>كيف حالك؟</td><td>إزيك؟ (izzayyak)</td><td>كيفك؟ (kiifak)</td></tr><tr><td>What?</td><td>ماذا؟</td><td>إيه؟ (eeh)</td><td>شو؟ (shuu)</td></tr></tbody></table>",
+              "examples": [ { "text": "أنا أتعلم الفصحى.", "translation": "I'm learning Modern Standard Arabic.", "note": "anaa ataʿallam al-fuṣḥaa" } ],
+              "vocabulary": [
+                { "word": "الفصحى", "meaning": "Modern Standard Arabic", "pronunciation": "al-fuṣḥaa", "partOfSpeech": "noun (f)" },
+                { "word": "لهجة", "meaning": "dialect", "pronunciation": "lahja", "partOfSpeech": "noun (f)" }
+              ],
+              "questions": [
+                { "type": "MultipleChoice", "skill": "Reading", "stem": "Where is Modern Standard Arabic mainly used?", "options": [ { "text": "news, books and formal speech", "correct": true }, { "text": "only in Egypt" }, { "text": "only at home" } ] },
+                { "type": "MultipleChoice", "skill": "Reading", "stem": "\"شو؟\" (What?) is typical of which dialect?", "options": [ { "text": "Levantine", "correct": true }, { "text": "Egyptian" }, { "text": "Modern Standard" } ] }
+              ]
+            }
+          ]
+        }
+      ],
+      "exams": [
+        {
+          "title": "Month 1 exam: The alphabet and first words",
+          "monthNo": 1,
+          "timeLimitMinutes": 30,
+          "instructions": "Answer every section. Speaking and writing answers are checked by a teacher (or AI when confident).",
+          "sections": [
+            { "title": "Vocabulary", "skill": "Vocabulary", "count": 6 },
+            { "title": "Grammar", "skill": "Grammar", "count": 4 },
+            { "title": "Reading", "skill": "Reading", "count": 4 },
+            { "title": "Listening", "skill": "Listening", "count": 4 },
+            { "title": "Speaking", "questions": [ "ar-m1-speak-1", "ar-m1-speak-2" ] },
+            { "title": "Writing", "questions": [ "ar-m1-write-1" ] }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,287 @@
+{
+  "format": "linguapath-seed",
+  "version": 1,
+  "description": "English Speaking (A2 → B2), month 2: Everyday situations; Opinions, agreeing and disagreeing; Month 2 exam.",
+
+  "language": { "isoCode": "en" },
+
+  "courses": [
+    {
+      "title": "English Speaking (A2 → B2)",
+      "description": "Build everyday spoken fluency: clear pronunciation, confident small talk, real-life situations, opinions, stories and short presentations.",
+      "startLevel": "A2",
+      "endLevel": "B2",
+      "sortOrder": 1,
+      "modules": [
+        {
+          "title": "Everyday situations",
+          "objective": "Handle shops, restaurants, phone calls and asking for help with confidence.",
+          "level": "B1",
+          "monthNo": 2,
+          "lectures": [
+            {
+              "title": "Shopping and asking about prices",
+              "topic": "Conversation",
+              "objectives": "Ask for items, sizes and prices, and pay.",
+              "minutes": 15,
+              "bodyHtml": "<h2>In a shop</h2><p>Shop assistants often start with <strong>\"Can I help you?\"</strong> You can say <em>\"I'm just looking, thanks\"</em> or ask for help.</p><h3>Useful questions</h3><ul><li>Excuse me, do you have this in a medium / in blue?</li><li>How much is this? / How much are these?</li><li>Can I try it on? Where are the changing rooms?</li><li>Is this on sale? / Is there a discount?</li></ul><h3>Paying</h3><table><thead><tr><th>Assistant</th><th>You</th></tr></thead><tbody><tr><td>Would you like a bag?</td><td>No, thanks. I've got one.</td></tr><tr><td>Cash or card?</td><td>Card, please. Can I pay contactless?</td></tr><tr><td>Do you need a receipt?</td><td>Yes, please.</td></tr></tbody></table><blockquote>Use <strong>this/that</strong> for one item and <strong>these/those</strong> for more than one: \"How much are these shoes?\"</blockquote>",
+              "examples": [
+                { "text": "Do you have this shirt in a medium?", "translation": "کیا آپ کے پاس یہ قمیض میڈیم سائز میں ہے؟" },
+                { "text": "How much are these shoes?", "translation": "یہ جوتے کتنے کے ہیں؟" },
+                { "text": "I'm just looking, thanks.", "translation": "میں بس دیکھ رہا ہوں، شکریہ۔" }
+              ],
+              "vocabulary": [
+                { "word": "try on", "meaning": "to put on clothes to see if they fit", "pronunciation": "try ON", "partOfSpeech": "phrasal verb" },
+                { "word": "receipt", "meaning": "a paper that shows what you paid", "pronunciation": "rih-SEET", "partOfSpeech": "noun" },
+                { "word": "discount", "meaning": "a lower price than usual", "pronunciation": "DIS-kownt", "partOfSpeech": "noun" },
+                { "word": "contactless", "meaning": "paying by touching a card or phone to a reader", "pronunciation": "KON-takt-les", "partOfSpeech": "adjective" }
+              ],
+              "questions": [
+                { "type": "FillBlank", "skill": "Grammar", "stem": "How much ___ these shoes?", "answers": [ "are" ] },
+                { "type": "MultipleChoice", "skill": "Vocabulary", "stem": "You want to see if a jacket fits. You ask:", "options": [ { "text": "Can I try it on?", "correct": true }, { "text": "Can I try it out?" }, { "text": "Can I put it off?" } ] },
+                { "type": "MatchPairs", "skill": "Vocabulary", "stem": "Match the question to the best answer.", "pairs": { "Can I help you?": "I'm just looking, thanks.", "Cash or card?": "Card, please.", "Would you like a bag?": "No, thanks. I've got one." } },
+                { "type": "ListenChoose", "skill": "Listening", "stem": "Listen. What size does the customer want?", "prompt": "Excuse me, do you have this jacket in a large?", "options": [ { "text": "large", "correct": true }, { "text": "medium" }, { "text": "small" } ] },
+                { "ref": "es-m2-speak-1", "type": "Speak", "skill": "Speaking", "points": 3, "stem": "Ask a shop assistant for help. Say:", "prompt": "Excuse me, do you have this in blue? And how much is it?" }
+              ]
+            },
+            {
+              "title": "Ordering food in a restaurant",
+              "topic": "Conversation",
+              "objectives": "Book a table, order food and drinks, ask about the menu and pay the bill.",
+              "minutes": 20,
+              "bodyHtml": "<h2>From the door to the bill</h2><ol><li><strong>Arriving:</strong> \"Hi, a table for two, please.\" / \"I have a booking under the name Khan.\"</li><li><strong>Ordering:</strong> \"Could I have the chicken curry, please?\" / \"I'll have the soup to start.\"</li><li><strong>Asking:</strong> \"What do you recommend?\" / \"Is this dish spicy?\" / \"Does it contain nuts?\"</li><li><strong>Problems:</strong> \"Excuse me, I ordered the fish, not the chicken.\"</li><li><strong>Paying:</strong> \"Could we have the bill, please?\" (UK) / \"Could we get the check?\" (US)</li></ol><h3>I'll have / I'd like / Could I have</h3><p>All three are polite. <strong>\"I want…\"</strong> is grammatically fine but can sound too direct to a waiter.</p><blockquote>In the UK and US it's common to leave a tip of about 10-15% if service isn't included.</blockquote>",
+              "examples": [
+                { "text": "A table for two, please.", "translation": "دو لوگوں کے لیے ایک میز، براہِ کرم۔" },
+                { "text": "Could I have the chicken curry, please?", "translation": "کیا مجھے چکن کری مل سکتی ہے؟" },
+                { "text": "Could we have the bill, please?", "translation": "کیا ہمیں بل مل سکتا ہے؟" }
+              ],
+              "vocabulary": [
+                { "word": "booking", "meaning": "a reservation made in advance", "pronunciation": "BUK-ing", "partOfSpeech": "noun" },
+                { "word": "recommend", "meaning": "to suggest something as good", "pronunciation": "rek-uh-MEND", "partOfSpeech": "verb" },
+                { "word": "the bill", "meaning": "the paper showing how much to pay in a restaurant", "pronunciation": "thuh BIL", "partOfSpeech": "noun" },
+                { "word": "tip", "meaning": "extra money for good service", "pronunciation": "tip", "partOfSpeech": "noun" }
+              ],
+              "questions": [
+                { "type": "MultipleChoice", "skill": "Vocabulary", "stem": "Which is the most natural way to order?", "options": [ { "text": "I'll have the soup, please.", "correct": true }, { "text": "Give soup." }, { "text": "I am wanting soup." } ] },
+                { "type": "FillBlank", "skill": "Grammar", "stem": "Could we ___ the bill, please?", "answers": [ "have", "get" ] },
+                { "type": "TrueFalse", "skill": "Reading", "stem": "In American English, the restaurant bill is often called \"the check\".", "answers": [ "True" ] },
+                { "type": "ListenChoose", "skill": "Listening", "stem": "Listen. What is the problem?", "prompt": "Excuse me, I ordered the fish, but this is chicken.", "options": [ { "text": "The wrong dish arrived.", "correct": true }, { "text": "The food is cold." }, { "text": "The bill is wrong." } ] },
+                { "type": "ReorderWords", "skill": "Grammar", "stem": "Put the words in order.", "answers": [ "What do you recommend for dessert" ] }
+              ]
+            },
+            {
+              "title": "Making phone calls",
+              "topic": "Conversation",
+              "objectives": "Start, manage and end a phone call; leave a message; ask someone to repeat.",
+              "minutes": 20,
+              "bodyHtml": "<h2>Phone English is different</h2><p>On the phone you can't see faces, so we use fixed phrases.</p><table><thead><tr><th>Purpose</th><th>Phrase</th></tr></thead><tbody><tr><td>Say who you are</td><td>Hello, <strong>this is</strong> Ahmed. (not \"I am Ahmed\")</td></tr><tr><td>Ask for someone</td><td>Could I speak to Ms Ali, please?</td></tr><tr><td>Ask them to wait</td><td>Hold on a moment. / I'll put you through.</td></tr><tr><td>Not clear</td><td>Sorry, the line is bad. Could you say that again?</td></tr><tr><td>Leave a message</td><td>Could you ask her to call me back?</td></tr><tr><td>End</td><td>Thanks for calling. Bye!</td></tr></tbody></table><h3>Spelling and numbers</h3><p>Spell names clearly: \"That's K-H-A-N.\" Say phone numbers in groups: <em>0300 – 123 – 4567</em>.</p><blockquote>\"Double\" is used for repeated digits in British English: 4-4 = \"double four\".</blockquote>",
+              "examples": [
+                { "text": "Hello, this is Ahmed from ABC Travel.", "translation": "ہیلو، میں اے بی سی ٹریول سے احمد بات کر رہا ہوں۔" },
+                { "text": "Could you ask her to call me back?", "translation": "کیا آپ اسے مجھے واپس کال کرنے کا کہہ سکتے ہیں؟" },
+                { "text": "Sorry, the line is bad. Could you say that again?", "translation": "معاف کیجیے، آواز صاف نہیں۔ کیا آپ دوبارہ کہہ سکتے ہیں؟" }
+              ],
+              "vocabulary": [
+                { "word": "hold on", "meaning": "wait for a short time", "pronunciation": "hohld ON", "partOfSpeech": "phrasal verb" },
+                { "word": "call back", "meaning": "to phone someone again later", "pronunciation": "kawl BAK", "partOfSpeech": "phrasal verb" },
+                { "word": "put through", "meaning": "to connect a caller to another person", "pronunciation": "put THROO", "partOfSpeech": "phrasal verb" }
+              ],
+              "questions": [
+                { "type": "MultipleChoice", "skill": "Grammar", "stem": "On the phone, how do you say who you are?", "options": [ { "text": "Hello, this is Sara.", "correct": true }, { "text": "Hello, I am Sara speaking you." }, { "text": "Hello, here Sara." } ] },
+                { "type": "MatchPairs", "skill": "Vocabulary", "stem": "Match the phrasal verb to its meaning.", "pairs": { "hold on": "wait", "call back": "phone again later", "put through": "connect a caller" } },
+                { "type": "FillBlank", "skill": "Vocabulary", "stem": "Could you ask him to call me ___?", "answers": [ "back" ] },
+                { "type": "ListenChoose", "skill": "Listening", "stem": "Listen. What is the phone number?", "prompt": "My number is oh three double four, five six seven, eight nine one two.", "options": [ { "text": "0344 567 8912", "correct": true }, { "text": "0304 567 8912" }, { "text": "0344 576 8912" } ] },
+                { "ref": "es-m2-speak-2", "type": "Speak", "skill": "Speaking", "points": 3, "stem": "Leave a phone message. Say:", "prompt": "Hello, this is Sara. Could you ask Mr Khan to call me back, please? Thank you." }
+              ]
+            },
+            {
+              "title": "Asking for directions and help",
+              "topic": "Conversation",
+              "objectives": "Ask strangers for directions and help, and understand the answers.",
+              "minutes": 15,
+              "bodyHtml": "<h2>Start politely</h2><p>Begin with <strong>\"Excuse me, sorry to bother you…\"</strong> and then ask an <strong>indirect question</strong>. Indirect questions are more polite and keep normal word order.</p><ul><li>Where is the station? → <strong>Could you tell me where the station is?</strong></li><li>Is there a pharmacy near here? → <strong>Do you know if there's a pharmacy near here?</strong></li></ul><h3>Understanding directions</h3><table><tbody><tr><td>Go straight on / along this road</td><td>Take the second left</td></tr><tr><td>Turn right at the traffic lights</td><td>It's opposite / next to / behind the bank</td></tr><tr><td>It's about five minutes' walk</td><td>You can't miss it</td></tr></tbody></table><blockquote>Check what you heard: \"So, second left and then it's opposite the bank?\"</blockquote>",
+              "examples": [
+                { "text": "Could you tell me where the station is?", "translation": "کیا آپ مجھے بتا سکتے ہیں کہ اسٹیشن کہاں ہے؟" },
+                { "text": "Take the second left and it's opposite the bank.", "translation": "دوسرا بائیں موڑ لیں اور یہ بینک کے سامنے ہے۔" },
+                { "text": "Sorry to bother you, but could you help me?", "translation": "تکلیف کے لیے معذرت، کیا آپ میری مدد کر سکتے ہیں؟" }
+              ],
+              "vocabulary": [
+                { "word": "opposite", "meaning": "on the other side, facing", "pronunciation": "OP-uh-zit", "partOfSpeech": "preposition" },
+                { "word": "traffic lights", "meaning": "red, yellow and green lights that control cars", "pronunciation": "TRAF-ik lyts", "partOfSpeech": "noun" },
+                { "word": "bother", "meaning": "to disturb or annoy someone", "pronunciation": "BOTH-er", "partOfSpeech": "verb" }
+              ],
+              "questions": [
+                { "type": "MultipleChoice", "skill": "Grammar", "stem": "Choose the correct indirect question.", "options": [ { "text": "Could you tell me where the museum is?", "correct": true }, { "text": "Could you tell me where is the museum?" }, { "text": "Could you tell me the museum where is?" } ] },
+                { "type": "ReorderWords", "skill": "Grammar", "stem": "Put the words in order.", "answers": [ "Do you know if there is a pharmacy near here" ] },
+                { "type": "FillBlank", "skill": "Vocabulary", "stem": "Turn right at the traffic ___.", "answers": [ "lights" ] },
+                { "type": "ListenChoose", "skill": "Listening", "stem": "Listen. Where is the post office?", "prompt": "Go straight on and take the first right. The post office is next to the supermarket.", "options": [ { "text": "next to the supermarket", "correct": true }, { "text": "opposite the supermarket" }, { "text": "behind the bank" } ] },
+                { "type": "Speak", "skill": "Speaking", "points": 3, "stem": "Ask for directions politely. Say:", "prompt": "Excuse me, sorry to bother you. Could you tell me where the station is?" }
+              ]
+            },
+            {
+              "title": "Complaining politely",
+              "topic": "Conversation",
+              "objectives": "Explain a problem and ask for a solution without sounding rude.",
+              "minutes": 10,
+              "isCore": false,
+              "bodyHtml": "<h2>Firm but polite</h2><p>A good complaint has three parts: <strong>soft start → clear problem → what you want</strong>.</p><ol><li><em>I'm sorry to say this, but…</em> / <em>I'm afraid there's a problem with…</em></li><li><em>The room is very noisy and the air conditioning doesn't work.</em></li><li><em>Would it be possible to change rooms?</em> / <em>Could I get a refund?</em></li></ol><blockquote>\"I'm afraid…\" in English doesn't mean fear here; it softens bad news.</blockquote>",
+              "examples": [
+                { "text": "I'm afraid there's a problem with my order.", "translation": "مجھے افسوس ہے کہ میرے آرڈر میں مسئلہ ہے۔" },
+                { "text": "Would it be possible to get a refund?", "translation": "کیا رقم واپس مل سکتی ہے؟" }
+              ],
+              "vocabulary": [
+                { "word": "refund", "meaning": "money given back to a customer", "pronunciation": "REE-fund", "partOfSpeech": "noun" },
+                { "word": "I'm afraid", "meaning": "a polite way to introduce bad news", "pronunciation": "aym uh-FRAYD", "partOfSpeech": "phrase" }
+              ],
+              "questions": [
+                { "type": "MultipleChoice", "skill": "Vocabulary", "stem": "Which complaint is the most polite?", "options": [ { "text": "I'm afraid the soup is cold. Could you warm it up?", "correct": true }, { "text": "This soup is cold. Bad restaurant." }, { "text": "Cold soup! Take it." } ] },
+                { "type": "TrueFalse", "skill": "Reading", "stem": "\"I'm afraid\" in a complaint means the speaker is scared.", "answers": [ "False" ] },
+                { "type": "FillBlank", "skill": "Grammar", "stem": "Would it be ___ to change rooms?", "answers": [ "possible" ] }
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Opinions, agreeing and disagreeing",
+          "objective": "Give opinions with reasons, agree and disagree politely, and use natural connected speech.",
+          "level": "B1",
+          "monthNo": 2,
+          "lectures": [
+            {
+              "title": "Giving your opinion",
+              "topic": "Conversation",
+              "objectives": "Give opinions with phrases of different strength and support them with reasons.",
+              "minutes": 15,
+              "bodyHtml": "<h2>Opinion phrases</h2><table><thead><tr><th>Neutral</th><th>Strong</th><th>Tentative</th></tr></thead><tbody><tr><td>I think… / In my opinion…</td><td>I'm convinced that… / I strongly believe…</td><td>I'm not sure, but… / It seems to me…</td></tr></tbody></table><h3>Always add a reason</h3><p>An opinion sounds stronger with <strong>because</strong>, <strong>for example</strong> or <strong>that's why</strong>:</p><p><em>I think working from home is better <strong>because</strong> you save time on travel. <strong>For example</strong>, I save two hours a day.</em></p><blockquote>Avoid \"According to me…\". Native speakers say \"In my opinion…\" or \"I think…\".</blockquote>",
+              "examples": [
+                { "text": "In my opinion, public transport should be free.", "translation": "میری رائے میں، پبلک ٹرانسپورٹ مفت ہونی چاہیے۔" },
+                { "text": "I strongly believe that children need more time outside.", "translation": "میرا پختہ یقین ہے کہ بچوں کو باہر زیادہ وقت چاہیے۔" },
+                { "text": "I'm not sure, but it seems to me the price is too high.", "translation": "مجھے یقین نہیں، لیکن مجھے لگتا ہے قیمت بہت زیادہ ہے۔" }
+              ],
+              "vocabulary": [
+                { "word": "convinced", "meaning": "completely sure", "pronunciation": "kun-VINST", "partOfSpeech": "adjective" },
+                { "word": "tentative", "meaning": "not certain; careful", "pronunciation": "TEN-tuh-tiv", "partOfSpeech": "adjective" },
+                { "word": "reason", "meaning": "why something is true or happens", "pronunciation": "REE-zun", "partOfSpeech": "noun" }
+              ],
+              "questions": [
+                { "type": "MultipleChoice", "skill": "Vocabulary", "stem": "Which phrase is NOT natural English?", "options": [ { "text": "According to me, …", "correct": true }, { "text": "In my opinion, …" }, { "text": "I think …" } ] },
+                { "type": "MultipleChoice", "skill": "Vocabulary", "stem": "Which phrase gives the STRONGEST opinion?", "options": [ { "text": "I'm convinced that…", "correct": true }, { "text": "It seems to me…" }, { "text": "I'm not sure, but…" } ] },
+                { "type": "FillBlank", "skill": "Grammar", "stem": "I think it's a good idea ___ it saves time.", "answers": [ "because", "as", "since" ] },
+                { "type": "ListenChoose", "skill": "Listening", "stem": "Listen. What is the speaker's opinion of working from home?", "prompt": "Personally, I think working from home is great because I save two hours of travel every day.", "options": [ { "text": "positive", "correct": true }, { "text": "negative" }, { "text": "not sure" } ] },
+                { "ref": "es-m2-write-1", "type": "Writing", "skill": "Writing", "points": 5, "stem": "Write 80-100 words: \"Is it better to live in a city or in the countryside?\" Give your opinion with two reasons and an example." }
+              ]
+            },
+            {
+              "title": "Agreeing and disagreeing politely",
+              "topic": "Conversation",
+              "objectives": "Agree and disagree without sounding rude, using softeners.",
+              "minutes": 15,
+              "bodyHtml": "<h2>Agreeing</h2><ul><li>Absolutely! / Exactly! / I couldn't agree more.</li><li>That's a good point. / I see what you mean.</li></ul><h2>Disagreeing politely</h2><p>A direct \"You're wrong\" or \"No\" can sound aggressive. Use a <strong>softener</strong> first:</p><ul><li>I see your point, <strong>but</strong>…</li><li>I'm not so sure about that.</li><li>That's true, <strong>but on the other hand</strong>…</li><li>I'm afraid I don't really agree.</li></ul><h3>Partly agreeing</h3><p><em>\"I agree up to a point, but…\"</em> shows you listened and still have a different view.</p><blockquote>\"I couldn't agree more\" = I agree completely. It sounds negative, but it's very positive!</blockquote>",
+              "examples": [
+                { "text": "I see your point, but I'm not so sure about that.", "translation": "میں آپ کی بات سمجھتا ہوں، لیکن مجھے اس پر اتنا یقین نہیں۔" },
+                { "text": "I couldn't agree more!", "translation": "میں پوری طرح متفق ہوں!" },
+                { "text": "I agree up to a point, but it's very expensive.", "translation": "میں ایک حد تک متفق ہوں، لیکن یہ بہت مہنگا ہے۔" }
+              ],
+              "vocabulary": [
+                { "word": "softener", "meaning": "words that make a statement less direct", "pronunciation": "SOF-en-er", "partOfSpeech": "noun" },
+                { "word": "on the other hand", "meaning": "used to introduce a different view", "pronunciation": "on thee UTH-er hand", "partOfSpeech": "phrase" },
+                { "word": "up to a point", "meaning": "partly, not completely", "pronunciation": "up tuh uh POYNT", "partOfSpeech": "phrase" }
+              ],
+              "questions": [
+                { "type": "MultipleChoice", "skill": "Vocabulary", "stem": "\"I couldn't agree more\" means:", "options": [ { "text": "I agree completely.", "correct": true }, { "text": "I don't agree." }, { "text": "I can't decide." } ] },
+                { "type": "MultipleChoice", "skill": "Vocabulary", "stem": "Which is the most polite way to disagree?", "options": [ { "text": "I see your point, but I'm not so sure.", "correct": true }, { "text": "You're wrong." }, { "text": "No. That's stupid." } ] },
+                { "type": "MatchPairs", "skill": "Vocabulary", "stem": "Match the phrase to its function.", "pairs": { "Exactly!": "agree", "I'm not so sure about that.": "disagree", "I agree up to a point.": "partly agree" } },
+                { "type": "ListenChoose", "skill": "Listening", "stem": "Listen. Does the speaker agree?", "prompt": "That's true, but on the other hand, it's very expensive for families.", "options": [ { "text": "partly", "correct": true }, { "text": "completely" }, { "text": "not at all" } ] },
+                { "type": "Speak", "skill": "Speaking", "points": 3, "stem": "Disagree politely. Say:", "prompt": "I see your point, but I'm not so sure about that. On the other hand, it saves a lot of time." }
+              ]
+            },
+            {
+              "title": "Asking for clarification",
+              "topic": "Conversation",
+              "objectives": "Check understanding and ask people to explain or repeat.",
+              "minutes": 15,
+              "bodyHtml": "<h2>It's fine not to understand</h2><p>Even native speakers ask for clarification. The skill is to ask <strong>quickly and politely</strong> so the conversation continues.</p><h3>Asking</h3><ul><li>Sorry, could you repeat that?</li><li>What do you mean by \"…\"?</li><li>Could you give me an example?</li><li>Sorry, I didn't catch that.</li></ul><h3>Checking</h3><ul><li>So, you mean that…?</li><li>Are you saying that…?</li><li>Let me check I've understood: …</li></ul><blockquote>\"Catch\" here means hear and understand: \"I didn't catch your name.\"</blockquote>",
+              "examples": [
+                { "text": "Sorry, I didn't catch your name.", "translation": "معاف کیجیے، میں آپ کا نام نہیں سن سکا۔" },
+                { "text": "What do you mean by \"flexible hours\"?", "translation": "\"لچکدار اوقات\" سے آپ کا کیا مطلب ہے؟" },
+                { "text": "So, you mean that we start at ten?", "translation": "تو آپ کا مطلب ہے کہ ہم دس بجے شروع کریں گے؟" }
+              ],
+              "vocabulary": [
+                { "word": "clarification", "meaning": "an explanation that makes something clear", "pronunciation": "klar-ih-fih-KAY-shun", "partOfSpeech": "noun" },
+                { "word": "catch", "meaning": "(here) to hear and understand", "pronunciation": "kach", "partOfSpeech": "verb" },
+                { "word": "rephrase", "meaning": "to say something again in different words", "pronunciation": "ree-FRAYZ", "partOfSpeech": "verb" }
+              ],
+              "questions": [
+                { "type": "MultipleChoice", "skill": "Vocabulary", "stem": "\"Sorry, I didn't catch that\" means:", "options": [ { "text": "I didn't hear or understand.", "correct": true }, { "text": "I dropped something." }, { "text": "I don't agree." } ] },
+                { "type": "FillBlank", "skill": "Vocabulary", "stem": "What do you ___ by \"flexible\"?", "answers": [ "mean" ] },
+                { "type": "ReorderWords", "skill": "Grammar", "stem": "Put the words in order.", "answers": [ "Could you give me an example" ] },
+                { "type": "TrueFalse", "skill": "Reading", "stem": "Asking for clarification is a sign of poor English and should be avoided.", "answers": [ "False" ] },
+                { "type": "Speak", "skill": "Speaking", "points": 3, "stem": "Check your understanding. Say:", "prompt": "Sorry, I didn't catch that. So, are you saying that the meeting is on Friday?" }
+              ]
+            },
+            {
+              "title": "Connected speech: linking words",
+              "topic": "Pronunciation",
+              "objectives": "Link words together like native speakers and understand fast speech.",
+              "minutes": 20,
+              "bodyHtml": "<h2>Words join together</h2><p>Native speakers don't pause between words. They <strong>link</strong> them, so \"an apple\" sounds like <em>a-napple</em>.</p><h3>Three common links</h3><table><thead><tr><th>Rule</th><th>Example</th><th>Sounds like</th></tr></thead><tbody><tr><td>Consonant → vowel</td><td>turn off, pick it up</td><td>tur-noff, pi-ki-tup</td></tr><tr><td>Same sound</td><td>bus stop, black cat</td><td>bu-stop (one s)</td></tr><tr><td>Added /j/ or /w/</td><td>I am, go out</td><td>I-y-am, go-w-out</td></tr></tbody></table><h3>Common reductions</h3><p><strong>going to</strong> → gonna, <strong>want to</strong> → wanna, <strong>did you</strong> → didja. You don't have to say them, but you must <strong>understand</strong> them.</p>",
+              "examples": [
+                { "text": "Can you turn off the light?", "translation": "کیا آپ بتی بند کر سکتے ہیں؟" },
+                { "text": "Pick it up, please.", "translation": "براہِ کرم اسے اٹھا لیں۔" },
+                { "text": "What are you going to do?", "translation": "آپ کیا کرنے جا رہے ہیں؟" }
+              ],
+              "vocabulary": [
+                { "word": "linking", "meaning": "joining the end of one word to the start of the next", "pronunciation": "LINK-ing", "partOfSpeech": "noun" },
+                { "word": "reduction", "meaning": "a shorter spoken form (gonna, wanna)", "pronunciation": "rih-DUK-shun", "partOfSpeech": "noun" },
+                { "word": "turn off", "meaning": "to stop a machine or light", "pronunciation": "turn OFF", "partOfSpeech": "phrasal verb" }
+              ],
+              "questions": [
+                { "type": "MultipleChoice", "skill": "Vocabulary", "stem": "In fast speech, \"going to\" often sounds like:", "options": [ { "text": "gonna", "correct": true }, { "text": "goto" }, { "text": "gointo" } ] },
+                { "type": "ListenChoose", "skill": "Listening", "stem": "Listen. What does the speaker ask?", "prompt": "Can you pick it up and turn off the light?", "options": [ { "text": "Pick it up and turn off the light.", "correct": true }, { "text": "Pick up the light." }, { "text": "Turn on the light." } ] },
+                { "type": "ListenChoose", "skill": "Listening", "stem": "Listen. What does the speaker want to do?", "prompt": "I want to go out tonight.", "options": [ { "text": "go out tonight", "correct": true }, { "text": "stay in tonight" }, { "text": "go out tomorrow" } ] },
+                { "type": "TrueFalse", "skill": "Reading", "stem": "In \"an apple\", the n links to the next word, so it sounds like \"a-napple\".", "answers": [ "True" ] },
+                { "type": "Speak", "skill": "Speaking", "points": 3, "stem": "Say this smoothly, linking the words.", "prompt": "Turn it off and pick it up." }
+              ]
+            },
+            {
+              "title": "Intonation in questions",
+              "topic": "Pronunciation",
+              "objectives": "Use rising and falling intonation to sound natural and friendly.",
+              "minutes": 10,
+              "isCore": false,
+              "bodyHtml": "<h2>Up or down?</h2><ul><li><strong>Yes/no questions</strong> usually go <strong>up</strong> at the end: Are you ready? ↗</li><li><strong>Wh- questions</strong> usually go <strong>down</strong>: Where do you live? ↘</li><li><strong>Question tags</strong>: down = you expect agreement (It's cold, isn't it? ↘); up = a real question (You're coming, aren't you? ↗).</li></ul><blockquote>A flat voice can sound bored or unfriendly in English. Let your voice move.</blockquote>",
+              "examples": [
+                { "text": "Are you ready?", "translation": "کیا آپ تیار ہیں؟" },
+                { "text": "Where do you live?", "translation": "آپ کہاں رہتے ہیں؟" }
+              ],
+              "vocabulary": [
+                { "word": "intonation", "meaning": "the rise and fall of the voice", "pronunciation": "in-tuh-NAY-shun", "partOfSpeech": "noun" },
+                { "word": "rising", "meaning": "going up", "pronunciation": "RY-zing", "partOfSpeech": "adjective" }
+              ],
+              "questions": [
+                { "type": "MultipleChoice", "skill": "Vocabulary", "stem": "\"Where do you work?\" usually has… intonation at the end.", "options": [ { "text": "falling", "correct": true }, { "text": "rising" } ] },
+                { "type": "TrueFalse", "skill": "Reading", "stem": "Yes/no questions usually rise at the end.", "answers": [ "True" ] },
+                { "type": "Speak", "skill": "Speaking", "points": 2, "stem": "Ask with rising intonation.", "prompt": "Are you coming to the party?" }
+              ]
+            }
+          ]
+        }
+      ],
+      "exams": [
+        {
+          "title": "Month 2 exam: Everyday situations and opinions",
+          "monthNo": 2,
+          "timeLimitMinutes": 35,
+          "instructions": "Answer every section. Speaking and writing answers are checked by a teacher (or AI when confident).",
+          "sections": [
+            { "title": "Vocabulary", "skill": "Vocabulary", "count": 5 },
+            { "title": "Grammar", "skill": "Grammar", "count": 4 },
+            { "title": "Listening", "skill": "Listening", "count": 5 },
+            { "title": "Reading", "skill": "Reading", "count": 3 },
+            { "title": "Speaking", "questions": [ "es-m2-speak-1", "es-m2-speak-2" ] },
+            { "title": "Writing", "questions": [ "es-m2-write-1" ] }
+          ]
+        }
+      ]
+    }
+  ]
+}

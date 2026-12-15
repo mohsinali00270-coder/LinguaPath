@@ -1,0 +1,291 @@
+{
+  "format": "linguapath-seed",
+  "version": 1,
+  "description": "French Essentials (A1 → A2), month 1: First steps; People and things; Month 1 exam.",
+
+  "language": { "isoCode": "fr", "name": "French", "nativeName": "Français", "ttsVoice": "fr-FR-DeniseNeural", "sttLocale": "fr-FR", "minLevel": "A1", "maxLevel": "C1" },
+
+  "courses": [
+    {
+      "title": "French Essentials (A1 → A2)",
+      "description": "Everyday French for beginners: greetings, people, daily routines, getting around town, talking about the past and making plans.",
+      "startLevel": "A1",
+      "endLevel": "A2",
+      "sortOrder": 1,
+      "modules": [
+        {
+          "title": "First steps",
+          "objective": "Pronounce French sounds, greet people, introduce yourself with être and count to 20.",
+          "level": "A1",
+          "monthNo": 1,
+          "lectures": [
+            {
+              "title": "French sounds and silent letters",
+              "topic": "Pronunciation",
+              "objectives": "Recognise silent letters, key vowel sounds and accents.",
+              "minutes": 15,
+              "bodyHtml": "<h2>Silent endings</h2><p>Most final consonants are <strong>silent</strong>: <em>peti<s>t</s>, gran<s>d</s>, vou<s>s</s>, Pari<s>s</s></em>. A final <strong>-e</strong> is also silent: <em>table, porte</em>. Exception: C, R, F, L are often pronounced (<em>avec, bonjour, neuf, sel</em>).</p><h3>Key sounds</h3><table><thead><tr><th>Spelling</th><th>Sound</th><th>Example</th></tr></thead><tbody><tr><td>ou</td><td>oo</td><td>vous, rouge</td></tr><tr><td>u</td><td>say \"ee\" with rounded lips</td><td>tu, rue</td></tr><tr><td>oi</td><td>wa</td><td>moi, trois</td></tr><tr><td>au / eau</td><td>o</td><td>beau, chaud</td></tr><tr><td>ai</td><td>e (in <em>bed</em>)</td><td>lait, j'ai</td></tr><tr><td>an / en, on, in</td><td>nasal vowels</td><td>enfant, bon, vin</td></tr><tr><td>ch</td><td>sh</td><td>chat</td></tr><tr><td>gn</td><td>ny (in <em>canyon</em>)</td><td>montagne</td></tr></tbody></table><h3>Accents</h3><p><strong>é</strong> = \"ay\" (café) · <strong>è / ê</strong> = \"eh\" (mère, fête) · <strong>ç</strong> = s (français)</p><p>The <strong>h</strong> is always silent: <em>hôtel</em> = \"o-TEL\".</p>",
+              "examples": [
+                { "text": "Le chat est petit.", "translation": "The cat is small." },
+                { "text": "Un café au lait, s'il vous plaît.", "translation": "A white coffee, please." },
+                { "text": "Il fait chaud.", "translation": "It's hot." }
+              ],
+              "vocabulary": [
+                { "word": "le chat", "meaning": "cat", "pronunciation": "luh SHA", "partOfSpeech": "noun (m)" },
+                { "word": "le café", "meaning": "coffee; café", "pronunciation": "luh ka-FAY", "partOfSpeech": "noun (m)" },
+                { "word": "trois", "meaning": "three", "pronunciation": "TRWA", "partOfSpeech": "number" },
+                { "word": "l'hôtel", "meaning": "hotel", "pronunciation": "lo-TEL", "partOfSpeech": "noun (m)" }
+              ],
+              "questions": [
+                { "type": "MultipleChoice", "skill": "Vocabulary", "stem": "How is \"oi\" pronounced in \"moi\"?", "options": [ { "text": "wa", "correct": true }, { "text": "oy" }, { "text": "oh-ee" } ] },
+                { "type": "TrueFalse", "skill": "Reading", "stem": "The \"t\" at the end of \"petit\" is pronounced.", "answers": [ "False" ] },
+                { "type": "MatchPairs", "skill": "Vocabulary", "stem": "Match the spelling to the sound.", "pairs": { "ou": "oo", "ch": "sh", "au": "o", "ç": "s" } },
+                { "type": "ListenChoose", "skill": "Listening", "stem": "Which word do you hear?", "prompt": "rouge", "options": [ { "text": "rouge", "correct": true }, { "text": "rue" }, { "text": "rage" } ] },
+                { "ref": "fr-m1-speak-1", "type": "Speak", "skill": "Speaking", "points": 3, "stem": "Read this aloud. Watch the silent letters.", "prompt": "Un café au lait, s'il vous plaît." }
+              ]
+            },
+            {
+              "title": "Greetings and introductions",
+              "topic": "Conversation",
+              "objectives": "Greet people, say your name and ask how someone is.",
+              "minutes": 15,
+              "bodyHtml": "<h2>Hello and goodbye</h2><table><tbody><tr><td><strong>Bonjour !</strong></td><td>Hello / Good morning (all day)</td></tr><tr><td><strong>Bonsoir !</strong></td><td>Good evening</td></tr><tr><td><strong>Salut !</strong></td><td>Hi / Bye (informal)</td></tr><tr><td><strong>Au revoir !</strong></td><td>Goodbye</td></tr><tr><td><strong>À bientôt !</strong></td><td>See you soon!</td></tr></tbody></table><h3>Names</h3><p><strong>Je m'appelle</strong> Sophie. – My name is Sophie.</p><p><strong>Comment vous appelez-vous ?</strong> (formal) / <strong>Tu t'appelles comment ?</strong> (informal)</p><p><strong>Enchanté(e) !</strong> – Nice to meet you!</p><h3>How are you?</h3><p><strong>Comment allez-vous ?</strong> (formal) / <strong>Ça va ?</strong> (informal)<br><em>Ça va bien, merci. Et toi ?</em> / <em>Très bien, merci. Et vous ?</em></p>",
+              "examples": [
+                { "text": "Bonjour ! Je m'appelle Sophie.", "translation": "Hello! My name is Sophie." },
+                { "text": "Ça va ? – Ça va bien, merci. Et toi ?", "translation": "How's it going? – Fine, thanks. And you?" },
+                { "text": "Enchanté ! Au revoir !", "translation": "Nice to meet you! Goodbye!" }
+              ],
+              "vocabulary": [
+                { "word": "bonjour", "meaning": "hello, good morning", "pronunciation": "bohn-ZHOOR", "partOfSpeech": "interjection" },
+                { "word": "merci", "meaning": "thank you", "pronunciation": "mair-SEE", "partOfSpeech": "interjection" },
+                { "word": "s'il vous plaît", "meaning": "please (formal)", "pronunciation": "seel voo PLEH", "partOfSpeech": "phrase" },
+                { "word": "au revoir", "meaning": "goodbye", "pronunciation": "o ruh-VWAR", "partOfSpeech": "phrase" }
+              ],
+              "questions": [
+                { "type": "MatchPairs", "skill": "Vocabulary", "stem": "Match the French with the English.", "pairs": { "Salut": "hi", "Merci": "thank you", "Au revoir": "goodbye", "Enchanté": "nice to meet you" } },
+                { "type": "MultipleChoice", "skill": "Vocabulary", "stem": "It's 8 p.m. and you meet a neighbour. You say…", "options": [ { "text": "Bonsoir !", "correct": true }, { "text": "Bonjour !" }, { "text": "Bonne nuit !" } ] },
+                { "type": "FillBlank", "skill": "Grammar", "stem": "Je m'___ Pierre.", "answers": [ "appelle" ] },
+                { "type": "Translate", "skill": "Reading", "stem": "Translate into English.", "prompt": "Comment vous appelez-vous ?", "answers": [ "What is your name?", "What's your name?" ] },
+                { "type": "ListenChoose", "skill": "Listening", "stem": "Listen. What is the person's name?", "prompt": "Salut ! Je m'appelle Lucas.", "options": [ { "text": "Lucas", "correct": true }, { "text": "Louis" }, { "text": "Luc" } ] }
+              ]
+            },
+            {
+              "title": "Être: I am, you are",
+              "topic": "Grammar",
+              "objectives": "Conjugate être and use it for nationality, jobs and descriptions.",
+              "minutes": 20,
+              "bodyHtml": "<h2>The verb <em>être</em> (to be)</h2><table><tbody><tr><td>je <strong>suis</strong></td><td>I am</td></tr><tr><td>tu <strong>es</strong></td><td>you are (informal)</td></tr><tr><td>il / elle / on <strong>est</strong></td><td>he / she / we (informal) is</td></tr><tr><td>nous <strong>sommes</strong></td><td>we are</td></tr><tr><td>vous <strong>êtes</strong></td><td>you are (formal / plural)</td></tr><tr><td>ils / elles <strong>sont</strong></td><td>they are</td></tr></tbody></table><h3>Nationality and jobs: no article</h3><p><em>Je suis professeur.</em> (I'm a teacher.) · <em>Elle est française.</em></p><h3>Masculine and feminine</h3><p>Add <strong>-e</strong> for a woman: <em>il est français → elle est français<strong>e</strong></em>, <em>étudiant → étudiant<strong>e</strong></em>. Then the final consonant is pronounced!</p><h3>Negative: ne … pas</h3><p><em>Je <strong>ne</strong> suis <strong>pas</strong> anglais.</em> Before a vowel, <em>ne</em> → <strong>n'</strong>: <em>Il <strong>n'</strong>est <strong>pas</strong> là.</em></p>",
+              "examples": [
+                { "text": "Je suis pakistanais.", "translation": "I am Pakistani. (man)" },
+                { "text": "Elle est étudiante.", "translation": "She is a student." },
+                { "text": "Nous ne sommes pas français.", "translation": "We are not French." }
+              ],
+              "vocabulary": [
+                { "word": "être", "meaning": "to be", "pronunciation": "ETR", "partOfSpeech": "verb" },
+                { "word": "étudiant / étudiante", "meaning": "student (m / f)", "pronunciation": "ay-tew-DYAHN / ay-tew-DYAHNT", "partOfSpeech": "noun" },
+                { "word": "le professeur", "meaning": "teacher", "pronunciation": "pro-feh-SUR", "partOfSpeech": "noun" },
+                { "word": "français / française", "meaning": "French (m / f)", "pronunciation": "frahn-SEH / frahn-SEZ", "partOfSpeech": "adjective" }
+              ],
+              "questions": [
+                { "type": "MultipleChoice", "skill": "Grammar", "stem": "Nous ___ amis.", "options": [ { "text": "sommes", "correct": true }, { "text": "êtes" }, { "text": "sont" } ] },
+                { "type": "FillBlank", "skill": "Grammar", "stem": "Vous ___ français ? (être)", "answers": [ "êtes" ] },
+                { "type": "MultipleChoice", "skill": "Grammar", "stem": "Marie est ___.", "options": [ { "text": "française", "correct": true }, { "text": "français" }, { "text": "françaises" } ] },
+                { "type": "ReorderWords", "skill": "Grammar", "stem": "Put the words in order: \"I am not a student.\"", "answers": [ "Je ne suis pas étudiant" ] },
+                { "type": "ListenChoose", "skill": "Listening", "stem": "Listen. What is his job?", "prompt": "Bonjour, je m'appelle Marc et je suis médecin.", "options": [ { "text": "doctor", "correct": true }, { "text": "teacher" }, { "text": "student" } ] }
+              ]
+            },
+            {
+              "title": "Numbers 0-20",
+              "topic": "Vocabulary",
+              "objectives": "Count to 20 and give your age with avoir.",
+              "minutes": 15,
+              "bodyHtml": "<h2>Counting</h2><p>0 zéro, 1 un, 2 deux, 3 trois, 4 quatre, 5 cinq, 6 six, 7 sept, 8 huit, 9 neuf, 10 dix</p><p>11 onze, 12 douze, 13 treize, 14 quatorze, 15 quinze, 16 seize, 17 dix-sept, 18 dix-huit, 19 dix-neuf, 20 vingt</p><h3>Age uses <em>avoir</em> (to have)</h3><p>In French you <em>have</em> years: <strong>J'ai</strong> vingt <strong>ans</strong>. (I'm 20.)</p><p><em>Tu as quel âge ?</em> / <em>Quel âge avez-vous ?</em> (How old are you?)</p><blockquote>Never say <em>Je suis 20</em>. Always: <em>J'ai 20 ans.</em></blockquote>",
+              "examples": [
+                { "text": "J'ai dix-neuf ans.", "translation": "I'm nineteen." },
+                { "text": "Tu as quel âge ?", "translation": "How old are you?" },
+                { "text": "Il y a douze étudiants.", "translation": "There are twelve students." }
+              ],
+              "vocabulary": [
+                { "word": "un", "meaning": "one", "pronunciation": "UH(n)", "partOfSpeech": "number" },
+                { "word": "cinq", "meaning": "five", "pronunciation": "SANK", "partOfSpeech": "number" },
+                { "word": "dix", "meaning": "ten", "pronunciation": "DEES", "partOfSpeech": "number" },
+                { "word": "un an", "meaning": "a year (of age)", "pronunciation": "uh-NAHN", "partOfSpeech": "noun (m)" }
+              ],
+              "questions": [
+                { "type": "MatchPairs", "skill": "Vocabulary", "stem": "Match the numbers.", "pairs": { "quatre": "4", "huit": "8", "quinze": "15", "vingt": "20" } },
+                { "type": "MultipleChoice", "skill": "Grammar", "stem": "How do you say \"I'm 20\"?", "options": [ { "text": "J'ai vingt ans.", "correct": true }, { "text": "Je suis vingt ans." }, { "text": "Je suis vingt." } ] },
+                { "type": "FillBlank", "skill": "Vocabulary", "stem": "dix + six = ___ (write the word)", "answers": [ "seize" ] },
+                { "type": "ListenChoose", "skill": "Listening", "stem": "Which number do you hear?", "prompt": "treize", "options": [ { "text": "13", "correct": true }, { "text": "3" }, { "text": "30" } ] },
+                { "ref": "fr-m1-speak-2", "type": "Speak", "skill": "Speaking", "points": 3, "stem": "Introduce yourself. Say:", "prompt": "Bonjour, je m'appelle Ali et j'ai vingt ans." }
+              ]
+            },
+            {
+              "title": "Tu or vous?",
+              "topic": "Culture",
+              "objectives": "Know when to use informal tu and formal vous.",
+              "minutes": 10,
+              "isCore": false,
+              "bodyHtml": "<h2>Two kinds of \"you\"</h2><ul><li><strong>tu</strong>: friends, family, children, classmates, pets.</li><li><strong>vous</strong>: strangers, older people, shop staff, colleagues you don't know well, and <em>any group</em>.</li></ul><p>If unsure, use <em>vous</em>. Someone may invite you: <em>\"On peut se tutoyer ?\"</em> (Shall we use tu?)</p><blockquote>Always say <em>Bonjour, madame / monsieur</em> when entering a small shop.</blockquote>",
+              "examples": [
+                { "text": "On peut se tutoyer ?", "translation": "Shall we use \"tu\" with each other?" },
+                { "text": "Excusez-moi, vous savez où est la gare ?", "translation": "Excuse me, do you know where the station is?" }
+              ],
+              "vocabulary": [
+                { "word": "tu", "meaning": "you (informal, one person)", "pronunciation": "tew", "partOfSpeech": "pronoun" },
+                { "word": "vous", "meaning": "you (formal or plural)", "pronunciation": "voo", "partOfSpeech": "pronoun" }
+              ],
+              "questions": [
+                { "type": "MultipleChoice", "skill": "Reading", "stem": "You speak to the baker you don't know. You use…", "options": [ { "text": "vous", "correct": true }, { "text": "tu" } ] },
+                { "type": "MultipleChoice", "skill": "Reading", "stem": "You speak to your little brother. You use…", "options": [ { "text": "tu", "correct": true }, { "text": "vous" } ] }
+              ]
+            }
+          ]
+        },
+        {
+          "title": "People and things",
+          "objective": "Use articles and gender, talk about family, use avoir and describe people and things.",
+          "level": "A1",
+          "monthNo": 1,
+          "lectures": [
+            {
+              "title": "Nouns and articles: le, la, les, un, une",
+              "topic": "Grammar",
+              "objectives": "Use definite and indefinite articles with masculine, feminine and plural nouns.",
+              "minutes": 20,
+              "bodyHtml": "<h2>Two genders</h2><table><thead><tr><th></th><th>Masculine</th><th>Feminine</th><th>Plural</th></tr></thead><tbody><tr><td>the</td><td><strong>le</strong> livre</td><td><strong>la</strong> table</td><td><strong>les</strong> livres</td></tr><tr><td>a / some</td><td><strong>un</strong> livre</td><td><strong>une</strong> table</td><td><strong>des</strong> livres</td></tr></tbody></table><p>Before a vowel or silent h, <em>le</em> and <em>la</em> become <strong>l'</strong>: <em>l'ami, l'école, l'hôtel</em>.</p><h3>Plurals</h3><p>Add <strong>-s</strong> (silent!): <em>le livre → les livres</em>. You hear the plural in the article: <em>le / les</em>.</p><h3>Hints for gender</h3><p>Often feminine: <em>-tion, -té, -ette, -ure</em> (la nation, la liberté). Often masculine: <em>-ment, -age, -eau</em> (le moment, le fromage, le gâteau). But learn each noun with its article!</p><p><strong>Il y a</strong> = there is / there are: <em>Il y a un chat dans le jardin.</em></p>",
+              "examples": [
+                { "text": "C'est un livre. Le livre est intéressant.", "translation": "It's a book. The book is interesting." },
+                { "text": "Il y a des pommes sur la table.", "translation": "There are some apples on the table." },
+                { "text": "L'école est grande.", "translation": "The school is big." }
+              ],
+              "vocabulary": [
+                { "word": "le livre", "meaning": "book", "pronunciation": "luh LEEVR", "partOfSpeech": "noun (m)" },
+                { "word": "la table", "meaning": "table", "pronunciation": "la TABL", "partOfSpeech": "noun (f)" },
+                { "word": "l'école", "meaning": "school", "pronunciation": "lay-KOL", "partOfSpeech": "noun (f)" },
+                { "word": "il y a", "meaning": "there is / there are", "pronunciation": "eel-ya", "partOfSpeech": "phrase" }
+              ],
+              "questions": [
+                { "type": "MultipleChoice", "skill": "Grammar", "stem": "___ voiture est rouge. (feminine)", "options": [ { "text": "La", "correct": true }, { "text": "Le" }, { "text": "Les" } ] },
+                { "type": "MultipleChoice", "skill": "Grammar", "stem": "C'est ___ hôtel.", "options": [ { "text": "un", "correct": true }, { "text": "une" }, { "text": "des" } ] },
+                { "type": "FillBlank", "skill": "Grammar", "stem": "___ ami de Paul arrive. (the, before a vowel)", "answers": [ "L'" ] },
+                { "type": "MultipleChoice", "skill": "Grammar", "stem": "Plural of \"le gâteau\"?", "options": [ { "text": "les gâteaux", "correct": true }, { "text": "les gâteaus" }, { "text": "le gâteaux" } ] },
+                { "type": "Translate", "skill": "Reading", "stem": "Translate into English.", "prompt": "Il y a un chat dans le jardin.", "answers": [ "There is a cat in the garden.", "There's a cat in the garden." ] }
+              ]
+            },
+            {
+              "title": "My family: mon, ma, mes",
+              "topic": "Vocabulary",
+              "objectives": "Name family members and use possessive adjectives.",
+              "minutes": 15,
+              "bodyHtml": "<h2>La famille</h2><table><tbody><tr><td>la mère</td><td>mother</td><td>le père</td><td>father</td></tr><tr><td>la sœur</td><td>sister</td><td>le frère</td><td>brother</td></tr><tr><td>la fille</td><td>daughter</td><td>le fils</td><td>son</td></tr><tr><td>la grand-mère</td><td>grandmother</td><td>le grand-père</td><td>grandfather</td></tr></tbody></table><p>Also: <strong>les parents</strong> (parents), <strong>les enfants</strong> (children), <strong>le mari / la femme</strong> (husband / wife).</p><h3>Possessives agree with the noun, not the owner</h3><table><thead><tr><th></th><th>masc.</th><th>fem.</th><th>plural</th></tr></thead><tbody><tr><td>my</td><td>mon</td><td>ma</td><td>mes</td></tr><tr><td>your (tu)</td><td>ton</td><td>ta</td><td>tes</td></tr><tr><td>his / her</td><td>son</td><td>sa</td><td>ses</td></tr><tr><td>our / your (vous) / their</td><td colspan=\"2\">notre / votre / leur</td><td>nos / vos / leurs</td></tr></tbody></table><p><em>Sa mère</em> = his mother <em>or</em> her mother. Before a vowel, use <em>mon</em> even for feminine: <strong>mon amie</strong>.</p>",
+              "examples": [
+                { "text": "Ma sœur s'appelle Léa.", "translation": "My sister's name is Léa." },
+                { "text": "Mes parents habitent à Lyon.", "translation": "My parents live in Lyon." },
+                { "text": "Paul aime sa mère.", "translation": "Paul loves his mother." }
+              ],
+              "vocabulary": [
+                { "word": "la famille", "meaning": "family", "pronunciation": "fa-MEE-y", "partOfSpeech": "noun (f)" },
+                { "word": "le frère", "meaning": "brother", "pronunciation": "FRAIR", "partOfSpeech": "noun (m)" },
+                { "word": "la sœur", "meaning": "sister", "pronunciation": "SUR", "partOfSpeech": "noun (f)" },
+                { "word": "les parents", "meaning": "parents; relatives", "pronunciation": "lay pa-RAHN", "partOfSpeech": "noun (pl)" }
+              ],
+              "questions": [
+                { "type": "MultipleChoice", "skill": "Grammar", "stem": "C'est ___ frère.", "options": [ { "text": "mon", "correct": true }, { "text": "ma" }, { "text": "mes" } ] },
+                { "type": "MultipleChoice", "skill": "Grammar", "stem": "Voici ___ parents.", "options": [ { "text": "mes", "correct": true }, { "text": "mon" }, { "text": "ma" } ] },
+                { "type": "MultipleChoice", "skill": "Grammar", "stem": "C'est ___ amie Claire. (my)", "options": [ { "text": "mon", "correct": true }, { "text": "ma" } ], "explanation": "Before a vowel, mon is used even with feminine nouns." },
+                { "type": "MatchPairs", "skill": "Vocabulary", "stem": "Match the family words.", "pairs": { "le fils": "son", "la fille": "daughter", "le grand-père": "grandfather", "la femme": "wife" } },
+                { "ref": "fr-m1-write-1", "type": "Writing", "skill": "Writing", "points": 5, "stem": "Write 4-5 sentences in French about yourself and your family: your name, age, nationality, and two or three family members (Ma mère s'appelle…, Mon frère est…)." }
+              ]
+            },
+            {
+              "title": "Avoir: to have",
+              "topic": "Grammar",
+              "objectives": "Conjugate avoir and say what you have and don't have.",
+              "minutes": 20,
+              "bodyHtml": "<h2>The verb <em>avoir</em></h2><table><tbody><tr><td>j'<strong>ai</strong></td><td>nous <strong>avons</strong></td></tr><tr><td>tu <strong>as</strong></td><td>vous <strong>avez</strong></td></tr><tr><td>il / elle <strong>a</strong></td><td>ils / elles <strong>ont</strong></td></tr></tbody></table><p><em>J'ai une voiture. Nous avons deux enfants.</em></p><h3>Negative: un / une / des → de</h3><p>After a negative, <em>un, une, des</em> become <strong>de</strong> (<strong>d'</strong> before a vowel):</p><p><em>J'ai <strong>un</strong> chien. → Je n'ai pas <strong>de</strong> chien.</em><br><em>Il a <strong>des</strong> amis. → Il n'a pas <strong>d'</strong>amis.</em></p><h3>Expressions with avoir</h3><p>avoir faim (to be hungry), avoir soif (thirsty), avoir froid / chaud (cold / hot), avoir… ans (to be … years old)</p>",
+              "examples": [
+                { "text": "J'ai un chien et deux chats.", "translation": "I have a dog and two cats." },
+                { "text": "Je n'ai pas de voiture.", "translation": "I don't have a car." },
+                { "text": "Tu as faim ?", "translation": "Are you hungry?" }
+              ],
+              "vocabulary": [
+                { "word": "avoir", "meaning": "to have", "pronunciation": "a-VWAR", "partOfSpeech": "verb" },
+                { "word": "le chien", "meaning": "dog", "pronunciation": "SHYAN", "partOfSpeech": "noun (m)" },
+                { "word": "la voiture", "meaning": "car", "pronunciation": "vwa-TEWR", "partOfSpeech": "noun (f)" },
+                { "word": "avoir faim", "meaning": "to be hungry", "pronunciation": "a-VWAR FAN", "partOfSpeech": "phrase" }
+              ],
+              "questions": [
+                { "type": "MultipleChoice", "skill": "Grammar", "stem": "Ils ___ une grande maison.", "options": [ { "text": "ont", "correct": true }, { "text": "sont" }, { "text": "avons" } ] },
+                { "type": "FillBlank", "skill": "Grammar", "stem": "Nous ___ deux enfants. (avoir)", "answers": [ "avons" ] },
+                { "type": "MultipleChoice", "skill": "Grammar", "stem": "Je n'ai pas ___ voiture.", "options": [ { "text": "de", "correct": true }, { "text": "une" }, { "text": "la" } ] },
+                { "type": "Translate", "skill": "Reading", "stem": "Translate into English.", "prompt": "J'ai soif.", "answers": [ "I am thirsty.", "I'm thirsty." ] },
+                { "type": "ListenChoose", "skill": "Listening", "stem": "Listen. What pets does she have?", "prompt": "J'ai un chien, mais je n'ai pas de chat.", "options": [ { "text": "a dog only", "correct": true }, { "text": "a cat only" }, { "text": "a dog and a cat" } ] }
+              ]
+            },
+            {
+              "title": "Describing people and things",
+              "topic": "Grammar",
+              "objectives": "Use adjectives with agreement and correct position.",
+              "minutes": 20,
+              "bodyHtml": "<h2>Adjectives agree</h2><p>Add <strong>-e</strong> for feminine and <strong>-s</strong> for plural: <em>un livre vert, une robe vert<strong>e</strong>, des livres vert<strong>s</strong></em>.</p><p>Adjectives already ending in -e don't change: <em>un homme / une femme jeune</em>.</p><h3>Irregular feminines</h3><p>beau → <strong>belle</strong> · nouveau → <strong>nouvelle</strong> · vieux → <strong>vieille</strong> · blanc → <strong>blanche</strong> · gentil → <strong>gentille</strong></p><h3>Position: usually after the noun</h3><p><em>une voiture <strong>rouge</strong>, un film <strong>intéressant</strong></em></p><p>But short common adjectives go <strong>before</strong> (BAGS: Beauty, Age, Goodness, Size): <em>un <strong>petit</strong> appartement, une <strong>belle</strong> ville, un <strong>bon</strong> restaurant</em>.</p><h3>Colours</h3><p>rouge, bleu, vert, jaune, noir, blanc, gris</p>",
+              "examples": [
+                { "text": "J'ai une petite voiture rouge.", "translation": "I have a small red car." },
+                { "text": "Paris est une belle ville.", "translation": "Paris is a beautiful city." },
+                { "text": "Mon frère est grand et sympa.", "translation": "My brother is tall and nice." }
+              ],
+              "vocabulary": [
+                { "word": "grand / grande", "meaning": "big, tall", "pronunciation": "GRAHN / GRAHND", "partOfSpeech": "adjective" },
+                { "word": "petit / petite", "meaning": "small", "pronunciation": "puh-TEE / puh-TEET", "partOfSpeech": "adjective" },
+                { "word": "beau / belle", "meaning": "beautiful, handsome", "pronunciation": "BO / BEL", "partOfSpeech": "adjective" },
+                { "word": "sympa", "meaning": "nice, friendly", "pronunciation": "san-PA", "partOfSpeech": "adjective" }
+              ],
+              "questions": [
+                { "type": "MultipleChoice", "skill": "Grammar", "stem": "une robe ___", "options": [ { "text": "verte", "correct": true }, { "text": "vert" }, { "text": "verts" } ] },
+                { "type": "MultipleChoice", "skill": "Grammar", "stem": "Choose the correct order.", "options": [ { "text": "un petit appartement", "correct": true }, { "text": "un appartement petit" } ] },
+                { "type": "FillBlank", "skill": "Grammar", "stem": "C'est une ___ ville. (beau)", "answers": [ "belle" ] },
+                { "type": "Translate", "skill": "Reading", "stem": "Translate into English.", "prompt": "une voiture noire", "answers": [ "a black car" ] },
+                { "type": "ListenChoose", "skill": "Listening", "stem": "Listen. What colour is the car?", "prompt": "Ma voiture est petite et bleue.", "options": [ { "text": "blue", "correct": true }, { "text": "black" }, { "text": "white" } ] }
+              ]
+            },
+            {
+              "title": "Countries and languages",
+              "topic": "Vocabulary",
+              "objectives": "Say where you're from and which languages you speak.",
+              "minutes": 10,
+              "isCore": false,
+              "bodyHtml": "<h2>D'où viens-tu ?</h2><p><em>Je viens <strong>du</strong> Pakistan / <strong>de</strong> France / <strong>des</strong> États-Unis.</em></p><p>Living in a country: <strong>en</strong> + feminine (en France, en Italie), <strong>au</strong> + masculine (au Canada, au Maroc), <strong>à</strong> + city (à Paris).</p><p>Languages are masculine and lower case: <em>Je parle anglais, ourdou et un peu français.</em></p>",
+              "examples": [
+                { "text": "Je viens du Pakistan, mais j'habite en France.", "translation": "I come from Pakistan, but I live in France." },
+                { "text": "Tu parles anglais ?", "translation": "Do you speak English?" }
+              ],
+              "vocabulary": [
+                { "word": "parler", "meaning": "to speak", "pronunciation": "par-LAY", "partOfSpeech": "verb" },
+                { "word": "le pays", "meaning": "country", "pronunciation": "pay-EE", "partOfSpeech": "noun (m)" }
+              ],
+              "questions": [
+                { "type": "MultipleChoice", "skill": "Grammar", "stem": "J'habite ___ Canada.", "options": [ { "text": "au", "correct": true }, { "text": "en" }, { "text": "à" } ] },
+                { "type": "MultipleChoice", "skill": "Grammar", "stem": "Elle habite ___ Paris.", "options": [ { "text": "à", "correct": true }, { "text": "en" }, { "text": "au" } ] }
+              ]
+            }
+          ]
+        }
+      ],
+      "exams": [
+        {
+          "title": "Month 1 exam: First steps",
+          "monthNo": 1,
+          "timeLimitMinutes": 30,
+          "instructions": "Answer every section. Speaking and writing answers are checked by a teacher (or AI when confident).",
+          "sections": [
+            { "title": "Vocabulary", "skill": "Vocabulary", "count": 5 },
+            { "title": "Grammar", "skill": "Grammar", "count": 7 },
+            { "title": "Reading", "skill": "Reading", "count": 3 },
+            { "title": "Listening", "skill": "Listening", "count": 4 },
+            { "title": "Speaking", "questions": [ "fr-m1-speak-1", "fr-m1-speak-2" ] },
+            { "title": "Writing", "questions": [ "fr-m1-write-1" ] }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,286 @@
+{
+  "format": "linguapath-seed",
+  "version": 1,
+  "description": "English Speaking (A2 → B2), month 3: Storytelling and past experiences; Discussions and presentations; Month 3 exam.",
+
+  "language": { "isoCode": "en" },
+
+  "courses": [
+    {
+      "title": "English Speaking (A2 → B2)",
+      "description": "Build everyday spoken fluency: clear pronunciation, confident small talk, real-life situations, opinions, stories and short presentations.",
+      "startLevel": "A2",
+      "endLevel": "B2",
+      "sortOrder": 1,
+      "modules": [
+        {
+          "title": "Storytelling and past experiences",
+          "objective": "Tell interesting stories about past events with the right tenses, sequencing words and reactions.",
+          "level": "B2",
+          "monthNo": 3,
+          "lectures": [
+            {
+              "title": "Past simple and past continuous in stories",
+              "topic": "Grammar",
+              "objectives": "Use the past continuous for background and the past simple for main events.",
+              "minutes": 20,
+              "bodyHtml": "<h2>Background vs events</h2><p>Good stories set the scene, then something happens.</p><ul><li><strong>Past continuous</strong> (was/were + -ing) = the background, actions in progress: <em>It <strong>was raining</strong> and I <strong>was waiting</strong> for a bus…</em></li><li><strong>Past simple</strong> = the main events, one after another: <em>…when a car <strong>stopped</strong> and a man <strong>got</strong> out.</em></li></ul><h3>When and while</h3><table><tbody><tr><td><strong>while</strong> + longer action</td><td>While I was cooking, the lights went out.</td></tr><tr><td><strong>when</strong> + short action</td><td>I was cooking when the lights went out.</td></tr></tbody></table><blockquote>Don't use the past continuous for every verb. Too many \"was -ing\" verbs make a story slow.</blockquote>",
+              "examples": [
+                { "text": "I was walking home when it started to rain.", "translation": "میں گھر جا رہا تھا جب بارش شروع ہو گئی۔" },
+                { "text": "While we were having dinner, the phone rang.", "translation": "جب ہم رات کا کھانا کھا رہے تھے، فون بجا۔" },
+                { "text": "The sun was shining and everyone was smiling.", "translation": "سورج چمک رہا تھا اور سب مسکرا رہے تھے۔" }
+              ],
+              "vocabulary": [
+                { "word": "set the scene", "meaning": "to describe the time, place and situation at the start", "pronunciation": "set thuh SEEN", "partOfSpeech": "phrase" },
+                { "word": "background", "meaning": "the situation around the main events", "pronunciation": "BAK-grownd", "partOfSpeech": "noun" },
+                { "word": "suddenly", "meaning": "quickly and unexpectedly", "pronunciation": "SUD-un-lee", "partOfSpeech": "adverb" }
+              ],
+              "questions": [
+                { "type": "MultipleChoice", "skill": "Grammar", "stem": "I ___ TV when my friend called.", "options": [ { "text": "was watching", "correct": true }, { "text": "watched" }, { "text": "am watching" } ] },
+                { "type": "FillBlank", "skill": "Grammar", "stem": "While we ___ dinner, the lights went out. (have)", "answers": [ "were having" ] },
+                { "type": "MultipleChoice", "skill": "Grammar", "stem": "She was driving to work when she ___ an accident.", "options": [ { "text": "saw", "correct": true }, { "text": "was seeing" }, { "text": "sees" } ] },
+                { "type": "ListenChoose", "skill": "Listening", "stem": "Listen. What was the speaker doing when it started to rain?", "prompt": "I was walking my dog in the park when it suddenly started to rain.", "options": [ { "text": "walking the dog", "correct": true }, { "text": "driving home" }, { "text": "reading in the park" } ] },
+                { "ref": "es-m3-write-1", "type": "Writing", "skill": "Writing", "points": 5, "stem": "Write a short story (100-120 words) that begins: \"It was a cold, dark evening and I was waiting for the last train…\". Use the past continuous for background and the past simple for events." }
+              ]
+            },
+            {
+              "title": "Sequencing a story",
+              "topic": "Conversation",
+              "objectives": "Use sequencing words so listeners can follow your story.",
+              "minutes": 15,
+              "bodyHtml": "<h2>Guide your listener</h2><p>Sequencing words tell the listener <strong>when</strong> things happened and keep your story clear.</p><table><thead><tr><th>Start</th><th>Middle</th><th>End</th></tr></thead><tbody><tr><td>First of all… / It all started when…</td><td>Then… / After that… / Suddenly… / Meanwhile…</td><td>In the end… / Finally… / Eventually…</td></tr></tbody></table><h3>In the end vs at the end</h3><ul><li><strong>In the end</strong> = finally, after a long time or problems: <em>In the end, we found the hotel.</em></li><li><strong>At the end (of)</strong> = at the final point of something: <em>at the end of the film.</em></li></ul><blockquote>Start strong: \"You won't believe what happened to me yesterday!\" gets people's attention.</blockquote>",
+              "examples": [
+                { "text": "You won't believe what happened to me yesterday!", "translation": "آپ یقین نہیں کریں گے کہ کل میرے ساتھ کیا ہوا!" },
+                { "text": "After that, we got completely lost.", "translation": "اس کے بعد، ہم مکمل طور پر راستہ بھول گئے۔" },
+                { "text": "In the end, a kind man showed us the way.", "translation": "آخرکار، ایک مہربان آدمی نے ہمیں راستہ دکھایا۔" }
+              ],
+              "vocabulary": [
+                { "word": "eventually", "meaning": "in the end, after a long time", "pronunciation": "ih-VEN-choo-uh-lee", "partOfSpeech": "adverb" },
+                { "word": "meanwhile", "meaning": "at the same time", "pronunciation": "MEEN-wyl", "partOfSpeech": "adverb" },
+                { "word": "get lost", "meaning": "to not know where you are", "pronunciation": "get LOST", "partOfSpeech": "phrase" }
+              ],
+              "questions": [
+                { "type": "MultipleChoice", "skill": "Vocabulary", "stem": "We waited for hours. ___, the bus arrived.", "options": [ { "text": "Eventually", "correct": true }, { "text": "First of all" }, { "text": "Meanwhile" } ] },
+                { "type": "MultipleChoice", "skill": "Vocabulary", "stem": "Choose the correct phrase: \"Everyone cried ___ the film.\"", "options": [ { "text": "at the end of", "correct": true }, { "text": "in the end of" }, { "text": "eventually" } ] },
+                { "type": "ReorderWords", "skill": "Grammar", "stem": "Put the words in order.", "answers": [ "After that we got completely lost" ] },
+                { "type": "ListenChoose", "skill": "Listening", "stem": "Listen. What happened in the end?", "prompt": "We got lost twice, and the car broke down. In the end, a farmer drove us to the village.", "options": [ { "text": "A farmer drove them to the village.", "correct": true }, { "text": "They walked to the village." }, { "text": "They fixed the car." } ] },
+                { "ref": "es-m3-speak-1", "type": "Speak", "skill": "Speaking", "points": 3, "stem": "Start a story to get attention. Say:", "prompt": "You won't believe what happened to me yesterday! First of all, I missed my bus." }
+              ]
+            },
+            {
+              "title": "Describing feelings",
+              "topic": "Vocabulary",
+              "objectives": "Use a range of feeling words and -ed / -ing adjectives correctly.",
+              "minutes": 15,
+              "bodyHtml": "<h2>Beyond happy and sad</h2><table><thead><tr><th>Basic</th><th>Stronger / more precise</th></tr></thead><tbody><tr><td>happy</td><td>delighted, thrilled, relieved</td></tr><tr><td>sad</td><td>upset, disappointed, heartbroken</td></tr><tr><td>angry</td><td>annoyed, furious, frustrated</td></tr><tr><td>afraid</td><td>nervous, worried, terrified</td></tr></tbody></table><h2>-ed or -ing?</h2><ul><li><strong>-ed</strong> = how a person feels: I was <strong>bored</strong>. She's <strong>interested</strong>.</li><li><strong>-ing</strong> = what causes the feeling: The film was <strong>boring</strong>. It's an <strong>interesting</strong> book.</li></ul><blockquote>\"I am boring\" means other people find you dull. You probably mean \"I am bored\"!</blockquote>",
+              "examples": [
+                { "text": "I was so relieved when I found my passport.", "translation": "جب مجھے اپنا پاسپورٹ ملا تو مجھے بہت سکون ملا۔" },
+                { "text": "The match was really exciting.", "translation": "میچ واقعی بہت دلچسپ تھا۔" },
+                { "text": "She was disappointed with her results.", "translation": "وہ اپنے نتائج سے مایوس تھی۔" }
+              ],
+              "vocabulary": [
+                { "word": "relieved", "meaning": "happy because a worry has gone", "pronunciation": "rih-LEEVD", "partOfSpeech": "adjective" },
+                { "word": "furious", "meaning": "extremely angry", "pronunciation": "FYOOR-ee-us", "partOfSpeech": "adjective" },
+                { "word": "disappointed", "meaning": "sad because something was not as good as hoped", "pronunciation": "dis-uh-POYN-tid", "partOfSpeech": "adjective" },
+                { "word": "thrilled", "meaning": "very excited and pleased", "pronunciation": "thrild", "partOfSpeech": "adjective" }
+              ],
+              "questions": [
+                { "type": "MultipleChoice", "skill": "Grammar", "stem": "The lecture was very long. I was ___.", "options": [ { "text": "bored", "correct": true }, { "text": "boring" } ] },
+                { "type": "MultipleChoice", "skill": "Grammar", "stem": "That was an ___ match!", "options": [ { "text": "exciting", "correct": true }, { "text": "excited" } ] },
+                { "type": "MatchPairs", "skill": "Vocabulary", "stem": "Match each word to a stronger version.", "pairs": { "happy": "thrilled", "angry": "furious", "afraid": "terrified", "sad": "heartbroken" } },
+                { "type": "ListenChoose", "skill": "Listening", "stem": "Listen. How did the speaker feel?", "prompt": "I thought I'd lost my passport, so when I found it in my bag I was so relieved.", "options": [ { "text": "relieved", "correct": true }, { "text": "furious" }, { "text": "bored" } ] },
+                { "type": "Speak", "skill": "Speaking", "points": 3, "stem": "Describe a feeling. Say:", "prompt": "I was absolutely thrilled when I heard the news, but my brother was a bit disappointed." }
+              ]
+            },
+            {
+              "title": "Reacting and showing interest",
+              "topic": "Conversation",
+              "objectives": "Be a good listener: react to stories with short responses and echo questions.",
+              "minutes": 15,
+              "bodyHtml": "<h2>Listening is speaking too</h2><p>When someone tells you a story, react often. It shows you're interested and encourages them.</p><h3>Short reactions</h3><ul><li><strong>Good news:</strong> That's fantastic! / Lucky you! / Well done!</li><li><strong>Bad news:</strong> Oh no! / That's awful. / What a shame.</li><li><strong>Surprise:</strong> You're joking! / Seriously? / No way!</li></ul><h3>Echo questions</h3><p>Repeat the auxiliary verb to show surprise or interest:</p><ul><li>A: I've been to Japan three times. – B: <strong>Have you?</strong></li><li>A: She didn't come to the wedding. – B: <strong>Didn't she?</strong></li></ul><blockquote>Ask \"What happened next?\" or \"How did you feel?\" to keep the story going.</blockquote>",
+              "examples": [
+                { "text": "Seriously? What happened next?", "translation": "سچ میں؟ پھر کیا ہوا؟" },
+                { "text": "Oh no, that's awful!", "translation": "اوہ نہیں، یہ تو بہت برا ہوا!" },
+                { "text": "I passed my driving test! – Did you? Well done!", "translation": "میں نے ڈرائیونگ ٹیسٹ پاس کر لیا! – واقعی؟ شاباش!" }
+              ],
+              "vocabulary": [
+                { "word": "echo question", "meaning": "a short question repeating the auxiliary verb (Did you?)", "pronunciation": "EK-oh KWES-chun", "partOfSpeech": "noun" },
+                { "word": "What a shame", "meaning": "a phrase to show you're sorry about bad news", "pronunciation": "wot uh SHAYM", "partOfSpeech": "phrase" },
+                { "word": "Lucky you!", "meaning": "a phrase for someone's good fortune", "pronunciation": "LUK-ee YOO", "partOfSpeech": "phrase" }
+              ],
+              "questions": [
+                { "type": "MultipleChoice", "skill": "Grammar", "stem": "A: \"I've met the Prime Minister.\" B: \"___?\"", "options": [ { "text": "Have you", "correct": true }, { "text": "Did you" }, { "text": "Are you" } ] },
+                { "type": "FillBlank", "skill": "Grammar", "stem": "A: \"She can speak five languages.\" B: \"___ she? Wow!\"", "answers": [ "Can" ] },
+                { "type": "MultipleChoice", "skill": "Vocabulary", "stem": "Your friend says, \"My flight was cancelled.\" Best reaction:", "options": [ { "text": "Oh no, what a shame!", "correct": true }, { "text": "Lucky you!" }, { "text": "Well done!" } ] },
+                { "type": "TrueFalse", "skill": "Reading", "stem": "Reacting often while someone tells a story is considered rude in English.", "answers": [ "False" ] },
+                { "type": "Speak", "skill": "Speaking", "points": 3, "stem": "React with surprise and ask a follow-up. Say:", "prompt": "No way! Seriously? What happened next?" }
+              ]
+            },
+            {
+              "title": "Idioms for telling stories",
+              "topic": "Vocabulary",
+              "objectives": "Recognise and use a few common idioms in stories.",
+              "minutes": 10,
+              "isCore": false,
+              "bodyHtml": "<h2>Add colour with idioms</h2><table><thead><tr><th>Idiom</th><th>Meaning</th></tr></thead><tbody><tr><td>out of the blue</td><td>unexpectedly</td></tr><tr><td>a blessing in disguise</td><td>something bad that turns out good</td></tr><tr><td>in the nick of time</td><td>just before it was too late</td></tr><tr><td>once in a blue moon</td><td>very rarely</td></tr></tbody></table><blockquote>Use one or two idioms in a story, not ten. Too many sound unnatural.</blockquote>",
+              "examples": [
+                { "text": "Out of the blue, my old friend called me.", "translation": "اچانک، میرے پرانے دوست نے مجھے فون کیا۔" },
+                { "text": "We arrived in the nick of time.", "translation": "ہم عین وقت پر پہنچ گئے۔" }
+              ],
+              "vocabulary": [
+                { "word": "idiom", "meaning": "a phrase whose meaning is different from its words", "pronunciation": "ID-ee-um", "partOfSpeech": "noun" },
+                { "word": "in disguise", "meaning": "hidden; looking like something else", "pronunciation": "in dis-GYZ", "partOfSpeech": "phrase" }
+              ],
+              "questions": [
+                { "type": "MatchPairs", "skill": "Vocabulary", "stem": "Match the idiom to its meaning.", "pairs": { "out of the blue": "unexpectedly", "in the nick of time": "just in time", "once in a blue moon": "very rarely" } },
+                { "type": "MultipleChoice", "skill": "Vocabulary", "stem": "Losing that job was a blessing in disguise. It means:", "options": [ { "text": "It seemed bad but led to something good.", "correct": true }, { "text": "It was a secret." }, { "text": "It was a religious event." } ] }
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Discussions and presentations",
+          "objective": "Give a short, well-structured talk, handle questions, and take part in discussions with confidence.",
+          "level": "B2",
+          "monthNo": 3,
+          "lectures": [
+            {
+              "title": "Structuring a short talk",
+              "topic": "Speaking",
+              "objectives": "Plan a 2-3 minute talk with a clear introduction, body and conclusion.",
+              "minutes": 20,
+              "bodyHtml": "<h2>Tell them what you'll tell them</h2><p>A clear structure makes a short talk easy to follow.</p><ol><li><strong>Introduction:</strong> greet, give the topic and the plan. <em>\"Today I'd like to talk about… I'll cover three points.\"</em></li><li><strong>Body:</strong> 2-3 main points, each with an example.</li><li><strong>Conclusion:</strong> summarise and finish clearly. <em>\"To sum up… Thank you for listening.\"</em></li></ol><h3>Planning in one minute</h3><p>Write <strong>keywords, not sentences</strong>: topic → point 1 + example → point 2 + example → summary. Speaking from keywords sounds more natural than reading.</p><blockquote>Pause after each main point. Pauses help listeners and make you sound confident.</blockquote>",
+              "examples": [
+                { "text": "Today I'd like to talk about the benefits of learning a language.", "translation": "آج میں زبان سیکھنے کے فوائد پر بات کرنا چاہوں گا۔" },
+                { "text": "I'll cover three main points.", "translation": "میں تین اہم نکات بیان کروں گا۔" },
+                { "text": "To sum up, practice every day is the key.", "translation": "خلاصہ یہ ہے کہ روزانہ مشق ہی کامیابی کی کنجی ہے۔" }
+              ],
+              "vocabulary": [
+                { "word": "outline", "meaning": "a short plan of the main points", "pronunciation": "OWT-lyn", "partOfSpeech": "noun" },
+                { "word": "sum up", "meaning": "to summarise", "pronunciation": "sum UP", "partOfSpeech": "phrasal verb" },
+                { "word": "keyword", "meaning": "an important word that reminds you of an idea", "pronunciation": "KEE-wurd", "partOfSpeech": "noun" }
+              ],
+              "questions": [
+                { "type": "MultipleChoice", "skill": "Vocabulary", "stem": "Which phrase best starts a talk?", "options": [ { "text": "Today I'd like to talk about…", "correct": true }, { "text": "To sum up…" }, { "text": "That's all." } ] },
+                { "type": "FillBlank", "skill": "Vocabulary", "stem": "To ___ up, regular practice is essential.", "answers": [ "sum" ] },
+                { "type": "TrueFalse", "skill": "Reading", "stem": "It is better to read a full script than to speak from keywords.", "answers": [ "False" ] },
+                { "type": "ListenChoose", "skill": "Listening", "stem": "Listen. How many points will the speaker cover?", "prompt": "Good morning, everyone. Today I'd like to talk about healthy eating. I'll cover three main points.", "options": [ { "text": "three", "correct": true }, { "text": "two" }, { "text": "four" } ] },
+                { "ref": "es-m3-speak-2", "type": "Speak", "skill": "Speaking", "points": 5, "stem": "Give the introduction of a short talk. Say:", "prompt": "Good morning, everyone. Today I'd like to talk about the benefits of learning English. I'll cover three main points." }
+              ]
+            },
+            {
+              "title": "Signposting language",
+              "topic": "Speaking",
+              "objectives": "Use signposts to move between points and keep listeners with you.",
+              "minutes": 15,
+              "bodyHtml": "<h2>Signposts guide the audience</h2><table><thead><tr><th>Purpose</th><th>Phrases</th></tr></thead><tbody><tr><td>Starting a point</td><td>Let's start with… / My first point is…</td></tr><tr><td>Moving on</td><td>Moving on to… / Now let's look at… / Next…</td></tr><tr><td>Giving an example</td><td>For instance… / Let me give you an example.</td></tr><tr><td>Adding emphasis</td><td>What's really important is… / The key point is…</td></tr><tr><td>Concluding</td><td>To sum up… / In conclusion… / Let me finish by…</td></tr></tbody></table><blockquote>Signposts work in meetings and IELTS Speaking Part 2 as well as presentations.</blockquote>",
+              "examples": [
+                { "text": "Moving on to my second point, let's look at costs.", "translation": "اپنے دوسرے نکتے کی طرف بڑھتے ہوئے، آئیں لاگت پر نظر ڈالیں۔" },
+                { "text": "Let me give you an example.", "translation": "میں آپ کو ایک مثال دیتا ہوں۔" },
+                { "text": "What's really important is consistency.", "translation": "جو بات واقعی اہم ہے وہ تسلسل ہے۔" }
+              ],
+              "vocabulary": [
+                { "word": "signpost", "meaning": "a phrase that shows the structure of a talk", "pronunciation": "SYN-pohst", "partOfSpeech": "noun" },
+                { "word": "for instance", "meaning": "for example", "pronunciation": "for IN-stuns", "partOfSpeech": "phrase" },
+                { "word": "emphasis", "meaning": "special importance", "pronunciation": "EM-fuh-sis", "partOfSpeech": "noun" }
+              ],
+              "questions": [
+                { "type": "MatchPairs", "skill": "Vocabulary", "stem": "Match the signpost to its purpose.", "pairs": { "Moving on to…": "change point", "For instance…": "give an example", "In conclusion…": "finish", "The key point is…": "emphasise" } },
+                { "type": "FillBlank", "skill": "Vocabulary", "stem": "Moving ___ to my next point…", "answers": [ "on" ] },
+                { "type": "ReorderWords", "skill": "Grammar", "stem": "Put the words in order.", "answers": [ "Let me give you an example" ] },
+                { "type": "ListenChoose", "skill": "Listening", "stem": "Listen. What is the speaker doing?", "prompt": "Moving on to my second point, let's look at the costs.", "options": [ { "text": "changing to a new point", "correct": true }, { "text": "finishing the talk" }, { "text": "giving an example" } ] },
+                { "type": "Speak", "skill": "Speaking", "points": 3, "stem": "Use signposts. Say:", "prompt": "Moving on to my second point. What's really important is practice. For instance, ten minutes every day." }
+              ]
+            },
+            {
+              "title": "Handling questions",
+              "topic": "Speaking",
+              "objectives": "Respond to questions calmly, buy time and deal with questions you can't answer.",
+              "minutes": 15,
+              "bodyHtml": "<h2>Questions are a good sign</h2><p>Questions mean people were listening. A calm response matters more than a perfect answer.</p><h3>Buying time</h3><ul><li>That's a great question.</li><li>Let me think about that for a second.</li><li>So, if I understand correctly, you're asking…</li></ul><h3>If you don't know</h3><ul><li>I'm not sure off the top of my head, but I'll find out and get back to you.</li><li>That's outside my area, but I think…</li></ul><h3>Checking</h3><p><em>\"Does that answer your question?\"</em></p><blockquote>Never pretend to know. An honest \"I'll check\" builds trust.</blockquote>",
+              "examples": [
+                { "text": "That's a great question. Let me think for a second.", "translation": "یہ بہت اچھا سوال ہے۔ مجھے ایک لمحہ سوچنے دیں۔" },
+                { "text": "I'm not sure, but I'll find out and get back to you.", "translation": "مجھے یقین نہیں، لیکن میں معلوم کر کے آپ کو بتاؤں گا۔" },
+                { "text": "Does that answer your question?", "translation": "کیا اس سے آپ کے سوال کا جواب مل گیا؟" }
+              ],
+              "vocabulary": [
+                { "word": "get back to someone", "meaning": "to reply later with information", "pronunciation": "get BAK too", "partOfSpeech": "phrasal verb" },
+                { "word": "off the top of my head", "meaning": "without checking or thinking carefully", "pronunciation": "off thuh TOP uv my hed", "partOfSpeech": "idiom" },
+                { "word": "buy time", "meaning": "to delay so you can think", "pronunciation": "by TYM", "partOfSpeech": "phrase" }
+              ],
+              "questions": [
+                { "type": "MultipleChoice", "skill": "Vocabulary", "stem": "You don't know the answer. The best response is:", "options": [ { "text": "I'm not sure, but I'll find out and get back to you.", "correct": true }, { "text": "That's a stupid question." }, { "text": "Next question." } ] },
+                { "type": "FillBlank", "skill": "Vocabulary", "stem": "I'll find out and get ___ to you.", "answers": [ "back" ] },
+                { "type": "TrueFalse", "skill": "Reading", "stem": "\"Let me think about that for a second\" is a way to buy time.", "answers": [ "True" ] },
+                { "type": "ListenChoose", "skill": "Listening", "stem": "Listen. What will the speaker do?", "prompt": "I don't know the exact figure off the top of my head, but I'll check and email it to you today.", "options": [ { "text": "check and send the figure by email", "correct": true }, { "text": "give the figure now" }, { "text": "ignore the question" } ] },
+                { "type": "Speak", "skill": "Speaking", "points": 3, "stem": "Respond to a difficult question. Say:", "prompt": "That's a great question. I'm not sure off the top of my head, but I'll find out and get back to you." }
+              ]
+            },
+            {
+              "title": "Persuading and debating",
+              "topic": "Speaking",
+              "objectives": "Persuade others with strong arguments and respond to counter-arguments.",
+              "minutes": 20,
+              "bodyHtml": "<h2>Building an argument</h2><p>A persuasive point has three parts: <strong>claim → reason → evidence</strong>.</p><p><em>Cities should invest in cycling lanes (claim) because they reduce traffic (reason). In Copenhagen, more than 40% of commuters cycle to work (evidence).</em></p><h3>Persuasive language</h3><ul><li>There's no doubt that… / It's clear that…</li><li>Think about it this way: …</li><li>Surely we can all agree that…</li></ul><h3>Answering counter-arguments</h3><ul><li>Some people argue that…, <strong>however</strong>…</li><li>That may be true, <strong>but</strong> we also need to consider…</li><li>I take your point, <strong>but</strong> the evidence suggests…</li></ul><blockquote>Attack the argument, not the person. Stay calm and polite even in a heated debate.</blockquote>",
+              "examples": [
+                { "text": "There's no doubt that exercise improves mental health.", "translation": "اس میں کوئی شک نہیں کہ ورزش ذہنی صحت کو بہتر بناتی ہے۔" },
+                { "text": "Some people argue that it's too expensive; however, it saves money in the long run.", "translation": "کچھ لوگ کہتے ہیں کہ یہ بہت مہنگا ہے؛ تاہم، طویل مدت میں یہ پیسے بچاتا ہے۔" },
+                { "text": "I take your point, but the evidence suggests otherwise.", "translation": "میں آپ کی بات سمجھتا ہوں، لیکن شواہد کچھ اور بتاتے ہیں۔" }
+              ],
+              "vocabulary": [
+                { "word": "counter-argument", "meaning": "an argument against another argument", "pronunciation": "KOWN-ter AR-gyoo-ment", "partOfSpeech": "noun" },
+                { "word": "evidence", "meaning": "facts that show something is true", "pronunciation": "EV-ih-dens", "partOfSpeech": "noun" },
+                { "word": "in the long run", "meaning": "over a long period of time", "pronunciation": "in thuh LONG run", "partOfSpeech": "phrase" },
+                { "word": "persuade", "meaning": "to make someone agree or do something", "pronunciation": "per-SWAYD", "partOfSpeech": "verb" }
+              ],
+              "questions": [
+                { "type": "MultipleChoice", "skill": "Vocabulary", "stem": "Claim, reason and… make a strong argument.", "options": [ { "text": "evidence", "correct": true }, { "text": "emotion" }, { "text": "repetition" } ] },
+                { "type": "FillBlank", "skill": "Grammar", "stem": "Some people argue that it's expensive; ___, it saves money in the long run.", "answers": [ "however" ] },
+                { "type": "ReorderWords", "skill": "Grammar", "stem": "Put the words in order.", "answers": [ "I take your point but the evidence suggests otherwise" ] },
+                { "type": "ListenChoose", "skill": "Listening", "stem": "Listen. What evidence does the speaker give?", "prompt": "Cycling lanes reduce traffic. In Copenhagen, more than forty percent of commuters cycle to work.", "options": [ { "text": "Over 40% of Copenhagen commuters cycle.", "correct": true }, { "text": "Cycling is cheaper than driving." }, { "text": "Traffic in Copenhagen is getting worse." } ] },
+                { "ref": "es-m3-write-2", "type": "Writing", "skill": "Writing", "points": 5, "stem": "Write a persuasive paragraph (100-130 words): \"Schools should teach students how to manage money.\" Include a claim, a reason, evidence or an example, and answer one counter-argument." }
+              ]
+            },
+            {
+              "title": "Reducing fillers and building fluency",
+              "topic": "Speaking",
+              "objectives": "Replace \"umm\" and \"like\" with natural pauses and useful thinking phrases.",
+              "minutes": 10,
+              "isCore": false,
+              "bodyHtml": "<h2>Fluency is not speed</h2><p>Fluent speakers don't talk fast; they talk <strong>without long, awkward stops</strong>. Some fillers are normal, but too many (<em>umm, err, like, you know</em>) distract listeners.</p><h3>Better thinking phrases</h3><ul><li>Well, let me see…</li><li>That's an interesting question…</li><li>How can I put this?</li></ul><h3>Practice routine</h3><ol><li>Pick a topic. Talk for 60 seconds and record it.</li><li>Count your fillers.</li><li>Repeat the same topic. Try to halve the number.</li></ol>",
+              "examples": [
+                { "text": "Well, let me see… I'd say about ten years.", "translation": "خیر، مجھے سوچنے دیں… میں کہوں گا تقریباً دس سال۔" },
+                { "text": "How can I put this? It wasn't my favourite film.", "translation": "میں اسے کیسے کہوں؟ یہ میری پسندیدہ فلم نہیں تھی۔" }
+              ],
+              "vocabulary": [
+                { "word": "filler", "meaning": "a sound or word used while thinking (umm, like)", "pronunciation": "FIL-er", "partOfSpeech": "noun" },
+                { "word": "fluency", "meaning": "the ability to speak smoothly and easily", "pronunciation": "FLOO-un-see", "partOfSpeech": "noun" }
+              ],
+              "questions": [
+                { "type": "MultipleChoice", "skill": "Vocabulary", "stem": "Which is a good thinking phrase instead of \"umm\"?", "options": [ { "text": "Well, let me see…", "correct": true }, { "text": "Like, like…" }, { "text": "Err, err…" } ] },
+                { "type": "TrueFalse", "skill": "Reading", "stem": "Being fluent means speaking as fast as possible.", "answers": [ "False" ] },
+                { "type": "Speak", "skill": "Speaking", "points": 3, "stem": "Answer using a thinking phrase. Say:", "prompt": "Well, let me see. I'd say my favourite place is the old city, because it's full of history." }
+              ]
+            }
+          ]
+        }
+      ],
+      "exams": [
+        {
+          "title": "Month 3 exam: Stories, discussions and presentations",
+          "monthNo": 3,
+          "timeLimitMinutes": 40,
+          "instructions": "Answer every section. Speaking and writing answers are checked by a teacher (or AI when confident).",
+          "sections": [
+            { "title": "Vocabulary", "skill": "Vocabulary", "count": 5 },
+            { "title": "Grammar", "skill": "Grammar", "count": 5 },
+            { "title": "Listening", "skill": "Listening", "count": 5 },
+            { "title": "Reading", "skill": "Reading", "count": 3 },
+            { "title": "Speaking", "questions": [ "es-m3-speak-1", "es-m3-speak-2" ] },
+            { "title": "Writing", "questions": [ "es-m3-write-1", "es-m3-write-2" ] }
+          ]
+        }
+      ]
+    }
+  ]
+}

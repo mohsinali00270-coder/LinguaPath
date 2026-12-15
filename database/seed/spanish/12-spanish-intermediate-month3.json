@@ -1,0 +1,285 @@
+{
+  "format": "linguapath-seed",
+  "version": 1,
+  "description": "Spanish Intermediate (A2 → B1), month 3: Wishes and opinions (the subjunctive); Travel and the wider world; Month 3 exam.",
+
+  "language": { "isoCode": "es", "name": "Spanish", "nativeName": "Español", "ttsVoice": "es-ES-ElviraNeural", "sttLocale": "es-ES", "minLevel": "A1", "maxLevel": "C1" },
+
+  "courses": [
+    {
+      "title": "Spanish Intermediate (A2 → B1)",
+      "description": "The next step after Spanish Essentials: tell stories in the past, talk about health, plans and work, give opinions and start using the subjunctive.",
+      "startLevel": "A2",
+      "endLevel": "B1",
+      "sortOrder": 2,
+      "modules": [
+        {
+          "title": "Wishes and opinions",
+          "objective": "Form the present subjunctive and use it after wishes, feelings, doubts and opinions.",
+          "level": "B1",
+          "monthNo": 3,
+          "lectures": [
+            {
+              "title": "The present subjunctive: forms",
+              "topic": "Grammar",
+              "objectives": "Form the present subjunctive of regular and common irregular verbs.",
+              "minutes": 25,
+              "bodyHtml": "<h2>The \"opposite vowel\" rule</h2><p>Take the <strong>yo</strong> present form, drop the <em>-o</em>, and switch the vowel: -ar verbs take <strong>e</strong>, -er/-ir verbs take <strong>a</strong>.</p><table><thead><tr><th></th><th>hablar</th><th>comer</th><th>tener (tengo)</th></tr></thead><tbody><tr><td>yo</td><td>hable</td><td>coma</td><td>tenga</td></tr><tr><td>tú</td><td>hables</td><td>comas</td><td>tengas</td></tr><tr><td>él / ella</td><td>hable</td><td>coma</td><td>tenga</td></tr><tr><td>nosotros</td><td>hablemos</td><td>comamos</td><td>tengamos</td></tr><tr><td>ellos</td><td>hablen</td><td>coman</td><td>tengan</td></tr></tbody></table><p>Because it starts from <em>yo</em>, irregular yo forms carry over: hacer (hago) → <strong>haga</strong>, decir (digo) → <strong>diga</strong>, venir (vengo) → <strong>venga</strong>, salir → <strong>salga</strong>.</p><h3>Six fully irregular verbs (DISHES)</h3><p><strong>D</strong>ar → dé · <strong>I</strong>r → vaya · <strong>S</strong>aber → sepa · <strong>H</strong>aber → haya · <strong>E</strong>star → esté · <strong>S</strong>er → sea</p>",
+              "examples": [
+                { "text": "Espero que tengas un buen viaje.", "translation": "I hope you have a good trip." },
+                { "text": "Es importante que hables con ella.", "translation": "It's important that you talk to her." },
+                { "text": "Ojalá haga buen tiempo mañana.", "translation": "Hopefully the weather will be good tomorrow." }
+              ],
+              "vocabulary": [
+                { "word": "el subjuntivo", "meaning": "subjunctive", "pronunciation": "sub-hoon-TEE-bo", "partOfSpeech": "noun" },
+                { "word": "esperar que", "meaning": "to hope that", "pronunciation": "es-pe-RAR ke", "partOfSpeech": "phrase" },
+                { "word": "ojalá", "meaning": "hopefully, I wish", "pronunciation": "o-ha-LA", "partOfSpeech": "interjection" },
+                { "word": "es importante que", "meaning": "it's important that", "pronunciation": "es im-por-TAN-te ke", "partOfSpeech": "phrase" }
+              ],
+              "questions": [
+                { "type": "FillBlank", "skill": "Grammar", "stem": "Espero que tú ___ bien. (estar)", "answers": [ "estés" ] },
+                { "type": "MultipleChoice", "skill": "Grammar", "stem": "Ojalá ___ sol mañana. (hacer)", "options": [ { "text": "haga", "correct": true }, { "text": "hace" }, { "text": "hará" } ] },
+                { "type": "MultipleChoice", "skill": "Grammar", "stem": "Es importante que nosotros ___ temprano. (salir)", "options": [ { "text": "salgamos", "correct": true }, { "text": "salimos" }, { "text": "salamos" } ] },
+                { "type": "MatchPairs", "skill": "Grammar", "stem": "Match the infinitive with its subjunctive (yo).", "pairs": { "ir": "vaya", "ser": "sea", "saber": "sepa", "dar": "dé" } },
+                { "type": "ListenChoose", "skill": "Listening", "stem": "Listen. What does she hope?", "prompt": "Espero que llegues bien y que tengas un viaje tranquilo.", "options": [ { "text": "that you arrive safely and have a calm trip", "correct": true }, { "text": "that you come back soon" }, { "text": "that you call her" } ] }
+              ]
+            },
+            {
+              "title": "Wishes and requests: quiero que…",
+              "topic": "Grammar",
+              "objectives": "Use the subjunctive when one person wants or asks another to do something.",
+              "minutes": 20,
+              "bodyHtml": "<h2>Two different people → que + subjunctive</h2><ul><li>Same person: <em>Quiero <strong>ir</strong>.</em> (I want to go.)</li><li>Different people: <em>Quiero <strong>que vayas</strong>.</em> (I want you to go.)</li></ul><p>English says \"I want <em>you to go</em>\"; Spanish says \"I want <em>that you go</em>\".</p><h3>Common triggers</h3><p><strong>querer que, preferir que, necesitar que, pedir que, esperar que, ojalá (que)</strong></p><p><em>Mis padres <strong>prefieren que</strong> estudie medicina.</em><br><em>Te <strong>pido que</strong> me ayudes.</em><br><em><strong>Necesito que</strong> me llames.</em></p>",
+              "examples": [
+                { "text": "Quiero que vengas a mi fiesta.", "translation": "I want you to come to my party." },
+                { "text": "El jefe nos pide que lleguemos a las nueve.", "translation": "The boss asks us to arrive at nine." },
+                { "text": "¿Prefieres que te llame mañana?", "translation": "Would you prefer me to call you tomorrow?" }
+              ],
+              "vocabulary": [
+                { "word": "pedir", "meaning": "to ask (for)", "pronunciation": "pe-DEER", "partOfSpeech": "verb" },
+                { "word": "preferir", "meaning": "to prefer", "pronunciation": "pre-fe-REER", "partOfSpeech": "verb" },
+                { "word": "necesitar", "meaning": "to need", "pronunciation": "ne-se-si-TAR", "partOfSpeech": "verb" },
+                { "word": "el jefe / la jefa", "meaning": "boss", "pronunciation": "HE-fe", "partOfSpeech": "noun" }
+              ],
+              "questions": [
+                { "type": "MultipleChoice", "skill": "Grammar", "stem": "Quiero que tú ___ conmigo.", "options": [ { "text": "vengas", "correct": true }, { "text": "venir" }, { "text": "vienes" } ] },
+                { "type": "MultipleChoice", "skill": "Grammar", "stem": "Quiero ___ al cine. (I want to go)", "options": [ { "text": "ir", "correct": true }, { "text": "que vaya" }, { "text": "vaya" } ] },
+                { "type": "FillBlank", "skill": "Grammar", "stem": "Necesito que me ___ . (llamar, tú)", "answers": [ "llames" ] },
+                { "type": "Translate", "skill": "Reading", "stem": "Translate into English.", "prompt": "Mis padres quieren que estudie medicina.", "answers": [ "My parents want me to study medicine." ] },
+                { "ref": "es2-m3-speak-1", "type": "Speak", "skill": "Speaking", "points": 3, "stem": "Make a wish for a friend. Say:", "prompt": "Espero que tengas un buen viaje y que lo pases muy bien." }
+              ]
+            },
+            {
+              "title": "Opinions and doubts",
+              "topic": "Conversation",
+              "objectives": "Give opinions with creo que and use the subjunctive after no creo que and es posible que.",
+              "minutes": 20,
+              "bodyHtml": "<h2>Certainty → indicative</h2><p><em><strong>Creo que</strong> es una buena idea.</em> · <em><strong>Pienso que</strong> tienes razón.</em> · <em><strong>Estoy seguro de que</strong> vendrá.</em></p><h2>Doubt → subjunctive</h2><p><em><strong>No creo que</strong> sea una buena idea.</em> · <em><strong>Es posible que</strong> llueva.</em> · <em><strong>Dudo que</strong> venga.</em> · <em><strong>Quizás</strong> tenga razón.</em></p><h3>Agreeing and disagreeing</h3><table><tbody><tr><td>Estoy de acuerdo.</td><td>I agree.</td></tr><tr><td>Tienes razón.</td><td>You're right.</td></tr><tr><td>No estoy de acuerdo.</td><td>I disagree.</td></tr><tr><td>Depende.</td><td>It depends.</td></tr><tr><td>A mi modo de ver… / En mi opinión…</td><td>In my view…</td></tr></tbody></table>",
+              "examples": [
+                { "text": "Creo que el transporte público es muy importante.", "translation": "I think public transport is very important." },
+                { "text": "No creo que sea tan difícil.", "translation": "I don't think it's that hard." },
+                { "text": "Es posible que llegue tarde.", "translation": "I might be late." }
+              ],
+              "vocabulary": [
+                { "word": "estar de acuerdo", "meaning": "to agree", "pronunciation": "es-TAR de a-KWER-do", "partOfSpeech": "phrase" },
+                { "word": "tener razón", "meaning": "to be right", "pronunciation": "te-NER ra-SON", "partOfSpeech": "phrase" },
+                { "word": "dudar", "meaning": "to doubt", "pronunciation": "doo-DAR", "partOfSpeech": "verb" },
+                { "word": "quizás", "meaning": "perhaps", "pronunciation": "ki-SAS", "partOfSpeech": "adverb" }
+              ],
+              "questions": [
+                { "type": "MultipleChoice", "skill": "Grammar", "stem": "Creo que Ana ___ razón.", "options": [ { "text": "tiene", "correct": true }, { "text": "tenga" } ] },
+                { "type": "MultipleChoice", "skill": "Grammar", "stem": "No creo que Ana ___ razón.", "options": [ { "text": "tenga", "correct": true }, { "text": "tiene" } ] },
+                { "type": "FillBlank", "skill": "Grammar", "stem": "Es posible que ___ mañana. (llover)", "answers": [ "llueva" ] },
+                { "type": "MatchPairs", "skill": "Vocabulary", "stem": "Match the phrases.", "pairs": { "Estoy de acuerdo": "I agree", "Tienes razón": "You're right", "Depende": "It depends", "Dudo que": "I doubt that" } },
+                { "type": "ListenChoose", "skill": "Listening", "stem": "Listen. What does he think?", "prompt": "No creo que sea buena idea viajar en agosto, hace demasiado calor.", "options": [ { "text": "Travelling in August isn't a good idea.", "correct": true }, { "text": "August is the best month to travel." }, { "text": "He wants to travel in August." } ] }
+              ]
+            },
+            {
+              "title": "Feelings: me alegra que…",
+              "topic": "Grammar",
+              "objectives": "Express emotions about other people's actions with the subjunctive.",
+              "minutes": 15,
+              "bodyHtml": "<h2>Emotion + que + subjunctive</h2><p><em><strong>Me alegra que</strong> estés aquí.</em> (I'm glad you're here.)<br><em><strong>Me molesta que</strong> lleguen tarde.</em> (It bothers me that they arrive late.)<br><em><strong>Siento que</strong> no puedas venir.</em> (I'm sorry you can't come.)<br><em><strong>Me sorprende que</strong> no lo sepas.</em></p><p>Other triggers: <strong>me encanta que, me preocupa que, tengo miedo de que, es una pena que</strong>.</p><h3>Reacting quickly</h3><p>¡Qué bien! · ¡Qué pena! (What a shame!) · ¡Qué suerte! (How lucky!) · ¡Qué raro! (How strange!)</p>",
+              "examples": [
+                { "text": "Me alegra mucho que hayas venido.", "translation": "I'm really glad you've come." },
+                { "text": "Es una pena que no puedas venir.", "translation": "It's a shame you can't come." },
+                { "text": "Me preocupa que no duermas bien.", "translation": "It worries me that you don't sleep well." }
+              ],
+              "vocabulary": [
+                { "word": "alegrarse", "meaning": "to be glad", "pronunciation": "a-le-GRAR-se", "partOfSpeech": "verb" },
+                { "word": "molestar", "meaning": "to bother", "pronunciation": "mo-les-TAR", "partOfSpeech": "verb" },
+                { "word": "preocupar", "meaning": "to worry", "pronunciation": "pre-o-ku-PAR", "partOfSpeech": "verb" },
+                { "word": "¡Qué pena!", "meaning": "What a shame!", "pronunciation": "ke PE-na", "partOfSpeech": "phrase" }
+              ],
+              "questions": [
+                { "type": "MultipleChoice", "skill": "Grammar", "stem": "Me alegra que ___ aquí.", "options": [ { "text": "estés", "correct": true }, { "text": "estás" }, { "text": "estar" } ] },
+                { "type": "FillBlank", "skill": "Grammar", "stem": "Siento que no ___ venir. (poder, tú)", "answers": [ "puedas" ] },
+                { "type": "MultipleChoice", "skill": "Vocabulary", "stem": "Your friend failed an exam. You say…", "options": [ { "text": "¡Qué pena!", "correct": true }, { "text": "¡Qué suerte!" }, { "text": "¡Qué bien!" } ] },
+                { "ref": "es2-m3-write-1", "type": "Writing", "skill": "Writing", "points": 5, "stem": "Write 80-100 words in Spanish giving your opinion on this: \"Everyone should learn a second language at school.\" Use creo que / no creo que, one expression of feeling (me parece bien que / es una pena que…), and give two reasons." }
+              ]
+            },
+            {
+              "title": "Expressions with the subjunctive",
+              "topic": "Vocabulary",
+              "objectives": "Learn everyday fixed phrases that use the subjunctive.",
+              "minutes": 10,
+              "isCore": false,
+              "bodyHtml": "<h2>Ready-made phrases</h2><ul><li><strong>¡Que te mejores!</strong> – Get well soon!</li><li><strong>¡Que aproveche!</strong> – Enjoy your meal!</li><li><strong>¡Que tengas buen día!</strong> – Have a nice day!</li><li><strong>¡Que lo pases bien!</strong> – Have a good time!</li><li><strong>Cuando llegues, llámame.</strong> – Call me when you arrive. (cuando + future meaning)</li><li><strong>Pase lo que pase…</strong> – Whatever happens…</li></ul>",
+              "examples": [
+                { "text": "¡Que te mejores pronto!", "translation": "Get well soon!" },
+                { "text": "Cuando llegues a casa, mándame un mensaje.", "translation": "When you get home, send me a message." }
+              ],
+              "vocabulary": [
+                { "word": "¡Que aproveche!", "meaning": "Enjoy your meal!", "pronunciation": "ke a-pro-BE-che", "partOfSpeech": "phrase" },
+                { "word": "mejorarse", "meaning": "to get better", "pronunciation": "me-ho-RAR-se", "partOfSpeech": "verb" }
+              ],
+              "questions": [
+                { "type": "MultipleChoice", "skill": "Vocabulary", "stem": "Your friend is ill. You say…", "options": [ { "text": "¡Que te mejores!", "correct": true }, { "text": "¡Que aproveche!" }, { "text": "¡Que lo pases bien!" } ] },
+                { "type": "MultipleChoice", "skill": "Grammar", "stem": "Cuando ___ a casa, llámame.", "options": [ { "text": "llegues", "correct": true }, { "text": "llegas" }, { "text": "llegarás" } ] }
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Travel and the wider world",
+          "objective": "Handle travel problems and complaints, use si clauses, and talk about news and the environment.",
+          "level": "B1",
+          "monthNo": 3,
+          "lectures": [
+            {
+              "title": "Travel problems and complaints",
+              "topic": "Conversation",
+              "objectives": "Explain a problem politely and ask for a solution.",
+              "minutes": 20,
+              "bodyHtml": "<h2>Something's wrong</h2><ul><li><em>Perdone, <strong>tengo un problema</strong> con mi habitación.</em></li><li><em>El aire acondicionado <strong>no funciona</strong>.</em></li><li><em><strong>Se ha perdido</strong> mi maleta.</em> (My suitcase has got lost.)</li><li><em>Han <strong>cancelado</strong> mi vuelo.</em> / <em>El vuelo <strong>tiene retraso</strong>.</em></li></ul><h3>Asking for a solution</h3><ul><li><em>¿Podría cambiarme de habitación?</em></li><li><em>Me gustaría hablar con el responsable.</em> (the person in charge)</li><li><em>Quiero poner una reclamación.</em> (make a complaint)</li><li><em>¿Me pueden devolver el dinero?</em> (refund)</li></ul>",
+              "examples": [
+                { "text": "Perdone, la ducha no funciona. ¿Podría cambiarme de habitación?", "translation": "Excuse me, the shower doesn't work. Could I change rooms?" },
+                { "text": "Mi vuelo tiene tres horas de retraso.", "translation": "My flight is three hours late." },
+                { "text": "Quiero poner una reclamación.", "translation": "I'd like to make a complaint." }
+              ],
+              "vocabulary": [
+                { "word": "funcionar", "meaning": "to work (machines)", "pronunciation": "fun-syo-NAR", "partOfSpeech": "verb" },
+                { "word": "la maleta", "meaning": "suitcase", "pronunciation": "ma-LE-ta", "partOfSpeech": "noun" },
+                { "word": "el retraso", "meaning": "delay", "pronunciation": "re-TRA-so", "partOfSpeech": "noun" },
+                { "word": "la reclamación", "meaning": "complaint", "pronunciation": "re-kla-ma-SYON", "partOfSpeech": "noun" }
+              ],
+              "questions": [
+                { "type": "MultipleChoice", "skill": "Vocabulary", "stem": "\"El vuelo tiene retraso\" means…", "options": [ { "text": "The flight is delayed.", "correct": true }, { "text": "The flight is cancelled." }, { "text": "The flight is full." } ] },
+                { "type": "FillBlank", "skill": "Vocabulary", "stem": "La calefacción no ___. (doesn't work)", "answers": [ "funciona" ] },
+                { "type": "MultipleChoice", "skill": "Vocabulary", "stem": "Your bag didn't arrive. You say…", "options": [ { "text": "Se ha perdido mi maleta.", "correct": true }, { "text": "He perdido el vuelo." }, { "text": "Mi maleta es muy grande." } ] },
+                { "type": "ListenChoose", "skill": "Listening", "stem": "Listen. What's the problem?", "prompt": "Perdone, en mi habitación no funciona el aire acondicionado y hace mucho calor.", "options": [ { "text": "The air conditioning doesn't work.", "correct": true }, { "text": "The room is too cold." }, { "text": "The room is dirty." } ] },
+                { "ref": "es2-m3-speak-2", "type": "Speak", "skill": "Speaking", "points": 3, "stem": "Complain at a hotel reception. Say:", "prompt": "Perdone, la ducha de mi habitación no funciona. ¿Podría cambiarme de habitación, por favor?" }
+              ]
+            },
+            {
+              "title": "If clauses: si tengo tiempo…",
+              "topic": "Grammar",
+              "objectives": "Talk about real and imaginary conditions.",
+              "minutes": 20,
+              "bodyHtml": "<h2>Real conditions</h2><p><strong>Si + present, future / present / command</strong></p><p><em>Si <strong>tengo</strong> tiempo, <strong>iré</strong> a verte.</em> · <em>Si <strong>llueve</strong>, nos <strong>quedamos</strong> en casa.</em> · <em>Si <strong>ves</strong> a Juan, <strong>salúdalo</strong>.</em></p><blockquote>Never use the future or present subjunctive after <em>si</em>: <s>Si tendré…</s>, <s>Si tenga…</s></blockquote><h2>Imaginary conditions (preview)</h2><p><strong>Si + imperfect subjunctive, conditional</strong></p><p><em>Si <strong>tuviera</strong> dinero, <strong>viajaría</strong> por el mundo.</em> (If I had money, I'd travel the world.)</p><p>Useful forms: tuviera, fuera, pudiera, viviera, hablara. <em>Si yo fuera tú…</em> (If I were you…)</p>",
+              "examples": [
+                { "text": "Si terminas pronto, podemos ir al cine.", "translation": "If you finish soon, we can go to the cinema." },
+                { "text": "Si hace buen tiempo, iremos a la playa.", "translation": "If the weather's good, we'll go to the beach." },
+                { "text": "Si viviera en la costa, nadaría todos los días.", "translation": "If I lived on the coast, I'd swim every day." }
+              ],
+              "vocabulary": [
+                { "word": "si", "meaning": "if", "pronunciation": "see", "partOfSpeech": "conjunction" },
+                { "word": "tuviera", "meaning": "(if) I had", "pronunciation": "tu-BYE-ra", "partOfSpeech": "verb" },
+                { "word": "fuera", "meaning": "(if) I were", "pronunciation": "FWE-ra", "partOfSpeech": "verb" },
+                { "word": "la costa", "meaning": "coast", "pronunciation": "KOS-ta", "partOfSpeech": "noun" }
+              ],
+              "questions": [
+                { "type": "MultipleChoice", "skill": "Grammar", "stem": "Si ___ tiempo, te llamaré.", "options": [ { "text": "tengo", "correct": true }, { "text": "tendré" }, { "text": "tenga" } ] },
+                { "type": "MultipleChoice", "skill": "Grammar", "stem": "Si tuviera dinero, ___ una casa grande.", "options": [ { "text": "compraría", "correct": true }, { "text": "compraré" }, { "text": "compro" } ] },
+                { "type": "FillBlank", "skill": "Grammar", "stem": "Si llueve, ___ en casa. (quedarse, nosotros, present)", "answers": [ "nos quedamos" ] },
+                { "type": "ReorderWords", "skill": "Grammar", "stem": "Put the words in order: \"If I were you, I would study more.\"", "answers": [ "Si yo fuera tú estudiaría más", "Si fuera tú estudiaría más" ] },
+                { "type": "ListenChoose", "skill": "Listening", "stem": "Listen. What will they do if the weather is good?", "prompt": "Si mañana hace buen tiempo, iremos a la montaña.", "options": [ { "text": "go to the mountains", "correct": true }, { "text": "go to the beach" }, { "text": "stay at home" } ] }
+              ]
+            },
+            {
+              "title": "News and the environment",
+              "topic": "Vocabulary",
+              "objectives": "Understand simple news headlines and talk about environmental issues.",
+              "minutes": 20,
+              "bodyHtml": "<h2>Las noticias</h2><p>Headlines often use the present: <em>El Gobierno <strong>anuncia</strong> nuevas medidas.</em> Common words: <strong>el Gobierno</strong> (government), <strong>las elecciones</strong>, <strong>la economía</strong>, <strong>la sociedad</strong>, <strong>según</strong> (according to).</p><h2>El medio ambiente</h2><table><tbody><tr><td>el cambio climático</td><td>climate change</td></tr><tr><td>la contaminación</td><td>pollution</td></tr><tr><td>reciclar</td><td>to recycle</td></tr><tr><td>ahorrar energía / agua</td><td>to save energy / water</td></tr><tr><td>las energías renovables</td><td>renewable energy</td></tr></tbody></table><p><em>Hay que reciclar más.</em> · <em>Es necesario que usemos menos plástico.</em> (subjunctive after <em>es necesario que</em>!)</p>",
+              "examples": [
+                { "text": "Según las noticias, mañana habrá huelga de transporte.", "translation": "According to the news, there'll be a transport strike tomorrow." },
+                { "text": "Es necesario que reduzcamos la contaminación.", "translation": "We need to reduce pollution." },
+                { "text": "En mi casa reciclamos papel, vidrio y plástico.", "translation": "At home we recycle paper, glass and plastic." }
+              ],
+              "vocabulary": [
+                { "word": "el medio ambiente", "meaning": "the environment", "pronunciation": "el ME-dyo am-BYEN-te", "partOfSpeech": "noun" },
+                { "word": "la contaminación", "meaning": "pollution", "pronunciation": "kon-ta-mi-na-SYON", "partOfSpeech": "noun" },
+                { "word": "reciclar", "meaning": "to recycle", "pronunciation": "re-si-KLAR", "partOfSpeech": "verb" },
+                { "word": "según", "meaning": "according to", "pronunciation": "se-GOON", "partOfSpeech": "preposition" }
+              ],
+              "questions": [
+                { "type": "MatchPairs", "skill": "Vocabulary", "stem": "Match the environment words.", "pairs": { "reciclar": "to recycle", "la contaminación": "pollution", "ahorrar": "to save", "el cambio climático": "climate change" } },
+                { "type": "MultipleChoice", "skill": "Grammar", "stem": "Es necesario que todos ___ menos plástico.", "options": [ { "text": "usemos", "correct": true }, { "text": "usamos" }, { "text": "usar" } ] },
+                { "type": "Translate", "skill": "Reading", "stem": "Translate into English.", "prompt": "Según las noticias, mañana habrá huelga.", "answers": [ "According to the news, there will be a strike tomorrow.", "According to the news, there'll be a strike tomorrow." ] },
+                { "type": "ListenChoose", "skill": "Listening", "stem": "Listen. What do they recycle at home?", "prompt": "En casa reciclamos el papel y el vidrio, pero todavía usamos mucho plástico.", "options": [ { "text": "paper and glass", "correct": true }, { "text": "plastic and paper" }, { "text": "only glass" } ] },
+                { "ref": "es2-m3-write-2", "type": "Writing", "skill": "Writing", "points": 5, "stem": "Write 80-100 words in Spanish: what can people do in your city to protect the environment? Use hay que, es necesario que + subjunctive, and one si clause (Si todos…, …)." }
+              ]
+            },
+            {
+              "title": "Telling an anecdote",
+              "topic": "Conversation",
+              "objectives": "Tell a short personal story and react to other people's stories.",
+              "minutes": 15,
+              "bodyHtml": "<h2>¿Sabes qué me pasó?</h2><p>A good anecdote has a beginning, a problem and an ending. Mix the past tenses you learned in month 1:</p><ol><li><strong>Start</strong>: <em>¿Sabes qué me pasó ayer? / Una vez…</em></li><li><strong>Scene</strong> (imperfect): <em>Estaba en el metro y había mucha gente…</em></li><li><strong>Events</strong> (preterite): <em>…de repente alguien me tocó el hombro…</em></li><li><strong>End</strong>: <em>Al final… / Total, que…</em> (So, in the end…)</li></ol><h3>Reacting</h3><p>¿En serio? (Really?) · ¡No me digas! (No way!) · ¿Y qué hiciste? · ¡Qué fuerte! (Wow!, Spain) · ¡Qué vergüenza! (How embarrassing!)</p>",
+              "examples": [
+                { "text": "¿Sabes qué me pasó ayer? Estaba en el supermercado cuando vi a mi profesor del colegio.", "translation": "You know what happened to me yesterday? I was in the supermarket when I saw my old schoolteacher." },
+                { "text": "¡No me digas! ¿Y qué hiciste?", "translation": "No way! And what did you do?" }
+              ],
+              "vocabulary": [
+                { "word": "pasar", "meaning": "to happen", "pronunciation": "pa-SAR", "partOfSpeech": "verb" },
+                { "word": "¿En serio?", "meaning": "Really?", "pronunciation": "en SE-ryo", "partOfSpeech": "phrase" },
+                { "word": "¡No me digas!", "meaning": "No way! You don't say!", "pronunciation": "no me DEE-gas", "partOfSpeech": "phrase" },
+                { "word": "total, que…", "meaning": "so, in the end…", "pronunciation": "to-TAL ke", "partOfSpeech": "phrase" }
+              ],
+              "questions": [
+                { "type": "MultipleChoice", "skill": "Vocabulary", "stem": "Which phrase reacts with surprise?", "options": [ { "text": "¡No me digas!", "correct": true }, { "text": "Total, que…" }, { "text": "Una vez…" } ] },
+                { "type": "MultipleChoice", "skill": "Grammar", "stem": "___ en el metro cuando alguien me llamó.", "options": [ { "text": "Estaba", "correct": true }, { "text": "Estuve" }, { "text": "Estoy" } ] },
+                { "type": "MatchPairs", "skill": "Vocabulary", "stem": "Match the reactions.", "pairs": { "¿En serio?": "Really?", "¡Qué vergüenza!": "How embarrassing!", "¡No me digas!": "No way!" } },
+                { "type": "ListenChoose", "skill": "Listening", "stem": "Listen. Who did she see?", "prompt": "Ayer estaba en el aeropuerto cuando de repente vi a mi antigua profesora de español.", "options": [ { "text": "her former Spanish teacher", "correct": true }, { "text": "her cousin" }, { "text": "a famous actor" } ] }
+              ]
+            },
+            {
+              "title": "Festivals of the Spanish-speaking world",
+              "topic": "Culture",
+              "objectives": "Learn about famous festivals in Spain and Latin America.",
+              "minutes": 10,
+              "isCore": false,
+              "bodyHtml": "<h2>¡De fiesta!</h2><ul><li><strong>Las Fallas</strong> (Valencia, March): giant figures are burned on the last night.</li><li><strong>La Feria de Abril</strong> (Seville): dancing sevillanas in flamenco dresses.</li><li><strong>La Tomatina</strong> (Buñol, August): a huge tomato fight.</li><li><strong>Día de Muertos</strong> (Mexico, 1-2 November): altars to remember loved ones.</li><li><strong>Inti Raymi</strong> (Cusco, Peru, June): the Inca festival of the sun.</li></ul>",
+              "examples": [ { "text": "En la Tomatina, la gente se tira tomates.", "translation": "At La Tomatina, people throw tomatoes at each other." } ],
+              "vocabulary": [
+                { "word": "la fiesta", "meaning": "festival, party", "pronunciation": "FYES-ta", "partOfSpeech": "noun" },
+                { "word": "el desfile", "meaning": "parade", "pronunciation": "des-FEE-le", "partOfSpeech": "noun" }
+              ],
+              "questions": [
+                { "type": "MultipleChoice", "skill": "Reading", "stem": "Where is Día de Muertos most famously celebrated?", "options": [ { "text": "Mexico", "correct": true }, { "text": "Spain" }, { "text": "Argentina" } ] },
+                { "type": "MultipleChoice", "skill": "Reading", "stem": "What happens at La Tomatina?", "options": [ { "text": "People throw tomatoes at each other.", "correct": true }, { "text": "Giant figures are burned." }, { "text": "People dance flamenco." } ] }
+              ]
+            }
+          ]
+        }
+      ],
+      "exams": [
+        {
+          "title": "Month 3 exam: Wishes, opinions and travel",
+          "monthNo": 3,
+          "timeLimitMinutes": 45,
+          "instructions": "Answer every section. Speaking and writing answers are checked by a teacher (or AI when confident).",
+          "sections": [
+            { "title": "Vocabulary", "skill": "Vocabulary", "count": 5 },
+            { "title": "Grammar", "skill": "Grammar", "count": 8 },
+            { "title": "Reading", "skill": "Reading", "count": 3 },
+            { "title": "Listening", "skill": "Listening", "count": 4 },
+            { "title": "Speaking", "questions": [ "es2-m3-speak-1", "es2-m3-speak-2" ] },
+            { "title": "Writing", "questions": [ "es2-m3-write-1", "es2-m3-write-2" ] }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,280 @@
+{
+  "format": "linguapath-seed",
+  "version": 1,
+  "description": "Arabic Essentials (A1 → A2), month 3: Around town and the past; Plans and opinions; Month 3 exam.",
+
+  "language": { "isoCode": "ar", "name": "Arabic", "nativeName": "العربية", "direction": "Rtl", "ttsVoice": "ar-SA-ZariyahNeural", "sttLocale": "ar-SA", "minLevel": "A1", "maxLevel": "C1" },
+
+  "courses": [
+    {
+      "title": "Arabic Essentials (A1 → A2)",
+      "description": "Modern Standard Arabic for beginners: read and write the alphabet, greet people, talk about family and daily life, get around town, talk about the past and make plans.",
+      "startLevel": "A1",
+      "endLevel": "A2",
+      "sortOrder": 1,
+      "modules": [
+        {
+          "title": "Around town and the past",
+          "objective": "Ask the way, shop and talk about prices, and say what you did with the past tense.",
+          "level": "A2",
+          "monthNo": 3,
+          "lectures": [
+            {
+              "title": "The past tense",
+              "topic": "Grammar",
+              "objectives": "Conjugate past-tense verbs with their endings.",
+              "minutes": 25,
+              "bodyHtml": "<h2>Endings show the person</h2><p>The basic past form is \"he did\": <strong>كتب</strong> (kataba, he wrote). Other persons add an <strong>ending</strong>:</p><table><tbody><tr><td>أنا</td><td>كتب<strong>تُ</strong></td><td>katabtu</td></tr><tr><td>أنتَ</td><td>كتب<strong>تَ</strong></td><td>katabta</td></tr><tr><td>أنتِ</td><td>كتب<strong>تِ</strong></td><td>katabti</td></tr><tr><td>هو</td><td>كتب</td><td>kataba</td></tr><tr><td>هي</td><td>كتب<strong>ت</strong></td><td>katabat</td></tr><tr><td>نحن</td><td>كتب<strong>نا</strong></td><td>katabnaa</td></tr><tr><td>هم</td><td>كتب<strong>وا</strong></td><td>katabuu</td></tr></tbody></table><p>Without vowel marks, كتبت can be katabtu, katabta, katabti or katabat; context decides.</p><p>Useful verbs: ذهب (went), أكل (ate), شرب (drank), درس (studied), سافر (travelled), زار (visited — زرتُ ).</p><p>Time words: أمس (yesterday), الأسبوع الماضي (last week), السنة الماضية (last year).</p>",
+              "examples": [
+                { "text": "أمس ذهبت إلى السوق.", "translation": "Yesterday I went to the market.", "note": "ams dhahabtu ilaa as-suuq" },
+                { "text": "سافرنا إلى المغرب السنة الماضية.", "translation": "We travelled to Morocco last year.", "note": "saafarnaa ilaa al-maghrib as-sana al-maaḍiya" },
+                { "text": "هل أكلت؟", "translation": "Have you eaten? / Did you eat?", "note": "hal akalta?" }
+              ],
+              "vocabulary": [
+                { "word": "أمس", "meaning": "yesterday", "pronunciation": "ams", "partOfSpeech": "adverb" },
+                { "word": "ذهب", "meaning": "he went", "pronunciation": "dhahaba", "partOfSpeech": "verb" },
+                { "word": "سافر", "meaning": "he travelled", "pronunciation": "saafara", "partOfSpeech": "verb" },
+                { "word": "الماضي", "meaning": "last, past", "pronunciation": "al-maaḍii", "partOfSpeech": "adjective" }
+              ],
+              "questions": [
+                { "type": "MultipleChoice", "skill": "Grammar", "stem": "\"We went\" is…", "options": [ { "text": "ذهبنا", "correct": true }, { "text": "ذهبوا" }, { "text": "نذهب" } ] },
+                { "type": "MultipleChoice", "skill": "Grammar", "stem": "\"They studied\" is…", "options": [ { "text": "درسوا", "correct": true }, { "text": "درسنا" }, { "text": "يدرسون" } ] },
+                { "type": "FillBlank", "skill": "Grammar", "stem": "أمس ___ القهوة. (I drank — شرب)", "answers": [ "شربت" ] },
+                { "type": "Translate", "skill": "Reading", "stem": "Translate into English.", "prompt": "سافرنا إلى مصر السنة الماضية.", "answers": [ "We travelled to Egypt last year.", "We traveled to Egypt last year.", "Last year we travelled to Egypt." ] },
+                { "type": "ListenChoose", "skill": "Listening", "stem": "Listen. Where did she go yesterday?", "prompt": "أمس ذهبت إلى المكتبة ودرست هناك.", "options": [ { "text": "to the library", "correct": true }, { "text": "to the market" }, { "text": "to the hospital" } ] }
+              ]
+            },
+            {
+              "title": "Asking the way",
+              "topic": "Conversation",
+              "objectives": "Ask where places are and understand simple directions.",
+              "minutes": 20,
+              "bodyHtml": "<h2>أين…؟ / كيف أصل إلى…؟</h2><ul><li><em>عفوا، <strong>أين</strong> المسجد؟</em> (Excuse me, where's the mosque?)</li><li><em><strong>كيف أصل إلى</strong> المحطة؟</em> (How do I get to the station?)</li><li><em>هل هو <strong>بعيد</strong>؟</em> (Is it far?) – <em>لا، <strong>قريب</strong>.</em> (No, it's near.)</li></ul><h3>Directions</h3><table><tbody><tr><td>امشِ إلى الأمام / على طول</td><td>go straight on</td></tr><tr><td>خذ / اذهب يمينا</td><td>go right</td></tr><tr><td>اذهب يسارا</td><td>go left</td></tr><tr><td>الشارع الأول / الثاني</td><td>the first / second street</td></tr><tr><td>مقابل</td><td>opposite</td></tr></tbody></table><h3>Places</h3><p>مسجد (mosque), سوق (market), بنك (bank), مستشفى (hospital), محطة (station), فندق (hotel), مطار (airport), صيدلية (pharmacy)</p>",
+              "examples": [
+                { "text": "عفوا، كيف أصل إلى الفندق؟", "translation": "Excuse me, how do I get to the hotel?", "note": "ʿafwan, kayfa aṣil ilaa al-funduq?" },
+                { "text": "اذهب يمينا، ثم الشارع الثاني يسارا.", "translation": "Go right, then the second street on the left.", "note": "idhhab yamiinan, thumma ash-shaariʿ ath-thaanii yasaaran" },
+                { "text": "البنك مقابل المسجد.", "translation": "The bank is opposite the mosque.", "note": "al-bank muqaabil al-masjid" }
+              ],
+              "vocabulary": [
+                { "word": "يمين / يمينا", "meaning": "right / to the right", "pronunciation": "yamiin / yamiinan", "partOfSpeech": "noun / adverb" },
+                { "word": "يسار / يسارا", "meaning": "left / to the left", "pronunciation": "yasaar / yasaaran", "partOfSpeech": "noun / adverb" },
+                { "word": "قريب / بعيد", "meaning": "near / far", "pronunciation": "qariib / baʿiid", "partOfSpeech": "adjective" },
+                { "word": "شارع", "meaning": "street", "pronunciation": "shaariʿ", "partOfSpeech": "noun (m)" }
+              ],
+              "questions": [
+                { "type": "MatchPairs", "skill": "Vocabulary", "stem": "Match the places.", "pairs": { "مسجد": "mosque", "سوق": "market", "مطار": "airport", "فندق": "hotel" } },
+                { "type": "MultipleChoice", "skill": "Vocabulary", "stem": "\"اذهب يسارا\" means…", "options": [ { "text": "Go left.", "correct": true }, { "text": "Go right." }, { "text": "Go straight on." } ] },
+                { "type": "FillBlank", "skill": "Vocabulary", "stem": "كيف ___ إلى المحطة؟ (How do I get to the station?)", "answers": [ "أصل" ] },
+                { "type": "ListenChoose", "skill": "Listening", "stem": "Listen. Where is the pharmacy?", "prompt": "الصيدلية في الشارع الأول يمينا، بجانب البنك.", "options": [ { "text": "first street on the right, next to the bank", "correct": true }, { "text": "second street on the left" }, { "text": "opposite the mosque" } ] },
+                { "ref": "ar-m3-speak-1", "type": "Speak", "skill": "Speaking", "points": 3, "stem": "Ask the way (ʿafwan, kayfa aṣil ilaa al-maṭaar?):", "prompt": "عفوا، كيف أصل إلى المطار؟" }
+              ]
+            },
+            {
+              "title": "Shopping: بكم هذا؟",
+              "topic": "Conversation",
+              "objectives": "Ask prices, count in tens and bargain politely in the market.",
+              "minutes": 20,
+              "bodyHtml": "<h2>How much?</h2><ul><li><em><strong>بكم</strong> هذا؟</em> (bikam haadhaa? How much is this?)</li><li><em>هذا <strong>غالٍ</strong> جدا! (expensive)</em> – <em>ممكن أرخص؟</em> (Can it be cheaper?)</li><li><em>آخذه.</em> (I'll take it.)</li><li><em>هل تقبلون البطاقة؟</em> (Do you accept cards?)</li></ul><h3>Tens</h3><p>عشرون (20), ثلاثون (30), أربعون (40), خمسون (50), مئة (100), ألف (1,000)</p><p>Currencies: ريال (riyal), درهم (dirham), دينار (dinar), جنيه (pound, Egypt).</p><blockquote>In traditional markets (سوق), bargaining is normal and friendly. In malls and supermarkets prices are fixed.</blockquote>",
+              "examples": [
+                { "text": "بكم هذا القميص؟ — بخمسين درهما.", "translation": "How much is this shirt? — Fifty dirhams.", "note": "bikam haadhaa al-qamiiṣ? — bikhamsiin dirhaman" },
+                { "text": "هذا غال جدا، ممكن أرخص؟", "translation": "That's too expensive — can you go lower?", "note": "haadhaa ghaalin jiddan, mumkin arkhaṣ?" }
+              ],
+              "vocabulary": [
+                { "word": "بكم", "meaning": "how much (price)?", "pronunciation": "bikam", "partOfSpeech": "question word" },
+                { "word": "غالٍ", "meaning": "expensive", "pronunciation": "ghaalin", "partOfSpeech": "adjective" },
+                { "word": "رخيص", "meaning": "cheap", "pronunciation": "rakhiiṣ", "partOfSpeech": "adjective" },
+                { "word": "مئة", "meaning": "hundred", "pronunciation": "mi'a", "partOfSpeech": "number" }
+              ],
+              "questions": [
+                { "type": "MultipleChoice", "skill": "Vocabulary", "stem": "\"خمسون\" is…", "options": [ { "text": "50", "correct": true }, { "text": "15" }, { "text": "5" } ] },
+                { "type": "FillBlank", "skill": "Vocabulary", "stem": "___ هذا؟ (How much is this?)", "answers": [ "بكم" ] },
+                { "type": "MatchPairs", "skill": "Vocabulary", "stem": "Match the words.", "pairs": { "رخيص": "cheap", "غال": "expensive", "مئة": "hundred", "ألف": "thousand" } },
+                { "type": "ListenChoose", "skill": "Listening", "stem": "Listen. How much is the bag?", "prompt": "هذه الحقيبة بمئة ريال.", "options": [ { "text": "100 riyals", "correct": true }, { "text": "10 riyals" }, { "text": "1,000 riyals" } ] },
+                { "ref": "ar-m3-write-1", "type": "Writing", "skill": "Writing", "points": 5, "stem": "Write 5-6 sentences in Arabic about what you did last weekend: where you went (ذهبت إلى…), what you bought or ate, and who you were with (مع…). Use the past tense." }
+              ]
+            },
+            {
+              "title": "Negation: لا، لم، ليس",
+              "topic": "Grammar",
+              "objectives": "Make negative sentences in the present, past and with nouns.",
+              "minutes": 20,
+              "bodyHtml": "<h2>Three ways to say \"not\"</h2><table><thead><tr><th>Word</th><th>Use</th><th>Example</th></tr></thead><tbody><tr><td>لا laa</td><td>+ present verb</td><td><em>لا أفهم.</em> (I don't understand.)</td></tr><tr><td>لم lam</td><td>+ present form = <strong>past</strong> negative</td><td><em>لم أذهب.</em> (I didn't go.)</td></tr><tr><td>ليس laysa</td><td>sentences without a verb (\"is not\")</td><td><em>البيت ليس كبيرا.</em> (The house isn't big.)</td></tr></tbody></table><p><strong>ليس</strong> changes with the subject: لستُ (I'm not), لستَ / لستِ (you're not), ليس (he isn't), ليست (she isn't).</p><p><em>لست طالبا، أنا موظف.</em> (I'm not a student; I'm an employee.)</p><blockquote>With لم, use the present form even though the meaning is past: <em>لم <strong>أكتب</strong></em>, not <s>لم كتبت</s>.</blockquote>",
+              "examples": [
+                { "text": "لا أتكلم الفرنسية.", "translation": "I don't speak French.", "note": "laa atakallam al-faransiyya" },
+                { "text": "لم أنم جيدا أمس.", "translation": "I didn't sleep well yesterday.", "note": "lam anam jayyidan ams" },
+                { "text": "هي ليست في البيت.", "translation": "She isn't at home.", "note": "hiya laysat fil-bayt" }
+              ],
+              "vocabulary": [
+                { "word": "لا", "meaning": "not (present); no", "pronunciation": "laa", "partOfSpeech": "particle" },
+                { "word": "لم", "meaning": "did not (past)", "pronunciation": "lam", "partOfSpeech": "particle" },
+                { "word": "ليس", "meaning": "is not", "pronunciation": "laysa", "partOfSpeech": "verb" },
+                { "word": "أفهم", "meaning": "I understand", "pronunciation": "afham", "partOfSpeech": "verb" }
+              ],
+              "questions": [
+                { "type": "MultipleChoice", "skill": "Grammar", "stem": "\"I didn't go to work.\"", "options": [ { "text": "لم أذهب إلى العمل.", "correct": true }, { "text": "لا ذهبت إلى العمل." }, { "text": "ليس أذهب إلى العمل." } ] },
+                { "type": "MultipleChoice", "skill": "Grammar", "stem": "\"The restaurant isn't expensive.\"", "options": [ { "text": "المطعم ليس غاليا.", "correct": true }, { "text": "المطعم لا غال." }, { "text": "المطعم لم غال." } ] },
+                { "type": "FillBlank", "skill": "Grammar", "stem": "___ أفهم. (I don't understand.)", "answers": [ "لا" ] },
+                { "type": "Translate", "skill": "Reading", "stem": "Translate into English.", "prompt": "هي ليست في البيت.", "answers": [ "She is not at home.", "She isn't at home.", "She is not in the house." ] }
+              ]
+            },
+            {
+              "title": "Ramadan and Eid",
+              "topic": "Culture",
+              "objectives": "Learn greetings and customs for Ramadan and Eid.",
+              "minutes": 10,
+              "isCore": false,
+              "bodyHtml": "<h2>رمضان</h2><p>During the month of Ramadan, Muslims fast from dawn to sunset. The fast is broken with dates and water at <strong>الإفطار</strong> (iftaar), and a meal before dawn is called <strong>السحور</strong> (suḥuur). Evenings are lively and social.</p><ul><li><strong>رمضان كريم</strong> (Ramaḍaan kariim) – Generous Ramadan! Reply: <em>الله أكرم</em>.</li><li><strong>عيد مبارك</strong> (ʿiid mubaarak) – Blessed Eid!</li><li><strong>كل عام وأنتم بخير</strong> – May you be well every year (for any festival or birthday).</li></ul>",
+              "examples": [ { "text": "رمضان كريم!", "translation": "Have a blessed Ramadan!", "note": "ramaḍaan kariim" } ],
+              "vocabulary": [
+                { "word": "الإفطار", "meaning": "breaking the fast; breakfast", "pronunciation": "al-ifṭaar", "partOfSpeech": "noun (m)" },
+                { "word": "عيد", "meaning": "festival, Eid", "pronunciation": "ʿiid", "partOfSpeech": "noun (m)" }
+              ],
+              "questions": [
+                { "type": "MultipleChoice", "skill": "Vocabulary", "stem": "\"عيد مبارك\" means…", "options": [ { "text": "Blessed Eid!", "correct": true }, { "text": "Good morning!" }, { "text": "Enjoy your meal!" } ] },
+                { "type": "MultipleChoice", "skill": "Reading", "stem": "What is الإفطار in Ramadan?", "options": [ { "text": "the meal that breaks the fast at sunset", "correct": true }, { "text": "the meal before dawn" }, { "text": "the evening prayer" } ] }
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Plans and opinions",
+          "objective": "Talk about the future, give opinions with reasons, compare things and book a hotel.",
+          "level": "A2",
+          "monthNo": 3,
+          "lectures": [
+            {
+              "title": "The future: سـ and سوف",
+              "topic": "Grammar",
+              "objectives": "Talk about plans with سـ / سوف and the verb أريد أن.",
+              "minutes": 20,
+              "bodyHtml": "<h2>Add سـ or سوف</h2><p>To make the future, put <strong>سـ</strong> (sa-, joined) or <strong>سوف</strong> (sawfa, separate) before a <strong>present</strong> verb:</p><p><em><strong>سأ</strong>سافر غدا.</em> (sa'usaafir ghadan — I'll travel tomorrow.)<br><em><strong>سوف</strong> نزور جدتي.</em> (We'll visit my grandmother.)</p><p>سوف often feels a little further away or more formal.</p><h3>Plans: أريد أن / أحب أن</h3><p><em>أريد أن أتعلم العربية.</em> (I want to learn Arabic.) · <em>أحب أن أسافر.</em> (I like to travel.)</p><p>Time words: غدا (tomorrow), بعد غد (the day after tomorrow), الأسبوع القادم (next week), السنة القادمة (next year), إن شاء الله.</p>",
+              "examples": [
+                { "text": "سأسافر إلى دبي الأسبوع القادم إن شاء الله.", "translation": "I'll travel to Dubai next week, God willing.", "note": "sa'usaafir ilaa dubayy al-usbuuʿ al-qaadim in shaa' allaah" },
+                { "text": "ماذا ستفعل غدا؟", "translation": "What will you do tomorrow?", "note": "maadhaa satafʿal ghadan?" },
+                { "text": "أريد أن أدرس في الجامعة.", "translation": "I want to study at university.", "note": "uriid an adrus fil-jaamiʿa" }
+              ],
+              "vocabulary": [
+                { "word": "غدا", "meaning": "tomorrow", "pronunciation": "ghadan", "partOfSpeech": "adverb" },
+                { "word": "القادم", "meaning": "next, coming", "pronunciation": "al-qaadim", "partOfSpeech": "adjective" },
+                { "word": "سوف", "meaning": "will (future)", "pronunciation": "sawfa", "partOfSpeech": "particle" },
+                { "word": "إن شاء الله", "meaning": "God willing", "pronunciation": "in shaa' allaah", "partOfSpeech": "phrase" }
+              ],
+              "questions": [
+                { "type": "MultipleChoice", "skill": "Grammar", "stem": "\"I will travel\" is…", "options": [ { "text": "سأسافر", "correct": true }, { "text": "سافرت" }, { "text": "لم أسافر" } ] },
+                { "type": "FillBlank", "skill": "Grammar", "stem": "___ نزور المتحف غدا. (We will visit the museum tomorrow.)", "answers": [ "سوف" ] },
+                { "type": "ReorderWords", "skill": "Grammar", "stem": "Put the words in order: \"I want to learn Arabic.\"", "answers": [ "أريد أن أتعلم العربية" ] },
+                { "type": "ListenChoose", "skill": "Listening", "stem": "Listen. When will he travel?", "prompt": "سأسافر إلى عمان السنة القادمة إن شاء الله.", "options": [ { "text": "next year", "correct": true }, { "text": "next week" }, { "text": "tomorrow" } ] },
+                { "type": "Speak", "skill": "Speaking", "points": 3, "stem": "Talk about a plan (sa'usaafir ilaa al-urdun as-sana al-qaadima):", "prompt": "سأسافر إلى الأردن السنة القادمة." }
+              ]
+            },
+            {
+              "title": "Opinions and reasons",
+              "topic": "Conversation",
+              "objectives": "Give opinions, agree and disagree, and explain why with لأن.",
+              "minutes": 20,
+              "bodyHtml": "<h2>What do you think?</h2><ul><li><strong>في رأيي</strong> (fii ra'yii) – in my opinion</li><li><strong>أعتقد أن</strong> (aʿtaqid anna) – I think that</li><li><strong>أظن أن</strong> (aẓunn anna) – I suppose that</li><li><strong>ما رأيك؟</strong> (maa ra'yuk?) – What do you think?</li></ul><h3>Agreeing and disagreeing</h3><table><tbody><tr><td>أنا موافق / موافقة</td><td>I agree (m / f)</td></tr><tr><td>معك حق</td><td>You're right</td></tr><tr><td>لا أوافق</td><td>I disagree</td></tr><tr><td>ربما</td><td>maybe</td></tr></tbody></table><h3>Because: لأن</h3><p><em>أحب الصيف <strong>لأن</strong> الجو جميل.</em> (I like summer because the weather is nice.) · <strong>لماذا؟</strong> (Why?)</p>",
+              "examples": [
+                { "text": "في رأيي، العربية لغة جميلة.", "translation": "In my opinion, Arabic is a beautiful language.", "note": "fii ra'yii, al-ʿarabiyya lugha jamiila" },
+                { "text": "أتعلم العربية لأني أريد أن أعمل في الخليج.", "translation": "I'm learning Arabic because I want to work in the Gulf.", "note": "ataʿallam al-ʿarabiyya li'annii uriid an aʿmal fil-khaliij" },
+                { "text": "ما رأيك؟ — أنا موافق.", "translation": "What do you think? — I agree.", "note": "maa ra'yuk? — anaa muwaafiq" }
+              ],
+              "vocabulary": [
+                { "word": "رأي", "meaning": "opinion", "pronunciation": "ra'y", "partOfSpeech": "noun (m)" },
+                { "word": "أعتقد", "meaning": "I think, I believe", "pronunciation": "aʿtaqid", "partOfSpeech": "verb" },
+                { "word": "لأن", "meaning": "because", "pronunciation": "li'anna", "partOfSpeech": "conjunction" },
+                { "word": "موافق", "meaning": "agreeing, I agree", "pronunciation": "muwaafiq", "partOfSpeech": "adjective" }
+              ],
+              "questions": [
+                { "type": "MultipleChoice", "skill": "Vocabulary", "stem": "\"ما رأيك؟\" means…", "options": [ { "text": "What do you think?", "correct": true }, { "text": "What did you see?" }, { "text": "What's your name?" } ] },
+                { "type": "FillBlank", "skill": "Vocabulary", "stem": "أحب الشتاء ___ الجو بارد. (because)", "answers": [ "لأن" ] },
+                { "type": "MatchPairs", "skill": "Vocabulary", "stem": "Match the phrases.", "pairs": { "في رأيي": "in my opinion", "معك حق": "you're right", "لا أوافق": "I disagree", "ربما": "maybe" } },
+                { "type": "ListenChoose", "skill": "Listening", "stem": "Listen. Why does she like Cairo?", "prompt": "أحب القاهرة لأن الناس طيبون والطعام لذيذ.", "options": [ { "text": "The people are kind and the food is tasty.", "correct": true }, { "text": "It's quiet and cheap." }, { "text": "Her family lives there." } ] },
+                { "ref": "ar-m3-speak-2", "type": "Speak", "skill": "Speaking", "points": 3, "stem": "Give your opinion (fii ra'yii, al-ʿarabiyya lugha jamiila):", "prompt": "في رأيي، العربية لغة جميلة." }
+              ]
+            },
+            {
+              "title": "Comparing: أكبر من",
+              "topic": "Grammar",
+              "objectives": "Compare things with the comparative pattern أفعل من.",
+              "minutes": 15,
+              "bodyHtml": "<h2>The أفعل pattern</h2><p>Comparatives use the pattern <strong>أفعل</strong> (afʿal) + <strong>من</strong> (than):</p><table><tbody><tr><td>كبير (big)</td><td><strong>أكبر</strong> (bigger)</td></tr><tr><td>صغير (small)</td><td><strong>أصغر</strong></td></tr><tr><td>جميل (beautiful)</td><td><strong>أجمل</strong></td></tr><tr><td>رخيص (cheap)</td><td><strong>أرخص</strong></td></tr><tr><td>قريب (near)</td><td><strong>أقرب</strong></td></tr></tbody></table><p><em>القاهرة <strong>أكبر من</strong> عمّان.</em> (Cairo is bigger than Amman.)</p><p>The same word is the superlative with a noun after it: <em>أكبر مدينة</em> (the biggest city).</p><p>The form doesn't change for feminine: <em>أختي أكبر مني.</em> (My sister is older than me.)</p>",
+              "examples": [
+                { "text": "القطار أسرع من الحافلة.", "translation": "The train is faster than the bus.", "note": "al-qiṭaar asraʿ min al-ḥaafila" },
+                { "text": "هذا أجمل مكان في المدينة.", "translation": "This is the most beautiful place in the city.", "note": "haadhaa ajmal makaan fil-madiina" }
+              ],
+              "vocabulary": [
+                { "word": "أكبر", "meaning": "bigger, older; biggest", "pronunciation": "akbar", "partOfSpeech": "adjective" },
+                { "word": "أسرع", "meaning": "faster", "pronunciation": "asraʿ", "partOfSpeech": "adjective" },
+                { "word": "مدينة", "meaning": "city", "pronunciation": "madiina", "partOfSpeech": "noun (f)" },
+                { "word": "حافلة", "meaning": "bus", "pronunciation": "ḥaafila", "partOfSpeech": "noun (f)" }
+              ],
+              "questions": [
+                { "type": "MultipleChoice", "skill": "Grammar", "stem": "The comparative of رخيص (cheap) is…", "options": [ { "text": "أرخص", "correct": true }, { "text": "رخيصة" }, { "text": "الرخيص" } ] },
+                { "type": "FillBlank", "skill": "Grammar", "stem": "دبي أكبر ___ عجمان. (than)", "answers": [ "من" ] },
+                { "type": "Translate", "skill": "Reading", "stem": "Translate into English.", "prompt": "أختي أكبر مني.", "answers": [ "My sister is older than me.", "My sister is older than I am.", "My sister is bigger than me." ] },
+                { "type": "ListenChoose", "skill": "Listening", "stem": "Listen. Which is faster?", "prompt": "القطار أسرع من السيارة.", "options": [ { "text": "the train", "correct": true }, { "text": "the car" }, { "text": "the bus" } ] }
+              ]
+            },
+            {
+              "title": "Travel: at the hotel",
+              "topic": "Conversation",
+              "objectives": "Book a room and ask about hotel services.",
+              "minutes": 20,
+              "bodyHtml": "<h2>في الفندق</h2><ul><li><em>عندي <strong>حجز</strong> باسم خان.</em> (I have a booking in the name of Khan.)</li><li><em>هل عندكم <strong>غرفة</strong> لشخصين؟</em> (Do you have a room for two people?)</li><li><em>لثلاث <strong>ليال</strong>.</em> (For three nights.)</li><li><em>هل <strong>الفطور</strong> مشمول؟</em> (Is breakfast included?)</li><li><em>ما كلمة سر الواي فاي؟</em> (What's the Wi-Fi password?)</li><li><em>متى <strong>المغادرة</strong>؟</em> (When is check-out?)</li></ul><p>Reception staff will ask for your <strong>جواز السفر</strong> (passport).</p>",
+              "examples": [
+                { "text": "أريد غرفة لشخصين لليلتين، من فضلك.", "translation": "I'd like a room for two people for two nights, please.", "note": "uriid ghurfa lishakhṣayn lilaylatayn, min faḍlik" },
+                { "text": "هل الفطور مشمول؟", "translation": "Is breakfast included?", "note": "hal al-fuṭuur mashmuul?" }
+              ],
+              "vocabulary": [
+                { "word": "فندق", "meaning": "hotel", "pronunciation": "funduq", "partOfSpeech": "noun (m)" },
+                { "word": "غرفة", "meaning": "room", "pronunciation": "ghurfa", "partOfSpeech": "noun (f)" },
+                { "word": "حجز", "meaning": "booking, reservation", "pronunciation": "ḥajz", "partOfSpeech": "noun (m)" },
+                { "word": "جواز السفر", "meaning": "passport", "pronunciation": "jawaaz as-safar", "partOfSpeech": "noun (m)" }
+              ],
+              "questions": [
+                { "type": "MultipleChoice", "skill": "Vocabulary", "stem": "\"حجز\" means…", "options": [ { "text": "booking", "correct": true }, { "text": "room" }, { "text": "key" } ] },
+                { "type": "FillBlank", "skill": "Vocabulary", "stem": "هل ___ مشمول؟ (Is breakfast included?)", "answers": [ "الفطور" ] },
+                { "type": "MatchPairs", "skill": "Vocabulary", "stem": "Match the hotel words.", "pairs": { "غرفة": "room", "فندق": "hotel", "جواز السفر": "passport", "المغادرة": "check-out" } },
+                { "type": "ListenChoose", "skill": "Listening", "stem": "Listen. How many nights does the guest want?", "prompt": "أريد غرفة لشخص واحد لأربع ليال.", "options": [ { "text": "four nights", "correct": true }, { "text": "one night" }, { "text": "two nights" } ] },
+                { "ref": "ar-m3-write-2", "type": "Writing", "skill": "Writing", "points": 5, "stem": "Write a short message in Arabic to a hotel: greet them (السلام عليكم), ask for a room for two people for two nights, ask whether breakfast is included and when check-out is, and thank them." }
+              ]
+            },
+            {
+              "title": "Arabic calligraphy",
+              "topic": "Culture",
+              "objectives": "Recognise the main calligraphy styles.",
+              "minutes": 10,
+              "isCore": false,
+              "bodyHtml": "<h2>الخط العربي</h2><p>Calligraphy is one of the most admired arts in the Arab and Islamic world, seen in mosques, books and logos.</p><ul><li><strong>النسخ</strong> (Naskh): clear and round, the basis of printed text.</li><li><strong>الرقعة</strong> (Ruqʿa): quick and simple, used in everyday handwriting.</li><li><strong>الثلث</strong> (Thuluth): tall and elegant, for titles and mosque decoration.</li><li><strong>الكوفي</strong> (Kufic): square and angular, the oldest style.</li><li><strong>الديواني</strong> (Diwani): flowing and decorative, from Ottoman court documents.</li></ul>",
+              "examples": [ { "text": "الخط العربي فن جميل.", "translation": "Arabic calligraphy is a beautiful art.", "note": "al-khaṭṭ al-ʿarabii fann jamiil" } ],
+              "vocabulary": [
+                { "word": "خط", "meaning": "handwriting; calligraphy; line", "pronunciation": "khaṭṭ", "partOfSpeech": "noun (m)" },
+                { "word": "فن", "meaning": "art", "pronunciation": "fann", "partOfSpeech": "noun (m)" }
+              ],
+              "questions": [
+                { "type": "MultipleChoice", "skill": "Reading", "stem": "Which style is square and angular, and the oldest?", "options": [ { "text": "Kufic (الكوفي)", "correct": true }, { "text": "Naskh (النسخ)" }, { "text": "Diwani (الديواني)" } ] },
+                { "type": "MultipleChoice", "skill": "Reading", "stem": "Which style is used in everyday handwriting?", "options": [ { "text": "Ruqʿa (الرقعة)", "correct": true }, { "text": "Thuluth (الثلث)" }, { "text": "Kufic (الكوفي)" } ] }
+              ]
+            }
+          ]
+        }
+      ],
+      "exams": [
+        {
+          "title": "Month 3 exam: Around town, the past and plans",
+          "monthNo": 3,
+          "timeLimitMinutes": 40,
+          "instructions": "Answer every section. Speaking and writing answers are checked by a teacher (or AI when confident).",
+          "sections": [
+            { "title": "Vocabulary", "skill": "Vocabulary", "count": 6 },
+            { "title": "Grammar", "skill": "Grammar", "count": 7 },
+            { "title": "Reading", "skill": "Reading", "count": 3 },
+            { "title": "Listening", "skill": "Listening", "count": 4 },
+            { "title": "Speaking", "questions": [ "ar-m3-speak-1", "ar-m3-speak-2" ] },
+            { "title": "Writing", "questions": [ "ar-m3-write-1", "ar-m3-write-2" ] }
+          ]
+        }
+      ]
+    }
+  ]
+}

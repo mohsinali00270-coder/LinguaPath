@@ -1,0 +1,55 @@
+{
+  "format": "linguapath-seed",
+  "version": 1,
+  "description": "Spanish: publishes the language and adds 15 more placement questions (A1-C1) and 6 feed posts. These add to the app's built-in Spanish sample content and don't repeat it. Upload this first.",
+
+  "language": {
+    "isoCode": "es",
+    "name": "Spanish",
+    "nativeName": "Español",
+    "direction": "Ltr",
+    "ttsVoice": "es-ES-ElviraNeural",
+    "sttLocale": "es-ES",
+    "minLevel": "A1",
+    "maxLevel": "C1",
+    "status": "Published",
+    "sortOrder": 3
+  },
+
+  "placementQuestions": [
+    { "type": "MultipleChoice", "level": "A1", "skill": "Vocabulary", "difficulty": 1, "stem": "\"¿Cómo te llamas?\" means…", "options": [ { "text": "What's your name?", "correct": true }, { "text": "How are you?" }, { "text": "Where are you from?" } ] },
+    { "type": "MultipleChoice", "level": "A1", "skill": "Grammar", "difficulty": 1, "stem": "Nosotros ___ de México.", "options": [ { "text": "somos", "correct": true }, { "text": "son" }, { "text": "estamos" } ] },
+    { "type": "MultipleChoice", "level": "A1", "skill": "Grammar", "difficulty": 1, "stem": "Me ___ el chocolate.", "options": [ { "text": "gusta", "correct": true }, { "text": "gustan" }, { "text": "gusto" } ] },
+
+    { "type": "MultipleChoice", "level": "A2", "skill": "Grammar", "difficulty": 2, "stem": "Ayer ___ al cine con mis amigos.", "options": [ { "text": "fui", "correct": true }, { "text": "voy" }, { "text": "iba" } ] },
+    { "type": "MultipleChoice", "level": "A2", "skill": "Grammar", "difficulty": 2, "stem": "Cuando era niño, ___ al fútbol todos los días.", "options": [ { "text": "jugaba", "correct": true }, { "text": "jugué" }, { "text": "juego" } ] },
+    { "type": "MultipleChoice", "level": "A2", "skill": "Grammar", "difficulty": 2, "stem": "¿Tienes el libro? – Sí, ___ tengo.", "options": [ { "text": "lo", "correct": true }, { "text": "le" }, { "text": "la" } ] },
+
+    { "type": "MultipleChoice", "level": "B1", "skill": "Grammar", "difficulty": 3, "stem": "Quiero que tú ___ conmigo.", "options": [ { "text": "vengas", "correct": true }, { "text": "vienes" }, { "text": "vendrás" } ] },
+    { "type": "MultipleChoice", "level": "B1", "skill": "Grammar", "difficulty": 3, "stem": "Este regalo es ___ ti.", "options": [ { "text": "para", "correct": true }, { "text": "por" }, { "text": "a" } ] },
+    { "type": "MultipleChoice", "level": "B1", "skill": "Grammar", "difficulty": 3, "stem": "Si tengo tiempo, te ___ mañana.", "options": [ { "text": "llamaré", "correct": true }, { "text": "llamaría" }, { "text": "llamara" } ] },
+
+    { "type": "MultipleChoice", "level": "B2", "skill": "Grammar", "difficulty": 4, "stem": "Si ___ más dinero, viajaría por todo el mundo.", "options": [ { "text": "tuviera", "correct": true }, { "text": "tengo" }, { "text": "tendría" } ] },
+    { "type": "MultipleChoice", "level": "B2", "skill": "Grammar", "difficulty": 4, "stem": "Me alegré de que ___ a la fiesta.", "options": [ { "text": "vinieras", "correct": true }, { "text": "vienes" }, { "text": "vengas" } ] },
+    { "type": "MultipleChoice", "level": "B2", "skill": "Vocabulary", "difficulty": 4, "stem": "\"sin embargo\" means…", "options": [ { "text": "however", "correct": true }, { "text": "without doubt" }, { "text": "therefore" } ] },
+
+    { "type": "MultipleChoice", "level": "C1", "skill": "Grammar", "difficulty": 5, "stem": "Si me lo hubieras dicho, te ___.", "options": [ { "text": "habría ayudado", "correct": true }, { "text": "ayudaría" }, { "text": "hubiera ayudo" } ] },
+    { "type": "MultipleChoice", "level": "C1", "skill": "Vocabulary", "difficulty": 5, "stem": "\"Estar en las nubes\" means…", "options": [ { "text": "to be daydreaming", "correct": true }, { "text": "to be very happy" }, { "text": "to be on a plane" } ] },
+    { "type": "MultipleChoice", "level": "C1", "skill": "Vocabulary", "difficulty": 5, "stem": "\"No hay mal que por bien no venga\" means…", "options": [ { "text": "Every cloud has a silver lining.", "correct": true }, { "text": "Bad things always come back." }, { "text": "There's nothing good or bad." } ] }
+  ],
+
+  "posts": [
+    { "type": "Tip", "level": "A2", "title": "Preterite or imperfect?", "tags": "grammar,past", "pinned": true,
+      "body": "Think of a film: the imperfect paints the background (Hacía sol, la gente paseaba…), the preterite moves the story forward (…y de repente empezó a llover). Background = imperfect, events = preterite." },
+    { "type": "Tip", "level": "B1", "title": "Por or para?", "tags": "grammar",
+      "body": "Para looks forward to a goal or destination: para ti, para mañana, para aprender. Por looks back at a cause or route: por eso, gracias por todo, paseamos por el parque." },
+    { "type": "WordOfTheDay", "level": "A2", "title": "Word of the day: sobremesa", "tags": "vocabulary,culture",
+      "body": "La sobremesa is the time spent chatting at the table after a meal. In Spain and Latin America it can last longer than the meal itself!" },
+    { "type": "CulturalNote", "level": "A2", "title": "Vosotros or ustedes?", "tags": "culture,grammar",
+      "body": "In Spain, \"you all\" is vosotros among friends and ustedes formally. In Latin America, ustedes is used for both. You'll be understood either way." },
+    { "type": "CulturalNote", "level": "B1", "title": "Día de Muertos", "tags": "culture,festivals",
+      "body": "On 1-2 November, Mexican families remember loved ones who have died. They build altars (ofrendas) with photos, marigolds, candles and the person's favourite food. It's a celebration, not a sad day." },
+    { "type": "Tip", "level": "B1", "title": "Spot the subjunctive", "tags": "grammar,subjunctive",
+      "body": "The subjunctive often follows que after wishes, feelings and doubts: Quiero que vengas. Me alegra que estés aquí. No creo que llueva. Learn these triggers and the forms will start to sound natural." }
+  ]
+}

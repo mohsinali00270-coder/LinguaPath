@@ -1,0 +1,54 @@
+{
+  "format": "linguapath-seed",
+  "version": 1,
+  "description": "German: publishes the language, adds placement questions (A1-C1) and feed posts. Upload this first.",
+
+  "language": {
+    "isoCode": "de",
+    "name": "German",
+    "nativeName": "Deutsch",
+    "direction": "Ltr",
+    "ttsVoice": "de-DE-KatjaNeural",
+    "sttLocale": "de-DE",
+    "minLevel": "A1",
+    "maxLevel": "C1",
+    "status": "Published"
+  },
+
+  "placementQuestions": [
+    { "type": "MultipleChoice", "level": "A1", "skill": "Vocabulary", "difficulty": 1, "stem": "\"Danke\" means…", "options": [ { "text": "thank you", "correct": true }, { "text": "please" }, { "text": "sorry" } ] },
+    { "type": "MultipleChoice", "level": "A1", "skill": "Grammar", "difficulty": 1, "stem": "Ich ___ Anna.", "options": [ { "text": "bin", "correct": true }, { "text": "bist" }, { "text": "ist" } ] },
+    { "type": "MultipleChoice", "level": "A1", "skill": "Grammar", "difficulty": 1, "stem": "Which article goes with \"Tisch\" (table)?", "options": [ { "text": "der", "correct": true }, { "text": "die" }, { "text": "das" } ] },
+
+    { "type": "MultipleChoice", "level": "A2", "skill": "Grammar", "difficulty": 2, "stem": "Gestern ___ ich ins Kino gegangen.", "options": [ { "text": "bin", "correct": true }, { "text": "habe" }, { "text": "war" } ] },
+    { "type": "MultipleChoice", "level": "A2", "skill": "Grammar", "difficulty": 2, "stem": "Ich stehe um 7 Uhr ___.", "options": [ { "text": "auf", "correct": true }, { "text": "an" }, { "text": "ab" } ] },
+    { "type": "MultipleChoice", "level": "A2", "skill": "Grammar", "difficulty": 2, "stem": "Ich gebe ___ Mann das Buch.", "options": [ { "text": "dem", "correct": true }, { "text": "den" }, { "text": "der" } ] },
+
+    { "type": "MultipleChoice", "level": "B1", "skill": "Grammar", "difficulty": 3, "stem": "Ich lerne Deutsch, weil ich in Berlin ___.", "options": [ { "text": "arbeiten möchte", "correct": true }, { "text": "möchte arbeiten" }, { "text": "arbeite möchte" } ] },
+    { "type": "MultipleChoice", "level": "B1", "skill": "Grammar", "difficulty": 3, "stem": "Das ist der Mann, ___ ich gestern gesehen habe.", "options": [ { "text": "den", "correct": true }, { "text": "der" }, { "text": "dem" } ] },
+    { "type": "MultipleChoice", "level": "B1", "skill": "Vocabulary", "difficulty": 3, "stem": "\"sich freuen auf\" means…", "options": [ { "text": "to look forward to", "correct": true }, { "text": "to be happy about the past" }, { "text": "to be afraid of" } ] },
+
+    { "type": "MultipleChoice", "level": "B2", "skill": "Grammar", "difficulty": 4, "stem": "Wenn ich mehr Zeit ___, würde ich mehr reisen.", "options": [ { "text": "hätte", "correct": true }, { "text": "habe" }, { "text": "hatte" } ] },
+    { "type": "MultipleChoice", "level": "B2", "skill": "Grammar", "difficulty": 4, "stem": "Das Haus ___ 1900 gebaut.", "options": [ { "text": "wurde", "correct": true }, { "text": "wird" }, { "text": "hat" } ] },
+    { "type": "MultipleChoice", "level": "B2", "skill": "Vocabulary", "difficulty": 4, "stem": "\"Trotz des Regens\" means…", "options": [ { "text": "despite the rain", "correct": true }, { "text": "because of the rain" }, { "text": "before the rain" } ] },
+
+    { "type": "MultipleChoice", "level": "C1", "skill": "Grammar", "difficulty": 5, "stem": "Er behauptet, er ___ krank gewesen.", "options": [ { "text": "sei", "correct": true }, { "text": "ist" }, { "text": "wäre gewesen" } ] },
+    { "type": "MultipleChoice", "level": "C1", "skill": "Vocabulary", "difficulty": 5, "stem": "\"etwas in Kauf nehmen\" means…", "options": [ { "text": "to accept a disadvantage", "correct": true }, { "text": "to buy something" }, { "text": "to sell something" } ] },
+    { "type": "MultipleChoice", "level": "C1", "skill": "Grammar", "difficulty": 5, "stem": "Choose the correct sentence.", "options": [ { "text": "Die von der Firma angebotene Lösung überzeugte alle.", "correct": true }, { "text": "Die Lösung angebotene von der Firma überzeugte alle." }, { "text": "Die von der Firma angebotenen Lösung überzeugte alle." } ] }
+  ],
+
+  "posts": [
+    { "type": "Tip", "level": "A1", "title": "Always learn the article", "tags": "grammar,vocabulary", "pinned": true,
+      "body": "Learn every German noun with its article: der Tisch, die Lampe, das Buch. Gender often can't be guessed, and it changes endings later. Some learners colour-code their notes: blue for der, red for die, green for das." },
+    { "type": "Tip", "level": "A1", "title": "German nouns start with a capital letter", "tags": "spelling",
+      "body": "In German, every noun is capitalised, not just names: der Hund, die Stadt, das Wasser. It's a quick way to spot the nouns in a sentence." },
+    { "type": "WordOfTheDay", "level": "A2", "title": "Word of the day: gemütlich", "tags": "vocabulary,culture",
+      "body": "gemütlich (adjective) = cosy, comfortable and relaxed. \"Das Café ist sehr gemütlich.\" It describes a warm, friendly atmosphere: candles, good company, no rush." },
+    { "type": "CulturalNote", "level": "A1", "title": "Du or Sie?", "tags": "culture,politeness",
+      "body": "Use Sie (formal) with adults you don't know, in shops and at work. Use du with friends, family, children and other young people. If you're not sure, start with Sie and wait for the other person to offer du." },
+    { "type": "CulturalNote", "level": "A2", "title": "Sunday is a quiet day", "tags": "culture",
+      "body": "In Germany most shops are closed on Sundays, and many people avoid noisy jobs like drilling or mowing the lawn. Do your shopping on Saturday!" },
+    { "type": "Tip", "level": "A2", "title": "Verb second, always", "tags": "grammar,word order",
+      "body": "In a German statement, the conjugated verb is always the second element: Heute gehe ich ins Kino. Not: Heute ich gehe. Whatever comes first, the verb comes next." }
+  ]
+}

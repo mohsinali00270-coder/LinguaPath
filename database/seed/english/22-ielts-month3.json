@@ -1,0 +1,275 @@
+{
+  "format": "linguapath-seed",
+  "version": 1,
+  "description": "IELTS Preparation (B1 → C1), month 3: Writing Task 2; Speaking Parts 1-3; Month 3 mock exam. Original material.",
+
+  "language": { "isoCode": "en" },
+
+  "courses": [
+    {
+      "title": "IELTS Preparation (B1 → C1)",
+      "description": "Prepare for IELTS Academic: strategies and practice for Listening, Reading, Writing Task 1 and 2, and Speaking Parts 1-3, with band-score guidance.",
+      "startLevel": "B1",
+      "endLevel": "C1",
+      "sortOrder": 2,
+      "modules": [
+        {
+          "title": "Writing Task 2",
+          "objective": "Write a clear, well-argued 250+ word essay for every Task 2 question type.",
+          "level": "C1",
+          "monthNo": 3,
+          "lectures": [
+            {
+              "title": "Task 2 question types and planning",
+              "topic": "Writing",
+              "objectives": "Identify the five Task 2 question types and plan an essay in 5 minutes.",
+              "minutes": 20,
+              "bodyHtml": "<h2>40 minutes, 250+ words, two thirds of your Writing score</h2><p>Task 2 counts <strong>twice as much</strong> as Task 1. Spend 40 minutes on it: 5 to plan, 30 to write, 5 to check.</p><h3>Five question types</h3><table><thead><tr><th>Type</th><th>Typical instruction</th></tr></thead><tbody><tr><td>Opinion</td><td>To what extent do you agree or disagree?</td></tr><tr><td>Discussion</td><td>Discuss both views and give your own opinion.</td></tr><tr><td>Advantages / disadvantages</td><td>Do the advantages outweigh the disadvantages?</td></tr><tr><td>Problem / solution</td><td>What are the causes? What can be done?</td></tr><tr><td>Two-part (direct) question</td><td>Why is this happening? Is it positive or negative?</td></tr></tbody></table><h3>The 5-minute plan</h3><ol><li>Underline the <strong>topic</strong> and the <strong>instruction</strong>.</li><li>Decide your position (if asked).</li><li>Write 2 main ideas, each with a reason and an example.</li></ol><blockquote>Answer every part of the question. Missing one part limits Task Response.</blockquote>",
+              "examples": [
+                { "text": "To what extent do you agree or disagree?", "note": "Opinion essay: give a clear position throughout." },
+                { "text": "Discuss both these views and give your own opinion.", "note": "Discussion essay: three things to do." }
+              ],
+              "vocabulary": [
+                { "word": "outweigh", "meaning": "to be greater or more important than", "pronunciation": "owt-WAY", "partOfSpeech": "verb" },
+                { "word": "position", "meaning": "your opinion on a question", "pronunciation": "puh-ZISH-un", "partOfSpeech": "noun" },
+                { "word": "Task Response", "meaning": "how fully you answer the Task 2 question", "pronunciation": "task rih-SPONS", "partOfSpeech": "noun" }
+              ],
+              "questions": [
+                { "type": "MultipleChoice", "skill": "Writing", "stem": "\"Discuss both views and give your own opinion.\" How many things must you do?", "options": [ { "text": "three: view 1, view 2, your opinion", "correct": true }, { "text": "one: your opinion" }, { "text": "two: both views" } ] },
+                { "type": "MultipleChoice", "skill": "Reading", "stem": "How long should you spend on Task 2?", "options": [ { "text": "about 40 minutes", "correct": true }, { "text": "about 20 minutes" }, { "text": "about 60 minutes" } ] },
+                { "type": "MatchPairs", "skill": "Reading", "stem": "Match the instruction to the essay type.", "pairs": { "To what extent do you agree?": "opinion", "Discuss both views.": "discussion", "What can be done?": "problem / solution", "Do the advantages outweigh the disadvantages?": "advantages / disadvantages" } },
+                { "type": "FillBlank", "skill": "Vocabulary", "stem": "Do the advantages ___ the disadvantages?", "answers": [ "outweigh" ] },
+                { "type": "TrueFalse", "skill": "Reading", "stem": "Task 2 is worth more than Task 1.", "answers": [ "True" ] }
+              ]
+            },
+            {
+              "title": "Opinion essays",
+              "topic": "Writing",
+              "objectives": "Write an opinion essay with a clear position from introduction to conclusion.",
+              "minutes": 25,
+              "bodyHtml": "<h2>A clear position throughout</h2><p>For \"To what extent do you agree or disagree?\", examiners want to know <strong>your view from the first paragraph</strong> to the last.</p><h3>Structure (4 paragraphs)</h3><ol><li><strong>Introduction:</strong> paraphrase the topic + your thesis. <em>I strongly agree that governments should invest more in public transport, as it reduces congestion and pollution.</em></li><li><strong>Body 1:</strong> first reason + explanation + example.</li><li><strong>Body 2:</strong> second reason + explanation + example (or a concession: <em>Admittedly… however…</em>).</li><li><strong>Conclusion:</strong> restate your view in new words. No new ideas.</li></ol><h3>Paragraph formula: PEEL</h3><p><strong>P</strong>oint → <strong>E</strong>xplain → <strong>E</strong>xample → <strong>L</strong>ink back to the question.</p><blockquote>Partial agreement is fine (\"I agree to some extent…\") as long as it's clear and consistent.</blockquote>",
+              "examples": [
+                { "text": "I strongly agree that governments should invest more in public transport.", "note": "Thesis statement" },
+                { "text": "Admittedly, the initial cost is high; however, the long-term savings are considerable.", "note": "Concession" },
+                { "text": "In conclusion, investing in public transport benefits both people and the environment." }
+              ],
+              "vocabulary": [
+                { "word": "thesis statement", "meaning": "the sentence that gives your main position", "pronunciation": "THEE-sis STAYT-ment", "partOfSpeech": "noun" },
+                { "word": "concession", "meaning": "accepting part of the other side's argument", "pronunciation": "kun-SESH-un", "partOfSpeech": "noun" },
+                { "word": "admittedly", "meaning": "used to accept that something is true", "pronunciation": "ad-MIT-id-lee", "partOfSpeech": "adverb" },
+                { "word": "considerable", "meaning": "large in size or amount", "pronunciation": "kun-SID-er-uh-bul", "partOfSpeech": "adjective" }
+              ],
+              "questions": [
+                { "type": "MultipleChoice", "skill": "Writing", "stem": "Where should your opinion first appear in an opinion essay?", "options": [ { "text": "in the introduction", "correct": true }, { "text": "only in the conclusion" }, { "text": "nowhere: stay neutral" } ] },
+                { "type": "MatchPairs", "skill": "Vocabulary", "stem": "Match the PEEL step to its job.", "pairs": { "Point": "state the main idea", "Explain": "say why it is true", "Example": "give a specific case", "Link": "connect to the question" } },
+                { "type": "FillBlank", "skill": "Vocabulary", "stem": "___, the initial cost is high; however, the savings are considerable. (accepting the other side)", "answers": [ "Admittedly" ] },
+                { "type": "TrueFalse", "skill": "Reading", "stem": "You should introduce a new main idea in the conclusion.", "answers": [ "False" ] },
+                { "ref": "ielts-m3-write-task2", "type": "Writing", "skill": "Writing", "points": 9, "stem": "IELTS Writing Task 2 (40 minutes, at least 250 words). Some people believe that university education should be free for all students. To what extent do you agree or disagree? Give reasons for your answer and include any relevant examples from your own knowledge or experience.", "explanation": "Graded on Task Response, Coherence and Cohesion, Lexical Resource, and Grammatical Range and Accuracy. A strong answer keeps one clear position and supports two developed ideas with examples." }
+              ]
+            },
+            {
+              "title": "Discussion and problem-solution essays",
+              "topic": "Writing",
+              "objectives": "Balance two views fairly and link problems to realistic solutions.",
+              "minutes": 25,
+              "bodyHtml": "<h2>Discussion essays</h2><ol><li><strong>Intro:</strong> paraphrase both views + say you'll discuss them and give your view.</li><li><strong>Body 1:</strong> view A. <em>Some people argue that…</em></li><li><strong>Body 2:</strong> view B. <em>Others, however, believe that…</em></li><li><strong>Conclusion:</strong> your opinion. <em>Having considered both sides, I believe…</em></li></ol><p>You can put your opinion in the intro and conclusion, or develop it in Body 2.</p><h2>Problem-solution essays</h2><ol><li><strong>Intro:</strong> the issue + preview.</li><li><strong>Body 1:</strong> causes / problems, explained.</li><li><strong>Body 2:</strong> solutions that <strong>match</strong> each problem.</li><li><strong>Conclusion.</strong></li></ol><p>Useful language: <em>This stems from… / One way to tackle this would be to… / This could be achieved by…</em></p><blockquote>Each solution must clearly answer a problem you described. Examiners check this logic.</blockquote>",
+              "examples": [
+                { "text": "Some people argue that technology isolates people, while others believe it connects them.", "note": "Introducing both views" },
+                { "text": "Traffic congestion largely stems from a lack of reliable public transport.", "note": "Cause" },
+                { "text": "One way to tackle this would be to introduce congestion charges in city centres.", "note": "Solution" }
+              ],
+              "vocabulary": [
+                { "word": "stem from", "meaning": "to be caused by", "pronunciation": "STEM frum", "partOfSpeech": "phrasal verb" },
+                { "word": "tackle", "meaning": "to try to deal with a problem", "pronunciation": "TAK-ul", "partOfSpeech": "verb" },
+                { "word": "congestion", "meaning": "too much traffic", "pronunciation": "kun-JES-chun", "partOfSpeech": "noun" },
+                { "word": "isolate", "meaning": "to separate from other people", "pronunciation": "EYE-suh-layt", "partOfSpeech": "verb" }
+              ],
+              "questions": [
+                { "type": "FillBlank", "skill": "Vocabulary", "stem": "The problem largely stems ___ poor planning.", "answers": [ "from" ] },
+                { "type": "MultipleChoice", "skill": "Vocabulary", "stem": "\"One way to ___ this issue would be to…\"", "options": [ { "text": "tackle", "correct": true }, { "text": "tickle" }, { "text": "take off" } ] },
+                { "type": "MultipleChoice", "skill": "Writing", "stem": "In a problem-solution essay, the solutions should…", "options": [ { "text": "match the problems you described", "correct": true }, { "text": "be about a different topic" }, { "text": "appear only in the introduction" } ] },
+                { "type": "ReorderWords", "skill": "Grammar", "stem": "Put the words in order.", "answers": [ "Having considered both sides I believe that technology connects people" ] },
+                { "type": "ListenChoose", "skill": "Listening", "stem": "Listen. What solution does the speaker suggest?", "prompt": "One way to tackle congestion would be to introduce a charge for driving into the city centre.", "options": [ { "text": "a congestion charge", "correct": true }, { "text": "more car parks" }, { "text": "wider roads" } ] }
+              ]
+            },
+            {
+              "title": "Cohesion and paragraphing",
+              "topic": "Writing",
+              "objectives": "Link ideas naturally with a range of cohesive devices and referencing.",
+              "minutes": 20,
+              "bodyHtml": "<h2>Coherence and Cohesion = 25% of your band</h2><p><strong>Coherence</strong> = logical order of ideas. <strong>Cohesion</strong> = the language that links them.</p><h3>Linking words by function</h3><table><tbody><tr><td>Adding</td><td>Furthermore, In addition, Moreover</td></tr><tr><td>Contrasting</td><td>However, Nevertheless, On the other hand, Although</td></tr><tr><td>Cause / effect</td><td>As a result, Consequently, This leads to</td></tr><tr><td>Example</td><td>For instance, such as, A case in point is</td></tr></tbody></table><h3>Don't overuse them</h3><p>Starting every sentence with a linker sounds mechanical and can <strong>lower</strong> your score. Also use <strong>referencing</strong>: <em>this, these, such, the former / the latter</em>, and synonyms instead of repeating nouns.</p><p><em>Many cities have introduced bike lanes. <strong>This policy</strong> has reduced traffic, and <strong>such schemes</strong> are now spreading.</em></p>",
+              "examples": [
+                { "text": "Many cities have introduced bike lanes. This policy has reduced traffic.", "note": "\"This policy\" refers back: referencing" },
+                { "text": "Although the costs are high, the benefits are considerable." },
+                { "text": "A case in point is Amsterdam, where cycling is the norm." }
+              ],
+              "vocabulary": [
+                { "word": "cohesive device", "meaning": "a word or phrase that links ideas", "pronunciation": "koh-HEE-siv dih-VYS", "partOfSpeech": "noun" },
+                { "word": "nevertheless", "meaning": "despite that", "pronunciation": "nev-er-thuh-LES", "partOfSpeech": "adverb" },
+                { "word": "the latter", "meaning": "the second of two things mentioned", "pronunciation": "thuh LAT-er", "partOfSpeech": "noun" },
+                { "word": "a case in point", "meaning": "a good example of what you are saying", "pronunciation": "uh KAYS in poynt", "partOfSpeech": "phrase" }
+              ],
+              "questions": [
+                { "type": "MultipleChoice", "skill": "Grammar", "stem": "The plan was expensive. ___, it was approved.", "options": [ { "text": "Nevertheless", "correct": true }, { "text": "Furthermore" }, { "text": "For instance" } ] },
+                { "type": "MatchPairs", "skill": "Vocabulary", "stem": "Match the linker to its function.", "pairs": { "Moreover": "adding", "However": "contrasting", "Consequently": "result", "For instance": "example" } },
+                { "type": "MultipleChoice", "skill": "Vocabulary", "stem": "\"Tea and coffee are popular; the latter contains more caffeine.\" \"The latter\" means:", "options": [ { "text": "coffee", "correct": true }, { "text": "tea" }, { "text": "both" } ] },
+                { "type": "TrueFalse", "skill": "Reading", "stem": "Starting every sentence with a linking word always improves your Coherence and Cohesion score.", "answers": [ "False" ] },
+                { "type": "FillBlank", "skill": "Grammar", "stem": "___ the costs are high, the benefits are greater. (one word, contrast)", "answers": [ "Although", "Though", "While" ] }
+              ]
+            },
+            {
+              "title": "Lexical resource: vocabulary for band 7+",
+              "topic": "Vocabulary",
+              "objectives": "Use precise, less common vocabulary and collocations accurately.",
+              "minutes": 15,
+              "isCore": false,
+              "bodyHtml": "<h2>Precise, not complicated</h2><p>Band 7 vocabulary is <strong>precise and natural</strong>, not long and rare. Collocations matter most.</p><table><thead><tr><th>Basic</th><th>Better</th></tr></thead><tbody><tr><td>a big problem</td><td>a serious / pressing issue</td></tr><tr><td>do research</td><td>conduct research</td></tr><tr><td>very important</td><td>crucial / vital</td></tr><tr><td>get worse</td><td>deteriorate</td></tr><tr><td>have an effect on</td><td>have a significant impact on</td></tr></tbody></table><blockquote>A wrong \"impressive\" word lowers your score more than a correct simple one.</blockquote>",
+              "examples": [ { "text": "Air quality has deteriorated in many major cities.", "note": "deteriorate = get worse" } ],
+              "vocabulary": [
+                { "word": "deteriorate", "meaning": "to become worse", "pronunciation": "dih-TEER-ee-uh-rayt", "partOfSpeech": "verb" },
+                { "word": "pressing", "meaning": "urgent, needing quick attention", "pronunciation": "PRES-ing", "partOfSpeech": "adjective" },
+                { "word": "conduct", "meaning": "to carry out (research, a survey)", "pronunciation": "kun-DUKT", "partOfSpeech": "verb" }
+              ],
+              "questions": [
+                { "type": "MultipleChoice", "skill": "Vocabulary", "stem": "Which collocation is correct?", "options": [ { "text": "conduct research", "correct": true }, { "text": "make a research" }, { "text": "do a researches" } ] },
+                { "type": "FillBlank", "skill": "Vocabulary", "stem": "Air quality has ___ in recent years. (got worse, formal)", "answers": [ "deteriorated" ] }
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Speaking Parts 1-3",
+          "objective": "Give extended, fluent answers in all three parts of the Speaking test and understand the band descriptors.",
+          "level": "C1",
+          "monthNo": 3,
+          "lectures": [
+            {
+              "title": "Speaking Part 1: familiar topics",
+              "topic": "Speaking",
+              "objectives": "Answer Part 1 questions with natural, extended answers of 2-3 sentences.",
+              "minutes": 15,
+              "bodyHtml": "<h2>4-5 minutes of everyday questions</h2><p>The examiner asks about <strong>you</strong>: home, work or study, hobbies, daily life. These are easy questions, so show what you can do.</p><h3>The A-R-E formula</h3><ul><li><strong>A</strong>nswer directly.</li><li><strong>R</strong>eason: why?</li><li><strong>E</strong>xample or extra detail.</li></ul><p><em>Q: Do you like cooking?</em><br><em>A: Yes, I really enjoy it, <strong>especially</strong> at weekends when I have more time. I find it relaxing, and I've recently been trying to cook dishes from other countries, like Thai curries.</em></p><h3>Avoid</h3><ul><li>One-word answers: \"Yes.\"</li><li>Memorised speeches: examiners notice and you lose marks.</li><li>Very long answers: 2-3 sentences is ideal.</li></ul>",
+              "examples": [
+                { "text": "Yes, I really enjoy it, especially at weekends when I have more time.", "note": "Answer + extra detail" },
+                { "text": "I'd say I'm more of a morning person, because I feel more productive early in the day." }
+              ],
+              "vocabulary": [
+                { "word": "productive", "meaning": "getting a lot done", "pronunciation": "pruh-DUK-tiv", "partOfSpeech": "adjective" },
+                { "word": "a morning person", "meaning": "someone who likes and works best in the morning", "pronunciation": "uh MOR-ning PUR-sun", "partOfSpeech": "phrase" },
+                { "word": "these days", "meaning": "at the present time", "pronunciation": "theez DAYZ", "partOfSpeech": "phrase" }
+              ],
+              "questions": [
+                { "type": "MultipleChoice", "skill": "Speaking", "stem": "Q: \"Do you like reading?\" Which is the best Part 1 answer?", "options": [ { "text": "Yes, quite a lot. I mostly read novels before bed because it helps me relax.", "correct": true }, { "text": "Yes." }, { "text": "Reading is an activity that has existed since ancient times and many people in the world…" } ] },
+                { "type": "TrueFalse", "skill": "Reading", "stem": "Memorised answers usually get high scores in Part 1.", "answers": [ "False" ] },
+                { "type": "MatchPairs", "skill": "Vocabulary", "stem": "Match the A-R-E step to the sentence.", "pairs": { "Answer": "Yes, I really enjoy cooking.", "Reason": "I find it relaxing.", "Example": "Last week I made a Thai curry." } },
+                { "type": "FillBlank", "skill": "Vocabulary", "stem": "I'd say I'm more of a morning ___. (someone who likes mornings)", "answers": [ "person" ] },
+                { "ref": "ielts-m3-speak-p1", "type": "Speak", "skill": "Speaking", "points": 5, "stem": "Part 1 question: \"Do you prefer to study in the morning or in the evening?\" Read this model answer aloud naturally.", "prompt": "I'd say I'm more of a morning person, actually. I feel much more focused early in the day, so I usually study for an hour before work." }
+              ]
+            },
+            {
+              "title": "Speaking Part 2: the long turn",
+              "topic": "Speaking",
+              "objectives": "Use one minute of preparation to speak for two minutes on a cue card.",
+              "minutes": 20,
+              "bodyHtml": "<h2>One minute to plan, two minutes to talk</h2><p>You get a <strong>cue card</strong> with a topic and 3-4 prompts. You have 1 minute to make notes, then speak for up to 2 minutes without interruption.</p><h3>Planning the minute</h3><p>Write <strong>keywords</strong> for each prompt, not sentences. Add one detail for each: a time, a place, a feeling.</p><h3>Structure your talk</h3><ol><li>Introduce: <em>I'd like to talk about…</em></li><li>Cover each prompt in order, using signposts: <em>As for…, The reason why…</em></li><li>Finish with the last prompt (often \"explain why…\"); this is where you can talk most.</li></ol><h3>If you run out of ideas</h3><p>Add <strong>description</strong> (what it looked like), <strong>feelings</strong>, or a <strong>comparison</strong> (it was different from…).</p><blockquote>Keep talking until the examiner stops you. Stopping at 1 minute can lower your Fluency score.</blockquote>",
+              "examples": [
+                { "text": "I'd like to talk about a trip I took to the northern areas of Pakistan.", "note": "Introduce the topic" },
+                { "text": "As for who I went with, it was my two closest friends from university.", "note": "Signposting the next prompt" },
+                { "text": "The main reason it was so memorable was the scenery." }
+              ],
+              "vocabulary": [
+                { "word": "cue card", "meaning": "the card with your Part 2 topic and prompts", "pronunciation": "KYOO kard", "partOfSpeech": "noun" },
+                { "word": "memorable", "meaning": "easy to remember because special", "pronunciation": "MEM-er-uh-bul", "partOfSpeech": "adjective" },
+                { "word": "as for", "meaning": "used to move to a new subject", "pronunciation": "AZ for", "partOfSpeech": "phrase" }
+              ],
+              "questions": [
+                { "type": "MultipleChoice", "skill": "Reading", "stem": "How long do you have to prepare in Part 2?", "options": [ { "text": "1 minute", "correct": true }, { "text": "2 minutes" }, { "text": "30 seconds" } ] },
+                { "type": "MultipleChoice", "skill": "Speaking", "stem": "What should you write in your preparation notes?", "options": [ { "text": "keywords for each prompt", "correct": true }, { "text": "a full script" }, { "text": "nothing" } ] },
+                { "type": "TrueFalse", "skill": "Reading", "stem": "You should stop speaking after one minute in Part 2.", "answers": [ "False" ] },
+                { "type": "FillBlank", "skill": "Vocabulary", "stem": "As ___ who I went with, it was my brother.", "answers": [ "for" ] },
+                { "ref": "ielts-m3-speak-p2", "type": "Speak", "skill": "Speaking", "points": 9, "stem": "Part 2 cue card: Describe a place you visited that you found beautiful. You should say: where it was, when you went there, who you went with, and explain why you found it beautiful. Start your talk with this sentence, then continue for up to 2 minutes.", "prompt": "I'd like to talk about a trip I took a few years ago to a place that I found truly beautiful." }
+              ]
+            },
+            {
+              "title": "Speaking Part 3: discussion",
+              "topic": "Speaking",
+              "objectives": "Give developed, abstract answers with opinions, reasons, comparisons and speculation.",
+              "minutes": 20,
+              "bodyHtml": "<h2>From personal to general</h2><p>Part 3 (4-5 minutes) asks <strong>abstract questions</strong> linked to the Part 2 topic: society, trends, the future. Answers should be longer: 4-6 sentences.</p><h3>Useful functions</h3><table><tbody><tr><td>Opinion</td><td>I'd argue that… / From my perspective…</td></tr><tr><td>Comparing past/present</td><td>Compared to a generation ago… / These days…</td></tr><tr><td>Speculating</td><td>It's likely that… / I imagine that in the future…</td></tr><tr><td>Balancing</td><td>On the one hand… on the other…</td></tr><tr><td>Buying time</td><td>That's an interesting question; I haven't really thought about it before, but…</td></tr></tbody></table><h3>Develop your answer</h3><p><strong>Opinion → reason → example → consequence or contrast.</strong> Talk about people in general, not only yourself.</p><blockquote>There are no right answers. The examiner judges your language, not your ideas.</blockquote>",
+              "examples": [
+                { "text": "I'd argue that tourism has both benefits and drawbacks for local communities.", "note": "Opinion" },
+                { "text": "Compared to a generation ago, people travel far more often.", "note": "Comparing past and present" },
+                { "text": "I imagine that in the future more people will choose eco-friendly holidays.", "note": "Speculating" }
+              ],
+              "vocabulary": [
+                { "word": "perspective", "meaning": "a way of thinking about something", "pronunciation": "per-SPEK-tiv", "partOfSpeech": "noun" },
+                { "word": "speculate", "meaning": "to guess about the future or the unknown", "pronunciation": "SPEK-yuh-layt", "partOfSpeech": "verb" },
+                { "word": "drawback", "meaning": "a disadvantage", "pronunciation": "DRAW-bak", "partOfSpeech": "noun" },
+                { "word": "eco-friendly", "meaning": "not harmful to the environment", "pronunciation": "EE-koh FREND-lee", "partOfSpeech": "adjective" }
+              ],
+              "questions": [
+                { "type": "MultipleChoice", "skill": "Speaking", "stem": "Which phrase is best for speculating about the future?", "options": [ { "text": "I imagine that in the future…", "correct": true }, { "text": "When I was a child…" }, { "text": "Yesterday I…" } ] },
+                { "type": "MatchPairs", "skill": "Vocabulary", "stem": "Match the phrase to its function.", "pairs": { "From my perspective…": "opinion", "Compared to a generation ago…": "comparing", "It's likely that…": "speculating", "On the one hand…": "balancing" } },
+                { "type": "TrueFalse", "skill": "Reading", "stem": "In Part 3 the examiner gives marks for having the 'right' opinion.", "answers": [ "False" ] },
+                { "type": "ListenChoose", "skill": "Listening", "stem": "Listen. What is the speaker's view of tourism?", "prompt": "I'd argue that tourism brings money and jobs, but on the other hand it can damage the environment and push up prices for local people.", "options": [ { "text": "It has advantages and disadvantages.", "correct": true }, { "text": "It is completely positive." }, { "text": "It is completely negative." } ] },
+                { "ref": "ielts-m3-speak-p3", "type": "Speak", "skill": "Speaking", "points": 9, "stem": "Part 3 question: \"How has tourism changed in your country compared to a generation ago?\" Start with this sentence, then develop your answer for about one minute.", "prompt": "Compared to a generation ago, I'd say tourism in my country has changed quite dramatically." }
+              ]
+            },
+            {
+              "title": "Fluency, pronunciation and the band descriptors",
+              "topic": "Speaking",
+              "objectives": "Understand what examiners listen for and how to improve each Speaking criterion.",
+              "minutes": 15,
+              "bodyHtml": "<h2>What gets band 7?</h2><table><thead><tr><th>Criterion</th><th>Band 7 looks like…</th></tr></thead><tbody><tr><td>Fluency and Coherence</td><td>Speaks at length without noticeable effort; uses a range of connectives.</td></tr><tr><td>Lexical Resource</td><td>Flexible vocabulary, some less common words and idioms, paraphrases well.</td></tr><tr><td>Grammatical Range and Accuracy</td><td>A range of complex structures; frequent error-free sentences.</td></tr><tr><td>Pronunciation</td><td>Easy to understand; uses stress, rhythm and intonation well.</td></tr></tbody></table><h3>Quick wins</h3><ul><li>Use <strong>complex sentences</strong>: relative clauses (<em>which, who</em>), conditionals (<em>If I had…</em>), passives.</li><li>Paraphrase when you don't know a word: <em>It's a kind of…</em></li><li>Self-correct naturally: <em>He go… sorry, he went…</em> (this is fine).</li><li><strong>Accent doesn't matter</strong>; clarity does.</li></ul>",
+              "examples": [
+                { "text": "If I had more free time, I would definitely learn to play the guitar.", "note": "Second conditional: grammatical range" },
+                { "text": "It's a kind of tool that you use for cutting wood.", "note": "Paraphrasing an unknown word" }
+              ],
+              "vocabulary": [
+                { "word": "band descriptor", "meaning": "the official description of each band level", "pronunciation": "BAND dih-SKRIP-ter", "partOfSpeech": "noun" },
+                { "word": "self-correct", "meaning": "to fix your own mistake while speaking", "pronunciation": "self kuh-REKT", "partOfSpeech": "verb" },
+                { "word": "connective", "meaning": "a linking word (because, although, so)", "pronunciation": "kuh-NEK-tiv", "partOfSpeech": "noun" }
+              ],
+              "questions": [
+                { "type": "TrueFalse", "skill": "Reading", "stem": "You need a British or American accent to get a high Pronunciation score.", "answers": [ "False" ] },
+                { "type": "MultipleChoice", "skill": "Grammar", "stem": "Which sentence shows the widest grammatical range?", "options": [ { "text": "If I had more time, I would take up painting, which I've always wanted to try.", "correct": true }, { "text": "I like painting." }, { "text": "Painting is good. I want it." } ] },
+                { "type": "MultipleChoice", "skill": "Vocabulary", "stem": "You forget the word \"saw\". What's the best strategy?", "options": [ { "text": "Paraphrase: \"It's a kind of tool for cutting wood.\"", "correct": true }, { "text": "Stop talking." }, { "text": "Say the word in your own language." } ] },
+                { "type": "FillBlank", "skill": "Grammar", "stem": "If I ___ more free time, I would learn the guitar. (have)", "answers": [ "had" ] },
+                { "type": "Speak", "skill": "Speaking", "points": 3, "stem": "Read aloud with clear stress and natural rhythm.", "prompt": "If I had more free time, I would definitely take up painting, which is something I've always wanted to try." }
+              ]
+            },
+            {
+              "title": "Mock Speaking test walkthrough",
+              "topic": "Exam strategy",
+              "objectives": "Experience the full Speaking test flow from greeting to Part 3.",
+              "minutes": 15,
+              "isCore": false,
+              "bodyHtml": "<h2>The full test, step by step</h2><ol><li><strong>Check-in:</strong> the examiner asks your name and checks your ID.</li><li><strong>Part 1 (4-5 min):</strong> 2-3 familiar topics, e.g. your hometown, music, weather.</li><li><strong>Part 2 (3-4 min):</strong> cue card, 1 minute to prepare, up to 2 minutes to speak, then 1-2 short follow-up questions.</li><li><strong>Part 3 (4-5 min):</strong> discussion related to Part 2.</li></ol><h3>If you don't understand</h3><p>In Part 1 you can ask the examiner to repeat. In Part 3 you can ask them to <strong>rephrase</strong>: <em>Sorry, could you put that another way?</em></p><blockquote>Record a full mock test on your phone and listen back. It's the best way to see your progress.</blockquote>",
+              "examples": [ { "text": "Sorry, could you put that another way?", "note": "Asking the examiner to rephrase in Part 3" } ],
+              "vocabulary": [ { "word": "follow-up question", "meaning": "an extra question after your answer", "pronunciation": "FOL-oh-up KWES-chun", "partOfSpeech": "noun" } ],
+              "questions": [
+                { "type": "MultipleChoice", "skill": "Reading", "stem": "How long does the whole Speaking test take?", "options": [ { "text": "11-14 minutes", "correct": true }, { "text": "30 minutes" }, { "text": "5 minutes" } ] },
+                { "type": "TrueFalse", "skill": "Reading", "stem": "In Part 3 you may ask the examiner to rephrase a question.", "answers": [ "True" ] }
+              ]
+            }
+          ]
+        }
+      ],
+      "exams": [
+        {
+          "title": "Month 3 mock exam: Writing Task 2 and Speaking",
+          "monthNo": 3,
+          "timeLimitMinutes": 60,
+          "instructions": "A mini mock test. The writing and speaking tasks are graded on the IELTS criteria by a teacher (or AI when confident).",
+          "sections": [
+            { "title": "Reading", "skill": "Reading", "count": 6 },
+            { "title": "Listening", "skill": "Listening", "count": 3 },
+            { "title": "Vocabulary and grammar", "skill": "Vocabulary", "count": 5 },
+            { "title": "Writing Task 2", "questions": [ "ielts-m3-write-task2" ] },
+            { "title": "Speaking", "questions": [ "ielts-m3-speak-p1", "ielts-m3-speak-p2", "ielts-m3-speak-p3" ] }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "format": "linguapath-seed",
+  "version": 1,
+  "description": "IELTS Listening practice: dictation sentences modelled on the four Listening sections (names, numbers, dates, directions, academic language). The app reads each sentence aloud; the learner types it.",
+
+  "language": { "isoCode": "en" },
+
+  "practice": [
+    { "type": "Listen", "level": "B1", "title": "IELTS Listening 1: Booking details", "topic": "IELTS Listening · Section 1", "text": "I'd like to book a double room for three nights, starting on the fifteenth of July." },
+    { "type": "Listen", "level": "B1", "title": "IELTS Listening 2: Names", "topic": "IELTS Listening · Section 1", "text": "My surname is Thompson and my first name is Daniel." },
+    { "type": "Listen", "level": "B1", "title": "IELTS Listening 3: Phone number", "topic": "IELTS Listening · Section 1", "text": "You can call me on 07962 448135 after six o'clock." },
+    { "type": "Listen", "level": "B1", "title": "IELTS Listening 4: Address and postcode", "topic": "IELTS Listening · Section 1", "text": "The address is 42 Riverside Road, and the postcode is BS8 3TL." },
+    { "type": "Listen", "level": "B1", "title": "IELTS Listening 5: Prices", "topic": "IELTS Listening · Section 1", "text": "Membership costs twenty-five pounds a month, or two hundred and fifty pounds for the whole year." },
+    { "type": "Listen", "level": "B2", "title": "IELTS Listening 6: Self-correction", "topic": "IELTS Listening · Section 1", "text": "The class starts at half past six, sorry, I mean a quarter to seven." },
+    { "type": "Listen", "level": "B2", "title": "IELTS Listening 7: Museum tour", "topic": "IELTS Listening · Section 2", "text": "The tour begins in the main hall, and the gift shop is on your left, just past the reception desk." },
+    { "type": "Listen", "level": "B2", "title": "IELTS Listening 8: Map directions", "topic": "IELTS Listening · Section 2", "text": "The café is in the north-east corner of the park, opposite the children's playground." },
+    { "type": "Listen", "level": "B2", "title": "IELTS Listening 9: Local facilities", "topic": "IELTS Listening · Section 2", "text": "The sports centre has recently been renovated and now includes a twenty-five metre swimming pool." },
+    { "type": "Listen", "level": "B2", "title": "IELTS Listening 10: Student discussion", "topic": "IELTS Listening · Section 3", "text": "I think we should focus on the questionnaire first and leave the interviews until next week." },
+    { "type": "Listen", "level": "B2", "title": "IELTS Listening 11: Tutor feedback", "topic": "IELTS Listening · Section 3", "text": "Your literature review was thorough, but the methodology section needs more detail." },
+    { "type": "Listen", "level": "C1", "title": "IELTS Listening 12: Research project", "topic": "IELTS Listening · Section 3", "text": "We could compare the results with data from the previous study to see whether the trend has continued." },
+    { "type": "Listen", "level": "C1", "title": "IELTS Listening 13: Lecture on coral reefs", "topic": "IELTS Listening · Section 4", "text": "Coral reefs cover less than one percent of the ocean floor, yet they support around a quarter of all marine species." },
+    { "type": "Listen", "level": "C1", "title": "IELTS Listening 14: Lecture signposting", "topic": "IELTS Listening · Section 4", "text": "Let's now turn to the second factor, which is the effect of rising water temperatures." },
+    { "type": "Listen", "level": "C1", "title": "IELTS Listening 15: Lecture on urban design", "topic": "IELTS Listening · Section 4", "text": "Early city planners largely ignored the needs of pedestrians, prioritising the movement of vehicles instead." }
+  ]
+}

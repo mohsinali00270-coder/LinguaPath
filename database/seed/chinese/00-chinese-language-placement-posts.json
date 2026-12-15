@@ -1,0 +1,55 @@
+{
+  "format": "linguapath-seed",
+  "version": 1,
+  "description": "Chinese (Mandarin): publishes the language (it ships as Coming soon), adds placement questions (A1-C1) and feed posts. Upload this first.",
+
+  "language": {
+    "isoCode": "zh",
+    "name": "Chinese (Mandarin)",
+    "nativeName": "中文",
+    "direction": "Ltr",
+    "ttsVoice": "zh-CN-XiaoxiaoNeural",
+    "sttLocale": "zh-CN",
+    "minLevel": "A1",
+    "maxLevel": "C1",
+    "status": "Published",
+    "sortOrder": 7
+  },
+
+  "placementQuestions": [
+    { "type": "MultipleChoice", "level": "A1", "skill": "Vocabulary", "difficulty": 1, "stem": "\"谢谢\" (xièxie) means…", "options": [ { "text": "thank you", "correct": true }, { "text": "hello" }, { "text": "sorry" } ] },
+    { "type": "MultipleChoice", "level": "A1", "skill": "Grammar", "difficulty": 1, "stem": "我 ___ 学生。 (I am a student.)", "options": [ { "text": "是", "correct": true }, { "text": "有" }, { "text": "在" } ] },
+    { "type": "MultipleChoice", "level": "A1", "skill": "Grammar", "difficulty": 1, "stem": "你好 ___？ (How are you?)", "options": [ { "text": "吗", "correct": true }, { "text": "的" }, { "text": "了" } ] },
+
+    { "type": "MultipleChoice", "level": "A2", "skill": "Grammar", "difficulty": 2, "stem": "我 ___ 去过北京。 (I have never been to Beijing.)", "options": [ { "text": "没", "correct": true }, { "text": "不" }, { "text": "别" } ] },
+    { "type": "MultipleChoice", "level": "A2", "skill": "Grammar", "difficulty": 2, "stem": "三 ___ 书 (three books)", "options": [ { "text": "本", "correct": true }, { "text": "个" }, { "text": "张" } ] },
+    { "type": "MultipleChoice", "level": "A2", "skill": "Grammar", "difficulty": 2, "stem": "昨天我买 ___ 一件衣服。", "options": [ { "text": "了", "correct": true }, { "text": "过" }, { "text": "着" } ] },
+
+    { "type": "MultipleChoice", "level": "B1", "skill": "Grammar", "difficulty": 3, "stem": "他说汉语说 ___ 很流利。", "options": [ { "text": "得", "correct": true }, { "text": "的" }, { "text": "地" } ] },
+    { "type": "MultipleChoice", "level": "B1", "skill": "Grammar", "difficulty": 3, "stem": "请你 ___ 门关上。", "options": [ { "text": "把", "correct": true }, { "text": "被" }, { "text": "给" } ] },
+    { "type": "MultipleChoice", "level": "B1", "skill": "Vocabulary", "difficulty": 3, "stem": "\"虽然……但是……\" means…", "options": [ { "text": "although … (but) …", "correct": true }, { "text": "because … so …" }, { "text": "if … then …" } ] },
+
+    { "type": "MultipleChoice", "level": "B2", "skill": "Grammar", "difficulty": 4, "stem": "我的自行车 ___ 偷了。", "options": [ { "text": "被", "correct": true }, { "text": "把" }, { "text": "让" } ] },
+    { "type": "MultipleChoice", "level": "B2", "skill": "Grammar", "difficulty": 4, "stem": "___ 下雨，比赛 ___ 会继续。 (Even if it rains, the match will go on.)", "options": [ { "text": "即使……也……", "correct": true }, { "text": "因为……所以……" }, { "text": "不但……而且……" } ] },
+    { "type": "MultipleChoice", "level": "B2", "skill": "Vocabulary", "difficulty": 4, "stem": "\"无论如何\" means…", "options": [ { "text": "no matter what", "correct": true }, { "text": "for example" }, { "text": "as soon as possible" } ] },
+
+    { "type": "MultipleChoice", "level": "C1", "skill": "Vocabulary", "difficulty": 5, "stem": "\"画蛇添足\" (to draw legs on a snake) means…", "options": [ { "text": "to ruin something by adding what isn't needed", "correct": true }, { "text": "to work very hard" }, { "text": "to be very talented at art" } ] },
+    { "type": "MultipleChoice", "level": "C1", "skill": "Grammar", "difficulty": 5, "stem": "这个问题 ___ 复杂，___ 一时说不清楚。", "options": [ { "text": "如此……以至于……", "correct": true }, { "text": "虽然……可是……" }, { "text": "只要……就……" } ] },
+    { "type": "MultipleChoice", "level": "C1", "skill": "Vocabulary", "difficulty": 5, "stem": "\"不言而喻\" means…", "options": [ { "text": "it goes without saying", "correct": true }, { "text": "to keep silent" }, { "text": "it's hard to explain" } ] }
+  ],
+
+  "posts": [
+    { "type": "Tip", "level": "A1", "title": "Tones change the meaning", "tags": "pronunciation,tones", "pinned": true,
+      "body": "Mandarin has four tones plus a neutral tone. The same syllable \"ma\" can mean mother (mā 妈), hemp (má 麻), horse (mǎ 马) or scold (mà 骂). Learn every new word with its tone mark, and say it aloud." },
+    { "type": "Tip", "level": "A1", "title": "Pinyin is your bridge", "tags": "pinyin,reading",
+      "body": "Pinyin writes Chinese sounds in Latin letters. Use it to learn pronunciation, but start recognising characters early: signs, menus and messages are all in characters. Typing on a phone uses pinyin too: type \"nihao\" and pick 你好." },
+    { "type": "WordOfTheDay", "level": "A1", "title": "Word of the day: 加油", "tags": "vocabulary",
+      "body": "加油 (jiāyóu), literally \"add oil\", means \"Come on! You can do it!\" Shout it at sports matches, or say it to a friend before an exam." },
+    { "type": "CulturalNote", "level": "A1", "title": "Surname first", "tags": "culture,names",
+      "body": "Chinese names put the family name first: in 王小明 (Wáng Xiǎomíng), 王 is the surname. Politely, call someone by surname + title: 王老师 (Teacher Wang), 李先生 (Mr Li), 张女士 (Ms Zhang)." },
+    { "type": "CulturalNote", "level": "A2", "title": "Red envelopes", "tags": "culture,festivals",
+      "body": "At Spring Festival (Chinese New Year), older relatives give children 红包 (hóngbāo), red envelopes with money. Red means luck. Avoid amounts with the number 4 (四 sì), which sounds like \"death\" (死 sǐ); 8 (八 bā) is lucky." },
+    { "type": "Tip", "level": "A2", "title": "Measure words", "tags": "grammar",
+      "body": "Between a number and a noun you need a measure word: 一个人 (one person), 两本书 (two books), 三张票 (three tickets). When unsure, 个 (gè) is the most common and widely understood." }
+  ]
+}

@@ -1,0 +1,261 @@
+{
+  "format": "linguapath-seed",
+  "version": 1,
+  "description": "Mandarin Chinese Essentials (A1 → A2), month 3: Talking about the past; Plans and opinions; Month 3 exam.",
+
+  "language": { "isoCode": "zh", "name": "Chinese (Mandarin)", "nativeName": "中文", "ttsVoice": "zh-CN-XiaoxiaoNeural", "sttLocale": "zh-CN", "minLevel": "A1", "maxLevel": "C1" },
+
+  "courses": [
+    {
+      "title": "Mandarin Chinese Essentials (A1 → A2)",
+      "description": "Everyday Mandarin for beginners: tones and pinyin, first characters, introductions, family, daily life, getting around, talking about the past and making plans.",
+      "startLevel": "A1",
+      "endLevel": "A2",
+      "sortOrder": 1,
+      "modules": [
+        {
+          "title": "Talking about the past",
+          "objective": "Talk about completed actions with 了, experiences with 过, negatives with 没, and your weekend.",
+          "level": "A2",
+          "monthNo": 3,
+          "lectures": [
+            {
+              "title": "Completed actions with 了",
+              "topic": "Grammar",
+              "objectives": "Use 了 after a verb to show an action is complete.",
+              "minutes": 25,
+              "bodyHtml": "<h2>No tenses, but 了</h2><p>Chinese verbs don't change for past, present or future. To show an action <strong>happened / is complete</strong>, add <strong>了</strong> (le) after the verb:</p><p><em>我<strong>买了</strong>一本书。</em> (I bought a book.)<br><em>他<strong>吃了</strong>三个饺子。</em> (He ate three dumplings.)</p><p>Time words make it clear: <strong>昨天</strong> (yesterday), <strong>上个星期</strong> (last week), <strong>去年</strong> (last year).</p><h3>Negative: 没 (no 了!)</h3><p><em>我<strong>没</strong>买。</em> (I didn't buy it.) — not <s>我没买了</s>.</p><h3>Questions</h3><p><em>你吃饭了吗？</em> / <em>你吃饭了没有？</em> (Have you eaten?)</p><h3>了 at the end: a change</h3><p><em>下雨<strong>了</strong>。</em> (It's started raining.) · <em>我饿<strong>了</strong>。</em> (I'm hungry now.)</p>",
+              "examples": [
+                { "text": "昨天我买了一件衣服。", "translation": "Yesterday I bought a piece of clothing.", "note": "Zuótiān wǒ mǎi le yí jiàn yīfu." },
+                { "text": "你吃饭了吗？— 还没吃。", "translation": "Have you eaten? — Not yet.", "note": "Nǐ chīfàn le ma? — Hái méi chī." },
+                { "text": "下雨了！", "translation": "It's raining (now)!", "note": "Xià yǔ le!" }
+              ],
+              "vocabulary": [
+                { "word": "了", "meaning": "particle: completed action / change", "pronunciation": "le", "partOfSpeech": "particle" },
+                { "word": "昨天", "meaning": "yesterday", "pronunciation": "zuótiān", "partOfSpeech": "noun" },
+                { "word": "买", "meaning": "to buy", "pronunciation": "mǎi", "partOfSpeech": "verb" },
+                { "word": "还没", "meaning": "not yet", "pronunciation": "hái méi", "partOfSpeech": "adverb" }
+              ],
+              "questions": [
+                { "type": "MultipleChoice", "skill": "Grammar", "stem": "昨天我看 ___ 一个电影。", "options": [ { "text": "了", "correct": true }, { "text": "的" }, { "text": "吗" } ] },
+                { "type": "MultipleChoice", "skill": "Grammar", "stem": "How do you say \"I didn't go\"?", "options": [ { "text": "我没去。", "correct": true }, { "text": "我不去了。" }, { "text": "我没去了。" } ] },
+                { "type": "FillBlank", "skill": "Grammar", "stem": "我昨天 ___ 去学校。 (I didn't go to school yesterday.)", "answers": [ "没" ] },
+                { "type": "ReorderWords", "skill": "Grammar", "stem": "Put the words in order: \"I bought a book.\"", "answers": [ "我 买 了 一 本 书" ] },
+                { "type": "ListenChoose", "skill": "Listening", "stem": "Listen. What did she buy yesterday?", "prompt": "昨天我买了一双鞋。", "options": [ { "text": "a pair of shoes", "correct": true }, { "text": "a book" }, { "text": "a coat" } ] }
+              ]
+            },
+            {
+              "title": "Experiences with 过",
+              "topic": "Grammar",
+              "objectives": "Say what you have or haven't ever done with 过.",
+              "minutes": 20,
+              "bodyHtml": "<h2>Have you ever…?</h2><p><strong>Verb + 过</strong> (guo) = have done something at some time in the past (an experience):</p><p><em>我<strong>去过</strong>上海。</em> (I've been to Shanghai.)<br><em>你<strong>吃过</strong>北京烤鸭吗？</em> (Have you ever eaten Peking duck?)</p><h3>Negative: 没 + verb + 过</h3><p><em>我<strong>没去过</strong>中国。</em> (I've never been to China.)</p><h3>了 or 过?</h3><ul><li><strong>了</strong>: a specific completed action: <em>我昨天去了上海。</em></li><li><strong>过</strong>: an experience, it happened at least once: <em>我去过上海。</em></li></ul><p>次 cì = times: <em>我去过两<strong>次</strong>。</em> (I've been twice.)</p>",
+              "examples": [
+                { "text": "你去过中国吗？— 去过，去过两次。", "translation": "Have you been to China? — Yes, twice.", "note": "Nǐ qù guo Zhōngguó ma? — Qù guo, qù guo liǎng cì." },
+                { "text": "我没吃过烤鸭。", "translation": "I've never eaten roast duck.", "note": "Wǒ méi chī guo kǎoyā." }
+              ],
+              "vocabulary": [
+                { "word": "过", "meaning": "particle: past experience", "pronunciation": "guo", "partOfSpeech": "particle" },
+                { "word": "次", "meaning": "time(s), occasion", "pronunciation": "cì", "partOfSpeech": "measure word" },
+                { "word": "烤鸭", "meaning": "roast duck", "pronunciation": "kǎoyā", "partOfSpeech": "noun" },
+                { "word": "上海", "meaning": "Shanghai", "pronunciation": "Shànghǎi", "partOfSpeech": "noun" }
+              ],
+              "questions": [
+                { "type": "MultipleChoice", "skill": "Grammar", "stem": "你去 ___ 北京吗？ (Have you ever been to Beijing?)", "options": [ { "text": "过", "correct": true }, { "text": "了" }, { "text": "的" } ] },
+                { "type": "MultipleChoice", "skill": "Grammar", "stem": "\"I have never seen it\" is…", "options": [ { "text": "我没看过。", "correct": true }, { "text": "我不看过。" }, { "text": "我没看了。" } ] },
+                { "type": "FillBlank", "skill": "Grammar", "stem": "我去过三 ___。 (I've been three times.)", "answers": [ "次" ] },
+                { "type": "Translate", "skill": "Reading", "stem": "Translate into English.", "prompt": "我没去过中国。", "answers": [ "I have never been to China.", "I've never been to China." ] },
+                { "ref": "zh-m3-speak-1", "type": "Speak", "skill": "Speaking", "points": 3, "stem": "Say this aloud (Wǒ qù guo Shànghǎi, méi qù guo Běijīng):", "prompt": "我去过上海，没去过北京。" }
+              ]
+            },
+            {
+              "title": "Last weekend",
+              "topic": "Conversation",
+              "objectives": "Ask and talk about your weekend and hobbies.",
+              "minutes": 15,
+              "bodyHtml": "<h2>你周末做了什么？</h2><p>What did you do at the weekend? Answer with a few actions using 了:</p><ul><li><em>星期六我跟朋友去看了电影。</em> (On Saturday I went to see a film with friends.)</li><li><em>星期天我在家休息了。</em> (On Sunday I rested at home.)</li><li><em>周末过得怎么样？— 很开心！</em> (How was the weekend? — Really nice!)</li></ul><h3>跟 gēn … 一起 = with</h3><p><em>我<strong>跟</strong>妈妈<strong>一起</strong>去买东西。</em> (I went shopping with my mum.)</p><h3>Hobbies: 喜欢 + verb</h3><p><em>我喜欢踢足球 / 打篮球 / 看书 / 听音乐 / 爬山。</em></p>",
+              "examples": [
+                { "text": "周末你做了什么？", "translation": "What did you do at the weekend?", "note": "Zhōumò nǐ zuò le shénme?" },
+                { "text": "我跟朋友一起去爬山了。", "translation": "I went hiking with friends.", "note": "Wǒ gēn péngyou yìqǐ qù pá shān le." },
+                { "text": "我喜欢听音乐。", "translation": "I like listening to music.", "note": "Wǒ xǐhuan tīng yīnyuè." }
+              ],
+              "vocabulary": [
+                { "word": "周末", "meaning": "weekend", "pronunciation": "zhōumò", "partOfSpeech": "noun" },
+                { "word": "跟……一起", "meaning": "together with…", "pronunciation": "gēn … yìqǐ", "partOfSpeech": "phrase" },
+                { "word": "喜欢", "meaning": "to like", "pronunciation": "xǐhuan", "partOfSpeech": "verb" },
+                { "word": "休息", "meaning": "to rest", "pronunciation": "xiūxi", "partOfSpeech": "verb" }
+              ],
+              "questions": [
+                { "type": "MultipleChoice", "skill": "Grammar", "stem": "我 ___ 朋友一起去看电影。 (with)", "options": [ { "text": "跟", "correct": true }, { "text": "和是" }, { "text": "在" } ] },
+                { "type": "MatchPairs", "skill": "Vocabulary", "stem": "Match the hobbies.", "pairs": { "踢足球": "play football", "听音乐": "listen to music", "爬山": "hike, climb mountains", "看书": "read" } },
+                { "type": "FillBlank", "skill": "Vocabulary", "stem": "我 ___ 看电影。 (I like watching films.)", "answers": [ "喜欢" ] },
+                { "type": "ListenChoose", "skill": "Listening", "stem": "Listen. What did he do on Sunday?", "prompt": "星期六我工作了，星期天在家休息了。", "options": [ { "text": "rested at home", "correct": true }, { "text": "worked" }, { "text": "went hiking" } ] },
+                { "ref": "zh-m3-write-1", "type": "Writing", "skill": "Writing", "points": 5, "stem": "Write 5-6 sentences in Chinese (characters or pinyin) about your last weekend: what you did on Saturday and Sunday (use 了), who you were with (跟……一起), and how it was. Add one thing you have never done (没……过)." }
+              ]
+            },
+            {
+              "title": "Comparing with 比",
+              "topic": "Grammar",
+              "objectives": "Compare people and things with 比 and 没有.",
+              "minutes": 20,
+              "bodyHtml": "<h2>A 比 B + adjective</h2><p><em>哥哥<strong>比</strong>我高。</em> (My older brother is taller than me.)<br><em>北京<strong>比</strong>上海冷。</em> (Beijing is colder than Shanghai.)</p><p>Don't use 很 in 比 sentences (<s>比我很高</s>). To say \"much more\", add <strong>多了</strong> or <strong>得多</strong> at the end: <em>他比我高多了。</em></p><p>\"A bit more\": <strong>一点儿</strong>: <em>这个比那个便宜一点儿。</em></p><h3>Not as … as: A 没有 B + adjective</h3><p><em>我<strong>没有</strong>哥哥高。</em> (I'm not as tall as my brother.)</p><h3>The most: 最</h3><p><em>这是<strong>最</strong>好吃的菜。</em> (This is the tastiest dish.)</p>",
+              "examples": [
+                { "text": "今天比昨天热。", "translation": "Today is hotter than yesterday.", "note": "Jīntiān bǐ zuótiān rè." },
+                { "text": "坐地铁比打车便宜多了。", "translation": "Taking the metro is much cheaper than a taxi.", "note": "Zuò dìtiě bǐ dǎchē piányi duō le." },
+                { "text": "我没有她忙。", "translation": "I'm not as busy as her.", "note": "Wǒ méiyǒu tā máng." }
+              ],
+              "vocabulary": [
+                { "word": "比", "meaning": "compared with, than", "pronunciation": "bǐ", "partOfSpeech": "preposition" },
+                { "word": "最", "meaning": "most", "pronunciation": "zuì", "partOfSpeech": "adverb" },
+                { "word": "高", "meaning": "tall, high", "pronunciation": "gāo", "partOfSpeech": "adjective" },
+                { "word": "一点儿", "meaning": "a little", "pronunciation": "yìdiǎnr", "partOfSpeech": "adverb" }
+              ],
+              "questions": [
+                { "type": "MultipleChoice", "skill": "Grammar", "stem": "Choose the correct sentence: \"I am taller than him.\"", "options": [ { "text": "我比他高。", "correct": true }, { "text": "我比他很高。" }, { "text": "他比我高。" } ] },
+                { "type": "FillBlank", "skill": "Grammar", "stem": "这个 ___ 那个贵。 (This is more expensive than that.)", "answers": [ "比" ] },
+                { "type": "MultipleChoice", "skill": "Grammar", "stem": "\"I'm not as busy as you\" is…", "options": [ { "text": "我没有你忙。", "correct": true }, { "text": "我不比你忙。" }, { "text": "我比你不忙。" } ] },
+                { "type": "ListenChoose", "skill": "Listening", "stem": "Listen. Which is cheaper?", "prompt": "坐火车比坐飞机便宜。", "options": [ { "text": "the train", "correct": true }, { "text": "the plane" }, { "text": "the taxi" } ] }
+              ]
+            },
+            {
+              "title": "Spring Festival",
+              "topic": "Culture",
+              "objectives": "Learn the customs and greetings of Chinese New Year.",
+              "minutes": 10,
+              "isCore": false,
+              "bodyHtml": "<h2>春节 Chūnjié</h2><p>Chinese New Year falls between late January and mid-February. Families gather for a big dinner on New Year's Eve (年夜饭), make dumplings, watch the TV gala and set off fireworks.</p><ul><li><strong>新年快乐！</strong> (Xīnnián kuàilè) – Happy New Year!</li><li><strong>恭喜发财！</strong> (Gōngxǐ fācái) – Wishing you wealth!</li><li><strong>红包</strong> – red envelopes with money for children</li></ul><p>The character 福 (fortune) is often hung upside down, because \"upside down\" (倒 dào) sounds like \"arrive\" (到 dào): fortune has arrived!</p>",
+              "examples": [ { "text": "新年快乐！", "translation": "Happy New Year!", "note": "Xīnnián kuàilè!" } ],
+              "vocabulary": [
+                { "word": "春节", "meaning": "Spring Festival, Chinese New Year", "pronunciation": "Chūnjié", "partOfSpeech": "noun" },
+                { "word": "红包", "meaning": "red envelope (with money)", "pronunciation": "hóngbāo", "partOfSpeech": "noun" }
+              ],
+              "questions": [
+                { "type": "MultipleChoice", "skill": "Vocabulary", "stem": "\"新年快乐\" means…", "options": [ { "text": "Happy New Year", "correct": true }, { "text": "Happy birthday" }, { "text": "Good luck" } ] },
+                { "type": "MultipleChoice", "skill": "Reading", "stem": "Why is 福 hung upside down?", "options": [ { "text": "\"Upside down\" sounds like \"arrived\".", "correct": true }, { "text": "It's easier to read." }, { "text": "It's a mistake." } ] }
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Plans and opinions",
+          "objective": "Talk about future plans, give opinions with reasons, and book a hotel.",
+          "level": "A2",
+          "monthNo": 3,
+          "lectures": [
+            {
+              "title": "Future plans: 打算, 要 and 会",
+              "topic": "Grammar",
+              "objectives": "Talk about plans and predictions.",
+              "minutes": 20,
+              "bodyHtml": "<h2>Talking about the future</h2><p>Again, verbs don't change. Use a time word plus one of these:</p><table><thead><tr><th>Word</th><th>Use</th><th>Example</th></tr></thead><tbody><tr><td>打算 dǎsuàn</td><td>plan to</td><td>我<strong>打算</strong>明年去中国。</td></tr><tr><td>要 yào</td><td>going to (soon / decided)</td><td>我明天<strong>要</strong>考试。</td></tr><tr><td>会 huì</td><td>will (prediction)</td><td>明天<strong>会</strong>下雨。</td></tr><tr><td>快……了</td><td>about to</td><td>火车<strong>快</strong>开<strong>了</strong>。</td></tr></tbody></table><p>Time words: 明天 (tomorrow), 下个星期 (next week), 下个月 (next month), 明年 (next year), 以后 (later, in the future).</p>",
+              "examples": [
+                { "text": "我打算明年去北京学习汉语。", "translation": "I plan to go to Beijing next year to study Chinese.", "note": "Wǒ dǎsuàn míngnián qù Běijīng xuéxí Hànyǔ." },
+                { "text": "明天会下雨。", "translation": "It will rain tomorrow.", "note": "Míngtiān huì xià yǔ." },
+                { "text": "电影快开始了！", "translation": "The film is about to start!", "note": "Diànyǐng kuài kāishǐ le!" }
+              ],
+              "vocabulary": [
+                { "word": "打算", "meaning": "to plan; plan", "pronunciation": "dǎsuàn", "partOfSpeech": "verb / noun" },
+                { "word": "明年", "meaning": "next year", "pronunciation": "míngnián", "partOfSpeech": "noun" },
+                { "word": "下个月", "meaning": "next month", "pronunciation": "xià ge yuè", "partOfSpeech": "noun" },
+                { "word": "旅游", "meaning": "to travel (for fun)", "pronunciation": "lǚyóu", "partOfSpeech": "verb" }
+              ],
+              "questions": [
+                { "type": "MultipleChoice", "skill": "Grammar", "stem": "明天 ___ 下雨。 (It will rain tomorrow — a prediction.)", "options": [ { "text": "会", "correct": true }, { "text": "了" }, { "text": "过" } ] },
+                { "type": "FillBlank", "skill": "Grammar", "stem": "我 ___ 下个月去上海旅游。 (I plan to…)", "answers": [ "打算" ] },
+                { "type": "ReorderWords", "skill": "Grammar", "stem": "Put the words in order: \"The train is about to leave.\"", "answers": [ "火车 快 开 了" ] },
+                { "type": "ListenChoose", "skill": "Listening", "stem": "Listen. When is she going to Beijing?", "prompt": "我打算下个月去北京。", "options": [ { "text": "next month", "correct": true }, { "text": "next year" }, { "text": "tomorrow" } ] },
+                { "type": "Speak", "skill": "Speaking", "points": 3, "stem": "Talk about a plan (Míngnián wǒ dǎsuàn qù Zhōngguó lǚyóu):", "prompt": "明年我打算去中国旅游。" }
+              ]
+            },
+            {
+              "title": "Opinions and reasons: 我觉得, 因为……所以……",
+              "topic": "Conversation",
+              "objectives": "Give opinions and explain why.",
+              "minutes": 20,
+              "bodyHtml": "<h2>我觉得…… (I think / feel…)</h2><p><em>我<strong>觉得</strong>汉语不太难。</em> (I think Chinese isn't too hard.)</p><p>Ask: <em>你觉得怎么样？</em> (What do you think?)</p><h3>Agreeing and disagreeing</h3><table><tbody><tr><td>对！/ 没错。</td><td>Right! / Exactly.</td></tr><tr><td>我同意。</td><td>I agree.</td></tr><tr><td>我不同意。</td><td>I disagree.</td></tr><tr><td>我不这么认为。</td><td>I don't think so.</td></tr></tbody></table><h3>Because … so …</h3><p><strong>因为</strong> (yīnwèi) … <strong>所以</strong> (suǒyǐ) … often come as a pair:</p><p><em><strong>因为</strong>我想在中国工作，<strong>所以</strong>我学习汉语。</em> (Because I want to work in China, I'm learning Chinese.)</p><p>Ask why: <strong>为什么？</strong> (wèishénme)</p>",
+              "examples": [
+                { "text": "我觉得这个电影很有意思。", "translation": "I think this film is very interesting.", "note": "Wǒ juéde zhège diànyǐng hěn yǒu yìsi." },
+                { "text": "因为下雨，所以我们没去公园。", "translation": "Because it rained, we didn't go to the park.", "note": "Yīnwèi xià yǔ, suǒyǐ wǒmen méi qù gōngyuán." },
+                { "text": "你为什么学习汉语？", "translation": "Why are you learning Chinese?", "note": "Nǐ wèishénme xuéxí Hànyǔ?" }
+              ],
+              "vocabulary": [
+                { "word": "觉得", "meaning": "to think, feel", "pronunciation": "juéde", "partOfSpeech": "verb" },
+                { "word": "因为", "meaning": "because", "pronunciation": "yīnwèi", "partOfSpeech": "conjunction" },
+                { "word": "所以", "meaning": "so, therefore", "pronunciation": "suǒyǐ", "partOfSpeech": "conjunction" },
+                { "word": "同意", "meaning": "to agree", "pronunciation": "tóngyì", "partOfSpeech": "verb" }
+              ],
+              "questions": [
+                { "type": "MultipleChoice", "skill": "Vocabulary", "stem": "\"为什么\" means…", "options": [ { "text": "why", "correct": true }, { "text": "what" }, { "text": "how" } ] },
+                { "type": "FillBlank", "skill": "Grammar", "stem": "因为我很累，___ 我想休息。", "answers": [ "所以" ] },
+                { "type": "MatchPairs", "skill": "Vocabulary", "stem": "Match the phrases.", "pairs": { "我觉得": "I think", "我同意": "I agree", "我不同意": "I disagree", "没错": "exactly" } },
+                { "type": "ListenChoose", "skill": "Listening", "stem": "Listen. Why is he learning Chinese?", "prompt": "因为我的妻子是中国人，所以我学习汉语。", "options": [ { "text": "His wife is Chinese.", "correct": true }, { "text": "He works in China." }, { "text": "He likes Chinese films." } ] },
+                { "ref": "zh-m3-speak-2", "type": "Speak", "skill": "Speaking", "points": 3, "stem": "Give an opinion (Wǒ juéde Hànyǔ hěn yǒu yìsi):", "prompt": "我觉得汉语很有意思。" }
+              ]
+            },
+            {
+              "title": "Travel: booking a hotel",
+              "topic": "Conversation",
+              "objectives": "Book a room and ask about hotel services.",
+              "minutes": 20,
+              "bodyHtml": "<h2>在酒店 (At the hotel)</h2><ul><li><em>你好，我<strong>预订</strong>了一个房间。我姓汗。</em> (Hello, I've booked a room. My surname is Khan.)</li><li><em>还有<strong>房间</strong>吗？</em> (Do you have any rooms left?)</li><li><em>我要一个<strong>双人间</strong> / <strong>单人间</strong>，住两个晚上。</em> (A double / single room for two nights.)</li><li><em><strong>包括早餐</strong>吗？</em> (Is breakfast included?)</li><li><em>Wi-Fi <strong>密码</strong>是多少？</em> (What's the Wi-Fi password?)</li><li><em>几点<strong>退房</strong>？</em> (What time is check-out?)</li></ul><p>Hotels in China ask to see your <strong>护照</strong> (hùzhào, passport) at check-in.</p>",
+              "examples": [
+                { "text": "我要一个双人间，住三个晚上。", "translation": "I'd like a double room for three nights.", "note": "Wǒ yào yí ge shuāngrénjiān, zhù sān ge wǎnshang." },
+                { "text": "包括早餐吗？", "translation": "Is breakfast included?", "note": "Bāokuò zǎocān ma?" },
+                { "text": "请给我看一下您的护照。", "translation": "Please show me your passport.", "note": "Qǐng gěi wǒ kàn yíxià nín de hùzhào." }
+              ],
+              "vocabulary": [
+                { "word": "酒店", "meaning": "hotel", "pronunciation": "jiǔdiàn", "partOfSpeech": "noun" },
+                { "word": "房间", "meaning": "room", "pronunciation": "fángjiān", "partOfSpeech": "noun" },
+                { "word": "预订", "meaning": "to book, reserve", "pronunciation": "yùdìng", "partOfSpeech": "verb" },
+                { "word": "护照", "meaning": "passport", "pronunciation": "hùzhào", "partOfSpeech": "noun" }
+              ],
+              "questions": [
+                { "type": "MultipleChoice", "skill": "Vocabulary", "stem": "\"单人间\" is a…", "options": [ { "text": "single room", "correct": true }, { "text": "double room" }, { "text": "dining room" } ] },
+                { "type": "MultipleChoice", "skill": "Vocabulary", "stem": "\"退房\" means…", "options": [ { "text": "check out", "correct": true }, { "text": "check in" }, { "text": "book a room" } ] },
+                { "type": "FillBlank", "skill": "Vocabulary", "stem": "包括 ___ 吗？ (Is breakfast included?)", "answers": [ "早餐" ] },
+                { "type": "ListenChoose", "skill": "Listening", "stem": "Listen. How many nights does the guest want?", "prompt": "你好，我要一个双人间，住四个晚上。", "options": [ { "text": "four", "correct": true }, { "text": "two" }, { "text": "ten" } ] },
+                { "ref": "zh-m3-write-2", "type": "Writing", "skill": "Writing", "points": 5, "stem": "Write a short message in Chinese (characters or pinyin) to a hotel: ask for a double room for two nights, ask if breakfast is included and what time check-out is. Start with 您好 and end with 谢谢." }
+              ]
+            },
+            {
+              "title": "Talking about the weather",
+              "topic": "Vocabulary",
+              "objectives": "Describe the weather and the seasons.",
+              "minutes": 10,
+              "isCore": false,
+              "bodyHtml": "<h2>今天天气怎么样？</h2><p><em>今天很热 / 很冷 / 很暖和 / 很凉快。</em> (hot / cold / warm / cool)</p><p><em>下雨了。</em> (It's raining.) · <em>下雪了。</em> (It's snowing.) · <em>晴天</em> (sunny day) · <em>阴天</em> (cloudy day)</p><p>Seasons: 春天 (spring), 夏天 (summer), 秋天 (autumn), 冬天 (winter).</p>",
+              "examples": [
+                { "text": "今天天气很好，是晴天。", "translation": "The weather is nice today; it's sunny.", "note": "Jīntiān tiānqì hěn hǎo, shì qíngtiān." },
+                { "text": "北京的冬天很冷。", "translation": "Winters in Beijing are very cold.", "note": "Běijīng de dōngtiān hěn lěng." }
+              ],
+              "vocabulary": [
+                { "word": "天气", "meaning": "weather", "pronunciation": "tiānqì", "partOfSpeech": "noun" },
+                { "word": "下雪", "meaning": "to snow", "pronunciation": "xià xuě", "partOfSpeech": "verb" }
+              ],
+              "questions": [
+                { "type": "MultipleChoice", "skill": "Vocabulary", "stem": "\"夏天\" is…", "options": [ { "text": "summer", "correct": true }, { "text": "winter" }, { "text": "spring" } ] },
+                { "type": "MultipleChoice", "skill": "Vocabulary", "stem": "\"下雨了\" means…", "options": [ { "text": "It's raining.", "correct": true }, { "text": "It's snowing." }, { "text": "It's sunny." } ] }
+              ]
+            }
+          ]
+        }
+      ],
+      "exams": [
+        {
+          "title": "Month 3 exam: The past, plans and opinions",
+          "monthNo": 3,
+          "timeLimitMinutes": 40,
+          "instructions": "Answer every section. Speaking and writing answers are checked by a teacher (or AI when confident).",
+          "sections": [
+            { "title": "Vocabulary", "skill": "Vocabulary", "count": 6 },
+            { "title": "Grammar", "skill": "Grammar", "count": 7 },
+            { "title": "Reading", "skill": "Reading", "count": 3 },
+            { "title": "Listening", "skill": "Listening", "count": 4 },
+            { "title": "Speaking", "questions": [ "zh-m3-speak-1", "zh-m3-speak-2" ] },
+            { "title": "Writing", "questions": [ "zh-m3-write-1", "zh-m3-write-2" ] }
+          ]
+        }
+      ]
+    }
+  ]
+}

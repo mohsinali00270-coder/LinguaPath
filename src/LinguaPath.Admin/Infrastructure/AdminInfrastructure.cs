@@ -79,6 +79,7 @@ public static class Navigation
         new("Quizzes & exams", "Quizzes", "Index", Content, Section: "Content"),
         new("Practice library", "Practice", "Index", Content, Section: "Content"),
         new("AI generation", "AiRequests", "Index", Content, Section: "Content"),
+        new("Data seeding", "Seed", "Index", Content, Section: "Content"),
 
         new("Review queue", "Reviews", "Index", Review, Section: "Quality"),
         new("Error reports", "Reports", "Index", Any, Section: "Quality"),

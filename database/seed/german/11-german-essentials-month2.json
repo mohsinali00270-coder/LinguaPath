@@ -1,0 +1,292 @@
+{
+  "format": "linguapath-seed",
+  "version": 1,
+  "description": "German Essentials (A1 → A2), month 2: Everyday life; Around town; Month 2 exam.",
+
+  "language": { "isoCode": "de" },
+
+  "courses": [
+    {
+      "title": "German Essentials (A1 → A2)",
+      "description": "Everyday German for beginners: greetings, people, daily routines, getting around town, talking about the past and making plans.",
+      "startLevel": "A1",
+      "endLevel": "A2",
+      "sortOrder": 1,
+      "modules": [
+        {
+          "title": "Everyday life",
+          "objective": "Talk about routines, tell the time, use correct word order and order food.",
+          "level": "A1",
+          "monthNo": 2,
+          "lectures": [
+            {
+              "title": "Present tense of regular verbs",
+              "topic": "Grammar",
+              "objectives": "Conjugate regular verbs and a few common stem-changing verbs in the present.",
+              "minutes": 20,
+              "bodyHtml": "<h2>Stem + ending</h2><p>Take the infinitive (<em>wohnen</em>), remove <strong>-en</strong> to get the stem (<em>wohn-</em>), and add the ending.</p><table><thead><tr><th>Pronoun</th><th>Ending</th><th>wohnen (to live)</th></tr></thead><tbody><tr><td>ich</td><td>-e</td><td>wohne</td></tr><tr><td>du</td><td>-st</td><td>wohnst</td></tr><tr><td>er/sie/es</td><td>-t</td><td>wohnt</td></tr><tr><td>wir</td><td>-en</td><td>wohnen</td></tr><tr><td>ihr</td><td>-t</td><td>wohnt</td></tr><tr><td>sie/Sie</td><td>-en</td><td>wohnen</td></tr></tbody></table><h3>Stem changes (du and er/sie/es only)</h3><ul><li>e → i: <em>essen → du isst, er isst</em>; <em>sprechen → du sprichst</em></li><li>e → ie: <em>lesen → du liest, sie liest</em></li><li>a → ä: <em>fahren → du fährst, er fährt</em></li></ul><blockquote>German has one present tense for \"I live\" and \"I am living\": <em>ich wohne</em>.</blockquote>",
+              "examples": [
+                { "text": "Ich wohne in München.", "translation": "I live in Munich." },
+                { "text": "Was machst du am Wochenende?", "translation": "What are you doing at the weekend?" },
+                { "text": "Er fährt mit dem Fahrrad zur Arbeit.", "translation": "He cycles to work." }
+              ],
+              "vocabulary": [
+                { "word": "wohnen", "meaning": "to live (reside)", "pronunciation": "VOH-nen", "partOfSpeech": "verb" },
+                { "word": "machen", "meaning": "to do, to make", "pronunciation": "MAKH-en", "partOfSpeech": "verb" },
+                { "word": "fahren", "meaning": "to drive, to go (by vehicle)", "pronunciation": "FAH-ren", "partOfSpeech": "verb" },
+                { "word": "lesen", "meaning": "to read", "pronunciation": "LAY-zen", "partOfSpeech": "verb" }
+              ],
+              "questions": [
+                { "type": "FillBlank", "skill": "Grammar", "stem": "Wir ___ in Berlin. (wohnen)", "answers": [ "wohnen" ] },
+                { "type": "FillBlank", "skill": "Grammar", "stem": "Du ___ gern Bücher. (lesen)", "answers": [ "liest" ] },
+                { "type": "MultipleChoice", "skill": "Grammar", "stem": "Er ___ nach Köln.", "options": [ { "text": "fährt", "correct": true }, { "text": "fahrt" }, { "text": "fahren" } ] },
+                { "type": "Translate", "skill": "Reading", "stem": "Translate into English.", "prompt": "Was machst du heute?", "answers": [ "What are you doing today?", "What do you do today?" ] },
+                { "type": "ListenChoose", "skill": "Listening", "stem": "Listen. Where does she live?", "prompt": "Sie wohnt in Frankfurt und arbeitet in Mainz.", "options": [ { "text": "Frankfurt", "correct": true }, { "text": "Mainz" }, { "text": "Hamburg" } ] }
+              ]
+            },
+            {
+              "title": "Telling the time and daily routine",
+              "topic": "Vocabulary",
+              "objectives": "Ask and tell the time and describe your day.",
+              "minutes": 20,
+              "bodyHtml": "<h2>Wie spät ist es?</h2><table><tbody><tr><td>8:00</td><td>Es ist acht Uhr.</td></tr><tr><td>8:15</td><td>Viertel nach acht</td></tr><tr><td>8:30</td><td><strong>halb neun</strong> (half <em>to</em> nine!)</td></tr><tr><td>8:45</td><td>Viertel vor neun</td></tr><tr><td>8:10</td><td>zehn nach acht</td></tr></tbody></table><blockquote>Careful: <strong>halb neun</strong> = 8:30, not 9:30. Germans count half <em>towards</em> the next hour.</blockquote><h3>At what time?</h3><p><strong>um</strong> + time: <em>Ich esse um sieben Uhr.</em> In timetables, the 24-hour clock is common: <em>um 19 Uhr</em>.</p><h3>Parts of the day</h3><p>am Morgen, am Vormittag, am Mittag, am Nachmittag, am Abend, in der Nacht</p>",
+              "examples": [
+                { "text": "Es ist halb acht.", "translation": "It's half past seven." },
+                { "text": "Ich frühstücke um sieben Uhr.", "translation": "I have breakfast at seven o'clock." },
+                { "text": "Am Abend sehe ich fern.", "translation": "In the evening I watch TV." }
+              ],
+              "vocabulary": [
+                { "word": "die Uhr", "meaning": "clock; o'clock", "pronunciation": "oor", "partOfSpeech": "noun" },
+                { "word": "halb", "meaning": "half", "pronunciation": "halp", "partOfSpeech": "adjective" },
+                { "word": "das Viertel", "meaning": "quarter", "pronunciation": "FEER-tel", "partOfSpeech": "noun" },
+                { "word": "frühstücken", "meaning": "to have breakfast", "pronunciation": "FROO-shtuek-en", "partOfSpeech": "verb" }
+              ],
+              "questions": [
+                { "type": "MultipleChoice", "skill": "Vocabulary", "stem": "\"halb drei\" is…", "options": [ { "text": "2:30", "correct": true }, { "text": "3:30" }, { "text": "3:15" } ] },
+                { "type": "MultipleChoice", "skill": "Vocabulary", "stem": "\"Viertel vor zehn\" is…", "options": [ { "text": "9:45", "correct": true }, { "text": "10:15" }, { "text": "10:45" } ] },
+                { "type": "FillBlank", "skill": "Grammar", "stem": "Der Kurs beginnt ___ neun Uhr. (at)", "answers": [ "um" ] },
+                { "type": "ListenChoose", "skill": "Listening", "stem": "Listen. What time does the train leave?", "prompt": "Der Zug fährt um Viertel nach sechs.", "options": [ { "text": "6:15", "correct": true }, { "text": "5:45" }, { "text": "6:30" } ] },
+                { "ref": "de-m2-speak-1", "type": "Speak", "skill": "Speaking", "points": 3, "stem": "Describe your morning. Say:", "prompt": "Ich frühstücke um sieben Uhr und gehe um halb acht zur Arbeit." }
+              ]
+            },
+            {
+              "title": "Word order: the verb comes second",
+              "topic": "Grammar",
+              "objectives": "Put the verb in second position and form yes/no and W-questions.",
+              "minutes": 20,
+              "bodyHtml": "<h2>The V2 rule</h2><p>In a German statement, the conjugated verb is <strong>always in position 2</strong>. Position 1 can be the subject, a time, a place or an object.</p><table><thead><tr><th>Position 1</th><th>Verb</th><th>Rest</th></tr></thead><tbody><tr><td>Ich</td><td><strong>gehe</strong></td><td>heute ins Kino.</td></tr><tr><td>Heute</td><td><strong>gehe</strong></td><td>ich ins Kino.</td></tr><tr><td>Ins Kino</td><td><strong>gehe</strong></td><td>ich heute.</td></tr></tbody></table><p>So: <em>Heute <strong>gehe ich</strong></em>, never <em>Heute ich gehe</em>.</p><h3>Questions</h3><ul><li><strong>Yes/no:</strong> verb first: <em>Gehst du heute ins Kino?</em></li><li><strong>W-questions:</strong> W-word + verb: <em>Wann gehst du ins Kino?</em> (wer, was, wo, wann, wie, warum, woher)</li></ul>",
+              "examples": [
+                { "text": "Morgen spiele ich Fußball.", "translation": "Tomorrow I'm playing football." },
+                { "text": "Wo arbeitest du?", "translation": "Where do you work?" },
+                { "text": "Kommst du mit?", "translation": "Are you coming along?" }
+              ],
+              "vocabulary": [
+                { "word": "heute", "meaning": "today", "pronunciation": "HOY-teh", "partOfSpeech": "adverb" },
+                { "word": "morgen", "meaning": "tomorrow", "pronunciation": "MOR-gen", "partOfSpeech": "adverb" },
+                { "word": "wann", "meaning": "when", "pronunciation": "van", "partOfSpeech": "question word" },
+                { "word": "warum", "meaning": "why", "pronunciation": "vah-ROOM", "partOfSpeech": "question word" }
+              ],
+              "questions": [
+                { "type": "MultipleChoice", "skill": "Grammar", "stem": "Choose the correct sentence.", "options": [ { "text": "Heute gehe ich ins Kino.", "correct": true }, { "text": "Heute ich gehe ins Kino." }, { "text": "Heute ins Kino ich gehe." } ] },
+                { "type": "ReorderWords", "skill": "Grammar", "stem": "Put the words in order: \"Tomorrow I'm playing football.\"", "answers": [ "Morgen spiele ich Fußball" ] },
+                { "type": "ReorderWords", "skill": "Grammar", "stem": "Make a question: \"Where do you work?\"", "answers": [ "Wo arbeitest du" ] },
+                { "type": "MatchPairs", "skill": "Vocabulary", "stem": "Match the question words.", "pairs": { "wo": "where", "wann": "when", "warum": "why", "wer": "who" } },
+                { "type": "TrueFalse", "skill": "Reading", "stem": "In a German yes/no question, the verb comes first.", "answers": [ "True" ] }
+              ]
+            },
+            {
+              "title": "In the café: ordering food and drink",
+              "topic": "Conversation",
+              "objectives": "Order politely with möchte and ask for the bill.",
+              "minutes": 15,
+              "bodyHtml": "<h2>Ich möchte…</h2><p><strong>möchte</strong> (would like) is the polite way to order. The thing you order is in the accusative: <em>Ich möchte <strong>einen</strong> Kaffee.</em></p><h3>Ordering</h3><ul><li>Kellner: <em>Was darf es sein?</em> / <em>Was möchten Sie?</em></li><li>Sie: <em>Ich hätte gern ein Wasser.</em> / <em>Für mich einen Apfelkuchen, bitte.</em></li><li><em>Mit Sahne?</em> – <em>Ja, gern.</em></li></ul><h3>Paying</h3><ul><li><em>Zahlen, bitte!</em> / <em>Die Rechnung, bitte.</em></li><li><em>Zusammen oder getrennt?</em> (together or separately?)</li><li>Tip by rounding up: <em>Das macht 8,60 €.</em> – <em>Neun, bitte.</em> (keep the change)</li></ul>",
+              "examples": [
+                { "text": "Ich möchte einen Kaffee, bitte.", "translation": "I'd like a coffee, please." },
+                { "text": "Ich hätte gern ein Stück Kuchen.", "translation": "I'd like a piece of cake." },
+                { "text": "Zahlen, bitte! – Zusammen oder getrennt?", "translation": "The bill, please! – Together or separately?" }
+              ],
+              "vocabulary": [
+                { "word": "möchten", "meaning": "would like", "pronunciation": "MURKH-ten", "partOfSpeech": "verb" },
+                { "word": "die Rechnung", "meaning": "bill", "pronunciation": "REKH-noong", "partOfSpeech": "noun" },
+                { "word": "der Kuchen", "meaning": "cake", "pronunciation": "KOO-khen", "partOfSpeech": "noun" },
+                { "word": "getrennt", "meaning": "separately", "pronunciation": "geh-TRENT", "partOfSpeech": "adverb" }
+              ],
+              "questions": [
+                { "type": "MultipleChoice", "skill": "Grammar", "stem": "Ich möchte ___ Kaffee.", "options": [ { "text": "einen", "correct": true }, { "text": "ein" }, { "text": "eine" } ] },
+                { "type": "MultipleChoice", "skill": "Vocabulary", "stem": "The waiter asks \"Zusammen oder getrennt?\". He wants to know…", "options": [ { "text": "if you pay together or separately", "correct": true }, { "text": "if you want milk" }, { "text": "where you want to sit" } ] },
+                { "type": "FillBlank", "skill": "Vocabulary", "stem": "Die ___, bitte! (the bill)", "answers": [ "Rechnung" ] },
+                { "type": "ListenChoose", "skill": "Listening", "stem": "Listen. What does the customer order?", "prompt": "Ich hätte gern einen Tee und ein Stück Apfelkuchen.", "options": [ { "text": "tea and apple cake", "correct": true }, { "text": "coffee and apple cake" }, { "text": "tea and cheesecake" } ] },
+                { "type": "Speak", "skill": "Speaking", "points": 3, "stem": "Order in a café. Say:", "prompt": "Ich möchte einen Kaffee und ein Wasser, bitte." }
+              ]
+            },
+            {
+              "title": "German meal times",
+              "topic": "Culture",
+              "objectives": "Know the typical meals of a German day.",
+              "minutes": 10,
+              "isCore": false,
+              "bodyHtml": "<h2>Three meals and coffee</h2><ul><li><strong>Frühstück:</strong> bread rolls (Brötchen), cheese, ham, jam, coffee.</li><li><strong>Mittagessen:</strong> traditionally the main warm meal, around 12-13 Uhr.</li><li><strong>Kaffee und Kuchen:</strong> coffee and cake on Sunday afternoons.</li><li><strong>Abendbrot:</strong> a cold dinner of bread, cheese and cold meats.</li></ul><p>Before eating, people say <strong>Guten Appetit!</strong> or <strong>Mahlzeit!</strong> (at work).</p>",
+              "examples": [
+                { "text": "Guten Appetit!", "translation": "Enjoy your meal!" },
+                { "text": "Am Sonntag gibt es Kaffee und Kuchen.", "translation": "On Sunday there's coffee and cake." }
+              ],
+              "vocabulary": [
+                { "word": "das Brötchen", "meaning": "bread roll", "pronunciation": "BRURT-khen", "partOfSpeech": "noun" },
+                { "word": "das Abendbrot", "meaning": "evening meal (usually cold)", "pronunciation": "AH-bent-broht", "partOfSpeech": "noun" }
+              ],
+              "questions": [
+                { "type": "MultipleChoice", "skill": "Reading", "stem": "\"Abendbrot\" is usually…", "options": [ { "text": "a cold dinner with bread", "correct": true }, { "text": "a big warm lunch" }, { "text": "a breakfast" } ] },
+                { "type": "TrueFalse", "skill": "Reading", "stem": "Germans often say \"Guten Appetit!\" before eating.", "answers": [ "True" ] }
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Around town",
+          "objective": "Use modal verbs, find your way, use separable verbs and go shopping.",
+          "level": "A2",
+          "monthNo": 2,
+          "lectures": [
+            {
+              "title": "Modal verbs: können, müssen, wollen",
+              "topic": "Grammar",
+              "objectives": "Say what you can, must and want to do, with the main verb at the end.",
+              "minutes": 20,
+              "bodyHtml": "<h2>Modal verb + infinitive at the end</h2><p>The modal verb is in position 2; the main verb goes to the <strong>end</strong> as an infinitive.</p><p><em>Ich <strong>kann</strong> gut Deutsch <strong>sprechen</strong>.</em></p><table><thead><tr><th></th><th>können (can)</th><th>müssen (must)</th><th>wollen (want)</th></tr></thead><tbody><tr><td>ich</td><td>kann</td><td>muss</td><td>will</td></tr><tr><td>du</td><td>kannst</td><td>musst</td><td>willst</td></tr><tr><td>er/sie/es</td><td>kann</td><td>muss</td><td>will</td></tr><tr><td>wir/sie/Sie</td><td>können</td><td>müssen</td><td>wollen</td></tr><tr><td>ihr</td><td>könnt</td><td>müsst</td><td>wollt</td></tr></tbody></table><p>Note: <strong>ich</strong> and <strong>er/sie/es</strong> have the same form, with no -t.</p><blockquote>False friend: <em>Ich will</em> = I <strong>want</strong>, not \"I will\".</blockquote>",
+              "examples": [
+                { "text": "Kannst du mir helfen?", "translation": "Can you help me?" },
+                { "text": "Ich muss heute arbeiten.", "translation": "I have to work today." },
+                { "text": "Wir wollen nach Berlin fahren.", "translation": "We want to go to Berlin." }
+              ],
+              "vocabulary": [
+                { "word": "können", "meaning": "can, to be able to", "pronunciation": "KURN-en", "partOfSpeech": "verb" },
+                { "word": "müssen", "meaning": "must, to have to", "pronunciation": "MUESS-en", "partOfSpeech": "verb" },
+                { "word": "wollen", "meaning": "to want", "pronunciation": "VOL-en", "partOfSpeech": "verb" },
+                { "word": "helfen", "meaning": "to help", "pronunciation": "HEL-fen", "partOfSpeech": "verb" }
+              ],
+              "questions": [
+                { "type": "MultipleChoice", "skill": "Grammar", "stem": "Ich ___ heute arbeiten.", "options": [ { "text": "muss", "correct": true }, { "text": "musst" }, { "text": "müssen" } ] },
+                { "type": "FillBlank", "skill": "Grammar", "stem": "___ du mir helfen? (können)", "answers": [ "Kannst" ] },
+                { "type": "ReorderWords", "skill": "Grammar", "stem": "Put the words in order: \"We want to go to Berlin.\"", "answers": [ "Wir wollen nach Berlin fahren" ] },
+                { "type": "MultipleChoice", "skill": "Vocabulary", "stem": "\"Ich will einen Kaffee\" means…", "options": [ { "text": "I want a coffee.", "correct": true }, { "text": "I will have a coffee later." }, { "text": "I can make a coffee." } ] },
+                { "type": "ListenChoose", "skill": "Listening", "stem": "Listen. What does he have to do?", "prompt": "Ich kann nicht kommen. Ich muss morgen früh arbeiten.", "options": [ { "text": "work early tomorrow", "correct": true }, { "text": "go shopping" }, { "text": "visit friends" } ] }
+              ]
+            },
+            {
+              "title": "Asking the way: places and prepositions",
+              "topic": "Conversation",
+              "objectives": "Ask for directions and say where things are using dative prepositions.",
+              "minutes": 20,
+              "bodyHtml": "<h2>Wo ist…?</h2><p><em>Entschuldigung, wo ist der Bahnhof?</em> / <em>Wie komme ich zum Rathaus?</em></p><h3>Directions</h3><ul><li>geradeaus (straight on), links (left), rechts (right)</li><li><em>Gehen Sie die zweite Straße links.</em></li><li><em>Es ist gleich um die Ecke.</em> (just round the corner)</li></ul><h3>Location with the dative</h3><p>Prepositions like <strong>neben</strong> (next to), <strong>vor</strong> (in front of), <strong>hinter</strong> (behind), <strong>gegenüber</strong> (opposite) take the dative when saying <em>where</em> something is:</p><table><tbody><tr><td>der → <strong>dem</strong></td><td>neben dem Bahnhof</td></tr><tr><td>die → <strong>der</strong></td><td>neben der Bank</td></tr><tr><td>das → <strong>dem</strong></td><td>gegenüber dem Hotel</td></tr></tbody></table><p>Short forms: <strong>zu + dem = zum</strong>, <strong>zu + der = zur</strong>, <strong>in + dem = im</strong>.</p>",
+              "examples": [
+                { "text": "Wie komme ich zum Bahnhof?", "translation": "How do I get to the station?" },
+                { "text": "Gehen Sie geradeaus und dann links.", "translation": "Go straight on and then left." },
+                { "text": "Die Apotheke ist neben der Bank.", "translation": "The pharmacy is next to the bank." }
+              ],
+              "vocabulary": [
+                { "word": "der Bahnhof", "meaning": "train station", "pronunciation": "BAHN-hohf", "partOfSpeech": "noun" },
+                { "word": "geradeaus", "meaning": "straight on", "pronunciation": "geh-RAH-deh-ows", "partOfSpeech": "adverb" },
+                { "word": "die Apotheke", "meaning": "pharmacy", "pronunciation": "ah-poh-TAY-keh", "partOfSpeech": "noun" },
+                { "word": "gegenüber", "meaning": "opposite", "pronunciation": "gay-gen-UE-ber", "partOfSpeech": "preposition" }
+              ],
+              "questions": [
+                { "type": "MultipleChoice", "skill": "Grammar", "stem": "Die Apotheke ist neben ___ Bank.", "options": [ { "text": "der", "correct": true }, { "text": "die" }, { "text": "dem" } ] },
+                { "type": "MultipleChoice", "skill": "Grammar", "stem": "Wie komme ich ___ Bahnhof?", "options": [ { "text": "zum", "correct": true }, { "text": "zur" }, { "text": "zu die" } ] },
+                { "type": "MatchPairs", "skill": "Vocabulary", "stem": "Match the directions.", "pairs": { "links": "left", "rechts": "right", "geradeaus": "straight on", "gegenüber": "opposite" } },
+                { "type": "ListenChoose", "skill": "Listening", "stem": "Listen. Where is the hotel?", "prompt": "Gehen Sie geradeaus. Das Hotel ist gegenüber dem Bahnhof.", "options": [ { "text": "opposite the station", "correct": true }, { "text": "next to the station" }, { "text": "behind the bank" } ] },
+                { "ref": "de-m2-speak-2", "type": "Speak", "skill": "Speaking", "points": 3, "stem": "Ask for directions. Say:", "prompt": "Entschuldigung, wie komme ich zum Bahnhof?" }
+              ]
+            },
+            {
+              "title": "Separable verbs",
+              "topic": "Grammar",
+              "objectives": "Split separable verbs correctly in present-tense sentences.",
+              "minutes": 20,
+              "bodyHtml": "<h2>Verbs that split</h2><p>Many verbs have a prefix (<em>auf-, an-, ein-, mit-, fern-, aus-</em>). In a main clause, the prefix <strong>goes to the end</strong>.</p><table><thead><tr><th>Infinitive</th><th>Sentence</th></tr></thead><tbody><tr><td>aufstehen (get up)</td><td>Ich <strong>stehe</strong> um 7 Uhr <strong>auf</strong>.</td></tr><tr><td>einkaufen (shop)</td><td>Wir <strong>kaufen</strong> im Supermarkt <strong>ein</strong>.</td></tr><tr><td>anrufen (call)</td><td><strong>Rufst</strong> du mich morgen <strong>an</strong>?</td></tr><tr><td>fernsehen (watch TV)</td><td>Er <strong>sieht</strong> am Abend <strong>fern</strong>.</td></tr></tbody></table><p>The stress is on the prefix: <em><strong>AUF</strong>stehen, <strong>EIN</strong>kaufen</em>.</p><blockquote>With a modal verb, the verb stays together at the end: <em>Ich muss um 6 Uhr <strong>aufstehen</strong>.</em></blockquote>",
+              "examples": [
+                { "text": "Ich stehe jeden Tag um sechs Uhr auf.", "translation": "I get up at six o'clock every day." },
+                { "text": "Wir kaufen am Samstag ein.", "translation": "We go shopping on Saturday." },
+                { "text": "Ich rufe dich später an.", "translation": "I'll call you later." }
+              ],
+              "vocabulary": [
+                { "word": "aufstehen", "meaning": "to get up", "pronunciation": "OWF-shtay-en", "partOfSpeech": "separable verb" },
+                { "word": "einkaufen", "meaning": "to shop", "pronunciation": "INE-kow-fen", "partOfSpeech": "separable verb" },
+                { "word": "anrufen", "meaning": "to phone", "pronunciation": "AN-roo-fen", "partOfSpeech": "separable verb" },
+                { "word": "fernsehen", "meaning": "to watch TV", "pronunciation": "FERN-zay-en", "partOfSpeech": "separable verb" }
+              ],
+              "questions": [
+                { "type": "ReorderWords", "skill": "Grammar", "stem": "Put the words in order: \"I get up at seven.\"", "answers": [ "Ich stehe um sieben auf" ] },
+                { "type": "FillBlank", "skill": "Grammar", "stem": "Wir kaufen am Samstag ___. (einkaufen)", "answers": [ "ein" ] },
+                { "type": "MultipleChoice", "skill": "Grammar", "stem": "Choose the correct sentence.", "options": [ { "text": "Ich rufe dich morgen an.", "correct": true }, { "text": "Ich anrufe dich morgen." }, { "text": "Ich rufe an dich morgen." } ] },
+                { "type": "MultipleChoice", "skill": "Grammar", "stem": "Ich muss früh ___.", "options": [ { "text": "aufstehen", "correct": true }, { "text": "stehe auf" }, { "text": "auf stehen" } ] },
+                { "type": "Translate", "skill": "Reading", "stem": "Translate into English.", "prompt": "Er sieht am Abend fern.", "answers": [ "He watches TV in the evening.", "He watches TV in the evenings." ] }
+              ]
+            },
+            {
+              "title": "Shopping and prices",
+              "topic": "Conversation",
+              "objectives": "Ask for things in a shop, understand prices and use welcher / dieser.",
+              "minutes": 15,
+              "bodyHtml": "<h2>Im Geschäft</h2><ul><li><em>Kann ich Ihnen helfen?</em> – <em>Ja, ich suche eine Jacke.</em> / <em>Nein, danke, ich schaue nur.</em></li><li><em>Was kostet das?</em> / <em>Wie viel kosten die Schuhe?</em></li><li><em>Haben Sie das in Größe M / in Blau?</em></li><li><em>Kann ich das anprobieren?</em> (try on)</li><li><em>Ich nehme es.</em> (I'll take it.)</li></ul><h3>Prices</h3><p>Germany uses a comma for decimals: <strong>4,50 €</strong> = <em>vier Euro fünfzig</em>. Large numbers: <em>25</em> = fünfundzwanzig (five-and-twenty!).</p><h3>Paying</h3><p><em>Kann ich mit Karte zahlen?</em> Some small shops and bakeries still prefer cash (<em>bar</em>).</p>",
+              "examples": [
+                { "text": "Was kostet die Jacke?", "translation": "How much is the jacket?" },
+                { "text": "Haben Sie das auch in Größe M?", "translation": "Do you also have this in size M?" },
+                { "text": "Kann ich mit Karte zahlen?", "translation": "Can I pay by card?" }
+              ],
+              "vocabulary": [
+                { "word": "kosten", "meaning": "to cost", "pronunciation": "KOS-ten", "partOfSpeech": "verb" },
+                { "word": "die Größe", "meaning": "size", "pronunciation": "GRUR-seh", "partOfSpeech": "noun" },
+                { "word": "anprobieren", "meaning": "to try on", "pronunciation": "AN-proh-bee-ren", "partOfSpeech": "separable verb" },
+                { "word": "bar", "meaning": "in cash", "pronunciation": "bar", "partOfSpeech": "adverb" }
+              ],
+              "questions": [
+                { "type": "MultipleChoice", "skill": "Vocabulary", "stem": "\"Ich schaue nur\" means…", "options": [ { "text": "I'm just looking.", "correct": true }, { "text": "I'll take it." }, { "text": "I'm looking for my friend." } ] },
+                { "type": "MultipleChoice", "skill": "Vocabulary", "stem": "How do you say 25?", "options": [ { "text": "fünfundzwanzig", "correct": true }, { "text": "zwanzigfünf" }, { "text": "zweifünfzig" } ] },
+                { "type": "FillBlank", "skill": "Vocabulary", "stem": "Was ___ die Schuhe? (cost)", "answers": [ "kosten" ] },
+                { "type": "ListenChoose", "skill": "Listening", "stem": "Listen. How much is the jacket?", "prompt": "Die Jacke kostet neunundvierzig Euro neunzig.", "options": [ { "text": "49,90 €", "correct": true }, { "text": "94,90 €" }, { "text": "49,19 €" } ] },
+                { "ref": "de-m2-write-1", "type": "Writing", "skill": "Writing", "points": 5, "stem": "Write a short message (40-60 words) in German to a friend: what you have to do this weekend (müssen), what you want to do (wollen), and when you get up on Saturday (aufstehen)." }
+              ]
+            },
+            {
+              "title": "Public transport",
+              "topic": "Vocabulary",
+              "objectives": "Buy a ticket and understand basic transport announcements.",
+              "minutes": 10,
+              "isCore": false,
+              "bodyHtml": "<h2>Bus, Bahn und U-Bahn</h2><p>Most German cities have buses, trams (<em>Straßenbahn</em>), an underground (<em>U-Bahn</em>) and suburban trains (<em>S-Bahn</em>). Buy a ticket <strong>before</strong> you travel, and in many cities you must <strong>stamp</strong> (<em>entwerten</em>) it.</p><ul><li><em>Eine Fahrkarte nach Köln, bitte. Einfach oder hin und zurück?</em></li><li><em>Der Zug hat zehn Minuten Verspätung.</em> (is 10 minutes late)</li><li><em>Ich muss umsteigen.</em> (change trains)</li></ul>",
+              "examples": [
+                { "text": "Einmal nach Köln, hin und zurück, bitte.", "translation": "One return ticket to Cologne, please." },
+                { "text": "Der Zug hat Verspätung.", "translation": "The train is delayed." }
+              ],
+              "vocabulary": [
+                { "word": "die Fahrkarte", "meaning": "ticket", "pronunciation": "FAR-kar-teh", "partOfSpeech": "noun" },
+                { "word": "die Verspätung", "meaning": "delay", "pronunciation": "fer-SHPAY-toong", "partOfSpeech": "noun" },
+                { "word": "umsteigen", "meaning": "to change (trains)", "pronunciation": "OOM-shty-gen", "partOfSpeech": "separable verb" }
+              ],
+              "questions": [
+                { "type": "MultipleChoice", "skill": "Vocabulary", "stem": "\"hin und zurück\" means…", "options": [ { "text": "return (there and back)", "correct": true }, { "text": "one way" }, { "text": "first class" } ] },
+                { "type": "ListenChoose", "skill": "Listening", "stem": "Listen. What's the problem?", "prompt": "Achtung! Der Zug nach Hamburg hat zwanzig Minuten Verspätung.", "options": [ { "text": "The train is 20 minutes late.", "correct": true }, { "text": "The train is cancelled." }, { "text": "The train leaves from a new platform." } ] }
+              ]
+            }
+          ]
+        }
+      ],
+      "exams": [
+        {
+          "title": "Month 2 exam: Everyday life and around town",
+          "monthNo": 2,
+          "timeLimitMinutes": 35,
+          "instructions": "Answer every section. Speaking and writing answers are checked by a teacher (or AI when confident).",
+          "sections": [
+            { "title": "Vocabulary", "skill": "Vocabulary", "count": 5 },
+            { "title": "Grammar", "skill": "Grammar", "count": 6 },
+            { "title": "Reading", "skill": "Reading", "count": 3 },
+            { "title": "Listening", "skill": "Listening", "count": 4 },
+            { "title": "Speaking", "questions": [ "de-m2-speak-1", "de-m2-speak-2" ] },
+            { "title": "Writing", "questions": [ "de-m2-write-1" ] }
+          ]
+        }
+      ]
+    }
+  ]
+}

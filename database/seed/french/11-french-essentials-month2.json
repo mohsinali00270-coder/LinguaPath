@@ -1,0 +1,290 @@
+{
+  "format": "linguapath-seed",
+  "version": 1,
+  "description": "French Essentials (A1 → A2), month 2: Everyday life; Around town; Month 2 exam.",
+
+  "language": { "isoCode": "fr", "name": "French", "nativeName": "Français", "ttsVoice": "fr-FR-DeniseNeural", "sttLocale": "fr-FR", "minLevel": "A1", "maxLevel": "C1" },
+
+  "courses": [
+    {
+      "title": "French Essentials (A1 → A2)",
+      "description": "Everyday French for beginners: greetings, people, daily routines, getting around town, talking about the past and making plans.",
+      "startLevel": "A1",
+      "endLevel": "A2",
+      "sortOrder": 1,
+      "modules": [
+        {
+          "title": "Everyday life",
+          "objective": "Use -er verbs in the present, tell the time, describe your day and order in a café.",
+          "level": "A1",
+          "monthNo": 2,
+          "lectures": [
+            {
+              "title": "Present tense of -er verbs",
+              "topic": "Grammar",
+              "objectives": "Conjugate regular -er verbs like parler, habiter and aimer.",
+              "minutes": 20,
+              "bodyHtml": "<h2>The biggest verb group</h2><p>About 90% of French verbs end in <strong>-er</strong>. Remove <em>-er</em> and add the endings. <strong>parler</strong> (to speak):</p><table><tbody><tr><td>je parl<strong>e</strong></td><td>nous parl<strong>ons</strong></td></tr><tr><td>tu parl<strong>es</strong></td><td>vous parl<strong>ez</strong></td></tr><tr><td>il / elle parl<strong>e</strong></td><td>ils / elles parl<strong>ent</strong></td></tr></tbody></table><blockquote>-e, -es, -e and -ent all sound the same: <em>parle, parles, parlent</em> = \"parl\".</blockquote><p><em>je</em> → <strong>j'</strong> before a vowel: <em>j'habite, j'aime</em>.</p><p>Same pattern: <strong>habiter</strong> (to live), <strong>aimer</strong> (to like / love), <strong>travailler</strong> (to work), <strong>regarder</strong> (to watch), <strong>écouter</strong> (to listen).</p><p>One present tense: <em>je parle</em> = I speak / I am speaking.</p><h3>Aimer + infinitive</h3><p><em>J'aime lire. Je n'aime pas cuisiner.</em></p>",
+              "examples": [
+                { "text": "J'habite à Marseille.", "translation": "I live in Marseille." },
+                { "text": "Vous parlez anglais ?", "translation": "Do you speak English?" },
+                { "text": "Ils travaillent le samedi.", "translation": "They work on Saturdays." }
+              ],
+              "vocabulary": [
+                { "word": "habiter", "meaning": "to live (in a place)", "pronunciation": "a-bee-TAY", "partOfSpeech": "verb" },
+                { "word": "aimer", "meaning": "to like, to love", "pronunciation": "ay-MAY", "partOfSpeech": "verb" },
+                { "word": "travailler", "meaning": "to work", "pronunciation": "tra-va-YAY", "partOfSpeech": "verb" },
+                { "word": "regarder", "meaning": "to watch, to look at", "pronunciation": "ruh-gar-DAY", "partOfSpeech": "verb" }
+              ],
+              "questions": [
+                { "type": "FillBlank", "skill": "Grammar", "stem": "Nous ___ français. (parler)", "answers": [ "parlons" ] },
+                { "type": "MultipleChoice", "skill": "Grammar", "stem": "Ils ___ la télé.", "options": [ { "text": "regardent", "correct": true }, { "text": "regardons" }, { "text": "regardez" } ] },
+                { "type": "MultipleChoice", "skill": "Grammar", "stem": "___ habite à Lyon.", "options": [ { "text": "J'", "correct": true }, { "text": "Je" }, { "text": "Me" } ] },
+                { "type": "Translate", "skill": "Reading", "stem": "Translate into English.", "prompt": "Je n'aime pas cuisiner.", "answers": [ "I don't like cooking.", "I don't like to cook." ] },
+                { "type": "ListenChoose", "skill": "Listening", "stem": "Listen. Where does he work?", "prompt": "Je travaille dans une banque à Paris.", "options": [ { "text": "in a bank", "correct": true }, { "text": "in a school" }, { "text": "in a shop" } ] }
+              ]
+            },
+            {
+              "title": "Telling the time and daily routine",
+              "topic": "Vocabulary",
+              "objectives": "Tell the time and describe your day with reflexive verbs.",
+              "minutes": 20,
+              "bodyHtml": "<h2>Quelle heure est-il ?</h2><ul><li><em>Il est <strong>huit heures</strong>.</em> (8:00)</li><li><em>huit heures <strong>et quart</strong></em> (8:15) · <em>huit heures <strong>et demie</strong></em> (8:30) · <em>neuf heures <strong>moins le quart</strong></em> (8:45)</li><li><em>midi</em> (noon), <em>minuit</em> (midnight)</li></ul><p>Timetables use the 24-hour clock: <em>Le train part à 18 h 30</em> (dix-huit heures trente).</p><h3>Reflexive verbs</h3><p>Many routine verbs have an extra pronoun: <strong>se lever</strong> (to get up)</p><table><tbody><tr><td>je <strong>me</strong> lève</td><td>nous <strong>nous</strong> levons</td></tr><tr><td>tu <strong>te</strong> lèves</td><td>vous <strong>vous</strong> levez</td></tr><tr><td>il / elle <strong>se</strong> lève</td><td>ils / elles <strong>se</strong> lèvent</td></tr></tbody></table><p>Also: <strong>se réveiller</strong> (wake up), <strong>se doucher</strong> (shower), <strong>s'habiller</strong> (get dressed), <strong>se coucher</strong> (go to bed).</p>",
+              "examples": [
+                { "text": "Je me lève à sept heures.", "translation": "I get up at seven o'clock." },
+                { "text": "Il est midi et demi.", "translation": "It's half past twelve." },
+                { "text": "On se couche vers minuit.", "translation": "We go to bed around midnight." }
+              ],
+              "vocabulary": [
+                { "word": "l'heure", "meaning": "hour; time", "pronunciation": "LUR", "partOfSpeech": "noun (f)" },
+                { "word": "se lever", "meaning": "to get up", "pronunciation": "suh luh-VAY", "partOfSpeech": "verb" },
+                { "word": "se coucher", "meaning": "to go to bed", "pronunciation": "suh koo-SHAY", "partOfSpeech": "verb" },
+                { "word": "le matin / le soir", "meaning": "morning / evening", "pronunciation": "ma-TAN / SWAR", "partOfSpeech": "noun (m)" }
+              ],
+              "questions": [
+                { "type": "MultipleChoice", "skill": "Vocabulary", "stem": "8:30 = huit heures ___", "options": [ { "text": "et demie", "correct": true }, { "text": "et quart" }, { "text": "moins le quart" } ] },
+                { "type": "FillBlank", "skill": "Grammar", "stem": "Je ___ lève à six heures.", "answers": [ "me" ] },
+                { "type": "MultipleChoice", "skill": "Grammar", "stem": "Vous ___ couchez tard ?", "options": [ { "text": "vous", "correct": true }, { "text": "se" }, { "text": "nous" } ] },
+                { "type": "ListenChoose", "skill": "Listening", "stem": "Listen. What time does she get up?", "prompt": "D'habitude, je me lève à six heures et quart.", "options": [ { "text": "6:15", "correct": true }, { "text": "6:30" }, { "text": "5:45" } ] },
+                { "ref": "fr-m2-speak-1", "type": "Speak", "skill": "Speaking", "points": 3, "stem": "Describe your morning. Say:", "prompt": "Je me lève à sept heures et je prends un café." }
+              ]
+            },
+            {
+              "title": "Asking questions",
+              "topic": "Grammar",
+              "objectives": "Ask yes/no and information questions in three styles.",
+              "minutes": 15,
+              "bodyHtml": "<h2>Three ways to ask</h2><table><thead><tr><th>Style</th><th>Example</th></tr></thead><tbody><tr><td>Rising voice (casual)</td><td>Tu parles français ?</td></tr><tr><td>Est-ce que (neutral)</td><td><strong>Est-ce que</strong> tu parles français ?</td></tr><tr><td>Inversion (formal)</td><td>Parlez-<strong>vous</strong> français ?</td></tr></tbody></table><h3>Question words</h3><p><strong>où</strong> (where), <strong>quand</strong> (when), <strong>comment</strong> (how), <strong>pourquoi</strong> (why), <strong>combien</strong> (how much / many), <strong>qui</strong> (who), <strong>qu'est-ce que</strong> (what)</p><p><em>Où est-ce que tu habites ?</em> · <em>Tu habites où ?</em> (casual) · <em>Qu'est-ce que tu fais ?</em></p>",
+              "examples": [
+                { "text": "Est-ce que tu aimes le cinéma ?", "translation": "Do you like the cinema?" },
+                { "text": "Où habitez-vous ?", "translation": "Where do you live?" },
+                { "text": "Qu'est-ce que tu fais ce soir ?", "translation": "What are you doing this evening?" }
+              ],
+              "vocabulary": [
+                { "word": "où", "meaning": "where", "pronunciation": "OO", "partOfSpeech": "question word" },
+                { "word": "quand", "meaning": "when", "pronunciation": "KAHN", "partOfSpeech": "question word" },
+                { "word": "pourquoi", "meaning": "why", "pronunciation": "poor-KWA", "partOfSpeech": "question word" },
+                { "word": "combien", "meaning": "how much, how many", "pronunciation": "kohm-BYAN", "partOfSpeech": "question word" }
+              ],
+              "questions": [
+                { "type": "MultipleChoice", "skill": "Grammar", "stem": "___ tu habites ? – À Nice.", "options": [ { "text": "Où est-ce que", "correct": true }, { "text": "Quand est-ce que" }, { "text": "Pourquoi est-ce que" } ] },
+                { "type": "MultipleChoice", "skill": "Grammar", "stem": "Which question is formal (inversion)?", "options": [ { "text": "Parlez-vous anglais ?", "correct": true }, { "text": "Vous parlez anglais ?" }, { "text": "Est-ce que vous parlez anglais ?" } ] },
+                { "type": "MatchPairs", "skill": "Vocabulary", "stem": "Match the question words.", "pairs": { "quand": "when", "pourquoi": "why", "combien": "how much", "qui": "who" } },
+                { "type": "ReorderWords", "skill": "Grammar", "stem": "Put the words in order: \"Do you like football?\"", "answers": [ "Est-ce que tu aimes le football" ] }
+              ]
+            },
+            {
+              "title": "In a café: ordering food and drink",
+              "topic": "Conversation",
+              "objectives": "Order politely with je voudrais and use partitive articles.",
+              "minutes": 15,
+              "bodyHtml": "<h2>Au café</h2><ul><li>Serveur : <em>Vous désirez ?</em> / <em>Qu'est-ce que je vous sers ?</em></li><li>Vous : <em><strong>Je voudrais</strong> un café, s'il vous plaît.</em> (I would like…)</li><li><em><strong>Je vais prendre</strong> le menu du jour.</em> (I'll have…)</li><li><em><strong>L'addition</strong>, s'il vous plaît !</em> (The bill, please!)</li></ul><h3>Some: du, de la, des</h3><p>For an unspecified amount, use the partitive:</p><table><tbody><tr><td>masculine</td><td><strong>du</strong> pain, du fromage</td></tr><tr><td>feminine</td><td><strong>de la</strong> salade, de la viande</td></tr><tr><td>before a vowel</td><td><strong>de l'</strong>eau</td></tr><tr><td>plural</td><td><strong>des</strong> frites</td></tr></tbody></table><p><em>Je bois <strong>de l'</strong>eau. Tu veux <strong>du</strong> pain ?</em> After negatives → <strong>de</strong>: <em>Je ne mange pas <strong>de</strong> viande.</em></p>",
+              "examples": [
+                { "text": "Je voudrais un croissant et un jus d'orange, s'il vous plaît.", "translation": "I'd like a croissant and an orange juice, please." },
+                { "text": "Vous voulez de l'eau ?", "translation": "Would you like some water?" },
+                { "text": "L'addition, s'il vous plaît !", "translation": "The bill, please!" }
+              ],
+              "vocabulary": [
+                { "word": "je voudrais", "meaning": "I would like", "pronunciation": "zhuh voo-DREH", "partOfSpeech": "phrase" },
+                { "word": "l'addition", "meaning": "the bill", "pronunciation": "la-dee-SYOHN", "partOfSpeech": "noun (f)" },
+                { "word": "le pain", "meaning": "bread", "pronunciation": "PAN", "partOfSpeech": "noun (m)" },
+                { "word": "l'eau", "meaning": "water", "pronunciation": "LO", "partOfSpeech": "noun (f)" }
+              ],
+              "questions": [
+                { "type": "MultipleChoice", "skill": "Grammar", "stem": "Je mange ___ salade.", "options": [ { "text": "de la", "correct": true }, { "text": "du" }, { "text": "des" } ] },
+                { "type": "MultipleChoice", "skill": "Grammar", "stem": "Tu veux ___ pain ?", "options": [ { "text": "du", "correct": true }, { "text": "de la" }, { "text": "de l'" } ] },
+                { "type": "FillBlank", "skill": "Vocabulary", "stem": "L'___, s'il vous plaît ! (the bill)", "answers": [ "addition" ] },
+                { "type": "ListenChoose", "skill": "Listening", "stem": "Listen. What does the customer order?", "prompt": "Bonjour, je voudrais un thé et une crêpe au chocolat, s'il vous plaît.", "options": [ { "text": "tea and a chocolate crêpe", "correct": true }, { "text": "coffee and a croissant" }, { "text": "water and a salad" } ] },
+                { "type": "Speak", "skill": "Speaking", "points": 3, "stem": "Order in a café. Say:", "prompt": "Je voudrais un café et un croissant, s'il vous plaît." }
+              ]
+            },
+            {
+              "title": "French meals and the boulangerie",
+              "topic": "Culture",
+              "objectives": "Learn about French meal times and bakery vocabulary.",
+              "minutes": 10,
+              "isCore": false,
+              "bodyHtml": "<h2>Les repas</h2><ul><li><strong>le petit-déjeuner</strong> (breakfast): often light — bread, butter, jam, coffee.</li><li><strong>le déjeuner</strong> (lunch, around 12-14 h): traditionally the main meal.</li><li><strong>le goûter</strong> (afternoon snack, especially for children).</li><li><strong>le dîner</strong> (dinner, around 19-21 h).</li></ul><h3>À la boulangerie</h3><p><em>Une baguette, s'il vous plaît.</em> · <em>Bien cuite</em> (well done) or <em>pas trop cuite</em>.</p>",
+              "examples": [
+                { "text": "Une baguette et deux croissants, s'il vous plaît.", "translation": "A baguette and two croissants, please." },
+                { "text": "On déjeune à midi et demi.", "translation": "We have lunch at half past twelve." }
+              ],
+              "vocabulary": [
+                { "word": "la boulangerie", "meaning": "bakery", "pronunciation": "boo-lahn-zhuh-REE", "partOfSpeech": "noun (f)" },
+                { "word": "le goûter", "meaning": "afternoon snack", "pronunciation": "goo-TAY", "partOfSpeech": "noun (m)" }
+              ],
+              "questions": [
+                { "type": "MultipleChoice", "skill": "Vocabulary", "stem": "\"le déjeuner\" is…", "options": [ { "text": "lunch", "correct": true }, { "text": "breakfast" }, { "text": "dinner" } ] },
+                { "type": "TrueFalse", "skill": "Reading", "stem": "\"Le goûter\" is an afternoon snack.", "answers": [ "True" ] }
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Around town",
+          "objective": "Use aller, faire and modal verbs, ask the way, shop and use public transport.",
+          "level": "A2",
+          "monthNo": 2,
+          "lectures": [
+            {
+              "title": "Aller and faire",
+              "topic": "Grammar",
+              "objectives": "Conjugate aller and faire, and use à + le = au.",
+              "minutes": 20,
+              "bodyHtml": "<h2>Two key irregular verbs</h2><table><thead><tr><th></th><th>aller (to go)</th><th>faire (to do / make)</th></tr></thead><tbody><tr><td>je</td><td>vais</td><td>fais</td></tr><tr><td>tu</td><td>vas</td><td>fais</td></tr><tr><td>il / elle</td><td>va</td><td>fait</td></tr><tr><td>nous</td><td>allons</td><td>faisons</td></tr><tr><td>vous</td><td>allez</td><td>faites</td></tr><tr><td>ils / elles</td><td>vont</td><td>font</td></tr></tbody></table><h3>à + article</h3><p><strong>à + le = au</strong>: <em>Je vais <strong>au</strong> cinéma.</em><br><strong>à + les = aux</strong>: <em>aux toilettes</em><br>à la and à l' don't change: <em>à la plage, à l'école</em>.</p><h3>faire in expressions</h3><p>faire les courses (do the shopping), faire du sport, faire la cuisine, <em>Il fait beau</em> (the weather is nice).</p>",
+              "examples": [
+                { "text": "Je vais au supermarché.", "translation": "I'm going to the supermarket." },
+                { "text": "Qu'est-ce que vous faites le week-end ?", "translation": "What do you do at the weekend?" },
+                { "text": "Nous faisons du vélo le dimanche.", "translation": "We go cycling on Sundays." }
+              ],
+              "vocabulary": [
+                { "word": "aller", "meaning": "to go", "pronunciation": "a-LAY", "partOfSpeech": "verb" },
+                { "word": "faire", "meaning": "to do, to make", "pronunciation": "FAIR", "partOfSpeech": "verb" },
+                { "word": "faire les courses", "meaning": "to do the shopping", "pronunciation": "fair lay KOORS", "partOfSpeech": "phrase" },
+                { "word": "la plage", "meaning": "beach", "pronunciation": "PLAZH", "partOfSpeech": "noun (f)" }
+              ],
+              "questions": [
+                { "type": "MultipleChoice", "skill": "Grammar", "stem": "Ils ___ à la plage.", "options": [ { "text": "vont", "correct": true }, { "text": "vais" }, { "text": "allons" } ] },
+                { "type": "MultipleChoice", "skill": "Grammar", "stem": "Je vais ___ cinéma.", "options": [ { "text": "au", "correct": true }, { "text": "à le" }, { "text": "à la" } ] },
+                { "type": "FillBlank", "skill": "Grammar", "stem": "Qu'est-ce que vous ___ ce soir ? (faire)", "answers": [ "faites" ] },
+                { "type": "Translate", "skill": "Reading", "stem": "Translate into English.", "prompt": "Il fait beau aujourd'hui.", "answers": [ "The weather is nice today.", "It's nice weather today.", "It is nice today." ] },
+                { "type": "ListenChoose", "skill": "Listening", "stem": "Listen. Where are they going on Saturday?", "prompt": "Samedi, nous allons au marché et ensuite à la plage.", "options": [ { "text": "to the market and the beach", "correct": true }, { "text": "to the cinema" }, { "text": "to the supermarket" } ] }
+              ]
+            },
+            {
+              "title": "Modal verbs: pouvoir, vouloir, devoir",
+              "topic": "Grammar",
+              "objectives": "Say what you can, want and must do.",
+              "minutes": 20,
+              "bodyHtml": "<h2>Modal verb + infinitive</h2><table><thead><tr><th></th><th>pouvoir (can)</th><th>vouloir (want)</th><th>devoir (must)</th></tr></thead><tbody><tr><td>je</td><td>peux</td><td>veux</td><td>dois</td></tr><tr><td>tu</td><td>peux</td><td>veux</td><td>dois</td></tr><tr><td>il / elle</td><td>peut</td><td>veut</td><td>doit</td></tr><tr><td>nous</td><td>pouvons</td><td>voulons</td><td>devons</td></tr><tr><td>vous</td><td>pouvez</td><td>voulez</td><td>devez</td></tr><tr><td>ils / elles</td><td>peuvent</td><td>veulent</td><td>doivent</td></tr></tbody></table><p>The second verb stays in the infinitive: <em>Je <strong>peux</strong> <strong>venir</strong>. Tu <strong>dois</strong> <strong>travailler</strong>.</em></p><p>Polite requests: <em><strong>Pouvez-vous</strong> m'aider ?</em> / <em><strong>Je voudrais</strong> réserver une table.</em></p>",
+              "examples": [
+                { "text": "Je ne peux pas venir ce soir.", "translation": "I can't come this evening." },
+                { "text": "Tu veux aller au cinéma ?", "translation": "Do you want to go to the cinema?" },
+                { "text": "Nous devons partir à huit heures.", "translation": "We must leave at eight o'clock." }
+              ],
+              "vocabulary": [
+                { "word": "pouvoir", "meaning": "can, to be able to", "pronunciation": "poo-VWAR", "partOfSpeech": "verb" },
+                { "word": "vouloir", "meaning": "to want", "pronunciation": "voo-LWAR", "partOfSpeech": "verb" },
+                { "word": "devoir", "meaning": "must, to have to", "pronunciation": "duh-VWAR", "partOfSpeech": "verb" },
+                { "word": "aider", "meaning": "to help", "pronunciation": "ay-DAY", "partOfSpeech": "verb" }
+              ],
+              "questions": [
+                { "type": "MultipleChoice", "skill": "Grammar", "stem": "Est-ce que je ___ entrer ?", "options": [ { "text": "peux", "correct": true }, { "text": "peut" }, { "text": "pouvons" } ] },
+                { "type": "FillBlank", "skill": "Grammar", "stem": "Ils ___ partir tôt. (devoir)", "answers": [ "doivent" ] },
+                { "type": "MultipleChoice", "skill": "Grammar", "stem": "Tu veux ___ ?", "options": [ { "text": "danser", "correct": true }, { "text": "danses" }, { "text": "dansé" } ] },
+                { "type": "ReorderWords", "skill": "Grammar", "stem": "Put the words in order: \"Can you help me?\"", "answers": [ "Pouvez-vous m'aider" ] },
+                { "type": "ListenChoose", "skill": "Listening", "stem": "Listen. Why can't she come?", "prompt": "Désolée, je ne peux pas venir, je dois travailler.", "options": [ { "text": "She has to work.", "correct": true }, { "text": "She is ill." }, { "text": "She doesn't want to." } ] }
+              ]
+            },
+            {
+              "title": "Asking the way",
+              "topic": "Conversation",
+              "objectives": "Ask for and give directions using places and prepositions.",
+              "minutes": 20,
+              "bodyHtml": "<h2>Excusez-moi, où est… ?</h2><ul><li><em>Excusez-moi, <strong>où est</strong> la gare ?</em></li><li><em><strong>Pour aller</strong> à la poste, s'il vous plaît ?</em></li><li><em>Il y a une pharmacie <strong>près d'ici</strong> ?</em></li></ul><h3>Directions</h3><table><tbody><tr><td>tout droit</td><td>straight on</td></tr><tr><td>à gauche / à droite</td><td>on the left / right</td></tr><tr><td>tournez à gauche</td><td>turn left</td></tr><tr><td>la première / deuxième rue</td><td>the first / second street</td></tr></tbody></table><h3>Places and prepositions</h3><p><strong>à côté de</strong> (next to), <strong>en face de</strong> (opposite), <strong>près de / loin de</strong> (near / far from), <strong>entre</strong> (between)</p><p><em>de + le = du</em>: <em>en face <strong>du</strong> musée</em>.</p>",
+              "examples": [
+                { "text": "Excusez-moi, où est la gare ?", "translation": "Excuse me, where's the station?" },
+                { "text": "Allez tout droit, puis tournez à droite.", "translation": "Go straight on, then turn right." },
+                { "text": "La pharmacie est en face du musée.", "translation": "The pharmacy is opposite the museum." }
+              ],
+              "vocabulary": [
+                { "word": "la gare", "meaning": "train station", "pronunciation": "GAR", "partOfSpeech": "noun (f)" },
+                { "word": "tout droit", "meaning": "straight on", "pronunciation": "too DRWA", "partOfSpeech": "adverb" },
+                { "word": "à gauche / à droite", "meaning": "on the left / right", "pronunciation": "a GOSH / a DRWAT", "partOfSpeech": "phrase" },
+                { "word": "en face de", "meaning": "opposite", "pronunciation": "ahn FAS duh", "partOfSpeech": "preposition" }
+              ],
+              "questions": [
+                { "type": "MatchPairs", "skill": "Vocabulary", "stem": "Match the directions.", "pairs": { "tout droit": "straight on", "à gauche": "on the left", "à côté de": "next to", "en face de": "opposite" } },
+                { "type": "MultipleChoice", "skill": "Grammar", "stem": "La banque est à côté ___ cinéma.", "options": [ { "text": "du", "correct": true }, { "text": "de le" }, { "text": "de la" } ] },
+                { "type": "FillBlank", "skill": "Vocabulary", "stem": "Excusez-moi, où ___ la gare ?", "answers": [ "est" ] },
+                { "type": "ListenChoose", "skill": "Listening", "stem": "Listen. Where is the post office?", "prompt": "La poste ? Prenez la deuxième rue à gauche, c'est à côté de la banque.", "options": [ { "text": "second street on the left, next to the bank", "correct": true }, { "text": "first street on the right" }, { "text": "opposite the bank" } ] },
+                { "ref": "fr-m2-speak-2", "type": "Speak", "skill": "Speaking", "points": 3, "stem": "Ask the way. Say:", "prompt": "Excusez-moi, pour aller à la gare, s'il vous plaît ?" }
+              ]
+            },
+            {
+              "title": "Shopping and prices",
+              "topic": "Conversation",
+              "objectives": "Ask prices, quantities and sizes, and count from 20 to 100.",
+              "minutes": 20,
+              "bodyHtml": "<h2>C'est combien ?</h2><ul><li><em><strong>Ça coûte combien ?</strong> / <strong>C'est combien ?</strong></em></li><li><em>Je voudrais <strong>un kilo de</strong> pommes / <strong>une bouteille d'</strong>eau.</em></li><li><em>Vous faites quelle <strong>taille</strong> ?</em> (What size are you?)</li><li><em>Je peux l'essayer ?</em> (Can I try it on?)</li><li><em>Je le prends.</em> (I'll take it.)</li></ul><p>After quantities, use <strong>de</strong>: <em>un kilo <strong>de</strong> tomates, beaucoup <strong>de</strong> sucre</em>.</p><h3>Numbers 20-100</h3><p>20 vingt, 30 trente, 40 quarante, 50 cinquante, 60 soixante, 70 <strong>soixante-dix</strong> (60+10), 80 <strong>quatre-vingts</strong> (4×20), 90 <strong>quatre-vingt-dix</strong> (4×20+10), 100 cent</p><p><em>21 vingt et un, 75 soixante-quinze, 99 quatre-vingt-dix-neuf</em></p>",
+              "examples": [
+                { "text": "Ce pull coûte combien ? – Quarante-cinq euros.", "translation": "How much is this jumper? – Forty-five euros." },
+                { "text": "Je voudrais un kilo de tomates.", "translation": "I'd like a kilo of tomatoes." },
+                { "text": "Je peux l'essayer ?", "translation": "Can I try it on?" }
+              ],
+              "vocabulary": [
+                { "word": "coûter", "meaning": "to cost", "pronunciation": "koo-TAY", "partOfSpeech": "verb" },
+                { "word": "cher / chère", "meaning": "expensive", "pronunciation": "SHAIR", "partOfSpeech": "adjective" },
+                { "word": "la taille", "meaning": "size (clothes)", "pronunciation": "TAI", "partOfSpeech": "noun (f)" },
+                { "word": "soixante-dix", "meaning": "seventy", "pronunciation": "swa-sahnt-DEES", "partOfSpeech": "number" }
+              ],
+              "questions": [
+                { "type": "MultipleChoice", "skill": "Vocabulary", "stem": "\"quatre-vingts\" is…", "options": [ { "text": "80", "correct": true }, { "text": "24" }, { "text": "90" } ] },
+                { "type": "MultipleChoice", "skill": "Grammar", "stem": "Je voudrais un kilo ___ pommes.", "options": [ { "text": "de", "correct": true }, { "text": "des" }, { "text": "du" } ] },
+                { "type": "FillBlank", "skill": "Vocabulary", "stem": "Ça ___ combien ? (costs)", "answers": [ "coûte" ] },
+                { "type": "ListenChoose", "skill": "Listening", "stem": "Listen. How much is the dress?", "prompt": "Cette robe coûte soixante-dix euros.", "options": [ { "text": "€70", "correct": true }, { "text": "€60" }, { "text": "€17" } ] },
+                { "ref": "fr-m2-write-1", "type": "Writing", "skill": "Writing", "points": 5, "stem": "Write 5-6 sentences in French about a typical day: what time you get up, what you do in the morning and afternoon, where you go (Je vais au / à la…), and what you can't or must do." }
+              ]
+            },
+            {
+              "title": "Public transport",
+              "topic": "Culture",
+              "objectives": "Use metro, bus and train vocabulary.",
+              "minutes": 10,
+              "isCore": false,
+              "bodyHtml": "<h2>Les transports</h2><p>Use <strong>en</strong> for vehicles you sit inside: <em>en bus, en train, en métro, en voiture</em>. Use <strong>à</strong> for things you sit on: <em>à pied</em> (on foot), <em>à vélo</em>.</p><ul><li><em>un billet aller-retour</em> – a return ticket</li><li><em>Le train est en retard.</em> – The train is late.</li><li><em>Il faut composter / valider le billet.</em> – You must validate the ticket.</li><li><em>la correspondance</em> – connection / change (in the metro)</li></ul>",
+              "examples": [
+                { "text": "Je vais au travail en métro.", "translation": "I go to work by metro." },
+                { "text": "Un aller-retour pour Lyon, s'il vous plaît.", "translation": "A return ticket to Lyon, please." }
+              ],
+              "vocabulary": [
+                { "word": "le billet", "meaning": "ticket", "pronunciation": "bee-YEH", "partOfSpeech": "noun (m)" },
+                { "word": "en retard", "meaning": "late", "pronunciation": "ahn ruh-TAR", "partOfSpeech": "phrase" }
+              ],
+              "questions": [
+                { "type": "MultipleChoice", "skill": "Grammar", "stem": "Je vais à l'école ___ pied.", "options": [ { "text": "à", "correct": true }, { "text": "en" } ] },
+                { "type": "ListenChoose", "skill": "Listening", "stem": "Listen. What's the problem?", "prompt": "Attention, le train pour Bordeaux a vingt minutes de retard.", "options": [ { "text": "The train is 20 minutes late.", "correct": true }, { "text": "The train is cancelled." }, { "text": "The platform has changed." } ] }
+              ]
+            }
+          ]
+        }
+      ],
+      "exams": [
+        {
+          "title": "Month 2 exam: Everyday life and around town",
+          "monthNo": 2,
+          "timeLimitMinutes": 35,
+          "instructions": "Answer every section. Speaking and writing answers are checked by a teacher (or AI when confident).",
+          "sections": [
+            { "title": "Vocabulary", "skill": "Vocabulary", "count": 5 },
+            { "title": "Grammar", "skill": "Grammar", "count": 7 },
+            { "title": "Reading", "skill": "Reading", "count": 3 },
+            { "title": "Listening", "skill": "Listening", "count": 4 },
+            { "title": "Speaking", "questions": [ "fr-m2-speak-1", "fr-m2-speak-2" ] },
+            { "title": "Writing", "questions": [ "fr-m2-write-1" ] }
+          ]
+        }
+      ]
+    }
+  ]
+}

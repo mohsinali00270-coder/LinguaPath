@@ -1,0 +1,286 @@
+{
+  "format": "linguapath-seed",
+  "version": 1,
+  "description": "English Speaking (A2 → B2), month 1: Sounds of English; Small talk and introductions; Month 1 exam.",
+
+  "language": { "isoCode": "en" },
+
+  "courses": [
+    {
+      "title": "English Speaking (A2 → B2)",
+      "description": "Build everyday spoken fluency: clear pronunciation, confident small talk, real-life situations, opinions, stories and short presentations.",
+      "startLevel": "A2",
+      "endLevel": "B2",
+      "sortOrder": 1,
+      "modules": [
+        {
+          "title": "Sounds of English",
+          "objective": "Pronounce the key English vowel and consonant sounds and use word and sentence stress so people understand you easily.",
+          "level": "A2",
+          "monthNo": 1,
+          "lectures": [
+            {
+              "title": "Short and long vowel sounds",
+              "topic": "Pronunciation",
+              "objectives": "Hear and say the difference between short and long vowels (ship/sheep, full/fool).",
+              "minutes": 15,
+              "bodyHtml": "<h2>Why vowels matter</h2><p>English has around 12 vowel sounds, more than many languages. Changing the vowel can change the word: <strong>ship</strong> and <strong>sheep</strong>, <strong>full</strong> and <strong>fool</strong>, <strong>bed</strong> and <strong>bad</strong>.</p><h3>Short vs long</h3><table><thead><tr><th>Short</th><th>Long</th></tr></thead><tbody><tr><td>/ɪ/ ship, sit, live</td><td>/iː/ sheep, seat, leave</td></tr><tr><td>/ʊ/ full, pull, look</td><td>/uː/ fool, pool, food</td></tr><tr><td>/ɒ/ not, shot</td><td>/ɔː/ north, short</td></tr></tbody></table><h3>How to practise</h3><ul><li>Long vowels are <strong>longer and more tense</strong>: smile a little for /iː/.</li><li>Short vowels are <strong>quick and relaxed</strong>.</li><li>Say pairs aloud: ship – sheep, live – leave, full – fool.</li></ul><blockquote>Tip: \"I live here\" and \"I leave here\" mean very different things. Record yourself and listen.</blockquote>",
+              "examples": [
+                { "text": "I live in a small flat.", "translation": "میں ایک چھوٹے فلیٹ میں رہتا ہوں۔" },
+                { "text": "Please leave the door open.", "translation": "براہِ کرم دروازہ کھلا چھوڑ دیں۔" },
+                { "text": "The swimming pool is full.", "translation": "سوئمنگ پول بھرا ہوا ہے۔" }
+              ],
+              "vocabulary": [
+                { "word": "vowel", "meaning": "a sound like a, e, i, o, u made with an open mouth", "pronunciation": "VOW-ul", "partOfSpeech": "noun" },
+                { "word": "minimal pair", "meaning": "two words that differ by only one sound", "pronunciation": "MIN-ih-mul pair", "partOfSpeech": "noun" },
+                { "word": "tense", "meaning": "tight, not relaxed (about muscles)", "pronunciation": "tens", "partOfSpeech": "adjective" }
+              ],
+              "questions": [
+                { "type": "ListenChoose", "skill": "Listening", "stem": "Which word do you hear?", "prompt": "sheep", "options": [ { "text": "sheep", "correct": true }, { "text": "ship" }, { "text": "shop" } ] },
+                { "type": "ListenChoose", "skill": "Listening", "stem": "Which word do you hear?", "prompt": "full", "options": [ { "text": "full", "correct": true }, { "text": "fool" }, { "text": "fall" } ] },
+                { "type": "MultipleChoice", "skill": "Vocabulary", "stem": "Which word has a LONG vowel sound?", "options": [ { "text": "seat", "correct": true }, { "text": "sit" }, { "text": "six" } ] },
+                { "type": "TrueFalse", "skill": "Reading", "stem": "\"Live\" and \"leave\" are pronounced the same.", "answers": [ "False" ], "explanation": "\"Live\" has a short /ɪ/; \"leave\" has a long /iː/." },
+                { "ref": "es-m1-speak-1", "type": "Speak", "skill": "Speaking", "points": 3, "stem": "Say this sentence aloud. Make the long and short vowels clear.", "prompt": "I live here, but I leave at six." }
+              ]
+            },
+            {
+              "title": "Tricky consonants: th, v and w",
+              "topic": "Pronunciation",
+              "objectives": "Pronounce /θ/, /ð/, /v/ and /w/ correctly.",
+              "minutes": 15,
+              "bodyHtml": "<h2>The \"th\" sounds</h2><p>Put the tip of your tongue <strong>lightly between your teeth</strong> and push air out.</p><ul><li>/θ/ (no voice): <strong>think, three, thank you</strong></li><li>/ð/ (with voice): <strong>this, that, mother</strong></li></ul><p>Common mistakes: \"tink\" or \"sink\" for <em>think</em>, \"dis\" or \"zis\" for <em>this</em>.</p><h2>V and W</h2><table><thead><tr><th>Sound</th><th>How</th><th>Words</th></tr></thead><tbody><tr><td>/v/</td><td>Top teeth touch the bottom lip</td><td>very, video, seven</td></tr><tr><td>/w/</td><td>Round your lips, no teeth</td><td>water, window, we</td></tr></tbody></table><blockquote>Practise: \"We have very good wine and warm water.\" Watch your mouth in a mirror.</blockquote>",
+              "examples": [
+                { "text": "Thank you for the three tickets.", "translation": "تین ٹکٹوں کے لیے شکریہ۔" },
+                { "text": "This is my mother's house.", "translation": "یہ میری امی کا گھر ہے۔" },
+                { "text": "We watched a very good video.", "translation": "ہم نے ایک بہت اچھی ویڈیو دیکھی۔" }
+              ],
+              "vocabulary": [
+                { "word": "consonant", "meaning": "a speech sound that is not a vowel, such as b, t, v", "pronunciation": "KON-suh-nunt", "partOfSpeech": "noun" },
+                { "word": "voiced", "meaning": "made with the throat vibrating (like /v/, /ð/)", "pronunciation": "voyst", "partOfSpeech": "adjective" },
+                { "word": "lip", "meaning": "the soft edge of the mouth", "pronunciation": "lip", "partOfSpeech": "noun" }
+              ],
+              "questions": [
+                { "type": "ListenChoose", "skill": "Listening", "stem": "Which word do you hear?", "prompt": "think", "options": [ { "text": "think", "correct": true }, { "text": "sink" }, { "text": "tink" } ] },
+                { "type": "MultipleChoice", "skill": "Vocabulary", "stem": "For the /v/ sound in \"very\", where are your teeth?", "options": [ { "text": "Top teeth touch the bottom lip", "correct": true }, { "text": "Tongue between the teeth" }, { "text": "Lips rounded, no teeth" } ] },
+                { "type": "MatchPairs", "skill": "Vocabulary", "stem": "Match each word to its first sound.", "pairs": { "three": "/θ/", "this": "/ð/", "very": "/v/", "window": "/w/" } },
+                { "type": "TrueFalse", "skill": "Reading", "stem": "To say \"th\", the tongue goes lightly between the teeth.", "answers": [ "True" ] },
+                { "ref": "es-m1-speak-2", "type": "Speak", "skill": "Speaking", "points": 3, "stem": "Say this aloud slowly, then at normal speed.", "prompt": "We think this video is very good." }
+              ]
+            },
+            {
+              "title": "Word stress",
+              "topic": "Pronunciation",
+              "objectives": "Put stress on the right syllable in common two- and three-syllable words.",
+              "minutes": 15,
+              "bodyHtml": "<h2>One strong syllable</h2><p>In every English word with more than one syllable, <strong>one syllable is stronger</strong>: louder, longer and higher. Wrong stress can make a word hard to understand, even when the sounds are right.</p><h3>Useful patterns</h3><ul><li>Most two-syllable <strong>nouns and adjectives</strong> stress the first syllable: <strong>TA</strong>ble, <strong>HAP</strong>py, <strong>PRO</strong>ject (noun).</li><li>Many two-syllable <strong>verbs</strong> stress the second: be<strong>GIN</strong>, re<strong>LAX</strong>, pro<strong>JECT</strong> (verb).</li><li>Words ending in <em>-tion</em> and <em>-ic</em> stress the syllable before: infor<strong>MA</strong>tion, eco<strong>NO</strong>mic.</li></ul><blockquote>Tip: when you learn a new word, learn its stress too. Dictionaries show it with a mark ˈ before the strong syllable.</blockquote>",
+              "examples": [
+                { "text": "Can I have some information, please?", "translation": "کیا مجھے کچھ معلومات مل سکتی ہیں؟" },
+                { "text": "Let's begin the lesson.", "translation": "آئیں سبق شروع کریں۔" },
+                { "text": "This is an important project.", "translation": "یہ ایک اہم منصوبہ ہے۔" }
+              ],
+              "vocabulary": [
+                { "word": "syllable", "meaning": "a part of a word with one vowel sound (ta-ble = 2)", "pronunciation": "SIL-uh-bul", "partOfSpeech": "noun" },
+                { "word": "stress", "meaning": "saying a syllable louder and longer", "pronunciation": "stres", "partOfSpeech": "noun" },
+                { "word": "important", "meaning": "having great value or effect", "pronunciation": "im-POR-tunt", "partOfSpeech": "adjective" }
+              ],
+              "questions": [
+                { "type": "MultipleChoice", "skill": "Vocabulary", "stem": "Where is the stress in \"information\"?", "options": [ { "text": "in-for-MA-tion", "correct": true }, { "text": "IN-for-ma-tion" }, { "text": "in-FOR-ma-tion" } ] },
+                { "type": "MultipleChoice", "skill": "Vocabulary", "stem": "Where is the stress in the verb \"relax\"?", "options": [ { "text": "re-LAX", "correct": true }, { "text": "RE-lax" } ] },
+                { "type": "TrueFalse", "skill": "Reading", "stem": "Most two-syllable nouns are stressed on the first syllable.", "answers": [ "True" ] },
+                { "type": "ListenChoose", "skill": "Listening", "stem": "Listen. Which word is it?", "prompt": "important", "options": [ { "text": "important", "correct": true }, { "text": "impotent" }, { "text": "imported" } ] },
+                { "type": "Speak", "skill": "Speaking", "points": 3, "stem": "Say this sentence with the correct word stress.", "prompt": "Please begin the important presentation." }
+              ]
+            },
+            {
+              "title": "Sentence stress and rhythm",
+              "topic": "Pronunciation",
+              "objectives": "Stress content words and reduce small grammar words to sound natural.",
+              "minutes": 20,
+              "bodyHtml": "<h2>Content words are strong</h2><p>In a sentence, we stress the words that carry the meaning (<strong>content words</strong>): nouns, main verbs, adjectives, adverbs and negatives. Small grammar words (<em>a, the, to, of, and, can, is</em>) are usually weak and quick.</p><p><strong>I WANT to BUY a NEW PHONE.</strong></p><h3>Weak forms</h3><table><thead><tr><th>Word</th><th>Weak form</th><th>Example</th></tr></thead><tbody><tr><td>to</td><td>/tə/</td><td>I want <em>tə</em> go.</td></tr><tr><td>can</td><td>/kən/</td><td>I <em>kən</em> swim.</td></tr><tr><td>and</td><td>/ən/</td><td>fish <em>ən</em> chips</td></tr></tbody></table><blockquote>English is \"stress-timed\": the strong beats come at a regular rhythm, and weak words squeeze in between them. Clap on the stressed words to feel it.</blockquote>",
+              "examples": [
+                { "text": "I'd like a cup of tea.", "translation": "مجھے ایک کپ چائے چاہیے۔" },
+                { "text": "She can speak three languages.", "translation": "وہ تین زبانیں بول سکتی ہے۔" },
+                { "text": "We're going to the market.", "translation": "ہم بازار جا رہے ہیں۔" }
+              ],
+              "vocabulary": [
+                { "word": "rhythm", "meaning": "a regular pattern of strong and weak beats", "pronunciation": "RITH-um", "partOfSpeech": "noun" },
+                { "word": "content word", "meaning": "a word that carries meaning (noun, verb, adjective)", "pronunciation": "KON-tent wurd", "partOfSpeech": "noun" },
+                { "word": "weak form", "meaning": "the short, unstressed way to say a small word", "pronunciation": "week form", "partOfSpeech": "noun" }
+              ],
+              "questions": [
+                { "type": "MultipleChoice", "skill": "Grammar", "stem": "Which words are stressed in \"I want to buy a new phone\"?", "options": [ { "text": "want, buy, new, phone", "correct": true }, { "text": "I, to, a" }, { "text": "every word equally" } ] },
+                { "type": "TrueFalse", "skill": "Reading", "stem": "In normal speech, \"to\" in \"I want to go\" is usually said as /tə/.", "answers": [ "True" ] },
+                { "type": "ReorderWords", "skill": "Grammar", "stem": "Put the words in order.", "answers": [ "I would like a cup of tea" ] },
+                { "type": "ListenChoose", "skill": "Listening", "stem": "Listen. What does she want?", "prompt": "I'd like a cup of tea, please.", "options": [ { "text": "tea", "correct": true }, { "text": "coffee" }, { "text": "water" } ] },
+                { "type": "Speak", "skill": "Speaking", "points": 3, "stem": "Say this with natural rhythm: stress the content words.", "prompt": "We're going to the market to buy some fruit." }
+              ]
+            },
+            {
+              "title": "Minimal pairs workout",
+              "topic": "Pronunciation",
+              "objectives": "Review the sounds of this module with quick listening and speaking drills.",
+              "minutes": 10,
+              "isCore": false,
+              "bodyHtml": "<h2>Quick review</h2><p>Minimal pairs are two words that differ by <strong>one sound</strong>. Practising them trains your ear and your mouth.</p><table><thead><tr><th>Sound pair</th><th>Words</th></tr></thead><tbody><tr><td>/ɪ/ – /iː/</td><td>bit – beat, fill – feel</td></tr><tr><td>/θ/ – /s/</td><td>think – sink, thing – sing</td></tr><tr><td>/v/ – /w/</td><td>vest – west, vine – wine</td></tr><tr><td>/æ/ – /e/</td><td>bad – bed, man – men</td></tr></tbody></table><h3>Drill</h3><ol><li>Read each pair aloud slowly.</li><li>Ask a friend to point to one word; say it; they guess which one.</li><li>Record and check.</li></ol>",
+              "examples": [
+                { "text": "Two men and one man.", "translation": "دو آدمی اور ایک آدمی۔" },
+                { "text": "Can you feel the cold wind?", "translation": "کیا آپ ٹھنڈی ہوا محسوس کر سکتے ہیں؟" }
+              ],
+              "vocabulary": [
+                { "word": "drill", "meaning": "a short exercise repeated many times", "pronunciation": "dril", "partOfSpeech": "noun" },
+                { "word": "vest", "meaning": "a piece of clothing worn under a shirt", "pronunciation": "vest", "partOfSpeech": "noun" }
+              ],
+              "questions": [
+                { "type": "ListenChoose", "skill": "Listening", "stem": "Which word do you hear?", "prompt": "west", "options": [ { "text": "west", "correct": true }, { "text": "vest" }, { "text": "best" } ] },
+                { "type": "ListenChoose", "skill": "Listening", "stem": "Which word do you hear?", "prompt": "men", "options": [ { "text": "men", "correct": true }, { "text": "man" }, { "text": "mine" } ] },
+                { "type": "MatchPairs", "skill": "Vocabulary", "stem": "Match the minimal pairs.", "pairs": { "bit": "beat", "think": "sink", "vest": "west", "bad": "bed" } }
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Small talk and introductions",
+          "objective": "Introduce yourself, start and keep a friendly conversation going, and end it politely.",
+          "level": "A2",
+          "monthNo": 1,
+          "lectures": [
+            {
+              "title": "Introducing yourself",
+              "topic": "Conversation",
+              "objectives": "Say who you are, where you're from and what you do in a natural way.",
+              "minutes": 15,
+              "bodyHtml": "<h2>More than \"My name is…\"</h2><p>Native speakers usually say <strong>\"Hi, I'm Sara\"</strong> instead of \"My name is Sara\". Keep it short and add one interesting detail.</p><h3>A simple formula</h3><ol><li><strong>Greeting + name:</strong> Hi, I'm Ali.</li><li><strong>Where from / where you live:</strong> I'm from Lahore, but I live in Karachi now.</li><li><strong>What you do:</strong> I work in IT. / I'm studying business.</li><li><strong>A question back:</strong> How about you?</li></ol><h3>Responding</h3><ul><li>Nice to meet you. – Nice to meet you too.</li><li>So, what do you do? – I'm a nurse. And you?</li></ul><blockquote>Tip: \"What do you do?\" means \"What is your job?\", not \"What are you doing now?\"</blockquote>",
+              "examples": [
+                { "text": "Hi, I'm Ali. Nice to meet you.", "translation": "ہیلو، میں علی ہوں۔ آپ سے مل کر خوشی ہوئی۔" },
+                { "text": "I'm from Lahore, but I live in Karachi now.", "translation": "میں لاہور سے ہوں، لیکن اب کراچی میں رہتا ہوں۔" },
+                { "text": "So, what do you do?", "translation": "تو، آپ کیا کام کرتے ہیں؟" }
+              ],
+              "vocabulary": [
+                { "word": "introduce", "meaning": "to tell someone your name or present a person to others", "pronunciation": "in-truh-DYOOS", "partOfSpeech": "verb" },
+                { "word": "originally", "meaning": "at first; where something comes from", "pronunciation": "uh-RIJ-ih-nuh-lee", "partOfSpeech": "adverb" },
+                { "word": "colleague", "meaning": "a person you work with", "pronunciation": "KOL-eeg", "partOfSpeech": "noun" }
+              ],
+              "questions": [
+                { "type": "MultipleChoice", "skill": "Vocabulary", "stem": "Someone asks \"What do you do?\". What do they want to know?", "options": [ { "text": "Your job", "correct": true }, { "text": "What you are doing now" }, { "text": "Your hobbies" } ] },
+                { "type": "FillBlank", "skill": "Grammar", "stem": "Nice to meet you ___.", "answers": [ "too" ] },
+                { "type": "ReorderWords", "skill": "Grammar", "stem": "Put the words in order.", "answers": [ "I am from Lahore but I live in Karachi" ] },
+                { "type": "ListenChoose", "skill": "Listening", "stem": "Listen. Where does the speaker live now?", "prompt": "I'm originally from Multan, but I live in Islamabad now.", "options": [ { "text": "Islamabad", "correct": true }, { "text": "Multan" }, { "text": "Lahore" } ] },
+                { "ref": "es-m1-write-1", "type": "Writing", "skill": "Writing", "points": 5, "stem": "Write 50-70 words introducing yourself to a new classmate: your name, where you're from, what you do, one hobby, and a question for them." }
+              ]
+            },
+            {
+              "title": "Keeping the conversation going",
+              "topic": "Conversation",
+              "objectives": "Ask follow-up questions and show interest so a conversation doesn't stop.",
+              "minutes": 15,
+              "bodyHtml": "<h2>Don't just answer: ask back</h2><p>A conversation is like table tennis: the ball must go back. After you answer, <strong>add a detail and ask a question</strong>.</p><p><em>A: Do you like cooking?</em><br><em>B: Yes, I love it! I cook biryani every Sunday. <strong>What about you?</strong></em></p><h3>Follow-up questions</h3><ul><li>Really? How long have you…?</li><li>What's that like?</li><li>Why did you choose…?</li><li>How about you? / And you?</li></ul><h3>Showing interest</h3><p>Use short reactions: <strong>Oh really? / That sounds great! / No way! / I see.</strong></p><blockquote>Avoid one-word answers like \"Yes.\" or \"Fine.\" They can sound cold in English.</blockquote>",
+              "examples": [
+                { "text": "Really? How long have you lived here?", "translation": "واقعی؟ آپ کتنے عرصے سے یہاں رہ رہے ہیں؟" },
+                { "text": "That sounds great! What's it like?", "translation": "یہ تو بہت اچھا لگتا ہے! وہ کیسا ہے؟" },
+                { "text": "I love cooking. What about you?", "translation": "مجھے کھانا پکانا پسند ہے۔ آپ کا کیا خیال ہے؟" }
+              ],
+              "vocabulary": [
+                { "word": "follow-up question", "meaning": "a question about something the other person just said", "pronunciation": "FOL-oh-up KWES-chun", "partOfSpeech": "noun" },
+                { "word": "react", "meaning": "to respond to what someone says", "pronunciation": "ree-AKT", "partOfSpeech": "verb" },
+                { "word": "No way!", "meaning": "an informal way to show surprise", "pronunciation": "noh WAY", "partOfSpeech": "phrase" }
+              ],
+              "questions": [
+                { "type": "MultipleChoice", "skill": "Vocabulary", "stem": "Your friend says, \"I just got a new job!\" Which response is best?", "options": [ { "text": "That's great! What will you be doing?", "correct": true }, { "text": "Yes." }, { "text": "I have a job too." } ] },
+                { "type": "FillBlank", "skill": "Grammar", "stem": "How long ___ you lived here?", "answers": [ "have" ] },
+                { "type": "TrueFalse", "skill": "Reading", "stem": "Short one-word answers usually sound friendly in English conversation.", "answers": [ "False" ] },
+                { "type": "ListenChoose", "skill": "Listening", "stem": "Listen. How does the speaker feel?", "prompt": "No way! You met him at the airport? That's amazing!", "options": [ { "text": "surprised", "correct": true }, { "text": "bored" }, { "text": "angry" } ] },
+                { "type": "Speak", "skill": "Speaking", "points": 3, "stem": "Respond and ask a follow-up question. Say:", "prompt": "Oh really? That sounds great. How long have you been doing that?" }
+              ]
+            },
+            {
+              "title": "Talking about the weather and weekends",
+              "topic": "Vocabulary",
+              "objectives": "Use common small-talk topics: weather, weekends and plans.",
+              "minutes": 15,
+              "bodyHtml": "<h2>Safe topics</h2><p>Weather and weekends are <strong>safe small-talk topics</strong>: everyone can talk about them, and they're not personal.</p><h3>Weather</h3><ul><li>It's boiling / freezing today!</li><li>Lovely day, isn't it?</li><li>It looks like it's going to rain.</li></ul><h3>Weekends</h3><table><thead><tr><th>Question</th><th>Answer</th></tr></thead><tbody><tr><td>Did you have a good weekend?</td><td>Yes, it was relaxing. I visited my cousins.</td></tr><tr><td>Any plans for the weekend?</td><td>I'm going to watch a cricket match.</td></tr></tbody></table><p>Use the <strong>past simple</strong> for last weekend and <strong>going to</strong> or the <strong>present continuous</strong> for plans.</p><blockquote>Question tags like \"isn't it?\" invite the other person to agree and keep talking.</blockquote>",
+              "examples": [
+                { "text": "Lovely day, isn't it?", "translation": "پیارا دن ہے، ہے نا؟" },
+                { "text": "Did you have a good weekend?", "translation": "کیا آپ کا ویک اینڈ اچھا گزرا؟" },
+                { "text": "I'm going to watch a cricket match on Saturday.", "translation": "میں ہفتے کو کرکٹ میچ دیکھنے جا رہا ہوں۔" }
+              ],
+              "vocabulary": [
+                { "word": "boiling", "meaning": "(informal) very hot", "pronunciation": "BOY-ling", "partOfSpeech": "adjective" },
+                { "word": "freezing", "meaning": "(informal) very cold", "pronunciation": "FREE-zing", "partOfSpeech": "adjective" },
+                { "word": "relaxing", "meaning": "making you feel calm and rested", "pronunciation": "ree-LAK-sing", "partOfSpeech": "adjective" },
+                { "word": "question tag", "meaning": "a short question at the end of a sentence (isn't it?)", "pronunciation": "KWES-chun tag", "partOfSpeech": "noun" }
+              ],
+              "questions": [
+                { "type": "FillBlank", "skill": "Grammar", "stem": "Lovely day, ___ it?", "answers": [ "isn't", "is not" ] },
+                { "type": "MultipleChoice", "skill": "Grammar", "stem": "Last weekend I ___ my cousins.", "options": [ { "text": "visited", "correct": true }, { "text": "visit" }, { "text": "am visiting" } ] },
+                { "type": "MultipleChoice", "skill": "Vocabulary", "stem": "\"It's freezing today!\" means:", "options": [ { "text": "It's very cold.", "correct": true }, { "text": "It's very hot." }, { "text": "It's raining." } ] },
+                { "type": "ListenChoose", "skill": "Listening", "stem": "Listen. What is the speaker going to do on Saturday?", "prompt": "On Saturday I'm going to watch a cricket match with my brother.", "options": [ { "text": "watch a cricket match", "correct": true }, { "text": "play cricket" }, { "text": "visit his brother" } ] },
+                { "type": "Speak", "skill": "Speaking", "points": 3, "stem": "Start some small talk. Say:", "prompt": "It's boiling today, isn't it? Any plans for the weekend?" }
+              ]
+            },
+            {
+              "title": "Polite phrases and ending a conversation",
+              "topic": "Conversation",
+              "objectives": "Use please, thank you, sorry and polite ways to leave a conversation.",
+              "minutes": 15,
+              "bodyHtml": "<h2>Politeness in English</h2><p>English speakers soften requests and say <strong>please, thank you</strong> and <strong>sorry</strong> very often. Direct orders (\"Give me water\") can sound rude.</p><h3>Softer requests</h3><ul><li>Could you…? / Would you mind…? / Can I have…, please?</li></ul><h3>Ending a conversation</h3><p>Don't just walk away. Give a reason and a friendly closing:</p><ul><li>Well, it was great talking to you.</li><li>I'm sorry, I have to go. I've got a meeting.</li><li>Let's catch up soon! / See you later!</li></ul><h3>Saying sorry</h3><p><strong>Excuse me</strong> = to get attention or pass someone. <strong>Sorry</strong> = after a small mistake. <strong>Pardon? / Sorry?</strong> = please repeat.</p>",
+              "examples": [
+                { "text": "Could you pass the salt, please?", "translation": "کیا آپ براہِ کرم نمک پکڑا دیں گے؟" },
+                { "text": "It was great talking to you.", "translation": "آپ سے بات کر کے بہت اچھا لگا۔" },
+                { "text": "Sorry, I have to go. Let's catch up soon!", "translation": "معاف کیجیے، مجھے جانا ہے۔ جلد ملتے ہیں!" }
+              ],
+              "vocabulary": [
+                { "word": "catch up", "meaning": "to meet and talk about recent news", "pronunciation": "kach UP", "partOfSpeech": "phrasal verb" },
+                { "word": "Would you mind…?", "meaning": "a very polite way to ask someone to do something", "pronunciation": "wud yoo MYND", "partOfSpeech": "phrase" },
+                { "word": "Pardon?", "meaning": "please say that again", "pronunciation": "PAR-dun", "partOfSpeech": "interjection" }
+              ],
+              "questions": [
+                { "type": "MultipleChoice", "skill": "Vocabulary", "stem": "Which request is the most polite?", "options": [ { "text": "Would you mind opening the window?", "correct": true }, { "text": "Open the window." }, { "text": "You open the window now." } ] },
+                { "type": "MatchPairs", "skill": "Vocabulary", "stem": "Match the phrase to when you use it.", "pairs": { "Excuse me": "to get someone's attention", "Sorry": "after a small mistake", "Pardon?": "to ask someone to repeat", "Let's catch up soon": "to end a friendly chat" } },
+                { "type": "FillBlank", "skill": "Grammar", "stem": "Would you mind ___ the door? (open)", "answers": [ "opening" ] },
+                { "type": "ListenChoose", "skill": "Listening", "stem": "Listen. Why does the speaker have to leave?", "prompt": "I'm sorry, I have to go. I've got a meeting at three.", "options": [ { "text": "She has a meeting.", "correct": true }, { "text": "She is tired." }, { "text": "She has to catch a bus." } ] },
+                { "type": "Speak", "skill": "Speaking", "points": 3, "stem": "End a conversation politely. Say:", "prompt": "Well, it was great talking to you. Sorry, I have to go. Let's catch up soon!" }
+              ]
+            },
+            {
+              "title": "Greetings across English-speaking cultures",
+              "topic": "Culture",
+              "objectives": "Know common greeting habits in the UK, the US and Australia.",
+              "minutes": 10,
+              "isCore": false,
+              "bodyHtml": "<h2>Same language, different habits</h2><ul><li><strong>UK:</strong> \"Alright?\" often just means \"Hello\"; you can answer \"Yeah, you?\". People often talk about the weather.</li><li><strong>US:</strong> \"How's it going?\" or \"What's up?\" are greetings, not real questions. A short \"Good, you?\" is fine.</li><li><strong>Australia:</strong> \"G'day\" (good day) and \"How ya going?\" are common.</li></ul><h3>Handshakes and names</h3><p>In business, a firm handshake and eye contact are normal. Colleagues usually use <strong>first names</strong> quickly, even with managers.</p><blockquote>If someone asks \"How are you?\" in passing, they don't expect a long answer. \"Fine, thanks. And you?\" is perfect.</blockquote>",
+              "examples": [
+                { "text": "Alright? – Yeah, not bad. You?", "translation": "سب ٹھیک؟ – ہاں، برا نہیں۔ آپ؟" },
+                { "text": "How's it going? – Good, thanks!", "translation": "کیسا چل رہا ہے؟ – اچھا، شکریہ!" }
+              ],
+              "vocabulary": [
+                { "word": "G'day", "meaning": "(Australian) hello", "pronunciation": "guh-DAY", "partOfSpeech": "interjection" },
+                { "word": "firm", "meaning": "strong and steady", "pronunciation": "furm", "partOfSpeech": "adjective" }
+              ],
+              "questions": [
+                { "type": "MultipleChoice", "skill": "Reading", "stem": "In the US, \"What's up?\" is usually…", "options": [ { "text": "a casual greeting", "correct": true }, { "text": "a question about the sky" }, { "text": "a rude question" } ] },
+                { "type": "TrueFalse", "skill": "Reading", "stem": "When a British person says \"Alright?\", they always expect a long answer about your health.", "answers": [ "False" ] },
+                { "type": "MultipleChoice", "skill": "Vocabulary", "stem": "Where would you most likely hear \"G'day\"?", "options": [ { "text": "Australia", "correct": true }, { "text": "Canada" }, { "text": "Scotland" } ] }
+              ]
+            }
+          ]
+        }
+      ],
+      "exams": [
+        {
+          "title": "Month 1 exam: Sounds and small talk",
+          "monthNo": 1,
+          "timeLimitMinutes": 30,
+          "instructions": "Answer every section. Speaking and writing answers are checked by a teacher (or AI when confident).",
+          "sections": [
+            { "title": "Vocabulary", "skill": "Vocabulary", "count": 5 },
+            { "title": "Grammar", "skill": "Grammar", "count": 4 },
+            { "title": "Listening", "skill": "Listening", "count": 5 },
+            { "title": "Reading", "skill": "Reading", "count": 3 },
+            { "title": "Speaking", "questions": [ "es-m1-speak-1", "es-m1-speak-2" ] },
+            { "title": "Writing", "questions": [ "es-m1-write-1" ] }
+          ]
+        }
+      ]
+    }
+  ]
+}
