@@ -7,7 +7,9 @@ public enum PostType
     Article = 2,
     Video = 3,
     CulturalNote = 4,
-    WordOfTheDay = 5
+    WordOfTheDay = 5,
+    /// <summary>A short story to read or watch in the lesson player.</summary>
+    Story = 6
 }
 
 /// <summary>External lecture links (FR-A41).</summary>

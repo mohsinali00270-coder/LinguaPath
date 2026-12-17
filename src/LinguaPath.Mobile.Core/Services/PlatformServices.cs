@@ -75,6 +75,8 @@ public interface ISpeechService
     Task SpeakAsync(string text, string? locale, CancellationToken ct = default);
     /// <summary>Read aloud at a speed (FR-L90): 0.5 = slow, 1 = normal, 1.5 = fast.</summary>
     Task SpeakAsync(string text, string? locale, float rate, CancellationToken ct = default);
+    /// <summary>Read aloud with a voice pitch too (the AI tutor: lower for a male tutor, higher for a female one). 1 = normal.</summary>
+    Task SpeakAsync(string text, string? locale, float rate, float pitch, CancellationToken ct = default) => SpeakAsync(text, locale, rate, ct);
     void Stop();
 }
 

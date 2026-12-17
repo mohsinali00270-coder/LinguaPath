@@ -120,6 +120,13 @@ public interface ILearningApi
 /// <summary>Lecture reader and posts (Phase 3).</summary>
 public interface IContentApi
 {
+    /// <summary>The lecture as presenter scenes for the lesson player.</summary>
+    [Get("/api/v1/lectures/{id}/narration")]
+    Task<MyApiResponse<LinguaPath.Shared.Contracts.Narration.NarrationDto>> LectureNarrationAsync(int id, [Query] int? learnerCourseId, CancellationToken ct = default);
+
+    [Get("/api/v1/posts/{id}/narration")]
+    Task<MyApiResponse<LinguaPath.Shared.Contracts.Narration.NarrationDto>> PostNarrationAsync(int id, CancellationToken ct = default);
+
     [Get("/api/v1/lectures/{id}")]
     Task<MyApiResponse<LinguaPath.Shared.Contracts.Content.LectureDto>> GetLectureAsync(int id, [Query] int? learnerCourseId, CancellationToken ct = default);
 
@@ -246,6 +253,22 @@ public interface IPracticeApi
     [Post("/api/v1/translate/speech")]
     Task<MyApiResponse<LinguaPath.Shared.Contracts.Translation.SpeechTranslationDto>> TranslateSpeechAsync([AliasAs("from")] string from,
         [AliasAs("to")] string to, [AliasAs("audio")] StreamPart audio, CancellationToken ct = default);
+
+    [Post("/api/v1/translate/detect")]
+    Task<MyApiResponse<LinguaPath.Shared.Contracts.Translation.DetectedLanguageDto>> DetectLanguageAsync(
+        [Body] LinguaPath.Shared.Contracts.Translation.DetectLanguageRequest request, CancellationToken ct = default);
+
+    /// <summary>Conversation translator, spoken turn: the server works out who spoke unless <paramref name="speaker"/> says.</summary>
+    [Multipart]
+    [Post("/api/v1/translate/conversation")]
+    Task<MyApiResponse<LinguaPath.Shared.Contracts.Translation.ConversationTurnDto>> ConverseSpeechAsync(
+        [AliasAs("languageA")] string languageA, [AliasAs("languageB")] string languageB, [AliasAs("speaker")] string speaker,
+        [AliasAs("lastSpeaker")] string lastSpeaker, [AliasAs("candidates")] string candidates, [AliasAs("audio")] StreamPart audio,
+        CancellationToken ct = default);
+
+    [Post("/api/v1/translate/conversation/text")]
+    Task<MyApiResponse<LinguaPath.Shared.Contracts.Translation.ConversationTurnDto>> ConverseTextAsync(
+        [Body] LinguaPath.Shared.Contracts.Translation.ConversationTextRequest request, CancellationToken ct = default);
 
     [Get("/api/v1/translate/history")]
     Task<MyApiResponse<List<LinguaPath.Shared.Contracts.Translation.TranslationDto>>> GetTranslationHistoryAsync(CancellationToken ct = default);
@@ -534,4 +557,52 @@ public interface IClientErrorsApi
 {
     [Post("/api/v1/client-errors")]
     Task ReportAsync([Body] LinguaPath.Shared.Contracts.Notifications.ClientErrorReport report, CancellationToken ct = default);
+}
+
+/// <summary>The AI tutor avatar: profile, looks, chat and voice.</summary>
+public interface ITutorApi
+{
+    [Get("/api/v1/tutor/profile")]
+    Task<MyApiResponse<LinguaPath.Shared.Contracts.Tutor.TutorProfileDto>> ProfileAsync(CancellationToken ct = default);
+
+    [Put("/api/v1/tutor/profile")]
+    Task<MyApiResponse<LinguaPath.Shared.Contracts.Tutor.TutorProfileDto>> SaveProfileAsync([Body] LinguaPath.Shared.Contracts.Tutor.SaveTutorProfileRequest request,
+        CancellationToken ct = default);
+
+    [Get("/api/v1/tutor/options")]
+    Task<MyApiResponse<LinguaPath.Shared.Contracts.Tutor.TutorOptionsDto>> OptionsAsync(CancellationToken ct = default);
+
+    [Post("/api/v1/tutor/chat")]
+    Task<MyApiResponse<LinguaPath.Shared.Contracts.Tutor.TutorReplyDto>> ChatAsync([Body] LinguaPath.Shared.Contracts.Tutor.TutorChatRequest request,
+        CancellationToken ct = default);
+
+    /// <remarks>history is a JSON array of {role, text}; languageId and topic are "" when unset.</remarks>
+    [Multipart]
+    [Post("/api/v1/tutor/speak")]
+    Task<MyApiResponse<LinguaPath.Shared.Contracts.Tutor.TutorReplyDto>> SpeakAsync([AliasAs("mode")] string mode, [AliasAs("languageId")] string languageId,
+        [AliasAs("topic")] string topic, [AliasAs("history")] string history, [AliasAs("audio")] StreamPart audio, CancellationToken ct = default);
+}
+
+/// <summary>Plans, free trial and store subscriptions.</summary>
+public interface IBillingApi
+{
+    [Get("/api/v1/billing/plans")]
+    Task<MyApiResponse<List<LinguaPath.Shared.Contracts.Billing.PlanDto>>> PlansAsync(CancellationToken ct = default);
+
+    [Get("/api/v1/billing/me")]
+    Task<MyApiResponse<LinguaPath.Shared.Contracts.Billing.EntitlementsDto>> MeAsync(CancellationToken ct = default);
+
+    [Post("/api/v1/billing/trial")]
+    Task<MyApiResponse<LinguaPath.Shared.Contracts.Billing.EntitlementsDto>> StartTrialAsync(CancellationToken ct = default);
+
+    [Post("/api/v1/billing/purchases/verify")]
+    Task<MyApiResponse<LinguaPath.Shared.Contracts.Billing.EntitlementsDto>> VerifyAsync([Body] LinguaPath.Shared.Contracts.Billing.VerifyPurchaseRequest request,
+        CancellationToken ct = default);
+
+    [Post("/api/v1/billing/purchases/restore")]
+    Task<MyApiResponse<LinguaPath.Shared.Contracts.Billing.EntitlementsDto>> RestoreAsync([Body] LinguaPath.Shared.Contracts.Billing.RestorePurchasesRequest request,
+        CancellationToken ct = default);
+
+    [Get("/api/v1/billing/history")]
+    Task<MyApiResponse<List<LinguaPath.Shared.Contracts.Billing.BillingEventDto>>> HistoryAsync(CancellationToken ct = default);
 }

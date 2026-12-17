@@ -6,6 +6,7 @@ using LinguaPath.Application.Features.Ai;
 using LinguaPath.Domain.Constants;
 using LinguaPath.Domain.Entities;
 using LinguaPath.Shared;
+using LinguaPath.Shared.Contracts.Billing;
 using LinguaPath.Shared.Contracts.Practice;
 using Microsoft.EntityFrameworkCore;
 
@@ -38,6 +39,7 @@ internal sealed class PracticeService(
     IFileStorage storage,
     ISettingsService settings,
     Progress.IProgressService progress,
+    Billing.IEntitlementService entitlements,
     TimeProvider clock) : IPracticeService
 {
     private static readonly JsonSerializerOptions Json = new(JsonSerializerDefaults.Web);
@@ -138,6 +140,7 @@ internal sealed class PracticeService(
 
     public async Task<Result<WriteCheckDto>> CheckWritingAsync(Guid userId, WriteCheckRequest request, CancellationToken ct = default)
     {
+        if (await Billing.Entitlements.LockedAsync(entitlements, userId, PlanFeatures.AiWritingCheck, ct) is { } locked) return locked;
         var text = request.Text?.Trim() ?? "";
         if (text.Length < 3) return Error.Validation("Text", "Write a few words first.");
         if (text.Length > MaxWritingLength) return Error.Validation("Text", $"Keep it under {MaxWritingLength} characters.");
@@ -239,6 +242,7 @@ internal sealed class PracticeService(
 
     public async Task<Result<ConversationReplyDto>> ConverseAsync(Guid userId, ConversationRequest request, CancellationToken ct = default)
     {
+        if (await Billing.Entitlements.LockedAsync(entitlements, userId, PlanFeatures.FreeTalk, ct) is { } locked) return locked;
         var message = request.Message?.Trim() ?? "";
         if (message.Length == 0) return Error.Validation("Message", "Type or say something first.");
         if (message.Length > MaxMessageLength) return Error.Validation("Message", $"Keep messages under {MaxMessageLength} characters.");
@@ -314,7 +318,8 @@ internal sealed class PracticeService(
 
     private async Task<int> AiCallsLeftAsync(Guid userId, string timeZone, CancellationToken ct)
     {
-        var limit = await settings.GetIntAsync(SettingKeys.PracticeAiCallsPerDay, 30, ct);
+        var limit = await entitlements.DailyLimitAsync(userId, Billing.LimitKind.AiCalls,
+            await settings.GetIntAsync(SettingKeys.PracticeAiCallsPerDay, 30, ct), ct);
         var dayStart = PracticeRules.DayStartUtc(clock.GetUtcNow(), timeZone);
         var used = await db.PracticeAttempts.CountAsync(a => a.UserId == userId && a.CreatedAt >= dayStart &&
                                                              (a.Type == PracticeType.Write || a.Type == PracticeType.Conversation), ct);

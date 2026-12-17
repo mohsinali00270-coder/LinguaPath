@@ -206,7 +206,8 @@ public sealed class MauiMediaService : IMediaService
     {
         var path = Path.Combine(FileSystem.CacheDirectory, fileName);
         await File.WriteAllTextAsync(path, content);
-        await Share.Default.RequestAsync(new ShareFileRequest { Title = title, File = new ShareFile(path, "application/json") });
+        var type = fileName.EndsWith(".txt", StringComparison.OrdinalIgnoreCase) ? "text/plain" : "application/json";
+        await Share.Default.RequestAsync(new ShareFileRequest { Title = title, File = new ShareFile(path, type) });
     }
 
     public Task OpenUrlAsync(string url) => Browser.Default.OpenAsync(url, BrowserLaunchMode.SystemPreferred);
@@ -231,11 +232,13 @@ public sealed class MauiSpeechService : ISpeechService
 
     public Task SpeakAsync(string text, string? locale, CancellationToken ct = default) => SpeakAsync(text, locale, 1f, ct);
 
-    public async Task SpeakAsync(string text, string? locale, float rate, CancellationToken ct = default)
+    public Task SpeakAsync(string text, string? locale, float rate, CancellationToken ct = default) => SpeakAsync(text, locale, rate, 1f, ct);
+
+    public async Task SpeakAsync(string text, string? locale, float rate, float pitch, CancellationToken ct = default)
     {
         Stop();
         _cts = CancellationTokenSource.CreateLinkedTokenSource(ct);
-        var options = new SpeechOptions { Locale = await FindLocaleAsync(locale), Rate = Math.Clamp(rate, 0.1f, 2f) };
+        var options = new SpeechOptions { Locale = await FindLocaleAsync(locale), Rate = Math.Clamp(rate, 0.1f, 2f), Pitch = Math.Clamp(pitch, 0f, 2f) };
         await TextToSpeech.Default.SpeakAsync(text, options, _cts.Token);
     }
 
@@ -364,6 +367,127 @@ public sealed class MauiUiDispatcher : IUiDispatcher
         if (MainThread.IsMainThread) action();
         else MainThread.BeginInvokeOnMainThread(action);
     }
+}
+
+/// <summary>
+/// Hands-free listening for the conversation translator: streams raw PCM from the microphone, watches it with
+/// <see cref="UtteranceDetector"/> and returns a WAV once someone has spoken and paused.
+/// </summary>
+public sealed class MauiVoiceActivityRecorder : IVoiceActivityRecorder
+{
+    // Android records 16 kHz reliably (what speech recognition wants anyway); iOS prefers its native rate.
+#if ANDROID
+    private const int SampleRate = 16000;
+#else
+    private const int SampleRate = 44100;
+#endif
+
+    private readonly Plugin.Maui.Audio.IAudioManager _manager = Plugin.Maui.Audio.AudioManager.Current;
+    private readonly object _gate = new();
+    private Plugin.Maui.Audio.IAudioStreamer? _streamer;
+    private Action? _finishNow;
+
+    public bool IsSupported
+    {
+        get
+        {
+            try
+            {
+                _streamer ??= _manager.CreateStreamer();
+                return _streamer.CanStreamAudio;
+            }
+            catch (Exception)
+            {
+                return false;
+            }
+        }
+    }
+
+    public event EventHandler<double>? LevelChanged;
+
+    public async Task<bool> RequestPermissionAsync()
+    {
+        var status = await Permissions.CheckStatusAsync<Permissions.Microphone>();
+        if (status != PermissionStatus.Granted) status = await Permissions.RequestAsync<Permissions.Microphone>();
+        return status == PermissionStatus.Granted;
+    }
+
+    public async Task<RecordedAudio?> ListenAsync(ListenOptions options, CancellationToken ct = default)
+    {
+        _streamer ??= _manager.CreateStreamer();
+        var streamer = _streamer;
+        streamer.Options.SampleRate = SampleRate;
+        streamer.Options.Channels = Plugin.Maui.Audio.ChannelType.Mono;
+        streamer.Options.BitDepth = Plugin.Maui.Audio.BitDepth.Pcm16bit;
+
+        var detector = new UtteranceDetector(options, SampleRate);
+        var buffer = new MemoryStream();
+        var done = new TaskCompletionSource<UtteranceState>(TaskCreationOptions.RunContinuationsAsynchronously);
+
+        void OnCaptured(object? sender, Plugin.Maui.Audio.AudioStreamEventArgs e)
+        {
+            UtteranceState stateNow;
+            lock (_gate)
+            {
+                // Keep a little lead-in while waiting so the first syllable isn't cut off, but not minutes of silence.
+                // 16-bit mono: SampleRate * 2 bytes is one second; keep the last half second.
+                if (detector.State == UtteranceState.Waiting && buffer.Length > SampleRate * 2)
+                {
+                    var keep = buffer.ToArray()[^SampleRate..];
+                    buffer.SetLength(0);
+                    buffer.Write(keep);
+                }
+                buffer.Write(e.Audio);
+                stateNow = detector.Process(e.Audio);
+            }
+            LevelChanged?.Invoke(this, detector.Level);
+            if (stateNow is UtteranceState.Complete or UtteranceState.NoSpeech) done.TrySetResult(stateNow);
+        }
+
+        _finishNow = () =>
+        {
+            lock (_gate) done.TrySetResult(detector.Finish());
+        };
+        streamer.OnAudioCaptured += OnCaptured;
+        await using var registration = ct.Register(() => done.TrySetCanceled(ct));
+        try
+        {
+            await streamer.StartAsync();
+            var result = await done.Task;
+            if (result != UtteranceState.Complete) return null;
+            byte[] pcm;
+            lock (_gate) pcm = buffer.ToArray();
+            var wav = WavFile.FromPcm16(pcm, SampleRate);
+            return new RecordedAudio("turn.wav", "audio/wav", () => Task.FromResult<Stream>(new MemoryStream(wav)),
+                TimeSpan.FromSeconds(pcm.Length / 2.0 / SampleRate));
+        }
+        catch (TaskCanceledException)
+        {
+            return null;
+        }
+        finally
+        {
+            streamer.OnAudioCaptured -= OnCaptured;
+            _finishNow = null;
+            if (streamer.IsStreaming) await streamer.StopAsync();
+            LevelChanged?.Invoke(this, 0);
+        }
+    }
+
+    public void FinishNow() => _finishNow?.Invoke();
+}
+
+/// <summary>Clipboard and plain-text share sheet for the message translator.</summary>
+public sealed class MauiTextTools : ITextTools
+{
+    public bool ClipboardHasText => Clipboard.Default.HasText;
+
+    public Task<string?> GetClipboardTextAsync() => Clipboard.Default.GetTextAsync();
+
+    public Task SetClipboardTextAsync(string text) => Clipboard.Default.SetTextAsync(text);
+
+    public Task ShareTextAsync(string text, string title) =>
+        Share.Default.RequestAsync(new ShareTextRequest { Title = title, Text = text });
 }
 
 // MauiPushTokenProvider moved to Services/Push.cs in Phase 10 (Firebase builds).

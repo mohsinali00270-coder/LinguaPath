@@ -1,0 +1,100 @@
+@using LinguaPath.Shared.Contracts.Billing
+@model IReadOnlyList<LinguaPath.Application.Features.Billing.SubscriptionRow>
+@{
+    ViewData["Title"] = "Subscriptions";
+    var plans = (List<LinguaPath.Domain.Entities.SubscriptionPlan>)ViewBag.Plans;
+    var search = (string?)ViewBag.Search;
+    var status = (SubscriptionStatus?)ViewBag.Status;
+    string Badge(SubscriptionStatus s) => s switch
+    {
+        SubscriptionStatus.Active => "text-bg-success",
+        SubscriptionStatus.Trialing => "text-bg-info",
+        SubscriptionStatus.GracePeriod or SubscriptionStatus.Pending => "text-bg-warning",
+        SubscriptionStatus.Canceled => "text-bg-secondary",
+        _ => "text-bg-light"
+    };
+}
+<div class="row g-3 mb-3">
+    <div class="col-lg-7">
+        <form method="get" class="d-flex gap-2">
+            <input name="search" value="@search" class="form-control" placeholder="Email or order id" />
+            <select name="status" class="form-select" style="max-width:180px">
+                <option value="">Any status</option>
+                @foreach (var s in Enum.GetValues<SubscriptionStatus>().Where(s => s != SubscriptionStatus.None))
+                {
+                    <option value="@s" selected="@(status == s)">@s</option>
+                }
+            </select>
+            <button class="btn btn-outline-primary">Search</button>
+        </form>
+    </div>
+    <div class="col-lg-5">
+        <form asp-action="Grant" method="post" class="card lp-card"><div class="card-body py-2">
+            <div class="small fw-bold mb-1">Give a learner a plan (support, partners, prizes)</div>
+            <div class="d-flex gap-2 flex-wrap">
+                <input name="email" type="email" required class="form-control form-control-sm" style="max-width:200px" placeholder="learner@example.com" value="@search" />
+                <select name="planCode" class="form-select form-select-sm" style="max-width:120px">
+                    @foreach (var p in plans) { <option value="@p.Code">@p.Name</option> }
+                </select>
+                <input name="days" type="number" min="1" max="3650" class="form-control form-control-sm" style="max-width:90px" placeholder="days" />
+                <input name="notes" class="form-control form-control-sm" style="max-width:160px" placeholder="reason" />
+                <button class="btn btn-sm btn-primary">Grant</button>
+            </div>
+            <div class="form-text">Leave days empty for no end.</div>
+        </div></form>
+    </div>
+</div>
+
+<div class="card lp-card">
+    <div class="table-responsive">
+        <table class="table align-middle mb-0 small">
+            <thead><tr><th>Learner</th><th>Plan</th><th>Status</th><th>Source</th><th>Started</th><th>Ends / renews</th><th></th></tr></thead>
+            <tbody>
+            @foreach (var r in Model)
+            {
+                <tr>
+                    <td><a asp-controller="Learners" asp-action="Details" asp-route-id="@r.UserId">@r.Email</a>
+                        <div><a asp-action="History" asp-route-userId="@r.UserId" asp-route-email="@r.Email" class="text-muted">billing history</a></div></td>
+                    <td>@r.PlanName @if (r.Period is { } per) { <span class="text-muted">(@per)</span> }</td>
+                    <td><span class="badge @Badge(r.Status)">@r.Status</span></td>
+                    <td>@r.Provider @if (r.AutoRenew) { <span class="text-muted">· auto-renews</span> }
+                        @if (!string.IsNullOrEmpty(r.Notes)) { <div class="text-muted">@r.Notes</div> }</td>
+                    <td>@r.StartedAt.ToLocalTime().ToString("d MMM yyyy")</td>
+                    <td>@(r.EndsAt?.ToLocalTime().ToString("d MMM yyyy HH:mm") ?? "no end")</td>
+                    <td class="text-nowrap">
+                        @if (r.Provider is PaymentProvider.Trial or PaymentProvider.Admin or PaymentProvider.Sandbox)
+                        {
+                            <form asp-action="Extend" method="post" class="d-inline-flex gap-1">
+                                <input type="hidden" name="id" value="@r.Id" /><input type="hidden" name="search" value="@search" />
+                                <input name="days" type="number" min="1" max="3650" value="7" class="form-control form-control-sm" style="width:70px" />
+                                <button class="btn btn-sm btn-outline-primary">Extend</button>
+                            </form>
+                            @if (r.Status != SubscriptionStatus.Expired)
+                            {
+                                <form asp-action="End" method="post" class="d-inline" onsubmit="return confirm('End this now? The learner moves to the free plan.')">
+                                    <input type="hidden" name="id" value="@r.Id" /><input type="hidden" name="search" value="@search" />
+                                    <button class="btn btn-sm btn-outline-danger">End</button>
+                                </form>
+                            }
+                        }
+                        else
+                        {
+                            <span class="text-muted">managed in the store</span>
+                        }
+                    </td>
+                </tr>
+            }
+            @if (Model.Count == 0) { <tr><td colspan="7" class="text-muted">Nothing found.</td></tr> }
+            </tbody>
+        </table>
+    </div>
+</div>
+@if ((int)ViewBag.Pages > 1)
+{
+    <nav class="mt-2"><ul class="pagination pagination-sm">
+        @for (var i = 1; i <= (int)ViewBag.Pages; i++)
+        {
+            <li class="page-item @(i == (int)ViewBag.Page ? "active" : "")"><a class="page-link" asp-route-page="@i" asp-route-search="@search" asp-route-status="@status">@i</a></li>
+        }
+    </ul></nav>
+}

@@ -97,6 +97,13 @@ public static class DependencyInjection
         // Phase 9: live competition timings.
         services.Configure<Application.Features.Competitions.CompetitionOptions>(config.GetSection(Application.Features.Competitions.CompetitionOptions.Section));
         services.AddHttpClient("push", c => c.Timeout = TimeSpan.FromSeconds(15));
+
+        // Billing: store purchase checks (Google Play, App Store; the sandbox only when Billing:AllowSandbox is true).
+        services.Configure<Billing.BillingOptions>(config.GetSection(Billing.BillingOptions.Section));
+        services.AddHttpClient("billing", c => c.Timeout = TimeSpan.FromSeconds(20));
+        services.AddTransient<Application.Features.Billing.IStoreVerifier, Billing.SandboxStoreVerifier>();
+        services.AddTransient<Application.Features.Billing.IStoreVerifier, Billing.GooglePlayStoreVerifier>();
+        services.AddTransient<Application.Features.Billing.IStoreVerifier, Billing.AppStoreVerifier>();
         // Phase 10: reminder timings, data retention and report exports.
         services.Configure<Application.Features.Notifications.ReminderOptions>(config.GetSection(Application.Features.Notifications.ReminderOptions.Section));
         services.Configure<Application.Features.Notifications.RetentionOptions>(config.GetSection(Application.Features.Notifications.RetentionOptions.Section));

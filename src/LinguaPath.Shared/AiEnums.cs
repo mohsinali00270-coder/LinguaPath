@@ -16,7 +16,9 @@ public enum AiFeature
     /// <summary>Writing practice check for learners (FR-L91).</summary>
     WritingCheck = 9,
     /// <summary>Chat message scan for abuse, threats, hate and harassment (FR-M02, FR-M03).</summary>
-    Moderation = 10
+    Moderation = 10,
+    /// <summary>AI tutor replies: conversation with corrections, better phrases and tips.</summary>
+    Tutor = 11
 }
 
 /// <summary>A queued AI job (FR-A21 .. FR-A24, FR-A31, FR-A42, FR-A44, FR-A52, FR-A62, FR-L63).</summary>

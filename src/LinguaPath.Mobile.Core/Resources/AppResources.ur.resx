@@ -1,4 +1,4 @@
-<?xml version="1.0" encoding="utf-8"?>
+﻿<?xml version="1.0" encoding="utf-8"?>
 <root>
   <resheader name="resmimetype"><value>text/microsoft-resx</value></resheader>
   <resheader name="version"><value>2.0</value></resheader>
@@ -392,4 +392,247 @@
   <data name="Ui_KeepGoing" xml:space="preserve"><value>ہر روز کے چھوٹے قدم بڑا فرق ڈالتے ہیں۔</value></data>
   <data name="Ui_Skills" xml:space="preserve"><value>مہارتیں</value></data>
   <data name="Ui_Explore" xml:space="preserve"><value>دریافت کریں</value></data>
+  <data name="Conv_Title" xml:space="preserve"><value>گفتگو مترجم</value></data>
+  <data name="Conv_Subtitle" xml:space="preserve"><value>کسی دوسری زبان بولنے والے سے بات کریں۔ ایپ پہچانتی ہے کہ کون بول رہا ہے، ترجمہ کرتی ہے اور بلند آواز میں سناتی ہے۔</value></data>
+  <data name="Conv_OpenButton" xml:space="preserve"><value>🗣 گفتگو موڈ</value></data>
+  <data name="Conv_OpenHint" xml:space="preserve"><value>کسی سے بات کر رہے ہیں؟ دونوں طرف بلند آواز میں ترجمہ کریں۔</value></data>
+  <data name="Conv_MyLanguage" xml:space="preserve"><value>میری زبان</value></data>
+  <data name="Conv_PartnerLanguage" xml:space="preserve"><value>ان کی زبان</value></data>
+  <data name="Conv_DetectPartner" xml:space="preserve"><value>خودکار پہچان</value></data>
+  <data name="Conv_PartnerUnknown" xml:space="preserve"><value>وہ</value></data>
+  <data name="Conv_ISpeak" xml:space="preserve"><value>🎤 میں · {0}</value></data>
+  <data name="Conv_PartnerSpeaks" xml:space="preserve"><value>🎤 وہ · {0}</value></data>
+  <data name="Conv_AutoMic" xml:space="preserve"><value>🎙 کوئی بھی بولے</value></data>
+  <data name="Conv_StopAndTranslate" xml:space="preserve"><value>■ روکیں اور ترجمہ کریں</value></data>
+  <data name="Conv_HandsFree" xml:space="preserve"><value>ہینڈز فری</value></data>
+  <data name="Conv_HandsFreeOn" xml:space="preserve"><value>■ ہینڈز فری بند کریں</value></data>
+  <data name="Conv_HandsFreeOff" xml:space="preserve"><value>♾ ہینڈز فری</value></data>
+  <data name="Conv_HandsFreeUnsupported" xml:space="preserve"><value>یہ فون مسلسل نہیں سن سکتا۔ ہر باری کے لیے مائیکروفون دبائیں۔</value></data>
+  <data name="Conv_HandsFreeFailed" xml:space="preserve"><value>ہینڈز فری سننا رک گیا۔ جاری رکھنے کے لیے مائیکروفون دبائیں۔</value></data>
+  <data name="Conv_DoneTalking" xml:space="preserve"><value>بات مکمل</value></data>
+  <data name="Conv_FaceToFace" xml:space="preserve"><value>⇅ آمنے سامنے</value></data>
+  <data name="Conv_ShowTranscript" xml:space="preserve"><value>☰ تحریر</value></data>
+  <data name="Conv_AutoSpeak" xml:space="preserve"><value>ترجمے بلند آواز میں سنائیں</value></data>
+  <data name="Conv_SlowSpeech" xml:space="preserve"><value>آہستہ آواز</value></data>
+  <data name="Conv_Ready" xml:space="preserve"><value>مائیکروفون دبائیں، یا ہینڈز فری آن کریں، اور بات شروع کریں۔</value></data>
+  <data name="Conv_ListeningTo" xml:space="preserve"><value>{0} کو سن رہے ہیں…</value></data>
+  <data name="Conv_ListeningAnyone" xml:space="preserve"><value>سن رہے ہیں… کسی بھی زبان میں بولیں۔</value></data>
+  <data name="Conv_Translating" xml:space="preserve"><value>ترجمہ ہو رہا ہے…</value></data>
+  <data name="Conv_TooShort" xml:space="preserve"><value>یہ بہت مختصر تھا۔ مائیکروفون دبائیں، بولیں، پھر دوبارہ دبائیں۔</value></data>
+  <data name="Conv_Microphone" xml:space="preserve"><value>مائیکروفون</value></data>
+  <data name="Conv_AllowMicrophone" xml:space="preserve"><value>گفتگو مترجم استعمال کرنے کے لیے فون کی ترتیبات میں مائیکروفون کی اجازت دیں۔</value></data>
+  <data name="Conv_ChooseLanguages" xml:space="preserve"><value>اپنی زبان اور ان کی زبان منتخب کریں (یا ایپ کو ان کی زبان پہچاننے دیں)۔</value></data>
+  <data name="Conv_ChoosePartnerFirst" xml:space="preserve"><value>پہلے ان کی زبان منتخب کریں، یا انہیں ایک بار بولنے دیں تاکہ ایپ اسے پہچان لے۔</value></data>
+  <data name="Conv_SameLanguage" xml:space="preserve"><value>آپ دونوں کی زبان ایک ہے۔ ان کے لیے دوسری زبان منتخب کریں۔</value></data>
+  <data name="Conv_PartnerDetected" xml:space="preserve"><value>وہ {0} بولتے ہیں</value></data>
+  <data name="Conv_AutoDetected" xml:space="preserve"><value>خودکار پہچان · {0}%</value></data>
+  <data name="Conv_Sample" xml:space="preserve"><value>نمونہ</value></data>
+  <data name="Conv_Me" xml:space="preserve"><value>میں</value></data>
+  <data name="Conv_Partner" xml:space="preserve"><value>وہ</value></data>
+  <data name="Conv_WrongPerson" xml:space="preserve"><value>⇄ غلط شخص؟</value></data>
+  <data name="Conv_Unsure" xml:space="preserve"><value>یقین نہیں کہ کون بولا۔ اگر یہ دوسری طرف ہے تو "غلط شخص؟" دبائیں۔</value></data>
+  <data name="Conv_Replay" xml:space="preserve"><value>🔊 سنیں</value></data>
+  <data name="Conv_PlayOriginal" xml:space="preserve"><value>اصل</value></data>
+  <data name="Conv_Delete" xml:space="preserve"><value>حذف کریں</value></data>
+  <data name="Conv_NewConversation" xml:space="preserve"><value>نئی گفتگو</value></data>
+  <data name="Conv_ClearConfirm" xml:space="preserve"><value>یہ گفتگو فون سے ہٹا دیں؟</value></data>
+  <data name="Conv_Share" xml:space="preserve"><value>شیئر کریں</value></data>
+  <data name="Conv_Swap" xml:space="preserve"><value>زبانیں بدلیں</value></data>
+  <data name="Conv_NothingToShare" xml:space="preserve"><value>ابھی شیئر کرنے کو کچھ نہیں۔</value></data>
+  <data name="Conv_ShareTitle" xml:space="preserve"><value>گفتگو شیئر کریں</value></data>
+  <data name="Conv_TranscriptHeader" xml:space="preserve"><value>LinguaPath گفتگو، {0}</value></data>
+  <data name="Conv_QuickPhrases" xml:space="preserve"><value>فوری جملے</value></data>
+  <data name="Conv_TypeInstead" xml:space="preserve"><value>یا کسی بھی زبان میں لکھیں…</value></data>
+  <data name="Conv_Send" xml:space="preserve"><value>بھیجیں</value></data>
+  <data name="Conv_EmptyTitle" xml:space="preserve"><value>گفتگو شروع کریں</value></data>
+  <data name="Conv_EmptyBody" xml:space="preserve"><value>فون اپنے درمیان رکھیں۔ ہر کوئی اپنی زبان میں بولے؛ ایپ پہچانتی ہے کہ کون بول رہا ہے اور دوسرے کے لیے ترجمہ کرتی ہے۔</value></data>
+  <data name="Conv_PartnerSide" xml:space="preserve"><value>ان کی طرف</value></data>
+  <data name="Conv_MySide" xml:space="preserve"><value>میری طرف</value></data>
+  <data name="Phrase_Hello" xml:space="preserve"><value>السلام علیکم! میں ترجمے کی ایپ استعمال کر رہا ہوں۔</value></data>
+  <data name="Phrase_PleaseSpeakSlowly" xml:space="preserve"><value>براہ کرم آہستہ بولیں۔</value></data>
+  <data name="Phrase_IDontUnderstand" xml:space="preserve"><value>معاف کیجیے، میں نہیں سمجھا۔</value></data>
+  <data name="Phrase_CanYouRepeat" xml:space="preserve"><value>کیا آپ دوبارہ کہہ سکتے ہیں؟</value></data>
+  <data name="Phrase_ThankYou" xml:space="preserve"><value>بہت شکریہ۔</value></data>
+  <data name="Phrase_WhereIs" xml:space="preserve"><value>یہ کہاں ہے؟</value></data>
+  <data name="Phrase_HowMuch" xml:space="preserve"><value>اس کی قیمت کتنی ہے؟</value></data>
+  <data name="Phrase_INeedHelp" xml:space="preserve"><value>براہ کرم، مجھے مدد چاہیے۔</value></data>
+  <data name="Phrase_SpeakIntoPhone" xml:space="preserve"><value>براہ کرم اپنی زبان میں فون میں بولیں۔</value></data>
+  <data name="Phrase_Goodbye" xml:space="preserve"><value>خدا حافظ، آپ سے بات کر کے اچھا لگا۔</value></data>
+  <data name="Msg_Title" xml:space="preserve"><value>پیغام مترجم</value></data>
+  <data name="Msg_OpenButton" xml:space="preserve"><value>💬 پیغام مترجم</value></data>
+  <data name="Msg_OpenHint" xml:space="preserve"><value>واٹس ایپ، ایس ایم ایس، ای میل… کی گفتگو پڑھیں اور ان کی زبان میں جواب دیں۔</value></data>
+  <data name="Msg_Intro" xml:space="preserve"><value>موصول شدہ پیغام پیسٹ کریں تاکہ اسے اپنی زبان میں پڑھ سکیں۔ اپنا جواب اپنی زبان میں لکھیں: وہ ان کی زبان میں ترجمہ ہو کر بھیجنے کے لیے تیار ہوگا۔</value></data>
+  <data name="Msg_ReadIn" xml:space="preserve"><value>پیغامات اس زبان میں پڑھیں</value></data>
+  <data name="Msg_ReplyIn" xml:space="preserve"><value>جواب کی زبان</value></data>
+  <data name="Msg_TheirLanguage" xml:space="preserve"><value>ان کی زبان (خودکار)</value></data>
+  <data name="Msg_Received" xml:space="preserve"><value>موصول شدہ پیغام</value></data>
+  <data name="Msg_Paste" xml:space="preserve"><value>📋 پیسٹ</value></data>
+  <data name="Msg_ReceivedPlaceholder" xml:space="preserve"><value>پیغام پیسٹ کریں یا لکھیں…</value></data>
+  <data name="Msg_TranslateForMe" xml:space="preserve"><value>میرے لیے ترجمہ کریں</value></data>
+  <data name="Msg_PasteAMessage" xml:space="preserve"><value>پہلے پیغام پیسٹ کریں یا لکھیں۔</value></data>
+  <data name="Msg_WrittenIn" xml:space="preserve"><value>{0} میں لکھا گیا</value></data>
+  <data name="Msg_Copy" xml:space="preserve"><value>کاپی</value></data>
+  <data name="Msg_Copied" xml:space="preserve"><value>کاپی ہو گیا</value></data>
+  <data name="Msg_ListenOriginal" xml:space="preserve"><value>🔊 اصل سنیں</value></data>
+  <data name="Msg_MyReply" xml:space="preserve"><value>میرا جواب</value></data>
+  <data name="Msg_ReplyPlaceholder" xml:space="preserve"><value>اپنا جواب اپنی زبان میں لکھیں…</value></data>
+  <data name="Msg_ReplyInto" xml:space="preserve"><value>آپ کا جواب {0} میں ترجمہ ہوگا۔</value></data>
+  <data name="Msg_ReplyNoLanguage" xml:space="preserve"><value>پہلے موصول شدہ پیغام کا ترجمہ کریں، یا جواب کی زبان منتخب کریں۔</value></data>
+  <data name="Msg_WriteAReply" xml:space="preserve"><value>پہلے اپنا جواب لکھیں۔</value></data>
+  <data name="Msg_TranslateReply" xml:space="preserve"><value>میرے جواب کا ترجمہ کریں</value></data>
+  <data name="Msg_SendReply" xml:space="preserve"><value>📤 بھیجیں…</value></data>
+  <data name="Msg_CheckMeaning" xml:space="preserve"><value>↺ مطلب چیک کریں</value></data>
+  <data name="Msg_Remaining" xml:space="preserve"><value>آج {0} ترجمے باقی ہیں</value></data>
+  <data name="Msg_ClipboardEmpty" xml:space="preserve"><value>ابھی کچھ کاپی نہیں ہوا۔ پہلے دوسری ایپ میں پیغام کاپی کریں۔</value></data>
+  <data name="Msg_FromOtherApps" xml:space="preserve"><value>دوسری ایپس سے استعمال کریں</value></data>
+  <data name="Msg_HowSelect" xml:space="preserve"><value>اینڈرائیڈ: واٹس ایپ، میسجز، جی میل… میں متن منتخب کریں ← ⋮ ← Translate (LinguaPath)۔ اپنے مسودے کے لیے Replace چنیں تاکہ ترجمہ اس کی جگہ آ جائے۔</value></data>
+  <data name="Msg_HowShare" xml:space="preserve"><value>پیغام شیئر کریں ← LinguaPath، تاکہ یہاں کھل جائے۔</value></data>
+  <data name="Msg_HowCopy" xml:space="preserve"><value>یا پیغام کاپی کریں اور اوپر پیسٹ دبائیں۔</value></data>
+  <data name="Msg_PopupTitle" xml:space="preserve"><value>LinguaPath ترجمہ</value></data>
+  <data name="Msg_SignInFirst" xml:space="preserve"><value>پہلے LinguaPath میں سائن ان کریں، پھر دوبارہ کوشش کریں۔</value></data>
+  <data name="Msg_Replace" xml:space="preserve"><value>بدل دیں</value></data>
+  <data name="Msg_ReplyInApp" xml:space="preserve"><value>جواب…</value></data>
+  <data name="Msg_Close" xml:space="preserve"><value>بند کریں</value></data>
+  <data name="Msg_OpenApp" xml:space="preserve"><value>LinguaPath کھولیں</value></data>
+  <data name="Tutor_CardTitle" xml:space="preserve"><value>اے آئی ٹیوٹر</value></data>
+  <data name="Tutor_CardText" xml:space="preserve"><value>اپنے ٹیوٹر سے بات کریں۔ یہ آپ کی گرامر درست کرتا اور قدرتی جملے سکھاتا ہے۔</value></data>
+  <data name="Tutor_Title" xml:space="preserve"><value>{0} · آپ کا ٹیوٹر</value></data>
+  <data name="Tutor_Mode_FreeTalk" xml:space="preserve"><value>گپ شپ</value></data>
+  <data name="Tutor_Mode_Grammar" xml:space="preserve"><value>گرامر</value></data>
+  <data name="Tutor_Mode_Phrases" xml:space="preserve"><value>جملے</value></data>
+  <data name="Tutor_Mode_RolePlay" xml:space="preserve"><value>کردار نگاری</value></data>
+  <data name="Tutor_Mode_Pronunciation" xml:space="preserve"><value>بول چال</value></data>
+  <data name="Tutor_ModeIntro_FreeTalk" xml:space="preserve"><value>چلیں بس بات کرتے ہیں! مجھے اپنے دن کے بارے میں بتائیں۔</value></data>
+  <data name="Tutor_ModeIntro_Grammar" xml:space="preserve"><value>گرامر کا وقت۔ ایک جملہ لکھیں، میں غلطی کے پیچھے اصول سمجھاؤں گا۔</value></data>
+  <data name="Tutor_ModeIntro_Phrases" xml:space="preserve"><value>آئیے وہ جملے سیکھیں جو لوگ واقعی بولتے ہیں۔ موضوع میں کوئی صورتحال لکھیں یا شروع کریں۔</value></data>
+  <data name="Tutor_ModeIntro_RolePlay" xml:space="preserve"><value>کردار نگاری! موضوع میں کوئی منظر لکھیں (مثلاً &quot;ڈاکٹر کے پاس&quot;)، ورنہ میں کیفے کا ویٹر بنوں گا۔</value></data>
+  <data name="Tutor_ModeIntro_Pronunciation" xml:space="preserve"><value>مائیکروفون دبائیں اور جملہ بولیں۔ میں بتاؤں گا کون سے الفاظ سمجھ نہیں آئے۔</value></data>
+  <data name="Tutor_Greeting" xml:space="preserve"><value>ہیلو، میں {0} ہوں! آئیے مل کر {1} کی مشق کریں۔ کچھ بھی لکھیں یا بولیں، میں آپ کی مدد کروں گا۔</value></data>
+  <data name="Tutor_YourLanguage" xml:space="preserve"><value>اپنی نئی زبان</value></data>
+  <data name="Tutor_Listening" xml:space="preserve"><value>سن رہا ہوں… مکمل ہونے پر دوبارہ دبائیں</value></data>
+  <data name="Tutor_Thinking" xml:space="preserve"><value>{0} سوچ رہا ہے…</value></data>
+  <data name="Tutor_Speaking" xml:space="preserve"><value>{0} بول رہا ہے…</value></data>
+  <data name="Tutor_TooLong" xml:space="preserve"><value>پیغام 500 حروف سے کم رکھیں۔</value></data>
+  <data name="Tutor_VoiceLocked" xml:space="preserve"><value>ٹیوٹر سے بول کر بات کرنا ادا شدہ پلان میں ہے۔ مفت آزمائش شروع کریں یا اپ گریڈ کریں۔</value></data>
+  <data name="Tutor_Remaining" xml:space="preserve"><value>آج {0} پیغامات باقی</value></data>
+  <data name="Tutor_Placeholder" xml:space="preserve"><value>اپنے ٹیوٹر کو لکھیں…</value></data>
+  <data name="Tutor_TopicPlaceholder" xml:space="preserve"><value>موضوع یا منظر (اختیاری)</value></data>
+  <data name="Tutor_Customize" xml:space="preserve"><value>تبدیل کریں</value></data>
+  <data name="Tutor_NewChat" xml:space="preserve"><value>نئی گفتگو</value></data>
+  <data name="Tutor_Corrections" xml:space="preserve"><value>درستیاں</value></data>
+  <data name="Tutor_BetterPhrases" xml:space="preserve"><value>زیادہ قدرتی انداز میں</value></data>
+  <data name="Tutor_Tip" xml:space="preserve"><value>مشورہ</value></data>
+  <data name="Tutor_Perfect" xml:space="preserve"><value>✓ بالکل درست!</value></data>
+  <data name="Tutor_Upgrade" xml:space="preserve"><value>پلان دیکھیں</value></data>
+  <data name="Tutor_SampleNote" xml:space="preserve"><value>نمونہ جوابات: اس سرور پر اے آئی منسلک نہیں۔</value></data>
+  <data name="Tutor_Stop" xml:space="preserve"><value>روکیں</value></data>
+  <data name="Tutor_Gender_Female" xml:space="preserve"><value>خاتون</value></data>
+  <data name="Tutor_Gender_Male" xml:space="preserve"><value>مرد</value></data>
+  <data name="Tutor_Gender_Neutral" xml:space="preserve"><value>غیر جانبدار</value></data>
+  <data name="Tutor_Personality_Friendly" xml:space="preserve"><value>دوستانہ</value></data>
+  <data name="Tutor_Personality_Patient" xml:space="preserve"><value>صابر</value></data>
+  <data name="Tutor_Personality_Energetic" xml:space="preserve"><value>پرجوش</value></data>
+  <data name="Tutor_Personality_Formal" xml:space="preserve"><value>رسمی</value></data>
+  <data name="Tutor_Personality_Funny" xml:space="preserve"><value>مزاحیہ</value></data>
+  <data name="Tutor_Correction_Gentle" xml:space="preserve"><value>نرم: صرف بڑی غلطیاں</value></data>
+  <data name="Tutor_Correction_Balanced" xml:space="preserve"><value>متوازن</value></data>
+  <data name="Tutor_Correction_Strict" xml:space="preserve"><value>سخت: ہر غلطی</value></data>
+  <data name="Studio_Title" xml:space="preserve"><value>آپ کا ٹیوٹر</value></data>
+  <data name="Studio_Name" xml:space="preserve"><value>نام</value></data>
+  <data name="Studio_Gender" xml:space="preserve"><value>جنس</value></data>
+  <data name="Studio_Personality" xml:space="preserve"><value>شخصیت</value></data>
+  <data name="Studio_Correction" xml:space="preserve"><value>درستیاں</value></data>
+  <data name="Studio_Speed" xml:space="preserve"><value>بولنے کی رفتار</value></data>
+  <data name="Studio_AutoSpeak" xml:space="preserve"><value>جوابات بلند آواز میں پڑھیں</value></data>
+  <data name="Studio_Random" xml:space="preserve"><value>🎲 حیران کریں</value></data>
+  <data name="Studio_TryVoice" xml:space="preserve"><value>🔊 آواز سنیں</value></data>
+  <data name="Studio_Save" xml:space="preserve"><value>ٹیوٹر محفوظ کریں</value></data>
+  <data name="Studio_HairStyle" xml:space="preserve"><value>بالوں کا انداز</value></data>
+  <data name="Studio_HairColor" xml:space="preserve"><value>بالوں کا رنگ</value></data>
+  <data name="Studio_SkinTone" xml:space="preserve"><value>جلد کا رنگ</value></data>
+  <data name="Studio_FaceShape" xml:space="preserve"><value>چہرہ</value></data>
+  <data name="Studio_EyeColor" xml:space="preserve"><value>آنکھیں</value></data>
+  <data name="Studio_Outfit" xml:space="preserve"><value>کپڑے</value></data>
+  <data name="Studio_OutfitColor" xml:space="preserve"><value>کپڑوں کا رنگ</value></data>
+  <data name="Studio_Accessory" xml:space="preserve"><value>لوازمات</value></data>
+  <data name="Studio_Background" xml:space="preserve"><value>پس منظر</value></data>
+  <data name="Studio_PremiumPreview" xml:space="preserve"><value>★ پریمیم انداز: آپ دیکھ سکتے ہیں؛ محفوظ کرنے کے لیے پریمیم درکار ہے۔</value></data>
+  <data name="Studio_PremiumTitle" xml:space="preserve"><value>پریمیم انداز</value></data>
+  <data name="Studio_PremiumMessage" xml:space="preserve"><value>آپ کے چنے گئے کچھ انداز (★) پریمیم میں ہیں۔ پلان دیکھیں یا ابھی محفوظ کرنے کے لیے دوسرے انداز چنیں۔</value></data>
+  <data name="Studio_VoiceSample" xml:space="preserve"><value>ہیلو، میں {0} ہوں۔ آپ سے مل کر خوشی ہوئی!</value></data>
+  <data name="Studio_NameRequired" xml:space="preserve"><value>اپنے ٹیوٹر کا نام رکھیں (30 حروف تک)۔</value></data>
+  <data name="Studio_Saved" xml:space="preserve"><value>{0} تیار ہے!</value></data>
+  <data name="Feature_tutor" xml:space="preserve"><value>درستیوں کے ساتھ اے آئی ٹیوٹر گفتگو</value></data>
+  <data name="Feature_tutor_voice" xml:space="preserve"><value>ٹیوٹر سے آواز میں بات</value></data>
+  <data name="Feature_tutor_premium_looks" xml:space="preserve"><value>ٹیوٹر کے تمام انداز اور لباس</value></data>
+  <data name="Feature_conversation_translator" xml:space="preserve"><value>دو طرفہ آواز مترجم</value></data>
+  <data name="Feature_message_translator" xml:space="preserve"><value>واٹس ایپ، ایس ایم ایس اور ای میل مترجم</value></data>
+  <data name="Feature_ai_writing_check" xml:space="preserve"><value>اے آئی تحریری جانچ</value></data>
+  <data name="Feature_free_talk" xml:space="preserve"><value>آزاد گفتگو کی مشق</value></data>
+  <data name="Feature_offline_lectures" xml:space="preserve"><value>آف لائن لیکچرز</value></data>
+  <data name="Plans_Title" xml:space="preserve"><value>پلان</value></data>
+  <data name="Plans_SeePlans" xml:space="preserve"><value>پلان دیکھیں</value></data>
+  <data name="Plans_Monthly" xml:space="preserve"><value>ماہانہ</value></data>
+  <data name="Plans_Yearly" xml:space="preserve"><value>سالانہ</value></data>
+  <data name="Plans_Free" xml:space="preserve"><value>مفت</value></data>
+  <data name="Plans_PerMonth" xml:space="preserve"><value>{0} / ماہ</value></data>
+  <data name="Plans_PerYear" xml:space="preserve"><value>{0} / سال</value></data>
+  <data name="Plans_YearlySaving" xml:space="preserve"><value>ماہانہ کے مقابلے میں {0}% بچت</value></data>
+  <data name="Plans_TrialBadge" xml:space="preserve"><value>{0} دن کی مفت آزمائش</value></data>
+  <data name="Plans_LimitTutor" xml:space="preserve"><value>روزانہ {0} ٹیوٹر پیغامات</value></data>
+  <data name="Plans_LimitTutorUnlimited" xml:space="preserve"><value>لامحدود ٹیوٹر*</value></data>
+  <data name="Plans_LimitTranslations" xml:space="preserve"><value>روزانہ {0} ترجمے</value></data>
+  <data name="Plans_LimitTranslationsUnlimited" xml:space="preserve"><value>لامحدود ترجمے*</value></data>
+  <data name="Plans_LimitAi" xml:space="preserve"><value>روزانہ {0} اے آئی جانچ</value></data>
+  <data name="Plans_LimitAiUnlimited" xml:space="preserve"><value>لامحدود اے آئی جانچ*</value></data>
+  <data name="Plans_FairUse" xml:space="preserve"><value>* سب پر مناسب استعمال کی روزانہ حد لاگو ہوتی ہے۔</value></data>
+  <data name="Plans_AllFree" xml:space="preserve"><value>ابھی سب کچھ مفت ہے</value></data>
+  <data name="Plans_StatusTrial" xml:space="preserve"><value>{0} کی مفت آزمائش</value></data>
+  <data name="Plans_TrialEnds" xml:space="preserve"><value>{0} کو ختم ({1} دن باقی)۔ پلان چنے بغیر آپ سے کوئی رقم نہیں لی جائے گی۔</value></data>
+  <data name="Plans_StatusActive" xml:space="preserve"><value>آپ کے پاس {0} ہے</value></data>
+  <data name="Plans_StatusPending" xml:space="preserve"><value>{0}: ادائیگی زیرِ التوا</value></data>
+  <data name="Plans_StatusFree" xml:space="preserve"><value>آپ مفت پلان پر ہیں</value></data>
+  <data name="Plans_TrialOffer" xml:space="preserve"><value>{0} دن پریمیم مفت آزمائیں۔</value></data>
+  <data name="Plans_Renews" xml:space="preserve"><value>{0} کو تجدید</value></data>
+  <data name="Plans_Ends" xml:space="preserve"><value>{0} کو ختم</value></data>
+  <data name="Plans_PaymentProblem" xml:space="preserve"><value>آپ کی ادائیگی میں مسئلہ ہے۔ پلان برقرار رکھنے کے لیے اسٹور میں اپ ڈیٹ کریں۔</value></data>
+  <data name="Plans_StartTrial" xml:space="preserve"><value>مفت آزمائش شروع کریں</value></data>
+  <data name="Plans_TrialStarted" xml:space="preserve"><value>آپ کی مفت آزمائش شروع ہو گئی۔ لطف اٹھائیں!</value></data>
+  <data name="Plans_Choose" xml:space="preserve"><value>منتخب کریں</value></data>
+  <data name="Plans_Current" xml:space="preserve"><value>آپ کا پلان</value></data>
+  <data name="Plans_Restore" xml:space="preserve"><value>خریداری بحال کریں</value></data>
+  <data name="Plans_Manage" xml:space="preserve"><value>سبسکرپشن کا انتظام</value></data>
+  <data name="Plans_NoStore" xml:space="preserve"><value>اس ڈیوائس پر خریداری دستیاب نہیں۔ گوگل پلے یا ایپ اسٹور والی ایپ استعمال کریں۔</value></data>
+  <data name="Plans_ThanksTitle" xml:space="preserve"><value>شکریہ!</value></data>
+  <data name="Plans_Thanks" xml:space="preserve"><value>{0} اب کھل گیا ہے۔</value></data>
+  <data name="Plans_NothingToRestore" xml:space="preserve"><value>اس اسٹور اکاؤنٹ پر کوئی خریداری نہیں ملی۔</value></data>
+  <data name="Plans_Restored" xml:space="preserve"><value>خریداری بحال: {0}</value></data>
+  <data name="Plans_Legal" xml:space="preserve"><value>سبسکرپشن اسٹور اکاؤنٹ میں منسوخ کرنے تک خودبخود تجدید ہوتی ہے۔ رقم سے بچنے کے لیے تجدید سے کم از کم 24 گھنٹے پہلے منسوخ کریں۔</value></data>
+  <data name="Profile_Plans" xml:space="preserve"><value>پلان اور سبسکرپشن</value></data>
+  <data name="Player_Title" xml:space="preserve"><value>لیسن پلیئر</value></data>
+  <data name="Player_Watch" xml:space="preserve"><value>🎬 سبق دیکھیں</value></data>
+  <data name="Player_WatchShort" xml:space="preserve"><value>▶ دیکھیں</value></data>
+  <data name="Player_Speed" xml:space="preserve"><value>{0}×</value></data>
+  <data name="Player_Progress" xml:space="preserve"><value>{0} / {1}</value></data>
+  <data name="Player_MinutesLeft" xml:space="preserve"><value>تقریباً {0} منٹ باقی</value></data>
+  <data name="Player_NoVoice" xml:space="preserve"><value>یہ فون بول کر نہیں پڑھ سکتا، اس لیے مناظر خود آگے بڑھیں گے۔</value></data>
+  <data name="Player_Finished" xml:space="preserve"><value>شاباش — آپ نے سبق مکمل کر لیا!</value></data>
+  <data name="Player_Translate" xml:space="preserve"><value>🌐 ترجمہ</value></data>
+  <data name="Player_Repeat" xml:space="preserve"><value>🔁 دوبارہ</value></data>
+  <data name="Player_Video" xml:space="preserve"><value>🎬 ویڈیو</value></data>
+  <data name="Player_Presenter" xml:space="preserve"><value>🧑‍🏫 پیش کار</value></data>
+  <data name="Player_UseMyTutor" xml:space="preserve"><value>میرا اے آئی ٹیوٹر پیش کرے</value></data>
+  <data name="Player_Scenes" xml:space="preserve"><value>مناظر</value></data>
+  <data name="Player_LocalCopy" xml:space="preserve"><value>ڈاؤن لوڈ شدہ کاپی سے آپ کے فون پر بنایا گیا۔</value></data>
+  <data name="Player_Empty" xml:space="preserve"><value>اس سبق میں ابھی دکھانے کے لیے متن نہیں ہے۔</value></data>
+  <data name="Player_VideoNote" xml:space="preserve"><value>لنگوا پاتھ ٹیم کی ویڈیو۔ یہ اسٹریم ہوتی ہے، اس لیے چلنے کے دوران ڈیٹا استعمال کرتی ہے۔</value></data>
+  <data name="Player_Story" xml:space="preserve"><value>کہانی</value></data>
+  <data name="Player_Kind_Title" xml:space="preserve"><value>سبق</value></data>
+  <data name="Player_Kind_Heading" xml:space="preserve"><value>نیا حصہ</value></data>
+  <data name="Player_Kind_Paragraph" xml:space="preserve"><value>وضاحت</value></data>
+  <data name="Player_Kind_Example" xml:space="preserve"><value>مثال</value></data>
+  <data name="Player_Kind_Dialogue" xml:space="preserve"><value>مکالمہ</value></data>
+  <data name="Player_Kind_Word" xml:space="preserve"><value>نیا لفظ</value></data>
+  <data name="Player_Kind_Tip" xml:space="preserve"><value>مشورہ</value></data>
+  <data name="Player_Kind_Table" xml:space="preserve"><value>جدول</value></data>
 </root>

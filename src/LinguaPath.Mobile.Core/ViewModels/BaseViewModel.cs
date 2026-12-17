@@ -35,6 +35,8 @@ public static class Routes
     public const string Translate = "//main/translate";
     public const string PracticeSession = "practice-session";
     public const string Conversation = "conversation";
+    public const string ConversationTranslator = "conversation-translator";
+    public const string MessageTranslator = "message-translator";
     public const string Words = "words";
     public const string Flashcards = "flashcards";
     public const string Points = "points";
@@ -62,6 +64,12 @@ public static class Routes
 
     // Phase 10
     public const string Notifications = "notifications";
+
+    // AI tutor and plans
+    public const string Tutor = "tutor";
+    public const string TutorStudio = "tutor-studio";
+    public const string Plans = "plans";
+    public const string LessonPlayer = "lesson-player";
 }
 
 /// <summary>Per-field error messages, bindable in XAML as {Binding Errors[Email]}.</summary>

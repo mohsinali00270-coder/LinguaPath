@@ -35,6 +35,7 @@
     <PackageVersion Include="QuestPDF" Version="2025.7.4" />
     <PackageVersion Include="QRCoder" Version="1.7.0" />
     <PackageVersion Include="Plugin.Maui.Audio" Version="4.*" />
+    <PackageVersion Include="Plugin.InAppBilling" Version="10.0.0" />
     <!-- Mobile core -->
     <PackageVersion Include="CommunityToolkit.Mvvm" Version="8.4.0" />
     <PackageVersion Include="Refit" Version="8.0.0" />

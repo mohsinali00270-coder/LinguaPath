@@ -41,6 +41,7 @@ public static class DbInitializer
         await SeedLanguagesAsync(db, ct);
         await SeedSettingsAsync(db, ct);
         await SeedPointRulesAsync(db, ct);
+        await SeedPlansAsync(db, ct);
         await SeedCertificateTemplateAsync(db, ct);
         await SeedAbusiveWordsAsync(db, ct);
 
@@ -52,6 +53,26 @@ public static class DbInitializer
             await SeedSampleQuestionsAsync(db, logger, ct);
             await SeedSamplePracticeAsync(db, logger, ct);
         }
+
+        // Lesson player: published lectures and stories get their presenter scenes at seeding time, not when a learner opens them.
+        try
+        {
+            var built = await sp.GetRequiredService<Application.Features.Content.INarrationService>().BuildMissingAsync(ct: ct);
+            if (built > 0) logger.LogInformation("Built lesson player scenes for {Count} lectures and stories", built);
+        }
+        catch (Exception ex) when (ex is not OperationCanceledException)
+        {
+            // An older database without the ContentNarrations table: scenes are then made on the phone instead.
+            logger.LogWarning(ex, "Lesson player scenes weren't built. Add a migration for the ContentNarrations table (see README).");
+        }
+    }
+
+    /// <summary>Free, Plus and Premium on a new database. Plans already there (even edited or deleted ones) are left alone.</summary>
+    private static async Task SeedPlansAsync(AppDbContext db, CancellationToken ct)
+    {
+        if (await db.SubscriptionPlans.AnyAsync(ct)) return;
+        db.SubscriptionPlans.AddRange(SeedData.Plans());
+        await db.SaveChangesAsync(ct);
     }
 
     /// <summary>FR-S03 defaults; admins change them in Points rules. Missing rules are added, edited ones are left alone.</summary>

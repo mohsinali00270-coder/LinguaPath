@@ -9,6 +9,24 @@ public interface ITranslator
 {
     /// <param name="from">Null or empty: detect the source language (FR-L100).</param>
     Task<TranslatorResult> TranslateAsync(string text, string? from, string to, CancellationToken ct = default);
+
+    /// <summary>Which language a text is written in: the best guesses first, scores 0-1.</summary>
+    Task<LanguageDetection> DetectAsync(string text, CancellationToken ct = default);
+}
+
+public sealed record LanguageGuess(string Language, double Score);
+
+public sealed record LanguageDetection(IReadOnlyList<LanguageGuess> Guesses, bool IsSample)
+{
+    public LanguageGuess? Best => Guesses.Count == 0 ? null : Guesses[0];
+
+    /// <summary>The score given to a language ("es-MX" matches "es"), 0 when it wasn't guessed.</summary>
+    public double ScoreFor(string language)
+    {
+        var code = PracticeRules.LanguageCode(language);
+        return Guesses.Where(g => PracticeRules.LanguageCode(g.Language).Equals(code, StringComparison.OrdinalIgnoreCase))
+            .Select(g => g.Score).DefaultIfEmpty(0).Max();
+    }
 }
 
 public sealed record WordAssessment(string Word, double Accuracy, string ErrorType);

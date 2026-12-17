@@ -12,8 +12,17 @@ namespace LinguaPath.Api.Controllers;
 /// <summary>Lecture reader (FR-L32 .. FR-L37).</summary>
 [Route("api/v1/lectures")]
 [Authorize(Policy = Policies.LearnerOnly)]
-public sealed class LecturesController(ILectureReaderService lectures) : ApiControllerBase
+public sealed class LecturesController(ILectureReaderService lectures, INarrationService narration) : ApiControllerBase
 {
+    /// <summary>
+    /// The lecture as presenter scenes for the lesson player (made when the lecture was seeded or saved): the app plays them with
+    /// its drawn presenter and the phone's voice. Includes the team's presenter video link when there is one.
+    /// </summary>
+    [HttpGet("{id:int}/narration")]
+    [ProducesResponseType<MyApiResponse<LinguaPath.Shared.Contracts.Narration.NarrationDto>>(StatusCodes.Status200OK)]
+    public async Task<IActionResult> Narration(int id, [FromQuery] int? learnerCourseId, CancellationToken ct) =>
+        FromResult(await narration.ForLearnerLectureAsync(CurrentUserId, id, learnerCourseId, ct));
+
     /// <summary>Open a lecture from the learner's roadmap. Locked lectures return 403 "lecture_locked".</summary>
     [HttpGet("{id:int}")]
     [ProducesResponseType<MyApiResponse<LectureDto>>(StatusCodes.Status200OK)]
@@ -61,8 +70,13 @@ public sealed class LecturesController(ILectureReaderService lectures) : ApiCont
 /// <summary>Posts feed (FR-L40 .. FR-L42).</summary>
 [Route("api/v1/posts")]
 [Authorize(Policy = Policies.LearnerOnly)]
-public sealed class PostsController(IPostFeedService posts, ILectureReaderService lectures) : ApiControllerBase
+public sealed class PostsController(IPostFeedService posts, ILectureReaderService lectures, INarrationService narration) : ApiControllerBase
 {
+    /// <summary>A post or story as presenter scenes for the lesson player.</summary>
+    [HttpGet("{id:int}/narration")]
+    [ProducesResponseType<MyApiResponse<LinguaPath.Shared.Contracts.Narration.NarrationDto>>(StatusCodes.Status200OK)]
+    public async Task<IActionResult> Narration(int id, CancellationToken ct) => FromResult(await narration.ForPostAsync(id, ct));
+
     /// <summary>Feed of the learner's languages (or one language), pinned first. Filter by type, level or saved.</summary>
     [HttpGet]
     [ProducesResponseType<MyApiResponse<PagedResult<PostDto>>>(StatusCodes.Status200OK)]

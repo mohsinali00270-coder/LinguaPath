@@ -48,6 +48,8 @@
                         </Grid>
                     </Border>
 
+                    <!-- Lesson player: a presenter reads the lesson scene by scene -->
+                    <Button Text="{l:Tr Player_Watch}" Command="{Binding WatchCommand}" />
                     <Grid ColumnDefinitions="*,*" ColumnSpacing="10">
                         <Button Text="{l:Tr ReadAloud2}" Style="{StaticResource TonalButton}" Command="{Binding ReadAloudCommand}" />
                         <Button Grid.Column="1" Text="{Binding IsDownloaded, Converter={StaticResource DownloadText}}"

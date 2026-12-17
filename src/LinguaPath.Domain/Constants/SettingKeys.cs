@@ -84,4 +84,15 @@ public static class SettingKeys
     // Competitions (BR-29)
     public const string CompetitionMaxRankedPerDay = "Competition.MaxRankedPerDay";
     public const string CompetitionMaxWinsVsSameOpponent = "Competition.MaxWinsVsSameOpponentPerDay";
+
+    // AI tutor
+    public const string TutorMessagesPerDay = "Tutor.MessagesPerDay";
+    public const string TutorHistoryTurns = "Tutor.HistoryTurns";
+
+    // Billing: plans, free trial, subscriptions
+    public const string BillingEnabled = "Billing.Enabled";
+    public const string BillingTrialDays = "Billing.TrialDays";
+    public const string BillingTrialPlan = "Billing.TrialPlanCode";
+    public const string BillingAutoStartTrial = "Billing.AutoStartTrial";
+    public const string BillingGraceDays = "Billing.GraceDays";
 }

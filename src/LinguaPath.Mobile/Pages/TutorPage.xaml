@@ -1,0 +1,184 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<pages:BasePage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+                xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+                xmlns:l="clr-namespace:LinguaPath.Mobile.Localization"
+                xmlns:pages="clr-namespace:LinguaPath.Mobile.Pages"
+                xmlns:c="clr-namespace:LinguaPath.Mobile.Controls"
+                xmlns:t="clr-namespace:LinguaPath.Shared.Contracts.Tutor;assembly=LinguaPath.Shared"
+                xmlns:vm="clr-namespace:LinguaPath.Mobile.Core.ViewModels;assembly=LinguaPath.Mobile.Core"
+                x:Class="LinguaPath.Mobile.Pages.TutorPage"
+                x:DataType="vm:TutorViewModel"
+                Title="{Binding Title}">
+    <pages:BasePage.Resources>
+        <pages:TurnSideConverter x:Key="SideConverter" />
+        <pages:TurnBubbleColorConverter x:Key="BubbleColorConverter" />
+    </pages:BasePage.Resources>
+    <pages:BasePage.ToolbarItems>
+        <ToolbarItem Text="{l:Tr Tutor_Customize}" Command="{Binding CustomizeCommand}" />
+        <ToolbarItem Text="{l:Tr Tutor_NewChat}" Command="{Binding NewChatCommand}" Order="Secondary" />
+    </pages:BasePage.ToolbarItems>
+
+    <Grid RowDefinitions="Auto,Auto,*,Auto" Padding="12,6" RowSpacing="8">
+        <!-- The tutor -->
+        <Grid ColumnDefinitions="Auto,*" ColumnSpacing="12">
+            <c:TutorAvatarView WidthRequest="120" HeightRequest="120" Look="{Binding Look}" Mood="{Binding Mood}"
+                               IsSpeaking="{Binding IsSpeaking}" IsListening="{Binding IsListening}" IsThinking="{Binding IsThinking}">
+                <c:TutorAvatarView.GestureRecognizers>
+                    <TapGestureRecognizer Command="{Binding CustomizeCommand}" />
+                </c:TutorAvatarView.GestureRecognizers>
+            </c:TutorAvatarView>
+            <VerticalStackLayout Grid.Column="1" Spacing="4" VerticalOptions="Center">
+                <Label Text="{Binding TutorName}" Style="{StaticResource Headline}" />
+                <Label Text="{Binding StatusText}" Style="{StaticResource Caption}" />
+                <Label Text="{Binding RemainingText}" Style="{StaticResource Caption}" FontSize="12" />
+                <Label Text="{l:Tr Tutor_SampleNote}" Style="{StaticResource Caption}" FontSize="11" IsVisible="{Binding IsSample}" />
+                <Button Text="{l:Tr Tutor_Stop}" Style="{StaticResource OutlineButton}" FontSize="13" HorizontalOptions="Start"
+                        IsVisible="{Binding IsSpeaking}" Command="{Binding StopSpeakingCommand}" />
+            </VerticalStackLayout>
+        </Grid>
+
+        <!-- Mode, topic, errors and upgrade -->
+        <VerticalStackLayout Grid.Row="1" Spacing="6">
+            <ScrollView Orientation="Horizontal" HorizontalScrollBarVisibility="Never">
+                <HorizontalStackLayout BindableLayout.ItemsSource="{Binding Modes}">
+                    <BindableLayout.ItemTemplate>
+                        <DataTemplate x:DataType="vm:TutorModeChoice">
+                            <Border Style="{StaticResource Chip}" Padding="12,6" Margin="0,0,6,0">
+                                <Border.Triggers>
+                                    <DataTrigger TargetType="Border" Binding="{Binding IsSelected}" Value="True">
+                                        <Setter Property="Stroke" Value="{StaticResource Primary}" />
+                                        <Setter Property="BackgroundColor" Value="{AppThemeBinding Light={StaticResource PrimaryLight}, Dark={StaticResource PrimaryLightDark}}" />
+                                    </DataTrigger>
+                                </Border.Triggers>
+                                <Border.GestureRecognizers>
+                                    <TapGestureRecognizer Command="{Binding Source={RelativeSource AncestorType={x:Type vm:TutorViewModel}}, Path=ChooseModeCommand}"
+                                                          CommandParameter="{Binding .}" />
+                                </Border.GestureRecognizers>
+                                <Label FontSize="13">
+                                    <Label.FormattedText>
+                                        <FormattedString>
+                                            <Span Text="{Binding Icon}" />
+                                            <Span Text=" " />
+                                            <Span Text="{Binding Label}" />
+                                        </FormattedString>
+                                    </Label.FormattedText>
+                                </Label>
+                            </Border>
+                        </DataTemplate>
+                    </BindableLayout.ItemTemplate>
+                </HorizontalStackLayout>
+            </ScrollView>
+            <Entry Text="{Binding Topic}" Placeholder="{l:Tr Tutor_TopicPlaceholder}" FontSize="13" />
+
+            <Border Style="{StaticResource ErrorBanner}" IsVisible="{Binding HasError}">
+                <Label Text="{Binding ErrorMessage}" Style="{StaticResource ErrorText}" />
+            </Border>
+            <Border Style="{StaticResource WarningBanner}" IsVisible="{Binding ShowUpgrade}">
+                <Grid ColumnDefinitions="*,Auto" ColumnSpacing="8">
+                    <Label Text="{Binding UpgradeMessage}" FontSize="13" VerticalOptions="Center" />
+                    <Button Grid.Column="1" Text="{l:Tr Tutor_Upgrade}" Style="{StaticResource GradientButton}" FontSize="13"
+                            Command="{Binding OpenPlansCommand}" />
+                </Grid>
+            </Border>
+        </VerticalStackLayout>
+
+        <!-- Chat -->
+        <CollectionView x:Name="MessageList" Grid.Row="2" ItemsSource="{Binding Messages}">
+            <CollectionView.ItemTemplate>
+                <DataTemplate x:DataType="vm:TutorMessageRow">
+                    <Grid Padding="4">
+                        <Border Style="{StaticResource Card}" Padding="12" MaximumWidthRequest="340"
+                                HorizontalOptions="{Binding IsLearner, Converter={StaticResource SideConverter}}"
+                                BackgroundColor="{Binding IsLearner, Converter={StaticResource BubbleColorConverter}}">
+                            <VerticalStackLayout Spacing="6">
+                                <Grid ColumnDefinitions="*,Auto" ColumnSpacing="6">
+                                    <Label Text="{Binding Text}" FontSize="15" />
+                                    <Button Grid.Column="1" Text="🔊" Style="{StaticResource OutlineButton}" Padding="8,0" HeightRequest="34" MinimumHeightRequest="34"
+                                            IsVisible="{Binding IsTutor}" SemanticProperties.Description="Listen"
+                                            Command="{Binding Source={RelativeSource AncestorType={x:Type vm:TutorViewModel}}, Path=ReplayCommand}"
+                                            CommandParameter="{Binding .}" />
+                                </Grid>
+                                <Label Text="{l:Tr Tutor_Perfect}" TextColor="{StaticResource Success}" FontSize="12" FontAttributes="Bold" IsVisible="{Binding IsPerfect}" />
+
+                                <!-- Corrections of the learner's message -->
+                                <VerticalStackLayout Spacing="6" IsVisible="{Binding HasCorrections}">
+                                    <Label Text="{l:Tr Tutor_Corrections}" Style="{StaticResource Caption}" FontSize="11" FontAttributes="Bold" />
+                                    <VerticalStackLayout BindableLayout.ItemsSource="{Binding Corrections}" Spacing="6">
+                                        <BindableLayout.ItemTemplate>
+                                            <DataTemplate x:DataType="t:TutorCorrectionDto">
+                                                <Border Style="{StaticResource CardMuted}" Padding="8" StrokeShape="RoundRectangle 10">
+                                                    <Border.GestureRecognizers>
+                                                        <TapGestureRecognizer Command="{Binding Source={RelativeSource AncestorType={x:Type vm:TutorViewModel}}, Path=UsePhraseCommand}"
+                                                                              CommandParameter="{Binding Corrected}" />
+                                                    </Border.GestureRecognizers>
+                                                    <VerticalStackLayout Spacing="2">
+                                                        <Label Text="{Binding Original}" TextDecorations="Strikethrough" TextColor="{StaticResource Danger}" FontSize="13" />
+                                                        <Label Text="{Binding Corrected}" TextColor="{StaticResource Success}" FontAttributes="Bold" FontSize="14" />
+                                                        <Label Text="{Binding Explanation}" Style="{StaticResource Caption}" FontSize="12" />
+                                                    </VerticalStackLayout>
+                                                </Border>
+                                            </DataTemplate>
+                                        </BindableLayout.ItemTemplate>
+                                    </VerticalStackLayout>
+                                </VerticalStackLayout>
+
+                                <!-- More natural ways to say it -->
+                                <VerticalStackLayout Spacing="4" IsVisible="{Binding HasPhrases}">
+                                    <Label Text="{l:Tr Tutor_BetterPhrases}" Style="{StaticResource Caption}" FontSize="11" FontAttributes="Bold" />
+                                    <VerticalStackLayout BindableLayout.ItemsSource="{Binding BetterPhrases}" Spacing="4">
+                                        <BindableLayout.ItemTemplate>
+                                            <DataTemplate x:DataType="t:TutorPhraseDto">
+                                                <Border Style="{StaticResource CardMuted}" Padding="8" StrokeShape="RoundRectangle 10">
+                                                    <Grid ColumnDefinitions="*,Auto,Auto" ColumnSpacing="4">
+                                                        <VerticalStackLayout Spacing="1">
+                                                            <Label Text="{Binding Phrase}" FontAttributes="Bold" FontSize="14" />
+                                                            <Label Text="{Binding Meaning}" Style="{StaticResource Caption}" FontSize="12" />
+                                                        </VerticalStackLayout>
+                                                        <Button Grid.Column="1" Text="🔊" Style="{StaticResource OutlineButton}" Padding="6,0" HeightRequest="32" MinimumHeightRequest="32"
+                                                                Command="{Binding Source={RelativeSource AncestorType={x:Type vm:TutorViewModel}}, Path=ListenToCommand}"
+                                                                CommandParameter="{Binding Phrase}" />
+                                                        <Button Grid.Column="2" Text="✎" Style="{StaticResource OutlineButton}" Padding="6,0" HeightRequest="32" MinimumHeightRequest="32"
+                                                                Command="{Binding Source={RelativeSource AncestorType={x:Type vm:TutorViewModel}}, Path=UsePhraseCommand}"
+                                                                CommandParameter="{Binding Phrase}" />
+                                                    </Grid>
+                                                </Border>
+                                            </DataTemplate>
+                                        </BindableLayout.ItemTemplate>
+                                    </VerticalStackLayout>
+                                </VerticalStackLayout>
+
+                                <Border Style="{StaticResource PillTeal}" Padding="8,4" IsVisible="{Binding HasTip}">
+                                    <Label Style="{StaticResource PillTextTeal}" FontSize="12">
+                                        <Label.FormattedText>
+                                            <FormattedString>
+                                                <Span Text="💡 " />
+                                                <Span Text="{Binding Tip}" />
+                                            </FormattedString>
+                                        </Label.FormattedText>
+                                    </Label>
+                                </Border>
+                            </VerticalStackLayout>
+                        </Border>
+                    </Grid>
+                </DataTemplate>
+            </CollectionView.ItemTemplate>
+        </CollectionView>
+
+        <!-- Compose: type, or tap the microphone and talk -->
+        <Grid Grid.Row="3" ColumnDefinitions="*,Auto,Auto" ColumnSpacing="8" Padding="0,0,0,6">
+            <Border Style="{StaticResource CardMuted}" Padding="10,0" StrokeShape="RoundRectangle 22">
+                <Entry Text="{Binding Draft}" Placeholder="{l:Tr Tutor_Placeholder}" ReturnType="Send" ReturnCommand="{Binding SendCommand}" FontSize="15" />
+            </Border>
+            <Button Grid.Column="1" Text="➤" Style="{StaticResource TonalButton}" WidthRequest="48" HeightRequest="48" Padding="0" CornerRadius="24"
+                    SemanticProperties.Description="Send" Command="{Binding SendCommand}" />
+            <Button Grid.Column="2" Text="🎤" Style="{StaticResource GradientButton}" WidthRequest="56" HeightRequest="56" Padding="0" CornerRadius="28"
+                    SemanticProperties.Description="Talk" Command="{Binding TalkCommand}">
+                <Button.Triggers>
+                    <DataTrigger TargetType="Button" Binding="{Binding IsListening}" Value="True">
+                        <Setter Property="Text" Value="■" />
+                    </DataTrigger>
+                </Button.Triggers>
+            </Button>
+        </Grid>
+    </Grid>
+</pages:BasePage>

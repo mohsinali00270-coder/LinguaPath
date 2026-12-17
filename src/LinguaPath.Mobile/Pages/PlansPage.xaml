@@ -1,0 +1,90 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<pages:BasePage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+                xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+                xmlns:l="clr-namespace:LinguaPath.Mobile.Localization"
+                xmlns:pages="clr-namespace:LinguaPath.Mobile.Pages"
+                xmlns:vm="clr-namespace:LinguaPath.Mobile.Core.ViewModels;assembly=LinguaPath.Mobile.Core"
+                x:Class="LinguaPath.Mobile.Pages.PlansPage"
+                x:DataType="vm:PlansViewModel"
+                Title="{l:Tr Plans_Title}">
+    <RefreshView IsRefreshing="{Binding IsBusy}" Command="{Binding RefreshCommand}">
+        <ScrollView>
+            <VerticalStackLayout Padding="16,8,16,28" Spacing="14">
+                <Border Style="{StaticResource ErrorBanner}" IsVisible="{Binding HasError}">
+                    <Label Text="{Binding ErrorMessage}" Style="{StaticResource ErrorText}" />
+                </Border>
+
+                <!-- Where the learner stands -->
+                <Border Style="{StaticResource TealCard}">
+                    <VerticalStackLayout Spacing="6">
+                        <Label Text="{Binding StatusTitle}" FontAttributes="Bold" FontSize="18" TextColor="White" />
+                        <Label Text="{Binding StatusDetail}" FontSize="13" TextColor="#D5F5F0" IsVisible="{Binding StatusDetail, Converter={StaticResource HasText}}" />
+                        <Button Text="{l:Tr Plans_StartTrial}" Style="{StaticResource OnHeroButton}" HorizontalOptions="Start" IsVisible="{Binding TrialAvailable}"
+                                Command="{Binding StartTrialCommand}" />
+                    </VerticalStackLayout>
+                </Border>
+
+                <!-- Monthly / yearly -->
+                <Grid ColumnDefinitions="*,Auto,*" IsVisible="{Binding BillingEnabled}">
+                    <Label Text="{l:Tr Plans_Monthly}" HorizontalOptions="End" VerticalOptions="Center" />
+                    <Switch Grid.Column="1" IsToggled="{Binding Yearly}" Margin="10,0" />
+                    <Label Grid.Column="2" Text="{l:Tr Plans_Yearly}" VerticalOptions="Center" />
+                </Grid>
+
+                <VerticalStackLayout BindableLayout.ItemsSource="{Binding Plans}" Spacing="12" IsVisible="{Binding BillingEnabled}">
+                    <BindableLayout.ItemTemplate>
+                        <DataTemplate x:DataType="vm:PlanRow">
+                            <Border Style="{StaticResource Card}" Padding="16">
+                                <Border.Triggers>
+                                    <DataTrigger TargetType="Border" Binding="{Binding IsCurrent}" Value="True">
+                                        <Setter Property="Stroke" Value="{StaticResource Primary}" />
+                                        <Setter Property="StrokeThickness" Value="2" />
+                                    </DataTrigger>
+                                </Border.Triggers>
+                                <VerticalStackLayout Spacing="8">
+                                    <Grid ColumnDefinitions="*,Auto">
+                                        <Label Text="{Binding Name}" Style="{StaticResource Headline}" />
+                                        <Border Grid.Column="1" Style="{StaticResource PillTeal}" Padding="8,2" IsVisible="{Binding IsCurrent}" VerticalOptions="Center">
+                                            <Label Text="{l:Tr Plans_Current}" Style="{StaticResource PillTextTeal}" FontSize="11" />
+                                        </Border>
+                                    </Grid>
+                                    <Label Text="{Binding Description}" Style="{StaticResource Subtitle}" />
+                                    <Label Text="{Binding PriceText}" FontSize="22" FontAttributes="Bold" />
+                                    <Label Text="{Binding PriceNote}" Style="{StaticResource Caption}" FontSize="12" IsVisible="{Binding PriceNote, Converter={StaticResource HasText}}" />
+                                    <Border Style="{StaticResource PillAmber}" Padding="8,2" HorizontalOptions="Start" IsVisible="{Binding HasTrial}">
+                                        <Label Text="{Binding TrialText}" Style="{StaticResource PillTextAmber}" FontSize="11" />
+                                    </Border>
+                                    <VerticalStackLayout BindableLayout.ItemsSource="{Binding Features}" Spacing="3">
+                                        <BindableLayout.ItemTemplate>
+                                            <DataTemplate x:DataType="x:String">
+                                                <Label FontSize="14">
+                                                    <Label.FormattedText>
+                                                        <FormattedString>
+                                                            <Span Text="✓ " TextColor="{StaticResource Success}" FontAttributes="Bold" />
+                                                            <Span Text="{Binding .}" />
+                                                        </FormattedString>
+                                                    </Label.FormattedText>
+                                                </Label>
+                                            </DataTemplate>
+                                        </BindableLayout.ItemTemplate>
+                                    </VerticalStackLayout>
+                                    <Label Text="{Binding LimitsText}" Style="{StaticResource Caption}" FontSize="12" />
+                                    <Button Text="{l:Tr Plans_Choose}" Style="{StaticResource GradientButton}" IsVisible="{Binding CanBuy}"
+                                            Command="{Binding Source={RelativeSource AncestorType={x:Type vm:PlansViewModel}}, Path=BuyCommand}"
+                                            CommandParameter="{Binding .}" />
+                                </VerticalStackLayout>
+                            </Border>
+                        </DataTemplate>
+                    </BindableLayout.ItemTemplate>
+                </VerticalStackLayout>
+
+                <Label Text="{l:Tr Plans_FairUse}" Style="{StaticResource Caption}" FontSize="11" />
+                <Grid ColumnDefinitions="*,*" ColumnSpacing="8">
+                    <Button Text="{l:Tr Plans_Restore}" Style="{StaticResource OutlineButton}" Command="{Binding RestoreCommand}" />
+                    <Button Grid.Column="1" Text="{l:Tr Plans_Manage}" Style="{StaticResource OutlineButton}" Command="{Binding ManageCommand}" IsEnabled="{Binding CanManage}" />
+                </Grid>
+                <Label Text="{l:Tr Plans_Legal}" Style="{StaticResource Caption}" FontSize="11" />
+            </VerticalStackLayout>
+        </ScrollView>
+    </RefreshView>
+</pages:BasePage>

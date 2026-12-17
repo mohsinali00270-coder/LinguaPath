@@ -30,6 +30,11 @@ public sealed class ApiError
             Message = ext.Message,
             Code = ErrorCodes.ExternalLoginFailed
         },
+        Services.StorePurchaseException store => new ApiError
+        {
+            Message = store.Message,
+            Code = "store_error"
+        },
         SessionExpiredException => new ApiError
         {
             Message = Localization.Localizer.T("Err_SessionExpired"),

@@ -6,12 +6,48 @@ namespace LinguaPath.Mobile;
 public partial class AppShell : Shell
 {
     private static bool _routesRegistered;
+    private static bool _incomingHooked;
+
+    private static Core.Services.IncomingText? Incoming =>
+        IPlatformApplication.Current?.Services.GetService<Core.Services.IncomingText>();
+
+    /// <summary>
+    /// Pending shared text goes to the Message translator, but only inside the signed-in app (the main tabs): before that,
+    /// splash and sign-in run first and the text waits.
+    /// </summary>
+    private void RouteIncomingText()
+    {
+        if (Incoming is not { HasPending: true }) return;
+        var location = CurrentState?.Location?.OriginalString ?? "";
+        if (!location.StartsWith("//main", StringComparison.OrdinalIgnoreCase)) return;
+        // Already open: the screen takes the text itself.
+        if (location.Contains(Routes.MessageTranslator, StringComparison.OrdinalIgnoreCase)) return;
+        MainThread.BeginInvokeOnMainThread(async () =>
+        {
+            try
+            {
+                await GoToAsync(Routes.MessageTranslator);
+            }
+            catch (Exception ex)
+            {
+                System.Diagnostics.Debug.WriteLine($"Opening the message translator failed: {ex.Message}");
+            }
+        });
+    }
 
     public AppShell()
     {
         InitializeComponent();
         // NFR-10: Urdu is right to left; every page in the shell inherits the direction.
         FlowDirection = Core.Localization.Localizer.IsRightToLeft ? FlowDirection.RightToLeft : FlowDirection.LeftToRight;
+
+        // Text shared from another app (WhatsApp, Messages, Gmail…) opens the Message translator once the learner is in.
+        Navigated += (_, _) => RouteIncomingText();
+        if (!_incomingHooked && Incoming is { } incoming)
+        {
+            _incomingHooked = true;
+            incoming.Arrived += (_, _) => MainThread.BeginInvokeOnMainThread(() => (Current as AppShell)?.RouteIncomingText());
+        }
 
         // The shell is rebuilt when the app language changes; routes are global and registered once.
         if (_routesRegistered) return;
@@ -35,6 +71,12 @@ public partial class AppShell : Shell
         Routing.RegisterRoute(Routes.Marks, typeof(MarksPage));
         Routing.RegisterRoute(Routes.PracticeSession, typeof(PracticeSessionPage));
         Routing.RegisterRoute(Routes.Conversation, typeof(ConversationPage));
+        Routing.RegisterRoute(Routes.ConversationTranslator, typeof(ConversationTranslatorPage));
+        Routing.RegisterRoute(Routes.MessageTranslator, typeof(MessageTranslatorPage));
+        Routing.RegisterRoute(Routes.Tutor, typeof(TutorPage));
+        Routing.RegisterRoute(Routes.TutorStudio, typeof(TutorStudioPage));
+        Routing.RegisterRoute(Routes.Plans, typeof(PlansPage));
+        Routing.RegisterRoute(Routes.LessonPlayer, typeof(LessonPlayerPage));
         Routing.RegisterRoute(Routes.Words, typeof(WordsPage));
         Routing.RegisterRoute(Routes.Flashcards, typeof(FlashcardsPage));
         Routing.RegisterRoute(Routes.Points, typeof(PointsPage));

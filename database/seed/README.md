@@ -137,7 +137,9 @@ allowed. Unknown fields are refused, so a typo is reported instead of silently i
               "examples":   [ { "text": "…", "translation": "…", "note": "…" } ],
               "vocabulary": [ { "word": "…", "meaning": "…", "pronunciation": "…", "partOfSpeech": "noun" } ],
               "links":      [ { "title": "…", "url": "https://…", "type": "Website" } ],
-              "questions":  [ /* see below */ ]
+              "questions":  [ /* see below */ ],
+              // optional: lesson player presenter and a real presenter video (see below)
+              "presenter":  { "name": "Sara", "gender": "Female", "videoUrl": "https://cdn.example.com/lesson-1.mp4", "posterUrl": "https://…/1.jpg" }
           } ],
           "questions": [ /* module-level questions (no lecture) */ ]
       } ],
@@ -152,9 +154,23 @@ allowed. Unknown fields are refused, so a typo is reported instead of silently i
   "placementQuestions": [ /* questions with a required "level" */ ],
   "practice": [ { "type": "Read", "level": "B1", "title": "…", "topic": "…", "text": "…", "translation": "…",
                   "questions": [ { "question": "…", "options": ["…","…"], "correct": 0, "explanation": "…" } ] } ],
-  "posts": [ { "type": "Tip", "title": "…", "body": "…", "level": "A2", "tags": "a,b", "pinned": false } ]
+  "posts": [ { "type": "Tip", "title": "…", "body": "…", "level": "A2", "tags": "a,b", "pinned": false },
+             { "type": "Story", "title": "…", "body": "Ana entra.\nAna: ¡Hola!\nLuis: ¡Hola, Ana!", "presenter": { "gender": "Male" } } ]
 }
 ```
+
+### Lesson player
+
+Every imported lecture and post with text is turned into presenter scenes during the import (the report shows
+**Lesson player scenes**). Write lessons so they present well:
+
+- <h2>/<h3> become new parts, <p>/<li> are split into short scenes at sentence ends, <blockquote> and lines starting
+  with Tip:/Note:/Nota:/Hinweis:… become tips, table rows are read cell by cell, examples and the first 12 words are added at the end.
+- Dialogues: two or more lines in a row like Ana: Hola with at least two different names. The first name speaks with the presenter's
+  look and voice, the second with the other speaker's (lower or higher pitch). Put each line in its own <p>/<li> or separate them with <br>.
+- presenter is optional: 
+ame, gender (Female, Male, Neutral), ideoUrl (https MP4/WebM file or a YouTube link; HLS `.m3u8` plays on iPhone only) and
+  posterUrl. Without it the lesson gets a default presenter pair. The look can be changed later in the admin panel (Lecture → 🎬 Lesson player).
 
 ### Questions
 

@@ -65,6 +65,9 @@ public sealed partial class ProfileViewModel(
     private Task OpenCertificates() => navigation.GoToAsync(Routes.Certificates);
 
     [RelayCommand]
+    private Task OpenPlans() => navigation.GoToAsync(Routes.Plans);
+
+    [RelayCommand]
     private Task ChangePassword() => navigation.GoToAsync(Routes.ChangePassword,
         new Dictionary<string, object> { ["hasPassword"] = Profile?.HasPassword ?? true });
 

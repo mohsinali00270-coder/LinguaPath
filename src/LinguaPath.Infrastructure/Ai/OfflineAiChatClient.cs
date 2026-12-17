@@ -28,6 +28,7 @@ internal sealed class OfflineAiChatClient : IAiChatClient
             AiFeature.Conversation => Converse(request.User),
             AiFeature.PracticeItems => Practice(request.User),
             AiFeature.Moderation => Moderate(request.User),
+            AiFeature.Tutor => Tutor(request.User),
             _ => new { }
         };
         var content = JsonSerializer.Serialize(answer, Json);
@@ -226,6 +227,53 @@ internal sealed class OfflineAiChatClient : IAiChatClient
             reply = $"(offline sample) Interesting! You said: \"{(message.Length > 60 ? message[..60] + "…" : message)}\". Tell me more about {topic}?",
             correction = message.Length > 0 && char.IsLower(message[0]) ? char.ToUpperInvariant(message[0]) + message[1..] : null,
             explanation = message.Length > 0 && char.IsLower(message[0]) ? "Sentences start with a capital letter." : null
+        };
+    }
+
+    /// <summary>
+    /// Offline tutor: a few common learner mistakes are spotted with simple rules so the app's correction cards can be seen and tested
+    /// without a model.
+    /// </summary>
+    private static object Tutor(string prompt)
+    {
+        var message = Find(prompt, @"<<<([\s\S]*?)>>>", "").Trim();
+        var topic = Find(prompt, @"Topic:\s*(.+?)\.\s", "your day");
+        var corrections = new List<object>();
+        var fixedText = message;
+        (string Pattern, string Replacement, string Why)[] rules =
+        [
+            (@"\b([Yy]ou|[Ww]e|[Tt]hey) was\b", "$1 were", "Use \"were\" with you/we/they in the past."),
+            (@"\b([Hh]e|[Ss]he|[Ii]t) go\b", "$1 goes", "After he/she/it the verb takes -s: \"goes\"."),
+            (@"\b([Hh]e|[Ss]he|[Ii]t) have\b", "$1 has", "After he/she/it use \"has\"."),
+            (@"\b([Hh]e|[Ss]he|[Ii]t) (want|like|live|work)\b", "$1 $2s", "Add -s to the verb after he/she/it in the present."),
+            (@"\b([Hh]e|[Ss]he|[Ii]t) don't\b", "$1 doesn't", "Use \"doesn't\" after he/she/it."),
+            (@"\bI am agree\b", "I agree", "\"Agree\" is a verb: say \"I agree\"."),
+            (@"\bmore better\b", "better", "\"Better\" is already a comparative."),
+            (@"\bi\b", "I", "\"I\" is always a capital letter.")
+        ];
+        foreach (var (pattern, replacement, why) in rules)
+        {
+            var m = Regex.Match(fixedText, pattern);
+            if (!m.Success) continue;
+            var corrected = Regex.Replace(m.Value, pattern, replacement);
+            corrections.Add(new { original = m.Value, corrected, explanation = why });
+            fixedText = fixedText[..m.Index] + corrected + fixedText[(m.Index + m.Length)..];
+        }
+        if (message.Length > 0 && char.IsLower(message[0]) && corrections.Count == 0)
+            corrections.Add(new { original = message.Split(' ')[0], corrected = char.ToUpperInvariant(message[0]) + message.Split(' ')[0][1..],
+                explanation = "Sentences start with a capital letter." });
+
+        var excerpt = message.Length > 60 ? message[..60] + "…" : message;
+        return new
+        {
+            reply = corrections.Count == 0
+                ? $"(offline sample) Great sentence! You said: \"{excerpt}\". What else can you tell me about {topic}?"
+                : $"(offline sample) Good try! A better way is: \"{(fixedText.Length > 80 ? fixedText[..80] + "…" : fixedText)}\". Can you say it again?",
+            corrections,
+            betterPhrases = message.Length == 0 ? Array.Empty<object>() :
+                new object[] { new { phrase = "Could you tell me more about it?", meaning = "(sample) A polite way to ask for details." } },
+            tip = corrections.Count > 0 ? "(sample) Read the corrected sentence aloud twice." : null,
+            mood = corrections.Count == 0 ? "proud" : "encouraging"
         };
     }
 

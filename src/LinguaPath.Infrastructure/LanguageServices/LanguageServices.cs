@@ -60,6 +60,20 @@ internal sealed class TranslatorSelector(IOptions<LanguageServicesOptions> optio
         client.Timeout = TimeSpan.FromSeconds(Math.Clamp(o.TimeoutSeconds, 5, 120));
         return new AzureTranslator(client, o.Translator, logger).TranslateAsync(text, from, to, ct);
     }
+
+    public Task<LanguageDetection> DetectAsync(string text, CancellationToken ct = default)
+    {
+        var o = options.Value;
+        if (o.ForceOffline) return Task.FromResult(OfflineTranslator.DetectScored(text));
+        if (string.IsNullOrWhiteSpace(o.Translator.ApiKey))
+        {
+            if (o.OfflineWhenNoKey) return Task.FromResult(OfflineTranslator.DetectScored(text));
+            throw new LanguageServiceException("translator_not_configured", "Translation isn't set up yet. Please try again later.");
+        }
+        var client = http.CreateClient("language");
+        client.Timeout = TimeSpan.FromSeconds(Math.Clamp(o.TimeoutSeconds, 5, 120));
+        return new AzureTranslator(client, o.Translator, logger).DetectAsync(text, ct);
+    }
 }
 
 internal sealed class SpeechSelector(IOptions<LanguageServicesOptions> options, IHttpClientFactory http, ILogger<SpeechSelector> logger)
@@ -119,6 +133,57 @@ internal sealed class AzureTranslator(HttpClient http, AzureTranslatorOptions o,
         {
             logger.LogWarning(ex, "Azure Translator call failed");
             throw new LanguageServiceException("translator_error", "The translator couldn't answer right now. Please try again in a moment.", ex);
+        }
+    }
+
+    /// <summary>Translator v3 /detect: which language a text is written in, with alternatives.</summary>
+    public async Task<LanguageDetection> DetectAsync(string text, CancellationToken ct)
+    {
+        var url = $"{o.Endpoint.TrimEnd('/')}/detect?api-version=3.0";
+        using var request = new HttpRequestMessage(HttpMethod.Post, url) { Content = JsonContent.Create(new[] { new { Text = text } }) };
+        request.Headers.Add("Ocp-Apim-Subscription-Key", o.ApiKey);
+        if (!string.IsNullOrWhiteSpace(o.Region)) request.Headers.Add("Ocp-Apim-Subscription-Region", o.Region);
+
+        try
+        {
+            using var response = await http.SendAsync(request, ct);
+            var body = await response.Content.ReadAsStringAsync(ct);
+            if (!response.IsSuccessStatusCode)
+            {
+                logger.LogWarning("Azure Translator detect returned {Status}: {Body}", (int)response.StatusCode, body.Length > 500 ? body[..500] : body);
+                throw new LanguageServiceException(response.StatusCode == HttpStatusCode.TooManyRequests ? "translator_busy" : "translator_error",
+                    "The translator couldn't answer right now. Please try again in a moment.");
+            }
+            return ParseDetection(body);
+        }
+        catch (Exception ex) when (ex is HttpRequestException or JsonException or KeyNotFoundException or IndexOutOfRangeException or InvalidOperationException
+                                       || (ex is TaskCanceledException && !ct.IsCancellationRequested))
+        {
+            logger.LogWarning(ex, "Azure Translator call failed");
+            throw new LanguageServiceException("translator_error", "The translator couldn't answer right now. Please try again in a moment.", ex);
+        }
+    }
+
+    /// <summary>
+    /// Translator v3 /detect answer: [{ "language": "de", "score": 0.92, "alternatives": [{ "language": "nl", "score": 0.84 }] }].
+    /// </summary>
+    internal static LanguageDetection ParseDetection(string body)
+    {
+        using var doc = JsonDocument.Parse(body);
+        var guesses = new List<LanguageGuess>();
+        if (doc.RootElement.ValueKind != JsonValueKind.Array || doc.RootElement.GetArrayLength() == 0) return new LanguageDetection(guesses, false);
+        var first = doc.RootElement[0];
+        Add(first);
+        if (first.TryGetProperty("alternatives", out var alternatives) && alternatives.ValueKind == JsonValueKind.Array)
+            foreach (var a in alternatives.EnumerateArray()) Add(a);
+        return new LanguageDetection(guesses.OrderByDescending(g => g.Score).ToList(), false);
+
+        void Add(JsonElement e)
+        {
+            var language = e.TryGetProperty("language", out var l) ? l.GetString() : null;
+            var score = e.TryGetProperty("score", out var s) && s.ValueKind == JsonValueKind.Number ? s.GetDouble() : 0;
+            if (!string.IsNullOrWhiteSpace(language) && guesses.All(g => g.Language != language))
+                guesses.Add(new LanguageGuess(language, Math.Clamp(score, 0, 1)));
         }
     }
 }
@@ -251,6 +316,47 @@ internal static class OfflineTranslator
         });
         return Task.FromResult(new TranslatorResult($"{string.Join(' ', words)} [{target}, sample]", source, string.IsNullOrWhiteSpace(from),
             "Offline", true));
+    }
+
+    /// <summary>
+    /// Scored sample detection: a script match is near certain; each common word adds 0.2 to a base of 0.4 (at most 0.95).
+    /// Languages with no evidence are left out; text with no evidence at all is a weak guess at English.
+    /// </summary>
+    public static LanguageDetection DetectScored(string text)
+    {
+        if (ScriptLanguage(text) is { } script) return new LanguageDetection([new LanguageGuess(script, 0.95)], true);
+        var words = text.ToLowerInvariant().Split([' ', ',', '.', '!', '?', '¿', '¡'], StringSplitOptions.RemoveEmptyEntries);
+        var guesses = CommonWords
+            .Select(p => (Language: p.Key, Hits: words.Count(w => p.Value.Contains(w))))
+            .Where(x => x.Hits > 0)
+            .OrderByDescending(x => x.Hits)
+            .Select(x => new LanguageGuess(x.Language, Math.Min(0.95, 0.4 + 0.2 * x.Hits)))
+            .ToList();
+        if (guesses.Count == 0) guesses.Add(new LanguageGuess("en", 0.2));
+        return new LanguageDetection(guesses, true);
+    }
+
+    private static readonly Dictionary<string, HashSet<string>> CommonWords = new()
+    {
+        ["es"] = ["el", "la", "que", "de", "y", "es", "hola", "gracias", "los", "por", "una", "estoy", "cómo", "estás", "dónde", "está"],
+        ["fr"] = ["le", "les", "et", "est", "je", "bonjour", "merci", "une", "des", "pas", "vous", "comment", "ça", "va", "où"],
+        ["de"] = ["der", "die", "das", "und", "ist", "ich", "nicht", "danke", "ein", "eine", "hallo", "wie", "geht", "dir", "wo"],
+        ["en"] = ["the", "and", "is", "i", "you", "hello", "a", "to", "of", "it", "thanks", "how", "are", "where", "what"]
+    };
+
+    private static string? ScriptLanguage(string text)
+    {
+        foreach (var c in text)
+        {
+            var block = (int)c;
+            if (block is >= 0x0600 and <= 0x06FF) return "ar";
+            if (block is >= 0x0400 and <= 0x04FF) return "ru";
+            if (block is >= 0x3040 and <= 0x30FF) return "ja";
+            if (block is >= 0xAC00 and <= 0xD7AF) return "ko";
+            if (block is >= 0x4E00 and <= 0x9FFF) return "zh-Hans";
+            if (block is >= 0x0900 and <= 0x097F) return "hi";
+        }
+        return null;
     }
 
     /// <summary>Rough guess by script and a few very common words.</summary>

@@ -31,6 +31,8 @@
     <div class="d-flex flex-wrap gap-2">
         <a class="btn btn-sm btn-outline-secondary" asp-action="Preview" asp-route-id="@Model.Input.Id" target="_blank">Preview as learner</a>
         <a class="btn btn-sm btn-outline-secondary" asp-action="Versions" asp-route-id="@Model.Input.Id">Versions</a>
+        <a class="btn btn-sm btn-outline-secondary" asp-controller="LessonPlayer" asp-action="Index" asp-route-target="Lecture" asp-route-id="@Model.Input.Id"
+           title="Presenter, video and the scenes learners watch">🎬 Lesson player</a>
         @if (canAi && aiActive is null)
         {
             <form asp-controller="AiRequests" asp-action="Lecture" asp-route-lectureId="@Model.Input.Id" method="post"

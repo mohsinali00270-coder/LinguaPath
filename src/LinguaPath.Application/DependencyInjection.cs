@@ -26,6 +26,7 @@ public static class DependencyInjection
         services.AddScoped<ICourseCatalogService, CourseCatalogService>();
         services.AddScoped<ILearnerCourseService, LearnerCourseService>();
         services.AddScoped<ILectureReaderService, LectureReaderService>();
+        services.AddScoped<INarrationService, NarrationService>();
         services.AddScoped<IPostFeedService, PostFeedService>();
 
         // Admin-facing (used in-process by the admin panel, and by /api/v1/admin endpoints in later phases)
@@ -52,6 +53,10 @@ public static class DependencyInjection
         services.AddScoped<Features.Practice.ITranslationService, Features.Practice.TranslationService>();
         services.AddScoped<Features.Practice.IWordsService, Features.Practice.WordsService>();
         services.AddScoped<Features.Practice.IPracticeAdminService, Features.Practice.PracticeAdminService>();
+        services.AddScoped<Features.Billing.IEntitlementService, Features.Billing.EntitlementService>();
+        services.AddScoped<Features.Billing.IBillingService, Features.Billing.BillingService>();
+        services.AddScoped<Features.Billing.IBillingAdminService, Features.Billing.BillingAdminService>();
+        services.AddScoped<Features.Tutor.ITutorService, Features.Tutor.TutorService>();
         services.AddScoped<Features.Progress.PointsService>();
         services.AddScoped<Features.Progress.IPointsService>(sp => sp.GetRequiredService<Features.Progress.PointsService>());
         services.AddScoped<Features.Progress.IPointsAdminService>(sp => sp.GetRequiredService<Features.Progress.PointsService>());

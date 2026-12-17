@@ -310,6 +310,87 @@ public sealed class PracticeTests(ApiFactory factory) : IClassFixture<ApiFactory
         Assert.Contains(languages, l => l.Code == "en");
     }
 
+    // ------------------------------------------------------------------ conversation translator
+
+    [Fact]
+    public async Task Conversation_translator_works_out_who_spoke_and_translates_into_the_other_language()
+    {
+        var (client, userId) = await LearnerAsync();
+
+        // The offline recogniser hears a stock phrase per language and both read as their language, so turn-taking decides.
+        var partner = await (await client.PostAsync("/api/v1/translate/conversation",
+            Audio(Tone(1.5), ("languageA", "en"), ("languageB", "es"), ("speaker", "auto"), ("lastSpeaker", "a")))).ReadDataAsync<ConversationTurnDto>();
+        Assert.Equal(ConversationSpeakers.B, partner.Speaker);
+        Assert.Equal("es", partner.SpokenLanguage);
+        Assert.Equal("en", partner.TargetLanguage);
+        Assert.Equal("hola, ¿cómo estás?", partner.Transcript);
+        Assert.StartsWith("hello", partner.Translation.TranslatedText);
+        Assert.True(partner.AutoDetected);
+        var alternative = Assert.Single(partner.Alternatives);
+        Assert.Equal("en", alternative.Language);
+
+        var me = await (await client.PostAsync("/api/v1/translate/conversation",
+            Audio(Tone(1.5), ("languageA", "en"), ("languageB", "es"), ("lastSpeaker", "b")))).ReadDataAsync<ConversationTurnDto>();
+        Assert.Equal(ConversationSpeakers.A, me.Speaker);
+        Assert.StartsWith("hola", me.Translation.TranslatedText);
+
+        // A chosen speaker is heard only in their language.
+        var chosen = await (await client.PostAsync("/api/v1/translate/conversation",
+            Audio(Tone(1.5), ("languageA", "en"), ("languageB", "es"), ("speaker", "b")))).ReadDataAsync<ConversationTurnDto>();
+        Assert.Equal("es", chosen.SpokenLanguage);
+        Assert.False(chosen.AutoDetected);
+        Assert.Equal(1, chosen.Confidence);
+        Assert.Empty(chosen.Alternatives);
+
+        // Partner's language unknown: it is detected among the suggested languages.
+        var detected = await (await client.PostAsync("/api/v1/translate/conversation",
+            Audio(Tone(1.5), ("languageA", "en"), ("candidates", "fr,de,en"), ("lastSpeaker", "a")))).ReadDataAsync<ConversationTurnDto>();
+        Assert.Equal(ConversationSpeakers.B, detected.Speaker);
+        Assert.Contains(detected.SpokenLanguage, new[] { "fr", "de" });
+        Assert.Equal("en", detected.TargetLanguage);
+
+        // Every turn is a translation: it is in the history and counts toward the daily limit.
+        using (var scope = factory.Services.CreateScope())
+            Assert.Equal(4, await scope.ServiceProvider.GetRequiredService<AppDbContext>().TranslationEntries.CountAsync(t => t.UserId == userId));
+
+        // Bad input.
+        Assert.Equal(HttpStatusCode.BadRequest, (await client.PostAsync("/api/v1/translate/conversation",
+            Audio(Tone(1.5), ("languageA", "en"), ("languageB", "en-GB")))).StatusCode);
+        Assert.Equal(HttpStatusCode.BadRequest, (await client.PostAsync("/api/v1/translate/conversation",
+            Audio(Tone(1.5), ("languageA", "en"), ("languageB", "es"), ("speaker", "x")))).StatusCode);
+        Assert.Equal(HttpStatusCode.BadRequest, (await client.PostAsync("/api/v1/translate/conversation",
+            Audio(Tone(1.5), ("languageA", "en")))).StatusCode);
+        Assert.Equal(HttpStatusCode.BadRequest, (await client.PostAsync("/api/v1/translate/conversation",
+            Audio(Tone(0.1), ("languageA", "en"), ("languageB", "es")))).StatusCode);
+    }
+
+    [Fact]
+    public async Task Typed_conversation_turns_and_language_detection()
+    {
+        var (client, _) = await LearnerAsync();
+
+        var partner = await (await client.PostJsonAsync("/api/v1/translate/conversation/text",
+            new ConversationTextRequest("Hola amigo", "en", null))).ReadDataAsync<ConversationTurnDto>();
+        Assert.Equal(ConversationSpeakers.B, partner.Speaker);
+        Assert.Equal("es", partner.SpokenLanguage);
+        Assert.StartsWith("hello friend", partner.Translation.TranslatedText);
+
+        var mine = await (await client.PostJsonAsync("/api/v1/translate/conversation/text",
+            new ConversationTextRequest("Thank you", "en", "es", ConversationSpeakers.A))).ReadDataAsync<ConversationTurnDto>();
+        Assert.Equal("es", mine.TargetLanguage);
+        Assert.False(mine.AutoDetected);
+
+        // The learner wrote first and nobody chose the partner's language: there is nothing to translate into yet.
+        var noPartner = await client.PostJsonAsync("/api/v1/translate/conversation/text", new ConversationTextRequest("hello friend", "en", null));
+        Assert.Equal(HttpStatusCode.BadRequest, noPartner.StatusCode);
+
+        var detected = await (await client.PostJsonAsync("/api/v1/translate/detect", new DetectLanguageRequest("bonjour, merci")))
+            .ReadDataAsync<DetectedLanguageDto>();
+        Assert.Equal("fr", detected.Language);
+        Assert.True(detected.IsSample);
+        Assert.Equal(HttpStatusCode.BadRequest, (await client.PostJsonAsync("/api/v1/translate/detect", new DetectLanguageRequest(" "))).StatusCode);
+    }
+
     // ------------------------------------------------------------------ My words
 
     [Fact]

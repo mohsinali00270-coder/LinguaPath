@@ -94,6 +94,9 @@ public static class Navigation
         new("Moderation report", "Moderation", "Report", Moderate, Section: "People"),
         new("Tournaments", "Tournaments", "Index", Content, Section: "People"),
 
+        new("Plans & pricing", "Plans", "Index", Super, Section: "Billing"),
+        new("Subscriptions", "Subscriptions", "Index", Super, Section: "Billing"),
+
         new("Analytics reports", "AnalyticsReports", "Index", Super, Section: "System"),
         new("Admin users", "AdminUsers", "Index", Super, Section: "System"),
         new("AI usage & prompts", "AiSettings", "Index", Super, Section: "System"),

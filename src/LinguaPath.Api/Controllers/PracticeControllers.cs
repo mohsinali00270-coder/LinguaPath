@@ -97,6 +97,37 @@ public sealed class TranslateController(ITranslationService translation) : ApiCo
         return FromResult(await translation.TranslateSpeechAsync(CurrentUserId, from, to, bytes, ct));
     }
 
+    /// <summary>Which language a text is written in, with alternatives. Does not count toward the daily limit.</summary>
+    [HttpPost("detect")]
+    [ProducesResponseType<MyApiResponse<DetectedLanguageDto>>(StatusCodes.Status200OK)]
+    public async Task<IActionResult> Detect(DetectLanguageRequest request, CancellationToken ct) =>
+        FromResult(await translation.DetectAsync(request, ct));
+
+    /// <summary>
+    /// Conversation translator, spoken turn. Multipart: audio (WAV, up to 60 s), languageA (the learner's language),
+    /// languageB (the partner's; empty to detect it among "candidates", a comma-separated list), speaker ("a", "b" or "auto")
+    /// and lastSpeaker. With "auto" the server works out who spoke and translates into the other person's language.
+    /// </summary>
+    [HttpPost("conversation")]
+    [RequestSizeLimit(11 * 1024 * 1024)]
+    [Consumes("multipart/form-data")]
+    [ProducesResponseType<MyApiResponse<ConversationTurnDto>>(StatusCodes.Status200OK)]
+    public async Task<IActionResult> ConversationSpeech([FromForm] string languageA, [FromForm] string? languageB, [FromForm] string? speaker,
+        [FromForm] string? lastSpeaker, [FromForm] string? candidates, IFormFile audio, CancellationToken ct)
+    {
+        var bytes = await AudioUpload.ReadAsync(audio, ct);
+        if (bytes is null) return ProblemResults.ToResult(HttpContext, AudioUpload.Invalid);
+        var list = (candidates ?? "").Split([',', ';', ' '], StringSplitOptions.RemoveEmptyEntries | StringSplitOptions.TrimEntries);
+        var input = new ConversationSpeechInput(languageA, languageB, speaker, lastSpeaker, list);
+        return FromResult(await translation.ConverseSpeechAsync(CurrentUserId, input, bytes, ct));
+    }
+
+    /// <summary>Conversation translator, typed turn: who wrote it is detected from the language unless "speaker" says.</summary>
+    [HttpPost("conversation/text")]
+    [ProducesResponseType<MyApiResponse<ConversationTurnDto>>(StatusCodes.Status200OK)]
+    public async Task<IActionResult> ConversationText(ConversationTextRequest request, CancellationToken ct) =>
+        FromResult(await translation.ConverseTextAsync(CurrentUserId, request, ct));
+
     /// <summary>The last 100 translations, newest first (FR-L103).</summary>
     [HttpGet("history")]
     [ProducesResponseType<MyApiResponse<IReadOnlyList<TranslationDto>>>(StatusCodes.Status200OK)]

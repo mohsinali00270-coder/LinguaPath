@@ -1,0 +1,177 @@
+@using LinguaPath.Application.Features.Content
+@using LinguaPath.Shared.Contracts.Narration
+@using LinguaPath.Shared.Contracts.Tutor
+@model NarrationAdminView
+@{
+    ViewData["Title"] = "Lesson player";
+    var p = (PresenterInput)ViewBag.Presenter;
+    var n = Model.Narration;
+    var back = Model.Target == NarrationTarget.Lecture
+        ? Url.Action("Edit", "Lectures", new { id = Model.EntityId })
+        : Url.Action("Edit", "Posts", new { id = Model.EntityId });
+    var youTube = n.VideoUrl is null ? null : NarrationRules.YouTubeId(n.VideoUrl);
+    var kb = System.Text.Encoding.UTF8.GetByteCount(System.Text.Json.JsonSerializer.Serialize(n.Scenes)) / 1024.0;
+
+    IEnumerable<(string Field, string Label, IReadOnlyList<TutorOptionDto> List, string Value)> Parts() =>
+    [
+        ("SkinTone", "Skin tone", TutorLooks.SkinTones, p.SkinTone), ("FaceShape", "Face", TutorLooks.FaceShapes, p.FaceShape),
+        ("EyeColor", "Eyes", TutorLooks.EyeColors, p.EyeColor), ("HairStyle", "Hair", TutorLooks.HairStyles, p.HairStyle),
+        ("HairColor", "Hair colour", TutorLooks.HairColors, p.HairColor), ("Outfit", "Clothes", TutorLooks.Outfits, p.Outfit),
+        ("OutfitColor", "Clothes colour", TutorLooks.OutfitColors, p.OutfitColor), ("Accessory", "Accessory", TutorLooks.Accessories, p.Accessory),
+        ("Background", "Background", TutorLooks.Backgrounds, p.Background)
+    ];
+}
+
+<a href="@back" class="small">&larr; @Model.Title</a>
+<div class="d-flex flex-wrap justify-content-between align-items-start gap-2 mt-2 mb-3">
+    <div>
+        <h2 class="h5 mb-0">Lesson player · @Model.Title</h2>
+        <div class="small text-muted mt-1">
+            @n.Scenes.Count scenes · @n.Words words · about @(Math.Max(1, (int)Math.Round(n.Seconds / 60.0))) min · @kb.ToString("0.0") KB ·
+            made @Model.BuiltAt.ToLocalTime().ToString("d MMM yyyy HH:mm")
+        </div>
+    </div>
+</div>
+<p class="small text-muted">
+    Scenes are made from the text whenever it is seeded or saved — no AI and no video rendering. The app plays them with a drawn presenter
+    whose mouth moves while the phone reads each scene aloud, so a lesson costs a few kilobytes and works offline.
+    A real presenter video is optional: learners get a <b>Video</b> button next to the drawn presenter.
+</p>
+
+<div class="row g-3">
+    <div class="col-lg-7">
+        <div class="card lp-card">
+            <div class="card-header d-flex justify-content-between align-items-center">
+                <span>Scenes</span>
+                <span class="d-flex gap-2">
+                    <button type="button" class="btn btn-sm btn-primary" id="lp-play">▶ Preview with voice</button>
+                    <button type="button" class="btn btn-sm btn-outline-secondary" id="lp-stop">■ Stop</button>
+                </span>
+            </div>
+            <div class="list-group list-group-flush" style="max-height: 70vh; overflow: auto;">
+                @for (var i = 0; i < n.Scenes.Count; i++)
+                {
+                    var s = n.Scenes[i];
+                    var who = s.Speaker switch { 1 => s.SpeakerName ?? n.Presenter.Name, 2 => s.SpeakerName ?? n.Presenter.PartnerName, _ => n.Presenter.Name };
+                    <div class="list-group-item d-flex gap-3 align-items-start lp-scene" data-i="@i" data-speaker="@s.Speaker">
+                        <div style="font-size: 1.8rem; line-height: 1">@s.Icon</div>
+                        <div class="flex-grow-1">
+                            <div class="small text-muted">@s.Kind · @who · @s.Mood</div>
+                            <div class="lp-text" dir="auto">@s.Text</div>
+                            @if (s.Translation is not null) { <div class="small text-muted" dir="auto">@s.Translation</div> }
+                        </div>
+                    </div>
+                }
+                @if (n.Scenes.Count == 0) { <div class="list-group-item text-muted">No text yet: write the lesson first.</div> }
+            </div>
+        </div>
+    </div>
+
+    <div class="col-lg-5">
+        <div class="card lp-card mb-3">
+            <div class="card-header">Presenter @(Model.CustomPresenter ? "" : "(default)")</div>
+            <div class="card-body">
+                <form asp-action="Presenter" method="post">
+                    <input type="hidden" name="target" value="@Model.Target" />
+                    <input type="hidden" name="id" value="@Model.EntityId" />
+                    <div class="row g-2">
+                        <div class="col-7"><label class="form-label small">Name</label><input name="Name" value="@p.Name" class="form-control form-control-sm" maxlength="30" /></div>
+                        <div class="col-5">
+                            <label class="form-label small">Gender (voice pitch)</label>
+                            <select name="Gender" class="form-select form-select-sm">
+                                @foreach (var g in Enum.GetValues<TutorGender>()) { <option value="@g" selected="@(g == p.Gender)">@g</option> }
+                            </select>
+                        </div>
+                        @foreach (var part in Parts())
+                        {
+                            <div class="col-6">
+                                <label class="form-label small">@part.Label</label>
+                                <select name="@part.Field" class="form-select form-select-sm">
+                                    @foreach (var o in part.List) { <option value="@o.Id" selected="@(o.Id == part.Value)">@o.Label</option> }
+                                </select>
+                            </div>
+                        }
+                        <div class="col-7"><label class="form-label small">Second speaker (dialogues)</label><input name="PartnerName" value="@p.PartnerName" class="form-control form-control-sm" maxlength="30" /></div>
+                        <div class="col-5">
+                            <label class="form-label small">Their gender</label>
+                            <select name="PartnerGender" class="form-select form-select-sm">
+                                @foreach (var g in Enum.GetValues<TutorGender>()) { <option value="@g" selected="@(g == p.PartnerGender)">@g</option> }
+                            </select>
+                        </div>
+                    </div>
+                    <div class="d-flex gap-2 mt-3">
+                        <button class="btn btn-sm btn-primary">Save presenter</button>
+                        @if (Model.CustomPresenter) { <button class="btn btn-sm btn-link" name="useDefault" value="true">Use the default</button> }
+                    </div>
+                    <div class="form-text">In dialogues, named speakers take turns: the first name uses the presenter, the second the other speaker.</div>
+                </form>
+            </div>
+        </div>
+
+        <div class="card lp-card">
+            <div class="card-header">Presenter video (optional)</div>
+            <div class="card-body">
+                @if (n.VideoUrl is not null)
+                {
+                    @if (youTube is not null)
+                    {
+                        <p class="small">YouTube video <a href="@n.VideoUrl" target="_blank" rel="noopener">@youTube</a> — it plays inside the app.</p>
+                    }
+                    else
+                    {
+                        <video src="@n.VideoUrl" poster="@n.VideoPosterUrl" controls preload="metadata" class="w-100 rounded mb-2" style="max-height: 260px"></video>
+                    }
+                    <form asp-action="RemoveVideo" method="post" data-confirm="Remove the presenter video?">
+                        <input type="hidden" name="target" value="@Model.Target" /><input type="hidden" name="id" value="@Model.EntityId" />
+                        <button class="btn btn-sm btn-outline-danger">Remove video</button>
+                    </form>
+                    <hr />
+                }
+                <form asp-action="Upload" method="post" enctype="multipart/form-data" class="mb-3">
+                    <input type="hidden" name="target" value="@Model.Target" /><input type="hidden" name="id" value="@Model.EntityId" />
+                    <label class="form-label small">Upload a recording of a person presenting the lesson (MP4 H.264 or WebM, up to @(NarrationRules.MaxVideoBytes / 1024 / 1024) MB)</label>
+                    <div class="input-group input-group-sm">
+                        <input type="file" name="video" accept="video/mp4,video/webm" class="form-control" required />
+                        <button class="btn btn-outline-primary">Upload</button>
+                    </div>
+                    <div class="form-text">Tip: 720p at about 1.5 Mbit/s keeps a 5-minute lesson near 55 MB. The app streams it; nothing is stored on the phone.</div>
+                </form>
+                <form asp-action="VideoLink" method="post">
+                    <input type="hidden" name="target" value="@Model.Target" /><input type="hidden" name="id" value="@Model.EntityId" />
+                    <label class="form-label small">…or link one (MP4/WebM/HLS file on a CDN, or YouTube)</label>
+                    <input name="videoUrl" type="url" class="form-control form-control-sm mb-2" placeholder="https://cdn.example.com/lesson-1.mp4" value="@(n.VideoUrl)" />
+                    <input name="posterUrl" type="url" class="form-control form-control-sm mb-2" placeholder="Poster image (optional)" value="@(n.VideoPosterUrl)" />
+                    <button class="btn btn-sm btn-outline-primary">Save link</button>
+                </form>
+            </div>
+        </div>
+    </div>
+</div>
+
+@section Scripts {
+<script>
+(function () {
+    var lang = @Html.Raw(System.Text.Json.JsonSerializer.Serialize(Model.LanguageCode ?? "en"));
+    var rows = Array.prototype.slice.call(document.querySelectorAll('.lp-scene'));
+    var playing = false;
+    function clear() { rows.forEach(function (r) { r.classList.remove('table-warning'); }); }
+    function speak(i) {
+        if (!playing || i >= rows.length) { playing = false; clear(); return; }
+        clear();
+        var row = rows[i];
+        row.classList.add('table-warning');
+        row.scrollIntoView({ block: 'nearest' });
+        var u = new SpeechSynthesisUtterance(row.querySelector('.lp-text').textContent);
+        u.lang = lang;
+        u.pitch = row.dataset.speaker === '2' ? 0.8 : 1.1;
+        u.onend = function () { setTimeout(function () { speak(i + 1); }, 250); };
+        speechSynthesis.speak(u);
+    }
+    document.getElementById('lp-play').addEventListener('click', function () {
+        if (!('speechSynthesis' in window)) { alert('This browser has no speech.'); return; }
+        speechSynthesis.cancel(); playing = true; speak(0);
+    });
+    document.getElementById('lp-stop').addEventListener('click', function () { playing = false; speechSynthesis.cancel(); clear(); });
+})();
+</script>
+}

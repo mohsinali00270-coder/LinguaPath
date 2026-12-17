@@ -201,7 +201,8 @@ internal sealed class LectureContentAdminService(
     ILearnerCourseService learnerCourses,
     ICurrentUser currentUser,
     IAuditLogger audit,
-    TimeProvider clock) : ILectureContentAdminService
+    TimeProvider clock,
+    Content.INarrationService narration) : ILectureContentAdminService
 {
     private static readonly JsonSerializerOptions Json = new(JsonSerializerDefaults.Web);
 
@@ -296,6 +297,8 @@ internal sealed class LectureContentAdminService(
         db.LectureVersions.Add(Snapshot(lecture, input.ChangeNote));
         await db.SaveChangesAsync(ct);
 
+        // The lesson player's scenes are made now, so learners never wait for them.
+        await narration.EnsureAsync(Shared.Contracts.Narration.NarrationTarget.Lecture, lecture.Id, ct);
         await audit.LogAsync("UpdateContent", "Lecture", lecture.Id.ToString(), null,
             new { lecture.Title, lecture.Version, input.ChangeNote, Status = lecture.Status.ToString() }, ct);
         if (pacingChanged && lecture.Status == ContentStatus.Published)
@@ -407,7 +410,8 @@ public interface IPostAdminService
     Task<IReadOnlyList<(int Id, string Title)>> LectureOptionsAsync(int languageId, CancellationToken ct = default);
 }
 
-internal sealed class PostAdminService(IApplicationDbContext db, IAuditLogger audit, TimeProvider clock) : IPostAdminService
+internal sealed class PostAdminService(IApplicationDbContext db, IAuditLogger audit, TimeProvider clock, Content.INarrationService narration)
+    : IPostAdminService
 {
     public async Task<IReadOnlyList<PostListItem>> ListAsync(int? languageId, ContentStatus? status, CancellationToken ct = default)
     {
@@ -471,6 +475,7 @@ internal sealed class PostAdminService(IApplicationDbContext db, IAuditLogger au
         post.PublishAt = input.PublishAtUtc is { } at ? new DateTimeOffset(DateTime.SpecifyKind(at, DateTimeKind.Utc)) : null;
         post.IsPinned = input.IsPinned;
         await db.SaveChangesAsync(ct);
+        if (!string.IsNullOrWhiteSpace(post.Body)) await narration.EnsureAsync(Shared.Contracts.Narration.NarrationTarget.Post, post.Id, ct);
 
         await audit.LogAsync(input.Id == 0 ? "Create" : "Update", "Post", post.Id.ToString(), null,
             new { post.Title, Type = post.PostType.ToString(), post.LanguageId }, ct);

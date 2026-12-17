@@ -39,8 +39,13 @@
                                             Command="{Binding Source={RelativeSource AncestorType={x:Type vm:PostsViewModel}}, Path=LikeCommand}" CommandParameter="{Binding .}" />
                                     <Button Grid.Column="1" Text="{Binding SaveText}" Style="{StaticResource LinkButton}"
                                             Command="{Binding Source={RelativeSource AncestorType={x:Type vm:PostsViewModel}}, Path=SaveCommand}" CommandParameter="{Binding .}" />
-                                    <Button Grid.Column="2" Text="{l:Tr Open}" Style="{StaticResource LinkButton}" HorizontalOptions="Start" IsVisible="{Binding HasUrl}"
-                                            Command="{Binding Source={RelativeSource AncestorType={x:Type vm:PostsViewModel}}, Path=OpenCommand}" CommandParameter="{Binding .}" />
+                                    <HorizontalStackLayout Grid.Column="2" Spacing="4">
+                                        <Button Text="{l:Tr Open}" Style="{StaticResource LinkButton}" IsVisible="{Binding HasUrl}"
+                                                Command="{Binding Source={RelativeSource AncestorType={x:Type vm:PostsViewModel}}, Path=OpenCommand}" CommandParameter="{Binding .}" />
+                                        <!-- Stories and text posts in the lesson player -->
+                                        <Button Text="{l:Tr Player_WatchShort}" Style="{StaticResource LinkButton}" IsVisible="{Binding CanWatch}"
+                                                Command="{Binding Source={RelativeSource AncestorType={x:Type vm:PostsViewModel}}, Path=WatchCommand}" CommandParameter="{Binding .}" />
+                                    </HorizontalStackLayout>
                                     <Button Grid.Column="3" Text="{l:Tr Report}" Style="{StaticResource LinkButton}"
                                             Command="{Binding Source={RelativeSource AncestorType={x:Type vm:PostsViewModel}}, Path=ReportCommand}" CommandParameter="{Binding .}" />
                                 </Grid>

@@ -12,6 +12,10 @@
     @if (!isNew)
     {
         <div class="d-flex flex-wrap gap-2">
+            @if (!string.IsNullOrWhiteSpace(Model.Body))
+            {
+                <a class="btn btn-sm btn-outline-secondary" asp-controller="LessonPlayer" asp-action="Index" asp-route-target="Post" asp-route-id="@Model.Id">🎬 Lesson player</a>
+            }
             @if (status == ContentStatus.Draft)
             {
                 <form asp-action="Submit" asp-route-id="@Model.Id" method="post"><button class="btn btn-sm btn-primary">Send for review</button></form>

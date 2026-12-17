@@ -1,4 +1,4 @@
-<?xml version="1.0" encoding="utf-8"?>
+﻿<?xml version="1.0" encoding="utf-8"?>
 <root>
   <resheader name="resmimetype"><value>text/microsoft-resx</value></resheader>
   <resheader name="version"><value>2.0</value></resheader>
@@ -392,4 +392,247 @@
   <data name="Ui_KeepGoing" xml:space="preserve"><value>Small steps every day add up.</value></data>
   <data name="Ui_Skills" xml:space="preserve"><value>Skills</value></data>
   <data name="Ui_Explore" xml:space="preserve"><value>Explore</value></data>
+  <data name="Conv_Title" xml:space="preserve"><value>Conversation translator</value></data>
+  <data name="Conv_Subtitle" xml:space="preserve"><value>Talk with someone who speaks another language. The app hears who is speaking, translates and reads it aloud.</value></data>
+  <data name="Conv_OpenButton" xml:space="preserve"><value>🗣 Conversation mode</value></data>
+  <data name="Conv_OpenHint" xml:space="preserve"><value>Talking with someone? Translate both ways, out loud.</value></data>
+  <data name="Conv_MyLanguage" xml:space="preserve"><value>I speak</value></data>
+  <data name="Conv_PartnerLanguage" xml:space="preserve"><value>They speak</value></data>
+  <data name="Conv_DetectPartner" xml:space="preserve"><value>Detect automatically</value></data>
+  <data name="Conv_PartnerUnknown" xml:space="preserve"><value>Them</value></data>
+  <data name="Conv_ISpeak" xml:space="preserve"><value>🎤 Me · {0}</value></data>
+  <data name="Conv_PartnerSpeaks" xml:space="preserve"><value>🎤 Them · {0}</value></data>
+  <data name="Conv_AutoMic" xml:space="preserve"><value>🎙 Anyone speaks</value></data>
+  <data name="Conv_StopAndTranslate" xml:space="preserve"><value>■ Stop and translate</value></data>
+  <data name="Conv_HandsFree" xml:space="preserve"><value>Hands-free</value></data>
+  <data name="Conv_HandsFreeOn" xml:space="preserve"><value>■ Stop hands-free</value></data>
+  <data name="Conv_HandsFreeOff" xml:space="preserve"><value>♾ Hands-free</value></data>
+  <data name="Conv_HandsFreeUnsupported" xml:space="preserve"><value>This phone can't listen continuously. Tap a microphone for each turn instead.</value></data>
+  <data name="Conv_HandsFreeFailed" xml:space="preserve"><value>Hands-free listening stopped. Tap a microphone to carry on.</value></data>
+  <data name="Conv_DoneTalking" xml:space="preserve"><value>Done talking</value></data>
+  <data name="Conv_FaceToFace" xml:space="preserve"><value>⇅ Face to face</value></data>
+  <data name="Conv_ShowTranscript" xml:space="preserve"><value>☰ Transcript</value></data>
+  <data name="Conv_AutoSpeak" xml:space="preserve"><value>Read translations aloud</value></data>
+  <data name="Conv_SlowSpeech" xml:space="preserve"><value>Slower voice</value></data>
+  <data name="Conv_Ready" xml:space="preserve"><value>Tap a microphone, or turn on hands-free, and start talking.</value></data>
+  <data name="Conv_ListeningTo" xml:space="preserve"><value>Listening to {0}…</value></data>
+  <data name="Conv_ListeningAnyone" xml:space="preserve"><value>Listening… speak in either language.</value></data>
+  <data name="Conv_Translating" xml:space="preserve"><value>Translating…</value></data>
+  <data name="Conv_TooShort" xml:space="preserve"><value>That was too short. Tap the microphone, speak, then tap again.</value></data>
+  <data name="Conv_Microphone" xml:space="preserve"><value>Microphone</value></data>
+  <data name="Conv_AllowMicrophone" xml:space="preserve"><value>Allow microphone access in your phone's settings to use the conversation translator.</value></data>
+  <data name="Conv_ChooseLanguages" xml:space="preserve"><value>Choose your language, and theirs (or let the app detect it).</value></data>
+  <data name="Conv_ChoosePartnerFirst" xml:space="preserve"><value>Choose their language first, or let them speak once so the app can detect it.</value></data>
+  <data name="Conv_SameLanguage" xml:space="preserve"><value>You both speak the same language. Choose a different one for them.</value></data>
+  <data name="Conv_PartnerDetected" xml:space="preserve"><value>They speak {0}</value></data>
+  <data name="Conv_AutoDetected" xml:space="preserve"><value>Auto-detected · {0}%</value></data>
+  <data name="Conv_Sample" xml:space="preserve"><value>sample</value></data>
+  <data name="Conv_Me" xml:space="preserve"><value>Me</value></data>
+  <data name="Conv_Partner" xml:space="preserve"><value>Them</value></data>
+  <data name="Conv_WrongPerson" xml:space="preserve"><value>⇄ Wrong person?</value></data>
+  <data name="Conv_Unsure" xml:space="preserve"><value>Not sure who spoke. Tap "Wrong person?" if this is the other side.</value></data>
+  <data name="Conv_Replay" xml:space="preserve"><value>🔊 Play</value></data>
+  <data name="Conv_PlayOriginal" xml:space="preserve"><value>Original</value></data>
+  <data name="Conv_Delete" xml:space="preserve"><value>Delete</value></data>
+  <data name="Conv_NewConversation" xml:space="preserve"><value>New conversation</value></data>
+  <data name="Conv_ClearConfirm" xml:space="preserve"><value>Remove this conversation from the phone?</value></data>
+  <data name="Conv_Share" xml:space="preserve"><value>Share</value></data>
+  <data name="Conv_Swap" xml:space="preserve"><value>Swap languages</value></data>
+  <data name="Conv_NothingToShare" xml:space="preserve"><value>Nothing to share yet.</value></data>
+  <data name="Conv_ShareTitle" xml:space="preserve"><value>Share conversation</value></data>
+  <data name="Conv_TranscriptHeader" xml:space="preserve"><value>LinguaPath conversation, {0}</value></data>
+  <data name="Conv_QuickPhrases" xml:space="preserve"><value>Quick phrases</value></data>
+  <data name="Conv_TypeInstead" xml:space="preserve"><value>Or type in either language…</value></data>
+  <data name="Conv_Send" xml:space="preserve"><value>Send</value></data>
+  <data name="Conv_EmptyTitle" xml:space="preserve"><value>Start a conversation</value></data>
+  <data name="Conv_EmptyBody" xml:space="preserve"><value>Put the phone between you. Each of you speaks your own language; the app works out who is talking and translates for the other person.</value></data>
+  <data name="Conv_PartnerSide" xml:space="preserve"><value>Their side</value></data>
+  <data name="Conv_MySide" xml:space="preserve"><value>My side</value></data>
+  <data name="Phrase_Hello" xml:space="preserve"><value>Hello! I'm using a translator app.</value></data>
+  <data name="Phrase_PleaseSpeakSlowly" xml:space="preserve"><value>Please speak slowly.</value></data>
+  <data name="Phrase_IDontUnderstand" xml:space="preserve"><value>Sorry, I don't understand.</value></data>
+  <data name="Phrase_CanYouRepeat" xml:space="preserve"><value>Can you say that again, please?</value></data>
+  <data name="Phrase_ThankYou" xml:space="preserve"><value>Thank you very much.</value></data>
+  <data name="Phrase_WhereIs" xml:space="preserve"><value>Where is it?</value></data>
+  <data name="Phrase_HowMuch" xml:space="preserve"><value>How much does it cost?</value></data>
+  <data name="Phrase_INeedHelp" xml:space="preserve"><value>I need help, please.</value></data>
+  <data name="Phrase_SpeakIntoPhone" xml:space="preserve"><value>Please speak into the phone in your language.</value></data>
+  <data name="Phrase_Goodbye" xml:space="preserve"><value>Goodbye, it was nice talking to you.</value></data>
+  <data name="Msg_Title" xml:space="preserve"><value>Message translator</value></data>
+  <data name="Msg_OpenButton" xml:space="preserve"><value>💬 Message translator</value></data>
+  <data name="Msg_OpenHint" xml:space="preserve"><value>Chats in WhatsApp, SMS, email… read them and reply in their language.</value></data>
+  <data name="Msg_Intro" xml:space="preserve"><value>Paste a message you received to read it in your language. Write your reply in your language: it is translated into theirs, ready to send.</value></data>
+  <data name="Msg_ReadIn" xml:space="preserve"><value>Read messages in</value></data>
+  <data name="Msg_ReplyIn" xml:space="preserve"><value>Reply in</value></data>
+  <data name="Msg_TheirLanguage" xml:space="preserve"><value>Their language (detected)</value></data>
+  <data name="Msg_Received" xml:space="preserve"><value>Message I received</value></data>
+  <data name="Msg_Paste" xml:space="preserve"><value>📋 Paste</value></data>
+  <data name="Msg_ReceivedPlaceholder" xml:space="preserve"><value>Paste or type the message…</value></data>
+  <data name="Msg_TranslateForMe" xml:space="preserve"><value>Translate for me</value></data>
+  <data name="Msg_PasteAMessage" xml:space="preserve"><value>Paste or type a message first.</value></data>
+  <data name="Msg_WrittenIn" xml:space="preserve"><value>Written in {0}</value></data>
+  <data name="Msg_Copy" xml:space="preserve"><value>Copy</value></data>
+  <data name="Msg_Copied" xml:space="preserve"><value>Copied</value></data>
+  <data name="Msg_ListenOriginal" xml:space="preserve"><value>🔊 Listen to the original</value></data>
+  <data name="Msg_MyReply" xml:space="preserve"><value>My reply</value></data>
+  <data name="Msg_ReplyPlaceholder" xml:space="preserve"><value>Write your reply in your language…</value></data>
+  <data name="Msg_ReplyInto" xml:space="preserve"><value>Your reply will be translated into {0}.</value></data>
+  <data name="Msg_ReplyNoLanguage" xml:space="preserve"><value>Translate a message you received first, or choose the language to reply in.</value></data>
+  <data name="Msg_WriteAReply" xml:space="preserve"><value>Write your reply first.</value></data>
+  <data name="Msg_TranslateReply" xml:space="preserve"><value>Translate my reply</value></data>
+  <data name="Msg_SendReply" xml:space="preserve"><value>📤 Send…</value></data>
+  <data name="Msg_CheckMeaning" xml:space="preserve"><value>↺ Check the meaning</value></data>
+  <data name="Msg_Remaining" xml:space="preserve"><value>{0} translations left today</value></data>
+  <data name="Msg_ClipboardEmpty" xml:space="preserve"><value>Nothing copied yet. Copy a message in the other app first.</value></data>
+  <data name="Msg_FromOtherApps" xml:space="preserve"><value>Use it from other apps</value></data>
+  <data name="Msg_HowSelect" xml:space="preserve"><value>Android: select text in WhatsApp, Messages, Gmail… → ⋮ → Translate (LinguaPath). For your own draft, choose Replace to swap it for the translation.</value></data>
+  <data name="Msg_HowShare" xml:space="preserve"><value>Share a message → LinguaPath to open it here.</value></data>
+  <data name="Msg_HowCopy" xml:space="preserve"><value>Or copy the message and tap Paste above.</value></data>
+  <data name="Msg_PopupTitle" xml:space="preserve"><value>LinguaPath translate</value></data>
+  <data name="Msg_SignInFirst" xml:space="preserve"><value>Sign in to LinguaPath first, then try again.</value></data>
+  <data name="Msg_Replace" xml:space="preserve"><value>Replace</value></data>
+  <data name="Msg_ReplyInApp" xml:space="preserve"><value>Reply…</value></data>
+  <data name="Msg_Close" xml:space="preserve"><value>Close</value></data>
+  <data name="Msg_OpenApp" xml:space="preserve"><value>Open LinguaPath</value></data>
+  <data name="Tutor_CardTitle" xml:space="preserve"><value>AI tutor</value></data>
+  <data name="Tutor_CardText" xml:space="preserve"><value>Talk with your own tutor. It corrects your grammar and teaches natural phrases.</value></data>
+  <data name="Tutor_Title" xml:space="preserve"><value>{0} · your tutor</value></data>
+  <data name="Tutor_Mode_FreeTalk" xml:space="preserve"><value>Chat</value></data>
+  <data name="Tutor_Mode_Grammar" xml:space="preserve"><value>Grammar</value></data>
+  <data name="Tutor_Mode_Phrases" xml:space="preserve"><value>Phrases</value></data>
+  <data name="Tutor_Mode_RolePlay" xml:space="preserve"><value>Role-play</value></data>
+  <data name="Tutor_Mode_Pronunciation" xml:space="preserve"><value>Speaking</value></data>
+  <data name="Tutor_ModeIntro_FreeTalk" xml:space="preserve"><value>Let&apos;s just chat! Tell me about your day.</value></data>
+  <data name="Tutor_ModeIntro_Grammar" xml:space="preserve"><value>Grammar time. Write a sentence and I&apos;ll explain the rule behind any mistake.</value></data>
+  <data name="Tutor_ModeIntro_Phrases" xml:space="preserve"><value>Let&apos;s learn phrases people really use. Pick a situation in the topic box, or just start.</value></data>
+  <data name="Tutor_ModeIntro_RolePlay" xml:space="preserve"><value>Role-play! Write a scene in the topic box (e.g. &quot;at the doctor&apos;s&quot;), or I&apos;ll be a waiter at a café.</value></data>
+  <data name="Tutor_ModeIntro_Pronunciation" xml:space="preserve"><value>Tap the microphone and say a sentence. I&apos;ll tell you which words I couldn&apos;t catch.</value></data>
+  <data name="Tutor_Greeting" xml:space="preserve"><value>Hi, I&apos;m {0}! Let&apos;s practise {1} together. Write or say anything and I&apos;ll help you sound natural.</value></data>
+  <data name="Tutor_YourLanguage" xml:space="preserve"><value>your new language</value></data>
+  <data name="Tutor_Listening" xml:space="preserve"><value>Listening… tap again when you&apos;re done</value></data>
+  <data name="Tutor_Thinking" xml:space="preserve"><value>{0} is thinking…</value></data>
+  <data name="Tutor_Speaking" xml:space="preserve"><value>{0} is speaking…</value></data>
+  <data name="Tutor_TooLong" xml:space="preserve"><value>Keep messages under 500 characters.</value></data>
+  <data name="Tutor_VoiceLocked" xml:space="preserve"><value>Talking with your tutor is part of a paid plan. Start your free trial or upgrade.</value></data>
+  <data name="Tutor_Remaining" xml:space="preserve"><value>{0} messages left today</value></data>
+  <data name="Tutor_Placeholder" xml:space="preserve"><value>Write to your tutor…</value></data>
+  <data name="Tutor_TopicPlaceholder" xml:space="preserve"><value>Topic or scene (optional)</value></data>
+  <data name="Tutor_Customize" xml:space="preserve"><value>Customise</value></data>
+  <data name="Tutor_NewChat" xml:space="preserve"><value>New chat</value></data>
+  <data name="Tutor_Corrections" xml:space="preserve"><value>Corrections</value></data>
+  <data name="Tutor_BetterPhrases" xml:space="preserve"><value>Say it more naturally</value></data>
+  <data name="Tutor_Tip" xml:space="preserve"><value>Tip</value></data>
+  <data name="Tutor_Perfect" xml:space="preserve"><value>✓ Perfect!</value></data>
+  <data name="Tutor_Upgrade" xml:space="preserve"><value>See plans</value></data>
+  <data name="Tutor_SampleNote" xml:space="preserve"><value>Sample replies: the AI isn&apos;t connected on this server.</value></data>
+  <data name="Tutor_Stop" xml:space="preserve"><value>Stop</value></data>
+  <data name="Tutor_Gender_Female" xml:space="preserve"><value>Female</value></data>
+  <data name="Tutor_Gender_Male" xml:space="preserve"><value>Male</value></data>
+  <data name="Tutor_Gender_Neutral" xml:space="preserve"><value>Neutral</value></data>
+  <data name="Tutor_Personality_Friendly" xml:space="preserve"><value>Friendly</value></data>
+  <data name="Tutor_Personality_Patient" xml:space="preserve"><value>Patient</value></data>
+  <data name="Tutor_Personality_Energetic" xml:space="preserve"><value>Energetic</value></data>
+  <data name="Tutor_Personality_Formal" xml:space="preserve"><value>Formal</value></data>
+  <data name="Tutor_Personality_Funny" xml:space="preserve"><value>Funny</value></data>
+  <data name="Tutor_Correction_Gentle" xml:space="preserve"><value>Gentle: only big mistakes</value></data>
+  <data name="Tutor_Correction_Balanced" xml:space="preserve"><value>Balanced</value></data>
+  <data name="Tutor_Correction_Strict" xml:space="preserve"><value>Strict: every mistake</value></data>
+  <data name="Studio_Title" xml:space="preserve"><value>Your tutor</value></data>
+  <data name="Studio_Name" xml:space="preserve"><value>Name</value></data>
+  <data name="Studio_Gender" xml:space="preserve"><value>Gender</value></data>
+  <data name="Studio_Personality" xml:space="preserve"><value>Personality</value></data>
+  <data name="Studio_Correction" xml:space="preserve"><value>Corrections</value></data>
+  <data name="Studio_Speed" xml:space="preserve"><value>Speaking speed</value></data>
+  <data name="Studio_AutoSpeak" xml:space="preserve"><value>Read replies aloud</value></data>
+  <data name="Studio_Random" xml:space="preserve"><value>🎲 Surprise me</value></data>
+  <data name="Studio_TryVoice" xml:space="preserve"><value>🔊 Try voice</value></data>
+  <data name="Studio_Save" xml:space="preserve"><value>Save tutor</value></data>
+  <data name="Studio_HairStyle" xml:space="preserve"><value>Hairstyle</value></data>
+  <data name="Studio_HairColor" xml:space="preserve"><value>Hair colour</value></data>
+  <data name="Studio_SkinTone" xml:space="preserve"><value>Skin tone</value></data>
+  <data name="Studio_FaceShape" xml:space="preserve"><value>Face</value></data>
+  <data name="Studio_EyeColor" xml:space="preserve"><value>Eyes</value></data>
+  <data name="Studio_Outfit" xml:space="preserve"><value>Clothes</value></data>
+  <data name="Studio_OutfitColor" xml:space="preserve"><value>Clothes colour</value></data>
+  <data name="Studio_Accessory" xml:space="preserve"><value>Accessories</value></data>
+  <data name="Studio_Background" xml:space="preserve"><value>Background</value></data>
+  <data name="Studio_PremiumPreview" xml:space="preserve"><value>★ Premium look: you can preview it; saving needs Premium.</value></data>
+  <data name="Studio_PremiumTitle" xml:space="preserve"><value>Premium looks</value></data>
+  <data name="Studio_PremiumMessage" xml:space="preserve"><value>Some of the looks you picked (★) are part of Premium. See the plans, or choose other looks to save now.</value></data>
+  <data name="Studio_VoiceSample" xml:space="preserve"><value>Hi, I&apos;m {0}. Nice to meet you!</value></data>
+  <data name="Studio_NameRequired" xml:space="preserve"><value>Give your tutor a name (up to 30 characters).</value></data>
+  <data name="Studio_Saved" xml:space="preserve"><value>{0} is ready!</value></data>
+  <data name="Feature_tutor" xml:space="preserve"><value>AI tutor chat with corrections</value></data>
+  <data name="Feature_tutor_voice" xml:space="preserve"><value>Talk to your tutor by voice</value></data>
+  <data name="Feature_tutor_premium_looks" xml:space="preserve"><value>All tutor looks and outfits</value></data>
+  <data name="Feature_conversation_translator" xml:space="preserve"><value>Two-way voice translator</value></data>
+  <data name="Feature_message_translator" xml:space="preserve"><value>WhatsApp, SMS and email translator</value></data>
+  <data name="Feature_ai_writing_check" xml:space="preserve"><value>AI writing check</value></data>
+  <data name="Feature_free_talk" xml:space="preserve"><value>Free-talk practice</value></data>
+  <data name="Feature_offline_lectures" xml:space="preserve"><value>Offline lectures</value></data>
+  <data name="Plans_Title" xml:space="preserve"><value>Plans</value></data>
+  <data name="Plans_SeePlans" xml:space="preserve"><value>See plans</value></data>
+  <data name="Plans_Monthly" xml:space="preserve"><value>Monthly</value></data>
+  <data name="Plans_Yearly" xml:space="preserve"><value>Yearly</value></data>
+  <data name="Plans_Free" xml:space="preserve"><value>Free</value></data>
+  <data name="Plans_PerMonth" xml:space="preserve"><value>{0} / month</value></data>
+  <data name="Plans_PerYear" xml:space="preserve"><value>{0} / year</value></data>
+  <data name="Plans_YearlySaving" xml:space="preserve"><value>Save {0}% compared with monthly</value></data>
+  <data name="Plans_TrialBadge" xml:space="preserve"><value>{0}-day free trial</value></data>
+  <data name="Plans_LimitTutor" xml:space="preserve"><value>{0} tutor messages/day</value></data>
+  <data name="Plans_LimitTutorUnlimited" xml:space="preserve"><value>Unlimited tutor*</value></data>
+  <data name="Plans_LimitTranslations" xml:space="preserve"><value>{0} translations/day</value></data>
+  <data name="Plans_LimitTranslationsUnlimited" xml:space="preserve"><value>Unlimited translations*</value></data>
+  <data name="Plans_LimitAi" xml:space="preserve"><value>{0} AI checks/day</value></data>
+  <data name="Plans_LimitAiUnlimited" xml:space="preserve"><value>Unlimited AI checks*</value></data>
+  <data name="Plans_FairUse" xml:space="preserve"><value>* Fair-use daily limits apply to everyone.</value></data>
+  <data name="Plans_AllFree" xml:space="preserve"><value>Everything is free right now</value></data>
+  <data name="Plans_StatusTrial" xml:space="preserve"><value>Free trial of {0}</value></data>
+  <data name="Plans_TrialEnds" xml:space="preserve"><value>Ends {0} ({1} days left). You won&apos;t be charged unless you choose a plan.</value></data>
+  <data name="Plans_StatusActive" xml:space="preserve"><value>You have {0}</value></data>
+  <data name="Plans_StatusPending" xml:space="preserve"><value>{0}: payment pending</value></data>
+  <data name="Plans_StatusFree" xml:space="preserve"><value>You&apos;re on the Free plan</value></data>
+  <data name="Plans_TrialOffer" xml:space="preserve"><value>Try Premium free for {0} days.</value></data>
+  <data name="Plans_Renews" xml:space="preserve"><value>Renews on {0}</value></data>
+  <data name="Plans_Ends" xml:space="preserve"><value>Ends on {0}</value></data>
+  <data name="Plans_PaymentProblem" xml:space="preserve"><value>There&apos;s a problem with your payment. Update it in the store to keep your plan.</value></data>
+  <data name="Plans_StartTrial" xml:space="preserve"><value>Start free trial</value></data>
+  <data name="Plans_TrialStarted" xml:space="preserve"><value>Your free trial has started. Enjoy!</value></data>
+  <data name="Plans_Choose" xml:space="preserve"><value>Choose</value></data>
+  <data name="Plans_Current" xml:space="preserve"><value>Your plan</value></data>
+  <data name="Plans_Restore" xml:space="preserve"><value>Restore purchases</value></data>
+  <data name="Plans_Manage" xml:space="preserve"><value>Manage subscription</value></data>
+  <data name="Plans_NoStore" xml:space="preserve"><value>Purchases aren&apos;t available on this device. Use the app from Google Play or the App Store.</value></data>
+  <data name="Plans_ThanksTitle" xml:space="preserve"><value>Thank you!</value></data>
+  <data name="Plans_Thanks" xml:space="preserve"><value>{0} is now unlocked.</value></data>
+  <data name="Plans_NothingToRestore" xml:space="preserve"><value>No purchases found for this store account.</value></data>
+  <data name="Plans_Restored" xml:space="preserve"><value>Purchases restored: {0}</value></data>
+  <data name="Plans_Legal" xml:space="preserve"><value>Subscriptions renew automatically until cancelled in your store account. Cancel at least 24 hours before renewal to avoid being charged.</value></data>
+  <data name="Profile_Plans" xml:space="preserve"><value>Plan &amp; subscription</value></data>
+  <data name="Player_Title" xml:space="preserve"><value>Lesson player</value></data>
+  <data name="Player_Watch" xml:space="preserve"><value>🎬 Watch the lesson</value></data>
+  <data name="Player_WatchShort" xml:space="preserve"><value>▶ Watch</value></data>
+  <data name="Player_Speed" xml:space="preserve"><value>{0}×</value></data>
+  <data name="Player_Progress" xml:space="preserve"><value>{0} / {1}</value></data>
+  <data name="Player_MinutesLeft" xml:space="preserve"><value>about {0} min left</value></data>
+  <data name="Player_NoVoice" xml:space="preserve"><value>This phone can&apos;t read aloud, so the scenes move on by themselves.</value></data>
+  <data name="Player_Finished" xml:space="preserve"><value>Well done — you finished the lesson!</value></data>
+  <data name="Player_Translate" xml:space="preserve"><value>🌐 Translation</value></data>
+  <data name="Player_Repeat" xml:space="preserve"><value>🔁 Again</value></data>
+  <data name="Player_Video" xml:space="preserve"><value>🎬 Video</value></data>
+  <data name="Player_Presenter" xml:space="preserve"><value>🧑‍🏫 Presenter</value></data>
+  <data name="Player_UseMyTutor" xml:space="preserve"><value>My AI tutor presents</value></data>
+  <data name="Player_Scenes" xml:space="preserve"><value>Scenes</value></data>
+  <data name="Player_LocalCopy" xml:space="preserve"><value>Made on your phone from the downloaded copy.</value></data>
+  <data name="Player_Empty" xml:space="preserve"><value>This lesson has no text to show yet.</value></data>
+  <data name="Player_VideoNote" xml:space="preserve"><value>Presenter video from the LinguaPath team. It streams, so it uses data while it plays.</value></data>
+  <data name="Player_Story" xml:space="preserve"><value>Story</value></data>
+  <data name="Player_Kind_Title" xml:space="preserve"><value>Lesson</value></data>
+  <data name="Player_Kind_Heading" xml:space="preserve"><value>New part</value></data>
+  <data name="Player_Kind_Paragraph" xml:space="preserve"><value>Explanation</value></data>
+  <data name="Player_Kind_Example" xml:space="preserve"><value>Example</value></data>
+  <data name="Player_Kind_Dialogue" xml:space="preserve"><value>Dialogue</value></data>
+  <data name="Player_Kind_Word" xml:space="preserve"><value>New word</value></data>
+  <data name="Player_Kind_Tip" xml:space="preserve"><value>Tip</value></data>
+  <data name="Player_Kind_Table" xml:space="preserve"><value>Table</value></data>
 </root>

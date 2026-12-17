@@ -1,0 +1,95 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<pages:BasePage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+                xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+                xmlns:l="clr-namespace:LinguaPath.Mobile.Localization"
+                xmlns:pages="clr-namespace:LinguaPath.Mobile.Pages"
+                xmlns:c="clr-namespace:LinguaPath.Mobile.Controls"
+                xmlns:vm="clr-namespace:LinguaPath.Mobile.Core.ViewModels;assembly=LinguaPath.Mobile.Core"
+                x:Class="LinguaPath.Mobile.Pages.TutorStudioPage"
+                x:DataType="vm:TutorStudioViewModel"
+                Title="{l:Tr Studio_Title}">
+    <pages:BasePage.Resources>
+        <pages:HexBrushConverter x:Key="HexBrush" />
+    </pages:BasePage.Resources>
+    <Grid RowDefinitions="Auto,*,Auto">
+        <!-- Live preview -->
+        <VerticalStackLayout Padding="16,8" Spacing="6">
+            <c:TutorAvatarView WidthRequest="170" HeightRequest="170" HorizontalOptions="Center" Look="{Binding Look}" />
+            <HorizontalStackLayout HorizontalOptions="Center" Spacing="8">
+                <Button Text="{l:Tr Studio_Random}" Style="{StaticResource OutlineButton}" FontSize="13" Command="{Binding RandomizeCommand}" />
+                <Button Text="{l:Tr Studio_TryVoice}" Style="{StaticResource OutlineButton}" FontSize="13" Command="{Binding PreviewVoiceCommand}" />
+            </HorizontalStackLayout>
+            <Border Style="{StaticResource ErrorBanner}" IsVisible="{Binding HasError}">
+                <Label Text="{Binding ErrorMessage}" Style="{StaticResource ErrorText}" />
+            </Border>
+        </VerticalStackLayout>
+
+        <ScrollView Grid.Row="1">
+            <VerticalStackLayout Padding="16,0,16,16" Spacing="12">
+                <Border Style="{StaticResource Card}" Padding="14">
+                    <VerticalStackLayout Spacing="8">
+                        <Label Text="{l:Tr Studio_Name}" Style="{StaticResource Caption}" />
+                        <Entry Text="{Binding Name}" MaxLength="30" />
+                        <Label Text="{Binding Errors[Name]}" Style="{StaticResource ErrorText}" IsVisible="{Binding Errors[Name], Converter={StaticResource HasText}}" />
+                        <Grid ColumnDefinitions="*,*" ColumnSpacing="10">
+                            <VerticalStackLayout>
+                                <Label Text="{l:Tr Studio_Gender}" Style="{StaticResource Caption}" />
+                                <Picker ItemsSource="{Binding Genders}" SelectedItem="{Binding Gender}" />
+                            </VerticalStackLayout>
+                            <VerticalStackLayout Grid.Column="1">
+                                <Label Text="{l:Tr Studio_Personality}" Style="{StaticResource Caption}" />
+                                <Picker ItemsSource="{Binding Personalities}" SelectedItem="{Binding Personality}" />
+                            </VerticalStackLayout>
+                        </Grid>
+                        <Label Text="{l:Tr Studio_Correction}" Style="{StaticResource Caption}" />
+                        <Picker ItemsSource="{Binding Corrections}" SelectedItem="{Binding Correction}" />
+                        <Label Text="{l:Tr Studio_Speed}" Style="{StaticResource Caption}" />
+                        <Slider Minimum="0.5" Maximum="1.5" Value="{Binding SpeechRate}" />
+                        <Grid ColumnDefinitions="*,Auto">
+                            <Label Text="{l:Tr Studio_AutoSpeak}" VerticalOptions="Center" />
+                            <Switch Grid.Column="1" IsToggled="{Binding AutoSpeak}" />
+                        </Grid>
+                    </VerticalStackLayout>
+                </Border>
+
+                <!-- One row of choices per part of the look -->
+                <VerticalStackLayout BindableLayout.ItemsSource="{Binding Sections}" Spacing="12">
+                    <BindableLayout.ItemTemplate>
+                        <DataTemplate x:DataType="vm:LookSection">
+                            <VerticalStackLayout Spacing="6">
+                                <Label Text="{Binding Title}" Style="{StaticResource SectionHeader}" />
+                                <FlexLayout BindableLayout.ItemsSource="{Binding Choices}" Wrap="Wrap" Direction="Row">
+                                    <BindableLayout.ItemTemplate>
+                                        <DataTemplate x:DataType="vm:LookChoice">
+                                            <Border Style="{StaticResource Chip}" Padding="10,6" Margin="0,0,6,6">
+                                                <Border.Triggers>
+                                                    <DataTrigger TargetType="Border" Binding="{Binding IsSelected}" Value="True">
+                                                        <Setter Property="Stroke" Value="{StaticResource Primary}" />
+                                                        <Setter Property="StrokeThickness" Value="2.5" />
+                                                    </DataTrigger>
+                                                </Border.Triggers>
+                                                <Border.GestureRecognizers>
+                                                    <TapGestureRecognizer Command="{Binding Source={RelativeSource AncestorType={x:Type vm:TutorStudioViewModel}}, Path=ChooseCommand}"
+                                                                          CommandParameter="{Binding .}" />
+                                                </Border.GestureRecognizers>
+                                                <HorizontalStackLayout Spacing="6">
+                                                    <Ellipse WidthRequest="18" HeightRequest="18" Fill="{Binding Color, Converter={StaticResource HexBrush}}" IsVisible="{Binding HasColor}"
+                                                             Stroke="#33000000" StrokeThickness="1" VerticalOptions="Center" />
+                                                    <Label Text="{Binding Label}" FontSize="13" VerticalOptions="Center" />
+                                                    <Label Text="★" TextColor="{StaticResource Warning}" FontSize="13" IsVisible="{Binding Premium}" VerticalOptions="Center" />
+                                                    <Label Text="🔒" FontSize="11" IsVisible="{Binding Locked}" VerticalOptions="Center" />
+                                                </HorizontalStackLayout>
+                                            </Border>
+                                        </DataTemplate>
+                                    </BindableLayout.ItemTemplate>
+                                </FlexLayout>
+                            </VerticalStackLayout>
+                        </DataTemplate>
+                    </BindableLayout.ItemTemplate>
+                </VerticalStackLayout>
+            </VerticalStackLayout>
+        </ScrollView>
+
+        <Button Grid.Row="2" Margin="16,8" Text="{l:Tr Studio_Save}" Style="{StaticResource GradientButton}" Command="{Binding SaveCommand}" />
+    </Grid>
+</pages:BasePage>

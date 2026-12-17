@@ -100,6 +100,11 @@ public interface IApplicationDbContext
     DbSet<League> Leagues { get; }
     DbSet<LeagueMember> LeagueMembers { get; }
     DbSet<Notification> Notifications { get; }
+    DbSet<SubscriptionPlan> SubscriptionPlans { get; }
+    DbSet<UserSubscription> UserSubscriptions { get; }
+    DbSet<BillingEvent> BillingEvents { get; }
+    DbSet<TutorProfile> TutorProfiles { get; }
+    DbSet<ContentNarration> ContentNarrations { get; }
 
     Task<int> SaveChangesAsync(CancellationToken cancellationToken = default);
 

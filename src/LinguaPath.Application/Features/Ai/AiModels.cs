@@ -164,6 +164,28 @@ public sealed class AiModerationResult
     public string? Reason { get; set; }
 }
 
+public sealed class AiTutorReply
+{
+    public string Reply { get; set; } = "";
+    public List<AiTutorCorrection> Corrections { get; set; } = [];
+    public List<AiTutorPhrase> BetterPhrases { get; set; } = [];
+    public string? Tip { get; set; }
+    public string? Mood { get; set; }
+}
+
+public sealed class AiTutorCorrection
+{
+    public string Original { get; set; } = "";
+    public string Corrected { get; set; } = "";
+    public string? Explanation { get; set; }
+}
+
+public sealed class AiTutorPhrase
+{
+    public string Phrase { get; set; } = "";
+    public string? Meaning { get; set; }
+}
+
 public sealed class AiConversationReply
 {
     public string Reply { get; set; } = "";

@@ -76,6 +76,19 @@ public sealed class SeedLecture
     public List<SeedWord> Vocabulary { get; set; } = [];
     public List<SeedLink> Links { get; set; } = [];
     public List<SeedQuestion> Questions { get; set; } = [];
+    /// <summary>Optional: who presents it in the lesson player, and a real presenter video.</summary>
+    public SeedPresenter? Presenter { get; set; }
+}
+
+/// <summary>Lesson player presenter: <c>{ "name": "Sara", "gender": "Female", "videoUrl": "https://…/lesson1.mp4" }</c>.</summary>
+public sealed class SeedPresenter
+{
+    public string? Name { get; set; }
+    public LinguaPath.Shared.Contracts.Tutor.TutorGender? Gender { get; set; }
+    public string? VideoUrl { get; set; }
+    public string? PosterUrl { get; set; }
+
+    public Content.PresenterSeed ToSeed() => new(Name, Gender, VideoUrl, PosterUrl);
 }
 
 public sealed class SeedExample
@@ -182,6 +195,7 @@ public sealed class SeedPost
     public CefrLevel? Level { get; set; }
     public string? Tags { get; set; }
     public bool Pinned { get; set; }
+    public SeedPresenter? Presenter { get; set; }
 }
 
 /// <summary>How an upload is applied.</summary>

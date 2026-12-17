@@ -1,0 +1,50 @@
+@using LinguaPath.Application.Features.Billing
+@using LinguaPath.Shared.Contracts.Billing
+@model IReadOnlyList<LinguaPath.Domain.Entities.SubscriptionPlan>
+@{
+    ViewData["Title"] = "Plans & pricing";
+    var stats = (BillingStats)ViewBag.Stats;
+    string Limit(int? v) => v is { } n ? n.ToString() : "—";
+}
+<p class="small text-muted">Each plan unlocks features and can lower the daily limits. Global caps (<code>Tutor.MessagesPerDay</code>,
+    <code>Translation.DailyLimitPerUser</code>, <code>Practice.AiCallsPerDay</code>) still apply to everyone. Free-trial length, the trial plan and
+    the on/off switch are under <b>Billing</b> in <a asp-controller="Settings" asp-action="Index">Settings</a>.
+    Prices shown in the app come from the stores; keep the prices here in step for reports.</p>
+
+<div class="row g-3 mb-3">
+    <div class="col-6 col-md-3"><div class="card lp-card"><div class="card-body"><div class="small text-muted">On free trial</div><div class="fs-4 fw-bold">@stats.Trialing</div></div></div></div>
+    <div class="col-6 col-md-3"><div class="card lp-card"><div class="card-body"><div class="small text-muted">Paying subscribers</div><div class="fs-4 fw-bold">@stats.Paying</div></div></div></div>
+    <div class="col-6 col-md-3"><div class="card lp-card"><div class="card-body"><div class="small text-muted">Monthly revenue (est.)</div><div class="fs-4 fw-bold">@stats.MonthlyRevenueEstimate.ToString("0.00") @stats.Currency</div></div></div></div>
+    <div class="col-6 col-md-3"><div class="card lp-card"><div class="card-body"><div class="small text-muted">Last 30 days</div>
+        <div class="small">@stats.TrialsStarted30Days trials · @stats.Purchases30Days purchases · @stats.Cancellations30Days cancellations</div></div></div></div>
+</div>
+
+<div class="d-flex justify-content-end mb-2">
+    <a asp-action="Edit" class="btn btn-primary btn-sm">New plan</a>
+</div>
+<div class="card lp-card">
+    <div class="table-responsive">
+        <table class="table align-middle mb-0">
+            <thead><tr><th>Plan</th><th>Price</th><th>Features</th><th>Tutor / day</th><th>Translations / day</th><th>AI checks / day</th><th>Store products</th><th></th></tr></thead>
+            <tbody>
+            @foreach (var p in Model)
+            {
+                <tr class="@(p.IsActive ? "" : "text-muted")">
+                    <td><b>@p.Name</b> <code class="small">@p.Code</code>
+                        @if (p.IsFree) { <span class="badge text-bg-secondary">free plan</span> }
+                        @if (!p.IsActive) { <span class="badge text-bg-light">hidden</span> }
+                        <div class="small text-muted">@p.Description</div></td>
+                    <td class="text-nowrap">@if (p.IsFree) { <span>Free</span> } else { <span>@p.MonthlyPrice.ToString("0.00") / mo<br />@p.YearlyPrice.ToString("0.00") / yr</span> } <div class="small text-muted">@p.Currency</div></td>
+                    <td class="small">@foreach (var f in p.FeatureList) { <span class="badge text-bg-light me-1">@(PlanFeatures.All.FirstOrDefault(x => x.Key == f).Name ?? f)</span> }</td>
+                    <td>@Limit(p.TutorMessagesPerDay)</td>
+                    <td>@Limit(p.TranslationsPerDay)</td>
+                    <td>@Limit(p.AiCallsPerDay)</td>
+                    <td class="small"><code>@p.MonthlyProductId</code><br /><code>@p.YearlyProductId</code></td>
+                    <td><a asp-action="Edit" asp-route-id="@p.Id" class="btn btn-sm btn-outline-primary">Edit</a></td>
+                </tr>
+            }
+            </tbody>
+        </table>
+    </div>
+</div>
+<p class="small text-muted mt-2">— = no plan limit (the global cap applies). Plans aren't deleted: hide them instead, and learners who have them keep them until their subscription ends.</p>

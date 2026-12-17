@@ -1,0 +1,103 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<pages:BasePage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+                xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+                xmlns:l="clr-namespace:LinguaPath.Mobile.Localization"
+                xmlns:pages="clr-namespace:LinguaPath.Mobile.Pages"
+                xmlns:vm="clr-namespace:LinguaPath.Mobile.Core.ViewModels;assembly=LinguaPath.Mobile.Core"
+                x:Class="LinguaPath.Mobile.Pages.MessageTranslatorPage"
+                x:DataType="vm:MessageTranslatorViewModel"
+                Title="{l:Tr Msg_Title}">
+    <ScrollView>
+        <VerticalStackLayout Spacing="12" Padding="16,8,16,24">
+            <Border Style="{StaticResource ErrorBanner}" IsVisible="{Binding HasError}">
+                <Label Text="{Binding ErrorMessage}" Style="{StaticResource ErrorText}" />
+            </Border>
+
+            <Label Text="{l:Tr Msg_Intro}" Style="{StaticResource Subtitle}" FontSize="13" />
+
+            <!-- Languages -->
+            <Grid ColumnDefinitions="*,*" ColumnSpacing="8">
+                <VerticalStackLayout Spacing="2">
+                    <Label Text="{l:Tr Msg_ReadIn}" Style="{StaticResource Caption}" FontSize="12" />
+                    <Border Style="{StaticResource CardMuted}" Padding="10,0" StrokeShape="RoundRectangle 12">
+                        <Picker ItemsSource="{Binding MyLanguages}" SelectedItem="{Binding MyLanguage}" FontSize="15" />
+                    </Border>
+                </VerticalStackLayout>
+                <VerticalStackLayout Grid.Column="1" Spacing="2">
+                    <Label Text="{l:Tr Msg_ReplyIn}" Style="{StaticResource Caption}" FontSize="12" />
+                    <Border Style="{StaticResource CardMuted}" Padding="10,0" StrokeShape="RoundRectangle 12">
+                        <Picker ItemsSource="{Binding ReplyLanguages}" SelectedItem="{Binding ReplyLanguage}" FontSize="15" />
+                    </Border>
+                </VerticalStackLayout>
+            </Grid>
+
+            <!-- 1. Message I received -->
+            <Border Style="{StaticResource Card}" Padding="14">
+                <VerticalStackLayout Spacing="10">
+                    <Grid ColumnDefinitions="*,Auto">
+                        <Label Text="{l:Tr Msg_Received}" Style="{StaticResource CardTitle}" VerticalOptions="Center" />
+                        <Button Grid.Column="1" Text="{l:Tr Msg_Paste}" Style="{StaticResource TonalButton}" FontSize="13" Command="{Binding PasteReceivedCommand}" />
+                    </Grid>
+                    <Border Style="{StaticResource InputBox}" Padding="12,4">
+                        <Editor Text="{Binding ReceivedText}" Placeholder="{l:Tr Msg_ReceivedPlaceholder}" AutoSize="TextChanges" MinimumHeightRequest="80" MaxLength="500" />
+                    </Border>
+                    <Label Text="{Binding Errors[Received]}" Style="{StaticResource FieldError}" IsVisible="{Binding Errors[Received], Converter={StaticResource HasText}}" />
+                    <Button Text="{l:Tr Msg_TranslateForMe}" Style="{StaticResource GradientButton}" Command="{Binding TranslateReceivedCommand}" />
+
+                    <Border Style="{StaticResource TintCard}" Padding="14" IsVisible="{Binding HasReceivedTranslation}">
+                        <VerticalStackLayout Spacing="6">
+                            <Label Text="{Binding ReceivedTranslation}" FontSize="18" FontAttributes="Bold" />
+                            <Label Text="{Binding ReceivedNote}" Style="{StaticResource Caption}" FontSize="12" />
+                            <HorizontalStackLayout Spacing="4">
+                                <Button Text="{l:Tr Msg_Copy}" Style="{StaticResource LinkButton}" FontSize="13" Command="{Binding CopyReceivedCommand}" />
+                                <Button Text="{l:Tr Msg_ListenOriginal}" Style="{StaticResource LinkButton}" FontSize="13" Command="{Binding ListenReceivedCommand}" />
+                            </HorizontalStackLayout>
+                        </VerticalStackLayout>
+                    </Border>
+                </VerticalStackLayout>
+            </Border>
+
+            <!-- 2. My reply -->
+            <Border Style="{StaticResource Card}" Padding="14">
+                <VerticalStackLayout Spacing="10">
+                    <Label Text="{l:Tr Msg_MyReply}" Style="{StaticResource CardTitle}" />
+                    <Label Text="{Binding ReplyHint}" Style="{StaticResource Caption}" FontSize="12" />
+                    <Border Style="{StaticResource InputBox}" Padding="12,4">
+                        <Editor Text="{Binding ReplyText}" Placeholder="{l:Tr Msg_ReplyPlaceholder}" AutoSize="TextChanges" MinimumHeightRequest="80" MaxLength="500" />
+                    </Border>
+                    <Label Text="{Binding Errors[Reply]}" Style="{StaticResource FieldError}" IsVisible="{Binding Errors[Reply], Converter={StaticResource HasText}}" />
+                    <Button Text="{l:Tr Msg_TranslateReply}" Style="{StaticResource TealButton}" Command="{Binding TranslateReplyCommand}" />
+
+                    <Border Style="{StaticResource TintCard}" Padding="14" IsVisible="{Binding HasReplyTranslation}">
+                        <VerticalStackLayout Spacing="8">
+                            <Label Text="{Binding ReplyTranslation}" FontSize="18" FontAttributes="Bold" />
+                            <Label Text="{Binding ReplyCheck, StringFormat='↺ {0}'}" Style="{StaticResource Subtitle}" FontSize="13" IsVisible="{Binding HasReplyCheck}" />
+                            <Grid ColumnDefinitions="*,*" ColumnSpacing="8">
+                                <Button Text="{l:Tr Msg_SendReply}" Style="{StaticResource GradientButton}" Command="{Binding ShareReplyCommand}" />
+                                <Button Grid.Column="1" Text="{l:Tr Msg_Copy}" Style="{StaticResource OutlineButton}" Command="{Binding CopyReplyCommand}" />
+                            </Grid>
+                            <HorizontalStackLayout Spacing="4">
+                                <Button Text="{l:Tr Msg_CheckMeaning}" Style="{StaticResource LinkButton}" FontSize="13" Command="{Binding CheckReplyCommand}" />
+                                <Button Text="{l:Tr Conv_Replay}" Style="{StaticResource LinkButton}" FontSize="13" Command="{Binding ListenReplyCommand}" />
+                            </HorizontalStackLayout>
+                        </VerticalStackLayout>
+                    </Border>
+                </VerticalStackLayout>
+            </Border>
+
+            <ActivityIndicator IsRunning="{Binding IsBusy}" IsVisible="{Binding IsBusy}" />
+            <Label Text="{Binding RemainingText}" Style="{StaticResource Caption}" FontSize="12" HorizontalTextAlignment="Center" />
+            <Button Text="{l:Tr Clear}" Style="{StaticResource LinkButton}" Command="{Binding ClearCommand}" HorizontalOptions="Center" />
+
+            <!-- How to use it from other apps -->
+            <Border Style="{StaticResource CardMuted}" Padding="14">
+                <VerticalStackLayout Spacing="6">
+                    <Label Text="{l:Tr Msg_FromOtherApps}" Style="{StaticResource CardTitle}" FontSize="15" />
+                    <Label Text="{l:Tr Msg_HowSelect}" Style="{StaticResource Subtitle}" FontSize="13" />
+                    <Label Text="{l:Tr Msg_HowShare}" Style="{StaticResource Subtitle}" FontSize="13" />
+                    <Label Text="{l:Tr Msg_HowCopy}" Style="{StaticResource Subtitle}" FontSize="13" />
+                </VerticalStackLayout>
+            </Border>
+        </VerticalStackLayout>
+    </ScrollView>
+</pages:BasePage>

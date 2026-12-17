@@ -2,6 +2,7 @@ using LinguaPath.Mobile.Core.Api;
 using LinguaPath.Mobile.Core.Services;
 using LinguaPath.Mobile.Core.ViewModels;
 using Microsoft.Extensions.DependencyInjection;
+using Microsoft.Extensions.DependencyInjection.Extensions;
 using Refit;
 
 namespace LinguaPath.Mobile.Core;
@@ -40,6 +41,8 @@ public static class DependencyInjection
         services.AddRefitClient<ISocialApi>(refit).ConfigureHttpClient(Configure).AddHttpMessageHandler<AuthHeaderHandler>();
         services.AddRefitClient<ICompetitionApi>(refit).ConfigureHttpClient(Configure).AddHttpMessageHandler<AuthHeaderHandler>();
         // Phase 10: inbox, crash reports (anonymous), offline sync, start-up work.
+        services.AddRefitClient<ITutorApi>(refit).ConfigureHttpClient(Configure).AddHttpMessageHandler<AuthHeaderHandler>();
+        services.AddRefitClient<IBillingApi>(refit).ConfigureHttpClient(Configure).AddHttpMessageHandler<AuthHeaderHandler>();
         services.AddRefitClient<INotificationsApi>(refit).ConfigureHttpClient(Configure).AddHttpMessageHandler<AuthHeaderHandler>();
         services.AddRefitClient<IClientErrorsApi>(refit).ConfigureHttpClient(Configure);
         services.AddSingleton<IOfflineSyncQueue, OfflineSyncQueue>();
@@ -81,11 +84,23 @@ public static class DependencyInjection
         services.AddTransient<PracticeSessionViewModel>();
         services.AddTransient<ConversationViewModel>();
         services.AddTransient<TranslateViewModel>();
+        services.AddTransient<ConversationTranslatorViewModel>();
+        services.AddTransient<MessageTranslatorViewModel>();
+        services.AddSingleton<IncomingText>();
+        services.AddTransient<MessageTranslatorService>();
         services.AddTransient<WordsViewModel>();
         services.AddTransient<FlashcardsViewModel>();
         services.AddTransient<PointsViewModel>();
         services.AddTransient<LeaderboardViewModel>();
         services.AddTransient<CertificatesViewModel>();
+
+        // AI tutor and plans
+        services.AddSingleton<EntitlementsCache>();
+        services.TryAddSingleton<IStorePurchases, NoStorePurchases>();
+        services.AddTransient<TutorViewModel>();
+        services.AddTransient<TutorStudioViewModel>();
+        services.AddTransient<PlansViewModel>();
+        services.AddTransient<LessonPlayerViewModel>();
 
         // Phase 8: social and chat
         services.AddSingleton<IChatConnection, ChatConnection>();

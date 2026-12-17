@@ -33,6 +33,9 @@ public static class MauiProgram
         builder.Services.AddSingleton<IOfflineStore, MauiOfflineStore>();
         builder.Services.AddSingleton<IAppTheme, MauiAppTheme>();
         builder.Services.AddSingleton<IAudioService, MauiAudioService>();
+        builder.Services.AddSingleton<IVoiceActivityRecorder, MauiVoiceActivityRecorder>();
+        builder.Services.AddSingleton<ITextTools, MauiTextTools>();
+        builder.Services.AddSingleton<IStorePurchases, MauiStorePurchases>();
         builder.Services.AddSingleton<IUiDispatcher, MauiUiDispatcher>();
         builder.Services.AddSingleton<IPushTokenProvider, MauiPushTokenProvider>();
         // Phase 10: connectivity for offline sync, crash-report folder, UI language.
@@ -68,6 +71,12 @@ public static class MauiProgram
         builder.Services.AddTransient<PracticeSessionPage>();
         builder.Services.AddTransient<ConversationPage>();
         builder.Services.AddTransient<TranslatePage>();
+        builder.Services.AddTransient<ConversationTranslatorPage>();
+        builder.Services.AddTransient<MessageTranslatorPage>();
+        builder.Services.AddTransient<TutorPage>();
+        builder.Services.AddTransient<TutorStudioPage>();
+        builder.Services.AddTransient<PlansPage>();
+        builder.Services.AddTransient<LessonPlayerPage>();
         builder.Services.AddTransient<WordsPage>();
         builder.Services.AddTransient<FlashcardsPage>();
         builder.Services.AddTransient<PointsPage>();

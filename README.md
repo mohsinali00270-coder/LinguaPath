@@ -3,6 +3,54 @@
 Language-learning platform: **.NET MAUI** app + **ASP.NET Core Web API** (.NET 10) + **ASP.NET Core MVC admin panel** + **SQL Server**.
 This zip contains all 10 phases from the SRS: the complete solution, ready for the release work in `docs/`.
 
+## Lesson player: watch or listen to lessons and stories (added after Phase 10)
+
+Reading long lessons is tiring, so every lecture and story can be **watched**: a drawn presenter presents it scene by scene, reads each scene
+aloud with the phone's voice (mouth moving, expression following the sentence), and shows a picture, the sentence and its translation.
+
+| Area | What it does |
+|---|---|
+| When it's made | At **seeding** (start-up sample content, admin seed uploads) and whenever an editor **saves** a lecture or post. Rules only (no AI, no video rendering): headings → new parts, paragraphs → short scenes split at sentence ends, `blockquote`/`Tip:` → tips, tables → row by row, `Ana: …`/`Luis: …` lines → a dialogue with two speakers, then the examples (with translations) and up to 12 words. Each scene gets an emoji picture (from emoji in the text or keywords in English, Spanish, French, German, Italian, Portuguese) and a mood. Stored as a few KB of JSON in `ContentNarrations`, rebuilt only when the text changes (content hash). |
+| In the app | Lecture → **🎬 Watch the lesson**; Posts → **▶ Watch** on stories (new post type `Story`) and text posts. Play/pause, previous/next, tap any scene, 🔁 again, speed 0.75×/1×/1.25×, 🌐 translation (examples and words carry theirs; other scenes are translated on demand), "My AI tutor presents" switches the presenter to the learner's own tutor look and voice. Dialogue lines switch between two presenters with different voice pitch. Watching counts as reading time for the lecture. Downloaded lectures play offline: the same rules run on the phone. |
+| Why it's light | No video files: the presenter is vector-drawn (`TutorAvatarView`), voices come from the phone, scenes are text. One small drawing timer runs only while the page is open; nothing is preloaded. |
+| Real presenter video (optional) | Admin → lecture or post → **🎬 Lesson player**: upload an MP4/WebM recording of a person presenting (up to 100 MB, streamed to storage) or link a CDN file (MP4/WebM; HLS `.m3u8` plays on iPhone only) or a YouTube video; it can also be given in seed files (`presenter.videoUrl`). Learners get a **🎬 Video** button; the video streams (`preload="metadata"`) in a WebView that is created only when opened and dropped when closed. |
+| Admin | The same page picks the presenter (name, gender → voice pitch, skin, face, eyes, hair incl. hijab, clothes, colours, accessory, background) and the second speaker, and previews the scenes with the browser's voice. |
+
+API: `GET /api/v1/lectures/{id}/narration?learnerCourseId=` (same access rules as opening the lecture), `GET /api/v1/posts/{id}/narration`.
+Seed format: `database/seed/README.md` → *Lesson player*. New table `ContentNarrations` — add a migration for an existing database
+(`dotnet ef migrations add LessonPlayer …`); until then the app makes the scenes itself and the log shows a warning.
+
+## AI tutor and plans (added after Phase 10)
+
+| Area | What it does |
+|---|---|
+| AI tutor | Practice tab → *AI tutor*: a talking avatar that chats in the language being learned, lists the learner's mistakes (original → corrected + a short explanation in their native language), suggests up to three more natural phrases, and adds a tip. Modes: Chat, Grammar, Phrases, Role-play (scene in the topic box), Speaking. Type, or tap 🎤 and talk: the recording is recognised in the learning language (Azure Speech), and replies are read aloud with a voice pitched to the tutor's gender. Tap a correction or ✎ to put it in the box; 🔊 to hear it. |
+| Tutor look | *Customise* (or tap the face): name, gender, personality (friendly, patient, energetic, formal, funny), how strictly it corrects (gentle / balanced / strict), speaking speed, auto read-aloud, and the look — hairstyle (incl. hijab), hair colour, skin tone, face shape, eyes, clothes (t-shirt, shirt, hoodie, sweater, dress, suit, blazer, traditional), clothes colour, accessories (glasses, earrings, headphones, cap, sunglasses) and background. Live preview; ★ options are premium (preview allowed, saving needs the feature). The face is drawn in code (`TutorAvatarView`): the mouth moves while it speaks, it blinks, and its expression follows the reply's mood. |
+| Plans | Free, Plus and Premium are seeded (admins change everything in **Billing → Plans & pricing**): prices, store product ids, features and daily limits (tutor messages, translations, AI checks). Features: AI tutor, tutor voice, premium looks, conversation translator, message translator, AI writing check, free talk, offline lectures. A plan limit can only lower the app-wide caps in Settings. |
+| Free trial | New learners get a free trial (`Billing.TrialDays`, default 14) of `Billing.TrialPlanCode` (default `premium`) the first time they use the app (`Billing.AutoStartTrial`; off = they tap *Start free trial*). Once per account. When it ends they drop to Free. `Billing.Enabled = false` unlocks everything for everyone. |
+| Purchases | Profile → *Plan & subscription*: monthly/yearly switch, store prices, buy with Google Play Billing / StoreKit (Plugin.InAppBilling), restore, manage in the store. The app sends each receipt to `POST /api/v1/billing/purchases/verify`; the server checks it with the Google Play Developer API or the App Store Server API before unlocking, acknowledges Google purchases, and won't let one purchase unlock two accounts. Store notifications (`/api/v1/billing/notifications/google`, `/apple`) trigger a fresh check with the store, so renewals, cancellations and refunds update the plan. |
+| Admin | **Billing → Plans & pricing** (stats: trials, paying subscribers, estimated monthly revenue, last-30-day trials/purchases/cancellations) and **Subscriptions** (search, give a learner a plan for N days or no end, extend or end trials and grants, billing history). |
+
+API: `GET/PUT /api/v1/tutor/profile`, `GET /api/v1/tutor/options`, `POST /api/v1/tutor/chat`, `POST /api/v1/tutor/speak` (multipart);
+`GET /api/v1/billing/plans`, `GET /api/v1/billing/me`, `POST /api/v1/billing/trial`, `POST /api/v1/billing/purchases/verify`, `POST /api/v1/billing/purchases/restore`,
+`GET /api/v1/billing/history`. A feature not on the learner's plan answers **403 `plan_required`**; the app shows an upgrade card.
+
+### Billing configuration
+
+| Key | What it is |
+|---|---|
+| `Billing:AllowSandbox` | `true` only in development/tests: accepts fake purchases with tokens `sandbox:…` (`sandbox-canceled:…`, `sandbox-expired:…`, `sandbox-pending:…`). On in `appsettings.Development.json`. **Never in production.** |
+| `Billing:GooglePlayPackageName`, `Billing:GooglePlayServiceAccount` | Package name and a service account (JSON or a path) linked in Play Console → API access, with "View financial data" and "Manage orders and subscriptions". |
+| `Billing:AppStoreBundleId`, `AppStoreIssuerId`, `AppStoreKeyId`, `AppStorePrivateKey` | App Store Connect → Users and Access → Integrations → In-App Purchase key (the `.p8` text or a path). `AppStoreUseSandbox` = `true` for TestFlight. |
+
+Store setup: create auto-renewing subscriptions with the product ids from the plans (seeded: `linguapath.plus.monthly`, `linguapath.plus.yearly`,
+`linguapath.premium.monthly`, `linguapath.premium.yearly`) in Google Play Console and App Store Connect, and point Real-time developer
+notifications (Pub/Sub push) to `https://<api>/api/v1/billing/notifications/google` and App Store Server Notifications V2 to `…/apple`.
+Without store keys the app still works: trials, admin grants and (in development) sandbox purchases; real purchases answer "can't be checked yet".
+
+New tables: `SubscriptionPlans`, `UserSubscriptions`, `BillingEvents`, `TutorProfiles` — add a migration (`dotnet ef migrations add TutorAndBilling …`)
+for an existing database; plans and the `Tutor.*` / `Billing.*` settings are seeded on start-up.
+
 ## What Phase 10 adds
 
 | Area | Done in Phase 10 | SRS |
@@ -152,6 +200,8 @@ commercial QuestPDF licence.
 | Listen | Dictation read by the device voice (normal or slow); typed answer compared word by word: right, misspelt (typed → expected), missing, extra | FR-L93 |
 | My words | Words saved from lectures, reading passages and translations; list, search, add by hand; **SM-2 flashcards** (Again / Hard / Good / Easy) | FR-L94, FR-L103 |
 | Translate tab | Text or voice input, auto-detect, swap, listen to both sides, save to My words, history of the last 100; shared cache so repeated phrases cost nothing; **100 translations per learner per day** from local midnight (clearing history doesn't reset it) | FR-L100–L104, BR-15 |
+| Conversation translator | Translate tab → **🗣 Conversation mode**: two people who don't share a language talk through the phone. Choose *I speak* and *They speak* (or **Detect automatically**: their language is recognised the first time they speak, from up to four likely languages, the one being learned first). Microphones for *Me*, *Them* and **Anyone speaks**: the server hears the recording in each candidate language, checks every transcript with language detection and keeps the reading that really is its language, so it knows who spoke and translates into the other person's language (`POST /api/v1/translate/conversation`; typed turns `…/conversation/text`; `POST /api/v1/translate/detect`). Close calls go to the person who didn't speak last; a low-confidence guess says so and **Wrong person?** re-translates the turn as the other side. **Hands-free** listens continuously and ends each turn at a pause (energy-based voice detection that learns the room's background noise), reads the translation aloud (optionally slower) and listens again; **Face to face** turns the partner's half of the screen upside down for reading across a table. Quick phrases, typing in either language, replay original or translation, a saved transcript that survives closing the app, and *Share* as a text file. Every turn is a normal translation: history, cache and the daily limit apply | FR-L100–L104, BR-15 |
+| Message translator | Translate tab → **💬 Message translator**, for chats in WhatsApp, SMS, email and other apps (apps can't read each other's messages, so it works through the phone's own text tools). Paste a received message → it is translated into my language and its language is remembered; write my reply in my language → it is translated into theirs, **↺ Check the meaning** translates it back, **Send…** opens the share sheet (WhatsApp, Messages, Mail…) or **Copy**. **Android:** select text in any app → **Translate (LinguaPath)** shows a popup over that app: a received message is translated for me; my own draft is translated into their language and **Replace** puts the translation straight into the message box. **Share → Translate with LinguaPath** opens the screen with the text (after sign-in if needed). iOS: paste and share sheet (no text-menu entry: that needs a separate app extension). Counts as normal translations (history, cache, daily limit) | FR-L100–L104, BR-15 |
 | Per-learner limits | AI writing checks + chat messages per day, pronunciation checks per day (settings); learners see how many are left. Provider and budget errors are shown to learners as "the AI tutor isn't available right now" | 5.4 |
 | Exam speaking | Submitted monthly exams now also pre-grade speaking answers with pronunciation scoring against the sentence. Confident scores are applied (setting `Practice.AutoGradeExamSpeaking`); others wait in the grading queue with the score and words to check. Sample scores never grade automatically | FR-L63 |
 | Admin panel | **Practice library**: reading passages with questions, writing tasks, speaking and dictation sentences; same Draft → review → publish workflow, previews in the review queue; **Draft with AI** for any type and level | 4.3 |
@@ -380,6 +430,29 @@ languages and the version check.
 
 `LinguaPath.Server.slnf` opens everything except the MAUI project, which is useful on machines without the MAUI workload or in CI.
 
+## Lesson player test checklist
+
+- [ ] Open a lecture → *🎬 Watch the lesson* → ▶: the presenter's mouth moves while each scene is read, the list follows, the picture and expression change; it ends with "Well done"
+- [ ] A lecture with a dialogue (`Camarero: …` / `Ana: …`): the presenter changes between the two speakers and the voice pitch changes
+- [ ] ⏮ ⏭, tap a scene, 🔁, 1.25×, 🌐 on an example (own translation) and on a paragraph (translated on demand)
+- [ ] "My AI tutor presents" → the presenter becomes your tutor (look, name, voice); the setting is remembered
+- [ ] Download the lecture, airplane mode, watch: "Made on your phone from the downloaded copy."; back online, the lecture's reading time went up after watching
+- [ ] Posts → the sample *Story: En la cafetería* → *▶ Watch*
+- [ ] Admin → lecture → *🎬 Lesson player*: change the presenter (hijab, blazer), *Preview with voice*; link a YouTube video and upload a small MP4 → the app shows *🎬 Video*; *Remove video*
+- [ ] Edit the lecture text and save → the scene count/hash on the Lesson player page changes; re-upload a seed pack → report shows "Lesson player scenes: 0 added"
+
+## AI tutor and plans test checklist
+
+- [ ] New learner → Profile → *Plan & subscription* shows "Free trial of Premium", ends in 14 days; the plans list Free, Plus, Premium
+- [ ] Practice → *AI tutor*: the avatar greets you; type "he go to school" → correction card *he go → he goes* with an explanation, better phrases, mouth moves while it reads the reply
+- [ ] Tap 🎤, say a sentence, stop talking → it's recognised and answered; *Stop* ends read-aloud; switch modes (Grammar, Role-play with a topic)
+- [ ] *Customise*: change gender (hair/outfit/name follow), hijab, suit, colours, glasses → live preview → *Save tutor*; the chat shows the new look and voice pitch
+- [ ] Admin → Subscriptions → end the learner's trial → in the app: 🎤 and ★ looks show the upgrade card; free plan allows 10 tutor messages a day
+- [ ] Admin → Plans & pricing: edit Plus (price, features, limit) → app shows it after refresh; Admin → Subscriptions → *Grant* Plus for 7 days → unlocked
+- [ ] Development API: buy with a sandbox token (`POST /api/v1/billing/purchases/verify` with `{"provider":"Sandbox","productId":"linguapath.plus.monthly","purchaseToken":"sandbox:1"}`) → Plus active
+- [ ] Internal testing track / TestFlight with store keys set: buy monthly → server verifies → *Thank you*; cancel in the store → "Ends on …"; *Restore purchases* on a reinstall
+- [ ] Urdu: tutor, look editor and plans screens are translated and right to left
+
 ## Phase 10 test checklist
 
 1. **Inbox:** sign in, enrol, set the course's study time a few minutes ahead (Course plan). Within 15 minutes of it the 🔔 on Home shows 1;
@@ -456,6 +529,10 @@ Questions come from the published question bank; the sample course seeds some. P
 - [ ] *Free talk*: pick a topic, write "quiero ir a México" → reply plus the corrected sentence; replies are read aloud (toggle)
 - [ ] Super Admin: Settings → `Practice.AiCallsPerUserPerDay` = 1 → the second AI check says the daily limit is reached
 - [ ] *Translate* tab: Detect → type "Hello friend" → result, "Detected: English"; ⇄ swap; 🎤 with *From* = Spanish; *Save to My words*; history; *Clear*
+- [ ] *Translate* → *🗣 Conversation mode*: I speak English, They speak *Detect automatically* → partner taps *Anyone speaks* and says something in Spanish → "They speak Spanish" toast, English translation read aloud; reply in English → Spanish translation read aloud
+- [ ] *Hands-free*: talk in turns without touching the phone; each pause ends a turn; *Done talking* ends one early; *Face to face* shows the partner's side upside down; *Wrong person?* on a turn moves it to the other side; *Quick phrases*; *Share* exports the transcript; leave and come back → the conversation is still there; *New conversation* clears it
+- [ ] *Message translator*: copy a Spanish message → *📋 Paste* → English translation, "Written in Spanish"; write a reply → *Translate my reply* → Spanish; *↺ Check the meaning*; *Send…* → WhatsApp opens with the text
+- [ ] Android: in WhatsApp long-press a received message → select text → ⋮ → *Translate (LinguaPath)* → popup with the translation → *Copy* / *Reply…*; type a reply in your language → select it → *Translate (LinguaPath)* → *Replace* swaps it for the translation; *Share* a message → *Translate with LinguaPath* opens the Message translator; signed out → "Sign in to LinguaPath first"
 - [ ] Settings → `Translation.DailyLimitPerUser` = 3 → the fourth translation of the day is refused, also after clearing history
 - [ ] Lecture: tap a word in the word list → *Save to My words*; tap another word → *Translate* → *Save*
 - [ ] *My words* → search, swipe to delete, *Add*; *Review* → flip cards, Again (comes back in the session) / Good / Easy → "All done"

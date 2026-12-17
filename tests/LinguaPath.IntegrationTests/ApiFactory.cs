@@ -41,6 +41,7 @@ public sealed class ApiFactory : WebApplicationFactory<Program>
         // AI calls go to the offline generator: deterministic, free and no network.
         Environment.SetEnvironmentVariable("Ai__ForceOffline", "true");
         Environment.SetEnvironmentVariable("LanguageServices__ForceOffline", "true");
+        Environment.SetEnvironmentVariable("Billing__AllowSandbox", "true");
         // Competitions start at once and move straight to the next question, so tests don't wait on the clock.
         Environment.SetEnvironmentVariable("Competitions__CountdownSeconds", "0");
         Environment.SetEnvironmentVariable("Competitions__ResultPauseSeconds", "0");

@@ -1,6 +1,7 @@
 using LinguaPath.Domain.Constants;
 using LinguaPath.Domain.Entities;
 using LinguaPath.Shared;
+using LinguaPath.Shared.Contracts.Billing;
 
 namespace LinguaPath.Infrastructure.Persistence.Seed;
 
@@ -66,6 +67,13 @@ internal static class SeedData
         S(SettingKeys.PracticeSpeechPerDay, "50", "Practice", SettingDataType.Int, "SRS 5.4 Pronunciation checks per learner per day."),
         S(SettingKeys.PracticeConversationTurns, "12", "Practice", SettingDataType.Int, "FR-L92 Earlier messages sent to the AI with each conversation reply."),
         S(SettingKeys.PracticeAutoGradeSpeaking, "true", "Practice", SettingDataType.Bool, "Let pronunciation scoring mark exam speaking answers when it is confident; others go to the grading queue."),
+        S(SettingKeys.TutorMessagesPerDay, "100", "Tutor", SettingDataType.Int, "Most AI tutor messages a learner may send per day on any plan (plans can set a lower limit)."),
+        S(SettingKeys.TutorHistoryTurns, "12", "Tutor", SettingDataType.Int, "Earlier tutor messages sent to the AI with each reply."),
+        S(SettingKeys.BillingEnabled, "true", "Billing", SettingDataType.Bool, "Switch plans on. Off = every feature is free for everyone."),
+        S(SettingKeys.BillingTrialDays, "14", "Billing", SettingDataType.Int, "Length of the free trial in days (0 = no trial)."),
+        S(SettingKeys.BillingTrialPlan, "premium", "Billing", SettingDataType.String, "Code of the plan a free trial gives."),
+        S(SettingKeys.BillingAutoStartTrial, "true", "Billing", SettingDataType.Bool, "Start the free trial automatically the first time a learner uses the app (off = they tap Start free trial)."),
+        S(SettingKeys.BillingGraceDays, "3", "Billing", SettingDataType.Int, "Days a store subscription keeps working after a failed renewal while the store retries the payment."),
         S(SettingKeys.AiProvider, "DeepSeek", "AI", SettingDataType.String, "FR-A110 AI provider."),
         S(SettingKeys.AiModel, "deepseek-chat", "AI", SettingDataType.String, "FR-A110 AI model."),
         S(SettingKeys.AiMonthlyBudgetUsd, "100", "AI", SettingDataType.Decimal, "Monthly AI budget in USD (5.4)."),
@@ -215,6 +223,35 @@ internal static class SeedData
         ("kys", ModerationSeverity.Severe),
         ("i will kill you", ModerationSeverity.Severe)
     ];
+
+    /// <summary>Starter plans; admins change prices, features and limits in Billing → Plans. Product ids must match the stores.</summary>
+    public static IEnumerable<SubscriptionPlan> Plans()
+    {
+        var now = DateTimeOffset.UtcNow;
+        yield return new SubscriptionPlan
+        {
+            Code = "free", Name = "Free", Description = "Learn every day with the basics and a taste of your AI tutor.", IsFree = true, Rank = 0,
+            Features = string.Join(',', PlanFeatures.Tutor, PlanFeatures.MessageTranslator, PlanFeatures.FreeTalk),
+            TutorMessagesPerDay = 10, TranslationsPerDay = 20, AiCallsPerDay = 5, CreatedAt = now
+        };
+        yield return new SubscriptionPlan
+        {
+            Code = "plus", Name = "Plus", Description = "More tutor time, voice chat with your tutor and the conversation translator.",
+            MonthlyPrice = 4.99m, YearlyPrice = 39.99m, Rank = 10,
+            Features = string.Join(',', PlanFeatures.Tutor, PlanFeatures.TutorVoice, PlanFeatures.ConversationTranslator, PlanFeatures.MessageTranslator,
+                PlanFeatures.AiWritingCheck, PlanFeatures.FreeTalk),
+            TutorMessagesPerDay = 60, TranslationsPerDay = 100, AiCallsPerDay = 30,
+            MonthlyProductId = "linguapath.plus.monthly", YearlyProductId = "linguapath.plus.yearly", CreatedAt = now
+        };
+        yield return new SubscriptionPlan
+        {
+            Code = "premium", Name = "Premium", Description = "Everything: unlimited tutor, every tutor look, offline lectures and all translators.",
+            MonthlyPrice = 9.99m, YearlyPrice = 79.99m, Rank = 20,
+            Features = string.Join(',', PlanFeatures.All.Select(f => f.Key)),
+            MonthlyProductId = "linguapath.premium.monthly", YearlyProductId = "linguapath.premium.yearly", CreatedAt = now
+        };
+    }
+
 
     public static IEnumerable<PointRule> PointRules()
     {

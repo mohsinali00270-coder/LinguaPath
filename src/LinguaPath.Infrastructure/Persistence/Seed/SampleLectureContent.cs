@@ -91,6 +91,18 @@ internal static class SampleLectureContent
         new() { LanguageId = languageId, PostType = PostType.WordOfTheDay, Title = "Word of the day: madrugada", Body = "The early hours after midnight, before sunrise. \"Llegamos de madrugada\" — we arrived in the small hours.", Level = CefrLevel.A2, Status = ContentStatus.Published, PublishAt = now, IsPinned = true },
         new() { LanguageId = languageId, PostType = PostType.Tip, Title = "Learn words in pairs", Body = "Learn opposites together: grande / pequeño, caro / barato, abrir / cerrar. They stick better.", Level = CefrLevel.A1, Status = ContentStatus.Published, PublishAt = now.AddHours(-2) },
         new() { LanguageId = languageId, PostType = PostType.CulturalNote, Title = "Why dinner is so late in Spain", Body = "Many Spaniards eat lunch around 2–3 pm and dinner after 9 pm. Restaurants may be empty at 7!", Level = CefrLevel.A1, Status = ContentStatus.Published, PublishAt = now.AddDays(-1) },
+        new()
+        {
+            LanguageId = languageId, PostType = PostType.Story, Title = "Story: En la cafetería", Level = CefrLevel.A1, Status = ContentStatus.Published,
+            PublishAt = now.AddHours(-1), Tags = "story, café",
+            Body = "Es lunes por la mañana. Ana entra en una cafetería pequeña.\n" +
+                   "Camarero: ¡Buenos días! ¿Qué desea?\n" +
+                   "Ana: Un café con leche, por favor.\n" +
+                   "Camarero: ¿Algo más?\n" +
+                   "Ana: Sí, un cruasán. ¿Cuánto es?\n" +
+                   "Camarero: Son tres euros.\n" +
+                   "Ana paga, sonríe y se sienta cerca de la ventana. ¡Qué buen día!"
+        },
         new() { LanguageId = languageId, PostType = PostType.Article, Title = "Ser vs estar explained", Url = "https://en.wikipedia.org/wiki/Romance_copula", Body = "A longer read on the two Spanish verbs for 'to be'.", Level = CefrLevel.A2, Status = ContentStatus.Published, PublishAt = now.AddDays(-2) }
     ];
 }

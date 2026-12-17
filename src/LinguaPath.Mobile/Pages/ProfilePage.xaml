@@ -73,6 +73,15 @@
                         </Grid>
                         <BoxView Style="{StaticResource Divider}" />
                         <Grid Style="{StaticResource ListRow}">
+                            <Border Style="{StaticResource IconTileTeal}" WidthRequest="38" HeightRequest="38" StrokeShape="RoundRectangle 12">
+                                <Label Text="★" FontSize="18" HorizontalOptions="Center" VerticalOptions="Center" TextColor="{StaticResource Warning}" />
+                            </Border>
+                            <Label Grid.Column="1" Text="{l:Tr Profile_Plans}" FontAttributes="Bold" VerticalOptions="Center" />
+                            <Path Grid.Column="2" Style="{StaticResource IconMuted}" Data="{StaticResource IconChevron}" ScaleX="{l:Mirror}" />
+                            <Button Grid.ColumnSpan="3" Style="{StaticResource HitTarget}" SemanticProperties.Description="{l:Tr Profile_Plans}" Command="{Binding OpenPlansCommand}" />
+                        </Grid>
+                        <BoxView Style="{StaticResource Divider}" />
+                        <Grid Style="{StaticResource ListRow}">
                             <Border Style="{StaticResource IconTile}" WidthRequest="38" HeightRequest="38" StrokeShape="RoundRectangle 12">
                                 <Path Style="{StaticResource Icon}" Data="{StaticResource IconShield}" WidthRequest="18" HeightRequest="18" />
                             </Border>

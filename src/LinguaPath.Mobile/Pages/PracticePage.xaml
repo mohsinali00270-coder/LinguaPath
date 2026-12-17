@@ -3,6 +3,7 @@
                 xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
                 xmlns:l="clr-namespace:LinguaPath.Mobile.Localization"
                 xmlns:pages="clr-namespace:LinguaPath.Mobile.Pages"
+                xmlns:c="clr-namespace:LinguaPath.Mobile.Controls"
                 xmlns:vm="clr-namespace:LinguaPath.Mobile.Core.ViewModels;assembly=LinguaPath.Mobile.Core"
                 x:Class="LinguaPath.Mobile.Pages.PracticePage"
                 x:DataType="vm:PracticeHubViewModel"
@@ -48,6 +49,21 @@
                         </VerticalStackLayout>
                         <Button Grid.Column="2" Text="{l:Tr Review}" Style="{StaticResource OnHeroButton}" TextColor="{StaticResource SecondaryText}"
                                 Command="{Binding ReviewCommand}" VerticalOptions="Center" MinimumHeightRequest="42" HeightRequest="42" Padding="18,0" />
+                    </Grid>
+                </Border>
+
+                <!-- AI tutor: the learner's own avatar tutor -->
+                <Border Style="{StaticResource Card}" Padding="14" IsVisible="{Binding HasLanguage}">
+                    <Border.GestureRecognizers>
+                        <TapGestureRecognizer Command="{Binding OpenTutorCommand}" />
+                    </Border.GestureRecognizers>
+                    <Grid ColumnDefinitions="Auto,*,Auto" ColumnSpacing="14">
+                        <c:TutorAvatarView WidthRequest="64" HeightRequest="64" Animated="True" />
+                        <VerticalStackLayout Grid.Column="1" Spacing="3" VerticalOptions="Center">
+                            <Label Text="{l:Tr Tutor_CardTitle}" Style="{StaticResource CardTitle}" />
+                            <Label Text="{l:Tr Tutor_CardText}" Style="{StaticResource Caption}" />
+                        </VerticalStackLayout>
+                        <Path Grid.Column="2" Style="{StaticResource IconMuted}" Data="{StaticResource IconChevron}" ScaleX="{l:Mirror}" VerticalOptions="Center" />
                     </Grid>
                 </Border>
 

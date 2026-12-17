@@ -175,6 +175,9 @@ public sealed partial class PracticeHubViewModel(
     private Task OpenWords() => navigation.GoToAsync(Routes.Words);
 
     [RelayCommand]
+    private Task OpenTutor() => navigation.GoToAsync(Routes.Tutor);
+
+    [RelayCommand]
     private Task Review() => navigation.GoToAsync(Routes.Flashcards);
 
     [RelayCommand]
@@ -645,9 +648,26 @@ public sealed partial class TranslateViewModel(
     PracticeLanguage state,
     ISpeechService speech,
     IAudioService audio,
-    IDialogService dialogs) : BaseViewModel
+    IDialogService dialogs,
+    INavigationService navigation) : BaseViewModel
 {
     private List<Shared.Contracts.Catalog.LanguageDto>? _catalog;
+
+    /// <summary>Two-way voice translator for talking with someone who speaks another language.</summary>
+    [RelayCommand]
+    private Task OpenConversation()
+    {
+        speech.Stop();
+        return navigation.GoToAsync(Routes.ConversationTranslator);
+    }
+
+    /// <summary>Translate chats from WhatsApp, SMS, email… and write replies in the other person's language.</summary>
+    [RelayCommand]
+    private Task OpenMessages()
+    {
+        speech.Stop();
+        return navigation.GoToAsync(Routes.MessageTranslator);
+    }
 
     public ObservableCollection<TranslateLanguageChoice> FromLanguages { get; } = [];
     public ObservableCollection<TranslateLanguageChoice> ToLanguages { get; } = [];

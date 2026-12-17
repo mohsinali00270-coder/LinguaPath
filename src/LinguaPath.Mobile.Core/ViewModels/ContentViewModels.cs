@@ -35,6 +35,9 @@ public sealed partial class PostItem(PostDto post) : ObservableObject
     public string? ImageUrl => Post.ImageUrl;
     public bool HasImage => !string.IsNullOrWhiteSpace(Post.ImageUrl);
     public bool HasUrl => !string.IsNullOrWhiteSpace(Post.Url);
+    /// <summary>Stories and posts with text can be watched in the lesson player.</summary>
+    public bool CanWatch => Post.PostType == PostType.Story || (!HasUrl && (Post.Body?.Length ?? 0) >= 60);
+    public bool IsStory => Post.PostType == PostType.Story;
     public string Meta => $"{Post.PostType} · {Post.LanguageName}{(Post.Level is { } l ? $" · {l}" : "")} · {Post.PublishedAt.ToLocalTime():d MMM}";
     public string TagsText => Post.Tags.Count == 0 ? "" : string.Join("  ", Post.Tags.Select(t => "#" + t));
     public bool IsPinned => Post.IsPinned;
@@ -65,6 +68,14 @@ public sealed partial class PostItem(PostDto post) : ObservableObject
 /// <summary>Shared like/save/open/report actions for post lists.</summary>
 internal static class PostActions
 {
+    /// <summary>A story or text post in the lesson player.</summary>
+    public static Task WatchAsync(INavigationService navigation, PostItem item, string? languageCode = null) =>
+        navigation.GoToAsync(Routes.LessonPlayer, new Dictionary<string, object>
+        {
+            ["postId"] = item.Id,
+            ["source"] = LessonSource.From(item.Post, languageCode)
+        });
+
     public static async Task ToggleLikeAsync(IContentApi api, IDialogService dialogs, PostItem item)
     {
         try
@@ -392,6 +403,21 @@ public sealed partial class LectureViewModel(
     [RelayCommand]
     private Task SpeakWord(VocabularyRow row) => SpeakAsync(row.Word);
 
+    /// <summary>Opens the lesson player: a presenter reads the lesson scene by scene (made on the phone when offline).</summary>
+    [RelayCommand]
+    private async Task Watch()
+    {
+        if (Lecture is null) return;
+        speech.Stop();
+        IsSpeaking = false;
+        await navigation.GoToAsync(Routes.LessonPlayer, new Dictionary<string, object>
+        {
+            ["lectureId"] = Lecture.Id,
+            ["learnerCourseId"] = _learnerCourseId ?? Lecture.LearnerCourseId,
+            ["source"] = LessonSource.From(Lecture)
+        });
+    }
+
     /// <summary>Reads the whole lesson text aloud; tap again to stop (FR-L34).</summary>
     [RelayCommand]
     private async Task ReadAloud()
@@ -496,7 +522,9 @@ public sealed partial class LectureViewModel(
     private Task OpenLink(LinkRow link) => media.OpenUrlAsync(link.Url);
 
     [RelayCommand]
-    private Task OpenPost(PostItem post) => post.HasUrl ? media.OpenUrlAsync(post.Post.Url!) : dialogs.AlertAsync(post.Title, post.Body ?? "");
+    private Task OpenPost(PostItem post) => post.HasUrl ? media.OpenUrlAsync(post.Post.Url!)
+        : post.CanWatch ? PostActions.WatchAsync(navigation, post, Lecture?.LanguageIsoCode)
+        : dialogs.AlertAsync(post.Title, post.Body ?? "");
 
     [RelayCommand]
     private Task LikePost(PostItem post) => PostActions.ToggleLikeAsync(contentApi, dialogs, post);
@@ -636,7 +664,8 @@ public sealed partial class LectureViewModel(
 }
 
 /// <summary>Posts feed (FR-L40 .. FR-L42): tips, articles, videos; like, save, filter, report.</summary>
-public sealed partial class PostsViewModel(IContentApi contentApi, IMediaService media, IDialogService dialogs) : BaseViewModel
+public sealed partial class PostsViewModel(IContentApi contentApi, IMediaService media, IDialogService dialogs, INavigationService navigation)
+    : BaseViewModel
 {
     private int _page = 1;
     private bool _hasMore = true;
@@ -703,7 +732,13 @@ public sealed partial class PostsViewModel(IContentApi contentApi, IMediaService
     }
 
     [RelayCommand]
-    private Task Open(PostItem post) => post.HasUrl ? media.OpenUrlAsync(post.Post.Url!) : dialogs.AlertAsync(post.Title, post.Body ?? "");
+    private Task Open(PostItem post) => post.HasUrl ? media.OpenUrlAsync(post.Post.Url!)
+        : post.CanWatch ? PostActions.WatchAsync(navigation, post)
+        : dialogs.AlertAsync(post.Title, post.Body ?? "");
+
+    /// <summary>Stories and text posts: watch them presented, or listen.</summary>
+    [RelayCommand]
+    private Task Watch(PostItem post) => PostActions.WatchAsync(navigation, post);
 
     [RelayCommand]
     private Task Like(PostItem post) => PostActions.ToggleLikeAsync(contentApi, dialogs, post);

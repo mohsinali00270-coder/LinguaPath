@@ -20,7 +20,8 @@ internal sealed class SeedImportService(
     IQuestionAdminService questionRules,
     IHtmlSanitizerService sanitizer,
     IAuditLogger audit,
-    TimeProvider clock) : ISeedImportService
+    TimeProvider clock,
+    Content.INarrationService narration) : ISeedImportService
 {
     public const string FormatName = "linguapath-seed";
 
@@ -62,6 +63,25 @@ internal sealed class SeedImportService(
 
         await db.SaveChangesAsync(ct);
         report.Saved = true;
+
+        // Lesson player: scenes (and presenter/video from the file) are made now, at seeding time.
+        var scenes = report["Lesson player scenes"];
+        void Count(Content.NarrationChange change)
+        {
+            if (change == Content.NarrationChange.Created) scenes.Created++;
+            else if (change == Content.NarrationChange.Updated) scenes.Updated++;
+            else scenes.Skipped++;
+        }
+        foreach (var (lecture, presenter) in run.NarratedLectures.DistinctBy(x => x.Lecture.Id))
+        {
+            if (string.IsNullOrWhiteSpace(lecture.BodyHtml) && presenter is null) continue;
+            Count(await narration.ApplySeedAsync(Shared.Contracts.Narration.NarrationTarget.Lecture, lecture.Id, presenter?.ToSeed(), ct));
+        }
+        foreach (var (post, presenter) in run.NarratedPosts.DistinctBy(x => x.Post.Id))
+        {
+            if (string.IsNullOrWhiteSpace(post.Body) && presenter is null) continue;
+            Count(await narration.ApplySeedAsync(Shared.Contracts.Narration.NarrationTarget.Post, post.Id, presenter?.ToSeed(), ct));
+        }
         await audit.LogAsync("SeedImported", "SeedPack", fileName, newValues: new
         {
             report.Language,
@@ -111,6 +131,8 @@ internal sealed class SeedImportService(
                     if (lecture.Links.Any(l => !Uri.TryCreate(l.Url, UriKind.Absolute, out _)))
                         report.Errors.Add($"{lPath}: every link needs an absolute URL.");
                     if (string.IsNullOrWhiteSpace(lecture.BodyHtml)) report.Warnings.Add($"{lPath}: no bodyHtml, so learners will see an empty lecture.");
+                    if (lecture.Presenter?.VideoUrl is { Length: > 0 } video && !Content.NarrationRules.IsVideoLink(video))
+                        report.Errors.Add($"{lPath}: presenter.videoUrl must be an https link to an MP4/WebM file or a YouTube video.");
                     ValidateQuestions(lecture.Questions, lPath, refs, report);
                 }
             }
@@ -223,6 +245,10 @@ internal sealed class SeedImportService(
         private readonly IApplicationDbContext _db = db;
         private readonly ContentStatus _status = options.Publish ? ContentStatus.Published : ContentStatus.Draft;
         private readonly Dictionary<string, Question> _refs = new(StringComparer.Ordinal);
+
+        /// <summary>Lectures and posts with text, for the lesson player's scenes once the import is saved.</summary>
+        public List<(Lecture Lecture, SeedPresenter? Presenter)> NarratedLectures { get; } = [];
+        public List<(Post Post, SeedPresenter? Presenter)> NarratedPosts { get; } = [];
         private List<Question> _existingQuestions = [];
         private Language _language = null!;
 
@@ -358,6 +384,7 @@ internal sealed class SeedImportService(
             {
                 var sl = s.Lectures[l];
                 var lecture = await LectureAsync(module, sl, l + 1, s.Level, existingLectures, ct);
+                NarratedLectures.Add((lecture, sl.Presenter));
                 foreach (var q in sl.Questions) Question(q, course, module, lecture, sl.Level ?? s.Level);
             }
             foreach (var q in s.Questions) Question(q, course, module, null, s.Level);
@@ -623,6 +650,7 @@ internal sealed class SeedImportService(
             post.Level = s.Level;
             post.Tags = s.Tags;
             post.IsPinned = s.Pinned;
+            NarratedPosts.Add((post, s.Presenter));
             if (options.Publish) post.PublishAt ??= now;
         }
 

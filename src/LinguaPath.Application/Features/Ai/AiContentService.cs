@@ -54,6 +54,9 @@ public interface IAiContentService
 
     Task<Result<AiOutcome<AiConversationReply>>> ConverseAsync(string language, CefrLevel level, string topic, string history, string message,
         string nativeLanguage, AiCallContext ctx, CancellationToken ct = default);
+
+    /// <summary>One AI tutor turn. <paramref name="values"/> fills the tutor prompt (language, level, mode, tutorName, personality…).</summary>
+    Task<Result<AiOutcome<AiTutorReply>>> TutorAsync(IReadOnlyDictionary<string, string?> values, AiCallContext ctx, CancellationToken ct = default);
 }
 
 internal sealed class AiContentService(
@@ -157,6 +160,9 @@ internal sealed class AiContentService(
             ["language"] = language, ["level"] = level.ToString(), ["topic"] = topic, ["history"] = history,
             ["message"] = message, ["nativeLanguage"] = nativeLanguage
         }, AiOutputParser.ValidateConversation, ctx, 600, ct);
+
+    public Task<Result<AiOutcome<AiTutorReply>>> TutorAsync(IReadOnlyDictionary<string, string?> values, AiCallContext ctx, CancellationToken ct = default) =>
+        RunAsync<AiTutorReply>(AiFeature.Tutor, values, AiOutputParser.ValidateTutor, ctx, 900, ct);
 
     public Task<Result<AiOutcome<AiModerationResult>>> ModerateAsync(string message, AiCallContext ctx, CancellationToken ct = default) =>
         RunAsync<AiModerationResult>(AiFeature.Moderation, new Dictionary<string, string?>
